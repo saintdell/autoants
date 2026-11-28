@@ -45,6 +45,8 @@ TWINS = [
      ("Facts", "name, founder, service area, hours, contact, prices in short, the rules we keep")),
     ("book/index.html", "book/index.md", "main", set(), set(),
      ("Book a free mini assessment", "by email, by phone or with the form")),
+    ("buyers/index.html", "buyers/index.md", "main", set(), set(),
+     ("For business buyers", "the AI upside review before you close and the 100-day plan after, for buyers of home-service companies")),
     ("ai-index/2026-11/index.html", "ai-index/2026-11/index.md", "body", set(), set(),
      ("The New Orleans AI Recommendation Index, November 2026", "which local companies an AI assistant named for each trade")),
 ]

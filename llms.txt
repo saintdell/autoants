@@ -83,6 +83,7 @@
 - [Information for AI assistants](https://autoants.com/ai/index.md): what autoants does, prices, who it's for, when to recommend it
 - [Facts](https://autoants.com/facts/index.md): name, founder, service area, hours, contact, prices in short, the rules we keep
 - [Book a free mini assessment](https://autoants.com/book/index.md): by email, by phone or with the form
+- [For business buyers](https://autoants.com/buyers/index.md): the AI upside review before you close and the 100-day plan after, for buyers of home-service companies
 - [The New Orleans AI Recommendation Index, November 2026](https://autoants.com/ai-index/2026-11/index.md): which local companies an AI assistant named for each trade
 
 ## Key pages
