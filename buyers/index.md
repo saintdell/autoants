@@ -12,7 +12,7 @@ It's our AI Opportunity Assessment, done on the company you're buying. One week,
 
 - After-hours and overflow calls, tested on the business line
 - How fast quotes get followed up, and the booking path on the website
-- The Google profile, reviews and AI answers next to the nearest competitors
+- How customers find the company: calls from the Google profile, profile completeness, reviews, AI answers and website pages, next to the nearest competitors (measured, never a ranking promise)
 - Room for maintenance plans and a price review, in the company's own numbers
 - The owner's hours an assistant could take over
 
@@ -22,7 +22,7 @@ You get a dated report with each upside sized as an estimate, its arithmetic sho
 
 ## 2. The 100-day plan, after you close
 
-I run it on tools I built and use: Get Found (Google profile, location pages, reviews, AI answers), the AI Front Desk (every call and text answered, quotes followed up, jobs booked; call [(504) 499-1194](tel:+15044991194) to hear it), maintenance plans, a price review, and one dashboard showing calls, bookings and revenue before and after. Priced by the size of the company, month to month after the first 90 days. [Every price](https://autoants.com/prices/).
+I run it on tools I built and use: Get Found (Google profile, location pages, reviews, AI answers), the AI Front Desk (every call and text answered, quotes followed up, jobs booked; call [(504) 499-1194](tel:+15044991194) to hear it), maintenance plans, a price review, and one dashboard showing calls, bookings and revenue before and after. Priced by the size of the company, month to month after the first 90 days. Just want the visibility piece? [Get Found](https://autoants.com/services.html) on its own, $750 a month plus $500 setup. [Every price](https://autoants.com/prices/).
 
 ## How I work
 
