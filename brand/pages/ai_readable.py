@@ -47,6 +47,8 @@ TWINS = [
      ("Book a free mini assessment", "by email, by phone or with the form")),
     ("buyers/index.html", "buyers/index.md", "main", set(), set(),
      ("For business buyers", "the AI upside review before you close and the 100-day plan after, for buyers of home-service companies")),
+    ("tested/index.html", "tested/index.md", "main", set(), set(),
+     ("How we test it", "the test calls our phone assistant must pass before it answers, and the latest results")),
     ("ai-index/2026-11/index.html", "ai-index/2026-11/index.md", "body", set(), set(),
      ("The New Orleans AI Recommendation Index, November 2026", "which local companies an AI assistant named for each trade")),
 ]
@@ -390,6 +392,7 @@ def page_shell(path, title, desc, body, current=None, schema=None):
     <ul>
       <li><a href="/prices/">Prices</a></li>
       <li><a href="/never/">What it never does</a></li>
+      <li><a href="/tested/">How we test it</a></li>
       <li><a href="/setup/">Setup week</a></li>
       <li><a href="/works-with/">What it connects to</a></li>
       <li><a href="/rules/">Texts and calls</a></li>
