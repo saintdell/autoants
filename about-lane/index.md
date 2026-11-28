@@ -1,4 +1,4 @@
-> Plain-text version of https://autoants.com/about-lane/ (About Lane · autoants), made from that page. If the two ever differ, the page is right.
+> Plain-text version of https://autoants.com/about-lane/ (About Lane Davis II, AI consultant in New Orleans · autoants), made from that page. If the two ever differ, the page is right.
 
 About
 
@@ -6,7 +6,7 @@ About
 
 Founder, autoants. New Orleans.
 
-autoants is my company. The name is short for "automated assistants." We do digital marketing, AI assistants and social media for local businesses: getting you found on Google and in AI answers, answering the calls and leads you can't get to, and running your social media from your real jobs. I fix the small things that cost local businesses jobs: the missed call nobody texts back, the quote request that sits, the Google profile that loses the map.
+autoants is my company. The name is short for "automated assistants." It's an AI consulting company: I keep up with AI so local business owners don't have to, and we set up what's worth using, which means digital marketing, AI assistants and social media: getting you found on Google and in AI answers, answering the calls and leads you can't get to, and running your social media from your real jobs. I fix the small things that cost local businesses jobs: the missed call nobody texts back, the quote request that sits, the Google profile that loses the map.
 
 I build every site and the AI behind it myself, here in Louisiana, and you deal with me directly, not a call center.
 
