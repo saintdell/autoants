@@ -27,6 +27,18 @@ How Get Found fixes it
 
 Lane Davis II, founder of autoants
 
+What you get first
+
+## The free mini assessment, page by page.
+
+A written report on your business, made from public information, then a 15-minute call to go over it. Yours to keep either way.
+
+[Read the full sample](https://autoants.com/sample-mini-assessment/)
+
+[**The cover**Your business, the date, and what was checked.](https://autoants.com/sample-mini-assessment/) [**What I found**How customers find you today, from public information.](https://autoants.com/sample-mini-assessment/) [**The first fixes**Three improvements, and what each one takes.](https://autoants.com/sample-mini-assessment/)
+
+Sample for a made-up HVAC business.
+
 Where I usually start
 
 ## Every business is different. These three come up often.

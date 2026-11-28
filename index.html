@@ -91,6 +91,12 @@
   .statement blockquote{font:400 44px/1.18 var(--serif);letter-spacing:-.015em;max-width:24em}
   .statement blockquote em{font-style:italic;color:var(--forest)}
   .statement .by{margin-top:22px;font:500 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  .peek{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .peek a{display:block;text-decoration:none}
+  .peek img{width:100%;height:auto;display:block;border-radius:8px;border:1px solid var(--rule);box-shadow:0 14px 34px rgba(15,42,29,.10);transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+  .peek a:hover img{transform:translateY(-3px);box-shadow:0 20px 44px rgba(15,42,29,.14)}
+  .peek span{display:block;margin-top:10px;font-size:14px;color:var(--muted)}
+  .peek span b{display:block;color:var(--ink);font-weight:600;font-size:15px}
   /* section shape */
   section{padding:128px 0}
   section.tight{padding-top:0}
@@ -199,7 +205,7 @@
     .split{grid-template-columns:1fr;gap:28px} .split > :first-child{padding-right:0}
     .row{grid-template-columns:44px 1fr} .price{grid-column:2;text-align:left}
     .plan{flex-direction:column;align-items:flex-start}
-    .built{grid-template-columns:1fr} .who{grid-template-columns:1fr} .who img{max-width:260px}
+    .built{grid-template-columns:1fr} .peek{grid-template-columns:1fr;gap:26px} .who{grid-template-columns:1fr} .who img{max-width:260px}
     .cform{grid-template-columns:1fr;padding:20px} .moregrid{grid-template-columns:1fr} .ctas{gap:18px}
     .strip ul{flex-direction:column}
     footer .cols{grid-template-columns:1fr}
@@ -255,6 +261,18 @@
   <blockquote>Think of me as an employee with an eye on the future. How are you staying ahead of the competition in the age of <em>superintelligence?</em> You're busy running your business. You need a young guy monitoring AI advancements and advising you accordingly.</blockquote>
   <p class="by">Lane Davis II, founder of autoants</p>
 </div></div>
+
+<section id="sample" class="tight" style="padding-top:112px"><div class="wrap split">
+  <div class="rise"><div class="eyebrow">What you get first</div><h2>The free mini assessment, page by page.</h2>
+    <p class="intro">A written report on your business, made from public information, then a 15-minute call to go over it. Yours to keep either way.</p>
+    <p class="intro"><a class="tlink" href="sample-mini-assessment/">Read the full sample</a></p></div>
+  <div class="peek rise">
+    <a href="sample-mini-assessment/"><img src="sample-mini-assessment/page-1.jpg" alt="Sample mini assessment, the cover" width="1210" height="935" loading="lazy"><span><b>The cover</b>Your business, the date, and what was checked.</span></a>
+    <a href="sample-mini-assessment/"><img src="sample-mini-assessment/page-3.jpg" alt="Sample mini assessment, what we learned before we met" width="1210" height="935" loading="lazy"><span><b>What I found</b>How customers find you today, from public information.</span></a>
+    <a href="sample-mini-assessment/"><img src="sample-mini-assessment/page-15.jpg" alt="Sample mini assessment, three improvements and what does the work" width="1210" height="935" loading="lazy"><span><b>The first fixes</b>Three improvements, and what each one takes.</span></a>
+  </div>
+</div>
+<div class="wrap"><p class="fine" style="margin-top:14px">Sample for a made-up HVAC business.</p></div></section>
 
 <section id="services"><div class="wrap split">
   <div class="rise"><div class="eyebrow">Where I usually start</div><h2>Every business is different. These three come up often.</h2>
