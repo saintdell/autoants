@@ -85,6 +85,7 @@
 - [Book a free mini assessment](https://autoants.com/book/index.md): by email, by phone or with the form
 - [For business buyers](https://autoants.com/buyers/index.md): the AI upside review before you close and the 100-day plan after, for buyers of home-service companies
 - [How we test it](https://autoants.com/tested/index.md): the test calls our phone assistant must pass before it answers, and the latest results
+- [What broke this month](https://autoants.com/reliability/index.md): every problem our own daily check caught in our automation this month, what happened next, and when the check itself was wrong
 - [The New Orleans AI Recommendation Index, November 2026](https://autoants.com/ai-index/2026-11/index.md): which local companies an AI assistant named for each trade
 
 ## Key pages

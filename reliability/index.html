@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>What broke this month · autoants</title>
+<meta name="description" content="Every problem our own daily check caught in autoants automation in November 2026, and what happened next. Including the time our check was wrong.">
+<link rel="canonical" href="https://autoants.com/reliability/">
+<link rel="alternate" type="text/markdown" href="/reliability/index.md">
+<meta name="theme-color" content="#f7f5f0">
+<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/brand/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;700;800&family=JetBrains+Mono:wght@700&display=swap">
+<link rel="stylesheet" href="/assets/trust.css">
+<style>.tablewrap{overflow-x:auto;margin:1rem 0}.tablewrap table{border-collapse:collapse;width:100%;font-size:.92rem}.tablewrap th,.tablewrap td{text-align:left;vertical-align:top;padding:.55rem .6rem;border-bottom:1px solid rgba(15,42,29,.15)}.tablewrap th{font-weight:700}</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Site">
+    <a class="logo" href="/" aria-label="autoants home"><img class="on-light" src="/brand/autoants-logo.svg" alt="autoants"><img class="on-dark" src="/brand/autoants-logo.svg" alt="autoants"></a>
+    <span class="sp"></span>
+    <a class="ghost" href="/demo/">See it work</a>
+    <a class="ghost" href="/about-lane/">About</a>
+    <a class="ghost" href="/book/">Contact</a>
+  </nav>
+  <main id="main">
+    <p class="eyebrow">Reliability</p>
+    <h1>What broke in our AI this month: November 2026</h1>
+    <p>We run dozens of automated jobs for autoants. AI tools are good, but they still misfire, stall, and sometimes report work they didn&#x27;t do. Every morning at 9 a check asks each job for proof it did its work, not just that it ran. Here is everything that check caught this month, and what happened next.</p>
+    <p><strong>7 problems caught, 5 no longer flagged, 1 still open on 2026-11-29, 1 our own check got wrong.</strong></p>
+    <div class="tablewrap"><table>
+      <tr><th>What</th><th>What went wrong</th><th>First flagged</th><th>Last flagged</th><th>Days flagged</th><th>Status</th></tr>
+      <tr><td>the email reply sorter</td><td>hit an error and stopped</td><td>2026-11-01</td><td>2026-11-10</td><td>2</td><td>no flag since 2026-11-10</td></tr>
+      <tr><td>the second-opinion relay between AI tools</td><td>failed to deliver one batch</td><td>2026-11-04</td><td>2026-11-05</td><td>2</td><td>no flag since 2026-11-05</td></tr>
+      <tr><td>a public-records lead finder</td><td>found no new results for several runs in a row</td><td>2026-11-05</td><td>2026-11-29</td><td>14</td><td>open</td></tr>
+      <tr><td>a software-trend tracker</td><td>crashed on its nightly run</td><td>2026-11-08</td><td>2026-11-18</td><td>6</td><td>no flag since 2026-11-18</td></tr>
+      <tr><td>the New Orleans permit data pull</td><td>went 9 days without fresh permits</td><td>2026-11-08</td><td>2026-11-08</td><td>1</td><td>no flag since 2026-11-08</td></tr>
+      <tr><td>the overnight research digest</td><td>paused itself because its AI login expired</td><td>2026-11-13</td><td>2026-11-17</td><td>5</td><td>no flag since 2026-11-17</td></tr>
+      <tr><td>the new-business licence feed</td><td>crashed on its nightly run</td><td>2026-11-18</td><td>2026-11-29</td><td>12</td><td>a real crash, fixed on 2026-11-24; the job ran fine on 11-27, but our check kept reading the old crash in its log through 11-29. We fixed the check that day so it reads only the latest run.</td></tr>
+    </table></div>
+    <h2>What we learned</h2>
+    <ul>
+      <li>A job that runs without errors can still do nothing. The check looks for the work itself: a fresh file, a count that isn&#x27;t zero, a line that says done.</li>
+      <li>Logins expire. When an AI tool&#x27;s login lapsed, the digest paused itself and held its work instead of guessing, and the 9 a.m. check told us the same morning.</li>
+      <li>Nothing a customer sees goes out without a person approving it, so none of these reached a customer.</li>
+    </ul>
+    <p class="small">Generated 2026-11-29 from our own monitoring log. Every row is one alert from the 9 a.m. check.</p>
+    <p><a href="/tested/">How we test it</a> · <a href="/never/">What it never does</a></p>
+  
+</main>
+  <nav class="more" aria-label="Straight answers">
+    <p class="small">More straight answers</p>
+    <ul>
+      <li><a href="/prices/">Prices</a></li>
+      <li><a href="/never/">What it never does</a></li>
+      <li><a href="/tested/">How we test it</a></li>
+      <li><a href="/setup/">Setup week</a></li>
+      <li><a href="/works-with/">What it connects to</a></li>
+      <li><a href="/rules/">Texts and calls</a></li>
+      <li><a href="/your-data/">Your data</a></li>
+      <li><a href="/plain-terms/">Terms</a></li>
+      <li><a href="/about-lane/">About Lane</a></li>
+      <li><a href="/facts/">Facts</a></li>
+      <li><a href="/reliability/" aria-current="page">What broke this month</a></li>
+    </ul>
+  </nav>
+  <footer class="foot">autoants, short for automated assistants · New Orleans · <a href="/privacy.html">Privacy</a> · <a href="mailto:hello@autoants.com">hello@autoants.com</a> · <a href="tel:+15044991194">(504) 499-1194</a> · <a href="/facts/index.md">Plain text</a></footer>
+</div>
+</body>
+</html>
