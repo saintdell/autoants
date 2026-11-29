@@ -57,7 +57,7 @@ Other options, when the owner asks or the mini assessment points to one:
 - **AI Front Desk alone:** $750 a month + $750 setup.
 - **Pay per job:** $250 a month + $25 a job, never more than $750.
 - **Add-on: Social Media:** + $1,250 a month + $500 setup ($2,500 a month in all; $1,750 setup in all).
-- **New website:** $1,000 once.
+- **New website:** $2,500 once.
 - **AI phone answering:** Priced with you, once you're on Get Found + AI Front Desk.
 - **Operations Math by autoants:** $1,500 30-day pilot, credited to month one.
 - **The AI Opportunity Assessment:** $500 flat.

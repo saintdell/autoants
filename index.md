@@ -93,7 +93,7 @@ Quoting, scheduling, invoicing, follow-ups, reports, or the AI tools your team u
 
 **Get Found + AI Front Desk together:** $1,250 a month + $1,250 setup, $250 a month less than the two alone. Three months, then month to month. [All prices](https://autoants.com/prices/)
 
-Just need a website or design work? Websites up to 10 pages are $1,000 once and yours to keep (free with the plan). Logo options, cards, flyers, signs and truck lettering are quoted by the job. Ask me
+Just need a website or design work? Websites up to 10 pages are $2,500 once and yours to keep (they cover the plan's setup if you start one). Logo options, cards, flyers, signs and truck lettering are quoted by the job. Ask me
 
 Paid · $500 flat
 
