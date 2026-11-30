@@ -6,9 +6,9 @@
 <meta name="robots" content="noindex, nofollow">
 <title>What happens when a cleaning company misses a call · autoants demo</title>
 <meta name="description" content="One made-up cleaning company: a missed call answered, a quote request answered, a cleaning booked, a reminder, a review ask and the monthly report.">
-<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="icon" href="/brand/favicon.svg">
+<link rel="icon" href="/brand/2026/web/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/brand/2026/web/apple-touch-icon.png">
+<link rel="icon" href="/brand/2026/web/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;700;800&display=swap">
@@ -247,7 +247,7 @@ function drawPhone(id,clock){var p=st[id],light=p.mode==="chat"||p.mode==="web"|
  else if(p.mode==="call")h+='<div class="callv"><div class="av '+(p.state==="ringing"?"ring":"")+'">H1</div><h3>'+esc(B)+'</h3><p>'+(p.state==="ringing"?"(504) 555-0100 · calling…":"No answer · call ended")+'</p>'+(p.state==="ringing"?'<div class="endb"></div>':"")+'</div>';
  else if(p.mode==="web")h+=web(p);
  else if(p.mode==="cal")h+='<div class="cal"><h4>'+esc(lab(vd))+'</h4><div class="slot"><span>8 AM</span><div class="ev">Standard clean, Lakeview</div></div><div class="slot"><span>9 AM</span><div class="ev new">456 Oak Avenue: first cleaning</div></div><div class="slot"><span>10 AM</span><div></div></div><div class="slot"><span>11 AM</span><div class="ev">Move-out clean, Kenner</div></div><div class="slot"><span>12 PM</span><div></div></div></div>';
- else{var a=p.head.av==="img"?'<img src="/brand/autoants-icon.svg" alt="">':p.head.av;
+ else{var a=p.head.av==="img"?'<img src="/brand/2026/autoants-badge.svg" alt="">':p.head.av;
   h+='<div class="hd"><div class="mini">'+a+'</div><b>'+esc(p.head.name)+'</b><span>'+esc(p.head.sub)+'</span></div><div class="feed">';
   p.items.forEach(function(it,n){var fr=(animate&&n>=(p.seen||0))?" fresh":"";
    if(it.k==="card")h+='<div class="cardx'+fr+'"><h4>'+esc(it.h)+'</h4>'+esc(it.x)+(it.nt?'<span class="nt">'+esc(it.nt)+'</span>':"")+'</div>';
@@ -258,7 +258,7 @@ function drawPhone(id,clock){var p=st[id],light=p.mode==="chat"||p.mode==="web"|
 function draw(){var step=S[i-1]||S[0];
  document.querySelector(".stage").classList.toggle("opening",!!step.intro);
  document.querySelector(".stage").classList.toggle("card",!!step.card);
- if(step.intro){$("lines").innerHTML=step.cap.split("|").map(function(x){return "<span>"+esc(x).replace("autoants",'<img class="lg" src="/brand/autoants-logo-reverse.svg" alt="autoants">')+"</span>"}).join("");$("cap").textContent=""}else $("cap").innerHTML=esc(step.cap)+(step.note?"<small>"+esc(step.note)+"</small>":"");
+ if(step.intro){$("lines").innerHTML=step.cap.split("|").map(function(x){return "<span>"+esc(x).replace("autoants",'<img class="lg" src="/brand/2026/autoants-logo-reverse.svg" alt="autoants">')+"</span>"}).join("");$("cap").textContent=""}else $("cap").innerHTML=esc(step.cap)+(step.note?"<small>"+esc(step.note)+"</small>":"");
  drawPhone("L",step.t);drawPhone("R",step.t);
  $("whoL").textContent=st.L.who||"Customer 1's Phone";
  ["L","R"].forEach(function(p){var w=$("wrap"+p);w.classList.toggle("on",step.on===p);w.classList.toggle("idle",step.on!==p)});

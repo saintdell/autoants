@@ -323,12 +323,12 @@ def page(slug):
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{BASE}/brand/og.png">
+<meta property="og:image" content="{BASE}/brand/2026/web/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f7f5f0">
-<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="icon" href="{p}brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/brand/2026/web/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/brand/2026/web/apple-touch-icon.png">
+<link rel="icon" href="{p}brand/2026/web/favicon.svg" type="image/svg+xml">
 {hp.FONTS}
 <script type="application/ld+json">{ld}</script>
 <style>{hp.CSS}</style>
@@ -336,7 +336,7 @@ def page(slug):
 <body>
 <div class="wrap">
   <nav>
-    <a href="{p}index.html"><img src="{p}brand/autoants-logo.svg" alt="autoants home" width="120" height="26" style="height:26px;width:auto;display:block"></a>
+    <a href="{p}index.html"><img src="{p}brand/2026/autoants-logo.svg" alt="autoants home" width="167" height="26" style="height:26px;width:auto;display:block"></a>
     <div class="sp"></div>
     <a class="ghost" href="{p}prices/">Prices</a>
     <a class="ghost" href="{p}index.html#contact">Contact</a>

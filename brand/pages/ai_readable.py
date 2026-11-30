@@ -366,9 +366,9 @@ def page_shell(path, title, desc, body, current=None, schema=None):
 <link rel="canonical" href="{BASE}{path}">
 <link rel="alternate" type="text/markdown" href="/{md}">
 <meta name="theme-color" content="#f7f5f0">
-<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="icon" href="/brand/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/brand/2026/web/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/brand/2026/web/apple-touch-icon.png">
+<link rel="icon" href="/brand/2026/web/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;700;800&family=JetBrains+Mono:wght@700&display=swap">
@@ -378,7 +378,7 @@ def page_shell(path, title, desc, body, current=None, schema=None):
 <body>
 <div class="wrap">
   <nav class="top" aria-label="Site">
-    <a class="logo" href="/" aria-label="autoants home"><img class="on-light" src="/brand/autoants-logo.svg" alt="autoants"><img class="on-dark" src="/brand/autoants-logo.svg" alt="autoants"></a>
+    <a class="logo" href="/" aria-label="autoants home"><img class="on-light" src="/brand/2026/autoants-logo.svg" alt="autoants"><img class="on-dark" src="/brand/2026/autoants-logo.svg" alt="autoants"></a>
     <span class="sp"></span>
     <a class="ghost" href="/demo/">See it work</a>
     <a class="ghost" href="/about-lane/">About</a>

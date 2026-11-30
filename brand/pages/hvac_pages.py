@@ -173,7 +173,7 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
 
 ORG = {"@type": "ProfessionalService", "@id": BASE + "/#organization", "name": "autoants",
        "alternateName": "automated assistants", "legalName": "AutoAnts, LLC", "url": BASE + "/",
-       "logo": BASE + "/brand/autoants-icon.svg", "email": "hello@autoants.com",
+       "logo": BASE + "/brand/2026/web/icon-512.png", "email": "hello@autoants.com",
        "telephone": "+1-504-499-1194",
        "areaServed": [{"@type": "City", "name": "New Orleans"}, {"@type": "City", "name": "Metairie"},
                       {"@type": "City", "name": "Kenner"},
@@ -256,12 +256,12 @@ def page(path, title, desc, h1, crumbs_html, answer_paras, body, faq, srcs, grap
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(desc)}">
 <meta property="og:url" content="{canon}">
-<meta property="og:image" content="{BASE}/brand/og.png">
+<meta property="og:image" content="{BASE}/brand/2026/web/og-image.png">
 <meta name="theme-color" content="#f7f5f0">
-<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="icon" href="{p}brand/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="{p}brand/apple-touch-icon.png">
+<link rel="icon" href="/brand/2026/web/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/brand/2026/web/apple-touch-icon.png">
+<link rel="icon" href="{p}brand/2026/web/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{p}brand/2026/web/apple-touch-icon.png">
 {FONTS}
 <script type="application/ld+json">{ld}</script>
 <style>{CSS}</style>
@@ -269,7 +269,7 @@ def page(path, title, desc, h1, crumbs_html, answer_paras, body, faq, srcs, grap
 <body>
 <div class="wrap">
   <nav>
-    <a href="{p}index.html"><img src="{p}brand/autoants-logo.svg" alt="autoants home" width="120" height="26" style="height:26px;width:auto;display:block"></a>
+    <a href="{p}index.html"><img src="{p}brand/2026/autoants-logo.svg" alt="autoants home" width="167" height="26" style="height:26px;width:auto;display:block"></a>
     <div class="sp"></div>
     <a class="ghost" href="{p}prices/">Prices</a>
     <a class="ghost" href="{p}index.html#contact">Contact</a>

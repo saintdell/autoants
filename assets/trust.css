@@ -22,6 +22,7 @@ a{color:var(--accent-ink);text-underline-offset:3px}
 .top{display:flex;align-items:center;gap:12px;padding:16px 0;border-bottom:1px solid var(--line)}
 .top .logo{display:block;line-height:0}
 .top .logo img{height:24px;width:auto}
+@media (max-width:400px){.top .logo img{height:20px}}   /* brand 2026 wordmark is wider than the ant-o; 20 px tall = 129 px, over the 120 px minimum for the cut */
 .top .sp{margin-left:auto}
 .top a.ghost{color:var(--muted);text-decoration:none;font-weight:700;font-size:15px;padding:8px 0;white-space:nowrap}
 .top a.ghost[aria-current="page"]{color:var(--ink)}
