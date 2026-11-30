@@ -6,11 +6,11 @@ AI consulting · New Orleans
 
 I'm Lane Davis II. I'm on the AI tools every day, looking for edges a New Orleans business can use. Hire me, and I'll show you where you can modernize to bring in more customers, then set it up for you.
 
-**It starts with a free mini assessment:** a written report on your business from public information, then a 15-minute call. Want the full picture? The paid AI Opportunity Assessment looks inside, at how your week actually runs.
+**It starts with the AI Opportunity Assessment:** a recorded interview and a bound report on where AI can save you calls, jobs and hours. Not sure yet? Book a free 15-minute call first.
 
 [See prices](https://autoants.com/prices/)
 
-[See a sample mini assessment](https://autoants.com/sample-mini-assessment/)
+[See a sample assessment report](https://autoants.com/assessment/)
 
 Where AI can help a business today
 
@@ -27,17 +27,17 @@ How Get Found fixes it
 
 Lane Davis II, founder of autoants
 
-What you get first
+What you get
 
-## The free mini assessment, page by page.
+## The assessment report, page by page.
 
-A written report on your business, made from public information, then a 15-minute call to go over it. Yours to keep either way.
+A recorded 45-minute interview, then a bound, printed report. Yours to keep, even if you never hire me.
 
-[Read the full sample](https://autoants.com/sample-mini-assessment/)
+[More about the assessment](https://autoants.com/assessment/)
 
-[**The cover**Your business, the date, and what was checked.](https://autoants.com/sample-mini-assessment/) [**What I found**How customers find you today, from public information.](https://autoants.com/sample-mini-assessment/) [**The first fixes**Three improvements, and what each one takes.](https://autoants.com/sample-mini-assessment/)
+[**The cover**Your business, bound and printed.](https://autoants.com/assessment/) [**Where it slips**Where calls, jobs and hours get lost.](https://autoants.com/assessment/) [**What it's worth**Each fix in your own numbers, after costs.](https://autoants.com/assessment/)
 
-Sample for a made-up HVAC business.
+Sample report for a made-up business.
 
 Where I usually start
 
@@ -99,7 +99,7 @@ Paid · $500 flat
 
 ## The AI Opportunity *Assessment*
 
-For a bigger operation, or when you want the whole picture before you spend more. The free mini assessment looks at your business from the outside. This one looks inside, at how your week actually runs.
+For a bigger operation, or when you want the whole picture before you spend more. It looks inside your business, at how your week actually runs.
 
 - A recorded 45-minute interview: how calls come in, how jobs get quoted, booked, followed up and paid, and where your own hours go
 - A map of where jobs slip, and what's working that you should leave alone
@@ -118,7 +118,7 @@ Things I've built
 
 Every one of these runs today. Call it, read it, or try it on your own business.
 
-[Live The AI Front Desk line Call it. It answers, says it's an AI, and takes a message the way it would for your business. (504) 499-1194](tel:+15044991194) [Sample A free mini assessment The written report every owner gets, done for a made-up HVAC shop. Read the sample →](https://autoants.com/sample-mini-assessment/) [Live The New Orleans AI Index Who ChatGPT names when a homeowner asks who to call, by trade, every month. See this month →](https://autoants.com/ai-index/) [Live The first-screen check See your homepage the way a customer sees it on a phone, with the one fix that would help most. Check yours, free →](https://autoants.com/tools/first-screen/) [Live The New Orleans guides Plain lists of local trades with the facts you can check yourself. Nobody pays to be listed. Open the guides →](https://autoants.com/nola/) Sample A website rebuild Drag the line below: a dated site on the left, what I build on the right. Ask about a website →
+[Live The AI Front Desk line Call it. It answers, says it's an AI, and takes a message the way it would for your business. (504) 499-1194](tel:+15044991194) [Sample An assessment report The bound report, done for a made-up business. See the sample →](https://autoants.com/assessment/) [Live The New Orleans AI Index Who ChatGPT names when a homeowner asks who to call, by trade, every month. See this month →](https://autoants.com/ai-index/) [Live The first-screen check See your homepage the way a customer sees it on a phone, with the one fix that would help most. Check yours, free →](https://autoants.com/tools/first-screen/) [Live The New Orleans guides Plain lists of local trades with the facts you can check yourself. Nobody pays to be listed. Open the guides →](https://autoants.com/nola/) Sample A website rebuild Drag the line below: a dated site on the left, what I build on the right. Ask about a website →
 
 Their site today Built by autoants
 
@@ -126,29 +126,29 @@ Example business, made up for this page.
 
 How it works
 
-## I do the work first. You decide after.
+## Start small. You decide at every step.
 
 1
 
-### Free mini assessment
+### A free 15-minute call
 
-A written report on how customers find you today, then a 15-minute call to go over it. Yours to keep either way.
+By phone or in person. I bring a one-page look at how customers find you today and tell you plainly whether the assessment is worth it.
 
 Free
 
 2
 
-### Pick the fix
+### The AI Opportunity Assessment
 
-Only what your numbers say is worth doing. If nothing is, I'll say so.
+A recorded interview and a bound report: what to fix first and what it's worth. If nothing is worth doing, I'll say so.
 
-You decide
+$500
 
 3
 
 ### Setup
 
-I set it up on the tools you already use, where a connection is supported. Your number stays the same.
+I set up what the report recommends, on the tools you already use. The $500 counts toward setup.
 
 One-time setup
 
