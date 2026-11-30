@@ -66,7 +66,7 @@
   .navbar.at-top{background:transparent;border-bottom-color:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
   .navbar{transition:background .25s,border-color .25s}
   .logo.home-hide{opacity:0;transition:opacity .25s;pointer-events:none} .logo.home-hide.show{opacity:1;pointer-events:auto}
-  @media(max-width:600px){.hero-lockup{width:260px;margin-bottom:10px}.hero-eyebrow{margin-bottom:20px}}
+  @media(max-width:600px){.wrap .hero{padding-top:0}.hero-lockup{width:220px;margin:-54px 0 22px;position:relative}.hero-eyebrow{margin-bottom:20px}}
   .hero{padding:64px 0 80px;display:grid;grid-template-columns:1.3fr .7fr;gap:80px;align-items:center}
   h1{font:400 84px/.98 var(--serif);letter-spacing:-.03em;margin:16px 0 24px}
   h1 em,h2 em{font-style:italic;color:var(--forest)}
@@ -221,7 +221,7 @@
 <body class="nojs">
 <script>document.body.classList.remove('nojs')</script>
 
-<div class="navbar"><div class="wrap">
+<div class="navbar at-top"><div class="wrap">
   <nav aria-label="Main">
     <a class="logo home-hide" href="./"><img src="brand/2026/autoants-logo.svg" alt="autoants home" width="193" height="30"></a>
     <div class="links"><a href="#services">What I do</a><a href="prices/">Prices</a><a href="about-lane/">About Lane</a><a href="faq/">FAQ</a></div>
