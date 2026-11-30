@@ -10,6 +10,8 @@ autoants is my company. The name is short for "automated assistants." It's an AI
 
 I build every site and the AI behind it myself, here in Louisiana, and you deal with me directly, not a call center.
 
+I also build AI-led businesses with people who've spent years doing the work: they bring the know-how and the license, I build the systems and go find the customers. [Build with me](https://autoants.com/build/).
+
 ## Why I'm doing this
 
 There are more than 36 million businesses in this country, and most of them are small. I think helping them put today's AI to work will be the biggest opportunity of the 2020s, for those businesses and for me. I started autoants to go after it, beginning here at home in New Orleans.
