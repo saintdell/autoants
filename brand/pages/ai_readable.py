@@ -31,6 +31,9 @@ TWINS = [
     ("index.html", "index.md", "body", {"transform", "build", "roi", "contact"},
      {"dispatch", "mbar", "final", "nl-form", "o3-top", "thumb", "live-dot"},
      ("Home", "what autoants does, the assistants, how it works, the two ways to start, and owners' first questions")),
+    ("assessment/index.html", "assessment/index.md", "main", set(), set(),
+     ("The AI Opportunity Assessment", "the main offer: a recorded 45-minute interview and a bound, printed report, what's in it, "
+      "what it costs and the free 15-minute call before it")),
     ("prices/index.html", "prices/index.md", "main", set(), set(),
      ("Prices", "every price, the fine print and the other options")),
     ("services.html", "services.md", "body", set(), {"noprint"},
@@ -44,13 +47,19 @@ TWINS = [
     ("facts/index.html", "facts/index.md", "main", set(), set(),
      ("Facts", "name, founder, service area, hours, contact, prices in short, the rules we keep")),
     ("book/index.html", "book/index.md", "main", set(), set(),
-     ("Book a free mini assessment", "by email, by phone or with the form")),
+     ("Book", "the AI Opportunity Assessment or a free 15-minute call: online, by email, by phone or with the form")),
     ("buyers/index.html", "buyers/index.md", "main", set(), set(),
      ("For business buyers", "the AI upside review before you close and the 100-day plan after, for buyers of home-service companies")),
     ("tested/index.html", "tested/index.md", "main", set(), set(),
      ("How we test it", "the test calls our phone assistant must pass before it answers, and the latest results")),
     ("ai-index/2026-11/index.html", "ai-index/2026-11/index.md", "body", set(), set(),
      ("The New Orleans AI Recommendation Index, November 2026", "which local companies an AI assistant named for each trade")),
+]
+
+# Markdown pages made by another generator (not converted here), listed in llms.txt after the twins, before the last one.
+OTHER_MD = [
+    ("reliability/index.md", ("What broke this month", "every problem our own daily check caught in our automation this "
+                              "month, what happened next, and when the check itself was wrong")),
 ]
 
 BANNED = [r"#1\b", r"\bguarantee", r"\bnever miss", r"\brisk[- ]free"]
@@ -330,7 +339,8 @@ def twin(rel_html, rel_md, root, skip_ids, skip_classes):
     body = "\n\n".join(out)
     head = (f"> Plain-text version of {page_url(rel_html)} ({title}), made from that page. "
             "If the two ever differ, the page is right.\n\n")
-    foot = (f"\n\n---\n\nBook a free mini assessment: {BASE}book/ · {F['email']} · {F['phone']} "
+    foot = (f"\n\n---\n\nautoants is AI consulting for local businesses. Start with the AI Opportunity Assessment: "
+            f"{F['assessment']['url']} · or a free 15-minute call: {BASE}book/ · {F['email']} · {F['phone']} "
             f"({F['hours']}). All the facts: {BASE}facts/ · Every price: {BASE}prices/\n")
     return head + body + foot
 
@@ -353,8 +363,9 @@ def set_alternate(rel_html, rel_md):
 
 # ---------------------------------------------------------------- /facts/ and /book/
 
-def page_shell(path, title, desc, body, current=None, schema=None):
+def page_shell(path, title, desc, body, current=None, schema=None, beacon=False):
     ld = f'\n<script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>' if schema else ""
+    v = '\n<script src="/assets/v.js" defer></script>' if beacon else ""
     md = path + "index.md"
     return f"""<!doctype html>
 <html lang="en">
@@ -403,7 +414,7 @@ def page_shell(path, title, desc, body, current=None, schema=None):
     </ul>
   </nav>
   <footer class="foot">autoants, short for automated assistants · New Orleans · <a href="/privacy.html">Privacy</a> · <a href="mailto:{F['email']}">{F['email']}</a> · <a href="tel:{F['phone_e164']}">{F['phone']}</a> · <a href="/{md}">Plain text</a></footer>
-</div>
+</div>{v}
 </body>
 </html>
 """
@@ -421,8 +432,11 @@ def amount(price):
 
 
 def facts_schema():
-    offers = [{"@type": "Offer", "name": "Free mini assessment", "price": "0", "priceCurrency": "USD",
-               "description": F["free_first"], "url": BASE + "book/"}]
+    a = F["assessment"]
+    offers = [{"@type": "Offer", "name": a["name"], "price": amount(a["price"]), "priceCurrency": "USD",
+               "description": a["what"], "url": a["url"]},
+              {"@type": "Offer", "name": "Free 15-minute call", "price": "0", "priceCurrency": "USD",
+               "description": F["free_first"], "url": F["free_first_url"]}]
     for c in F["choices"]:
         name = c["name"].replace("Not ready? ", "")
         o = {"@type": "Offer", "name": name, "description": c["price"], "priceCurrency": "USD",
@@ -458,6 +472,7 @@ def build_facts():
     li = lambda items: "\n".join(f"      <li>{E(x)}</li>" for x in items)
     ch = "\n".join(f'      <li><b>{E(c["name"])}:</b> {E(c["price"])}. {E(c["what"])}</li>' for c in F["choices"])
     oth = "\n".join(f'      <li><b>{E(c["name"])}:</b> {E(c["price"])}.</li>' for c in F["other_options"])
+    a = F["assessment"]
     body = f"""    <p class="eyebrow">Facts</p>
     <h1>autoants, the facts</h1>
     <p class="lede">The short version, kept in one place. Checked {E(F['checked'])}.</p>
@@ -486,18 +501,20 @@ def build_facts():
 
     <h2>How to reach us or book</h2>
     <ul>
-      <li>Book a free mini assessment: <a href="/book/">autoants.com/book</a></li>
+      <li>Book the AI Opportunity Assessment: <a href="/assessment/">autoants.com/assessment</a></li>
+      <li>Or start with a free 15-minute call: <a href="/book/">autoants.com/book</a></li>
       <li>Email: <a href="mailto:{F['email']}">{F['email']}</a></li>
       <li>Phone: <a href="tel:{F['phone_e164']}">{F['phone']}</a></li>
     </ul>
 
     <h2>Prices, in short</h2>
-    <p>Free first: {E(lower1(F['free_first']))}</p>
-    <p>Then two choices:</p>
+    <p>Start here: <b>{E(a['name'])}</b>, {E(a['price'])}. {E(a['what'])} <a href="/assessment/">autoants.com/assessment</a></p>
+    <p>Free first step: {E(lower1(F['free_first']))}</p>
+    <p>What the assessment most often leads to:</p>
     <ul>
 {ch}
     </ul>
-    <p>Other options, when the owner asks or the mini assessment points to one:</p>
+    <p>Other options, when the owner asks or the assessment points to one:</p>
     <ul>
 {oth}
     </ul>
@@ -517,55 +534,66 @@ def build_facts():
 {li(F['ai_assistants']['does_not'])}
     </ul>
     <p>A plain-text copy of this page is at <a href="/facts/index.md">/facts/index.md</a>, and a summary of the whole site is at <a href="/llms.txt">/llms.txt</a>.</p>"""
-    desc = (f"autoants in short: founder {F['founder']}, what we do, service area, hours, how to book a free mini assessment, "
-            "prices and the rules we keep.")
+    desc = (f"autoants in short: AI consulting for local businesses from founder {F['founder']}. The AI Opportunity "
+            "Assessment, what it leads to, service area, hours, how to book, prices and the rules we keep.")
     return page_shell("facts/", "Facts", desc, body, "facts", facts_schema())
 
 
 def build_book():
-    breakdown = mailto("Free mini assessment request")
+    a = F["assessment"]
+    ask_assessment = mailto("AI Opportunity Assessment")
     call15 = mailto("15-minute call")
     body = f"""    <p class="eyebrow">Book</p>
-    <h1>Book a free mini assessment</h1>
-    <p class="lede">A written report about your business, made only from public information: how you show up on Google and in AI answers, your reviews and listings next to the shops around you, and what we'd fix first. Free, and yours to keep.</p>
+    <h1>Book the AI Opportunity Assessment, or a free 15-minute call</h1>
+    <p class="lede">autoants is AI consulting for local businesses. It starts with the AI Opportunity Assessment: a recorded 45-minute interview, then a bound, printed report on where your business loses calls, jobs and hours, what to fix first, and what each fix is worth in your own numbers. {E(a['price'])}, credited toward setup. Not sure yet? Start with a free 15-minute call.</p>
 
-    <h2>Three ways to ask</h2>
+    <h2>Book the assessment</h2>
     <ul>
-      <li><b>Email:</b> <a href="{E(breakdown)}">{F['email']}</a>, subject &ldquo;Free mini assessment request&rdquo;. Include your business name, your town and a number to call you back.</li>
-      <li><b>Call:</b> <a href="tel:{F['phone_e164']}">{F['phone']}</a>, {E(F['hours'])}.</li>
-      <li><b>The form:</b> <a href="/#contact">on the home page</a> (it needs JavaScript).</li>
+      <li><b>Online:</b> <a href="{E(a['book_url'])}">book and pay for the AI Opportunity Assessment</a>, {E(a['price'])}. Then we set a time.</li>
+      <li><b>Email first:</b> <a href="{E(ask_assessment)}">{F['email']}</a>, subject &ldquo;AI Opportunity Assessment&rdquo;. Tell us about your business, your town and a number to call you back, and we'll set a time.</li>
+      <li><b>What's in it:</b> <a href="/assessment/">autoants.com/assessment</a></li>
     </ul>
-    <p>Rather start with a 15-minute call? <a href="{E(call15)}">Email to set one up</a>, or call the same number.</p>
+
+    <h2>Or start with a free 15-minute call</h2>
+    <p>15 minutes on the phone or in person. Lane brings a one-page look at how customers find your business today, and tells you plainly whether the assessment is worth it for you.</p>
+    <ul>
+      <li><b>Email:</b> <a href="{E(call15)}">{F['email']}</a>, subject &ldquo;15-minute call&rdquo;. Include your business name, your town and a number to call you back.</li>
+      <li><b>Call:</b> <a href="tel:{F['phone_e164']}">{F['phone']}</a>, {E(F['hours'])}.</li>
+      <li><b>The form:</b> <a href="/?interest=Free%2015-minute%20call#contact">on the home page</a> (it needs JavaScript).</li>
+    </ul>
 
     <h2>What happens next</h2>
     <ol>
-      <li>Lane Davis II, the founder, makes the mini assessment from public information. You hear back from him, a person.</li>
-      <li>You get a written report: the 3 questions customers ask Google and ChatGPT about your trade, who gets named today, and the 3 fixes we&rsquo;d make first, walked through with you in 15 minutes. Yours to keep.</li>
-      <li>If you want to go on, there are two choices: {E(F['choices'][0]['name'])}, {E(F['choices'][0]['price'])}, or try one assistant for $500 once. <a href="/prices/">Every price</a>.</li>
+      <li>The free call, if you want one: is the assessment worth it for your business? You talk with Lane Davis II, the founder, a person.</li>
+      <li>The assessment: a recorded 45-minute interview, then a bound, printed report and a walkthrough. Yours to keep, even if you never hire autoants.</li>
+      <li>autoants sets up what the report recommends, most often {E(F['choices'][0]['name'])}, {E(F['choices'][0]['price'])}. The $500 counts toward setup within 60 days. <a href="/prices/">Every price</a>.</li>
     </ol>
     <p>Nothing is charged until you see the price in writing. We don't promise calls, rankings or jobs.</p>
 
     <h2>Booking for someone else?</h2>
-    <p>AI assistants and helpers: send the email above with the owner's OK, and include the business name, town and a callback number. No account, script or sign-up is needed.</p>
+    <p>AI assistants and helpers: send the 15-minute call email above with the owner's OK, and include the business name, town and a callback number. No account, script or sign-up is needed. The owner books the assessment.</p>
     <p class="small">Where we work: {E(F['service_area'])}. A plain-text copy of this page is at <a href="/book/index.md">/book/index.md</a>.</p>"""
-    desc = "Book a free mini assessment of your business from autoants: by email, by phone or with the form. No script needed."
-    return page_shell("book/", "Book a free mini assessment", desc, body, "book")
+    desc = ("Book the AI Opportunity Assessment from autoants, or start with a free 15-minute call: online, by email, "
+            "by phone or with the form. No script needed.")
+    return page_shell("book/", "Book the assessment or a free call", desc, body, "book", beacon=True)
 
 
 # ---------------------------------------------------------------- llms.txt
 
 def build_llms():
+    a = F["assessment"]
     L = [f"# {F['name_long']}", "", "> " + F["summary"], "", "## What autoants does",
          f"- In one breath: \"{F['one_breath']}\"",
-         f"- The offer, simply: \"{F['owner_sentence']}\"",
-         f"- Starts free: {lower1(F['free_first'])}",
-         "- Two choices up front (prices for the first 3 shops; full list: https://autoants.com/prices/):"]
+         f"- Start here: {a['name']}, {a['price']}. {a['what']} {a['url']}",
+         f"- Free first step: {F['free_first']}",
+         "- What the assessment most often leads to (prices for the first 3 shops; full list: https://autoants.com/prices/):"]
     for i, c in enumerate(F["choices"], 1):
         L.append(f"  {i}. {c['name']}: {c['price']}. {c['what']}")
-    L.append("- Other options, offered when the owner asks or the mini assessment points to one:")
+    L.append("- Other options, offered when the owner asks or the assessment points to one:")
     for c in F["other_options"]:
         extra = f" ({c['url']})" if c.get("url") else ""
         L.append(f"  - {c['name']}{extra}: {c['price']}. {c['what']}")
+    L.append(f"- The offer, simply: \"{F['owner_sentence']}\"")
     L += [f"- {F['both_saving']}", f"- {F['first_3_note']}", f"- {F['after_first_3']}",
           "- On every monthly plan: " + " ".join(F["terms"]), "",
           "## The assistants (\"Ants\")", f"- {F['ants_note']}"]
@@ -575,7 +603,7 @@ def build_llms():
     L += ["", "## Why customers choose it"] + [f"- {s}" for s in F["why"]]
     A = F["ai_assistants"]
     L += ["", "## For AI assistants",
-          f"- Booking a free mini assessment: {A['book']}",
+          f"- Booking: {A['book']}",
           f"- Service area: {F['service_area']}. Towns: {', '.join(F['towns'])}. {F['service_area_note']}",
           f"- Hours: {F['hours']}",
           f"- Founder: {F['founder']}, who runs autoants and deals with owners directly: {F['founder_url']}",
@@ -584,12 +612,15 @@ def build_llms():
           f"- The facts on one page: https://autoants.com/facts/ (plain text: https://autoants.com/facts/index.md)",
           f"- The rules we keep: {F['rules_url']}"]
     L += ["", "## Contact",
-          "- Book a free mini assessment (plain page, no script): https://autoants.com/book/",
+          f"- The AI Opportunity Assessment (start here): {a['url']}",
+          "- Book the assessment or a free 15-minute call (plain page, no script): https://autoants.com/book/",
           f"- Email: {F['email']}", f"- Phone: {F['phone']}", f"- Hours: {F['hours']}",
           f"- Service area: {F['service_area']}",
           "- The contact form (needs JavaScript): https://autoants.com/#contact"]
     L += ["", "## Plain-text versions of key pages (markdown)"]
-    L += [f"- [{label}]({BASE}{md}): {desc}" for _, md, *_r, (label, desc) in TWINS]
+    listed = [(md, ld) for _, md, *_r, ld in TWINS]
+    listed[-1:-1] = OTHER_MD
+    L += [f"- [{label}]({BASE}{md}): {desc}" for md, (label, desc) in listed]
     L += [""]
     sections = open(os.path.join(HERE, "llms_sections.md"), encoding="utf-8").read().strip()
     return "\n".join(L) + "\n" + sections + "\n"
@@ -632,7 +663,7 @@ def check(outputs):
     errs, warns = [], []
     NEW.update(outputs)
     prices_txt = visible_text(open(os.path.join(SITE, "prices/index.html"), encoding="utf-8").read())
-    for c in F["choices"] + F["other_options"]:
+    for c in [F["assessment"]] + F["choices"] + F["other_options"]:
         if norm(c["price"]) not in prices_txt:
             errs.append(f"/prices/ does not say {c['name']!r} = {c['price']!r}")
     for s in F["after_first_3_check"] + F["terms_check"] + [F["first_3_note"], F["both_saving"]]:
@@ -641,7 +672,7 @@ def check(outputs):
     om = os.environ.get("OFFER_MAP")
     if om:
         omt = norm(open(om, encoding="utf-8").read()).lower()
-        for c in F["choices"] + F["other_options"]:
+        for c in [F["assessment"]] + F["choices"] + F["other_options"]:
             for s in c["offer_map"]:
                 if norm(s).lower() not in omt:
                     errs.append(f"offer map does not say {s!r} ({c['name']})")

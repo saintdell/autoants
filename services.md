@@ -153,4 +153,4 @@ We'll make you a free mini assessment of your business from public information. 
 
 ---
 
-Book a free mini assessment: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/
+autoants is AI consulting for local businesses. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or a free 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/

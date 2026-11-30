@@ -6,7 +6,7 @@ About
 
 Founder, autoants. New Orleans.
 
-autoants is my company. The name is short for "automated assistants." It's an AI consulting company: I keep up with AI so local business owners don't have to, and we set up what's worth using, which means digital marketing, AI assistants and social media: getting you found on Google and in AI answers, answering the calls and leads you can't get to, and running your social media from your real jobs. I fix the small things that cost local businesses jobs: the missed call nobody texts back, the quote request that sits, the Google profile that loses the map.
+autoants is my company. The name is short for "automated assistants." It's an AI consulting company: I keep up with AI so local business owners don't have to, figure out where it belongs in each business, then put it to work. It starts with the [AI Opportunity Assessment](https://autoants.com/assessment/): a recorded interview and a bound, printed report on where your business loses calls, jobs and hours, and what to fix first. Then I set up what the report recommends, most often getting you found on Google and in AI answers, an AI front desk for the calls and quotes you can't get to, and social media from your real jobs. I fix the small things that cost local businesses jobs: the missed call nobody texts back, the quote request that sits, the Google profile that loses the map.
 
 I build every site and the AI behind it myself, here in Louisiana, and you deal with me directly, not a call center.
 
@@ -32,4 +32,4 @@ Follow autoants on [Instagram](https://www.instagram.com/autoants/).
 
 ---
 
-Book a free mini assessment: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/
+autoants is AI consulting for local businesses. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or a free 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/

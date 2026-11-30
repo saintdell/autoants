@@ -1,10 +1,10 @@
-> Plain-text version of https://autoants.com/ (AI Consultant in New Orleans: Digital Marketing, AI Assistants & Social Media · autoants), made from that page. If the two ever differ, the page is right.
+> Plain-text version of https://autoants.com/ (AI Consulting in New Orleans · autoants), made from that page. If the two ever differ, the page is right.
 
-Lane Davis II · AI consultant · New Orleans
+AI consulting · New Orleans
 
 # You know your business. I know *today's* AI tools.
 
-I'm on the AI tools every day, looking for edges a New Orleans business can use. I'll show you where you can modernize to bring in more customers, then set it up for you.
+I'm Lane Davis II. I'm on the AI tools every day, looking for edges a New Orleans business can use. Hire me, and I'll show you where you can modernize to bring in more customers, then set it up for you.
 
 **It starts with a free mini assessment:** a written report on your business from public information, then a 15-minute call. Want the full picture? The paid AI Opportunity Assessment looks inside, at how your week actually runs.
 
@@ -200,4 +200,4 @@ Your Google Business Profile, about 20 minutes on the phone, and a few photos of
 
 ---
 
-Book a free mini assessment: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/
+autoants is AI consulting for local businesses. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or a free 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/

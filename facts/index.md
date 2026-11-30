@@ -4,7 +4,7 @@ Facts
 
 # autoants, the facts
 
-The short version, kept in one place. Checked 2026-11-18.
+The short version, kept in one place. Checked 2026-11-30.
 
 ## Name
 
@@ -16,7 +16,7 @@ autoants, short for "automated assistants". Legal name: AutoAnts, LLC.
 
 ## What we do
 
-autoants answers the calls a local business misses, follows up the quotes it forgets, and helps customers find it on Google and in AI answers, so more of the work it already pays for turns into booked jobs. It starts with a free mini assessment of the business, made from public information, that shows which fix the owner's own numbers need.
+autoants is AI consulting for local businesses: it finds where AI can save an owner calls, jobs and hours, then sets up what's worth it. It starts with the AI Opportunity Assessment, $500 and credited toward setup. The free first step is a 15-minute call.
 
 ## Who we help
 
@@ -38,20 +38,23 @@ Monday to Friday, 8:30 am to 6:00 pm Central.
 
 ## How to reach us or book
 
-- Book a free mini assessment: [autoants.com/book](https://autoants.com/book/)
+- Book the AI Opportunity Assessment: [autoants.com/assessment](https://autoants.com/assessment/)
+- Or start with a free 15-minute call: [autoants.com/book](https://autoants.com/book/)
 - Email: [hello@autoants.com](mailto:hello@autoants.com)
 - Phone: [(504) 499-1194](tel:+15044991194)
 
 ## Prices, in short
 
-Free first: a written report on how customers find the business, made only from public information: the 3 questions they ask Google and ChatGPT about its trade, who gets named today, and the 3 fixes we'd make first, walked through with the owner in 15 minutes; any preview site or sample postcard is shown inside it, not sold separately.
+Start here: **The AI Opportunity Assessment**, $500 flat. A recorded 45-minute interview, then a bound, printed report: what to fix first and what each fix is worth in the owner's own numbers. Credited toward setup if they continue within 60 days. It becomes $750 after two reference clients with measured before-and-after numbers, then $1,000 after five. It may conclude that a build isn't worth it. [autoants.com/assessment](https://autoants.com/assessment/)
 
-Then two choices:
+Free first step: a free 15-minute call, by phone or in person. Lane brings a one-page look at how customers find the business today and says plainly whether the assessment is worth it for that business.
+
+What the assessment most often leads to:
 
 - **Get Found + AI Front Desk:** $1,250 a month + $1,250 setup. Missed calls answered, quotes followed up, appointments booked and reminded, reviews requested, the Google profile kept right and posted to every week, the listings kept right, 2 new pages a month, what AI answers say about the business checked every month, and the website kept up. Plus a monthly market pack: permit share, jobs coming due, neighborhood pages, competitor watch.
 - **Not ready? Try one:** $500 once. One assistant on the owner's phone. Most shops start with texting back every missed call; others pick web-form answers, booking and reminders, the review ask, service-due or invoice reminders, or a "book now" box on the website. If the owner upgrades within 30 days, the $500 counts toward setup.
 
-Other options, when the owner asks or the mini assessment points to one:
+Other options, when the owner asks or the assessment points to one:
 
 - **Get Found alone:** $750 a month + $500 setup.
 - **AI Front Desk alone:** $750 a month + $750 setup.
@@ -60,7 +63,6 @@ Other options, when the owner asks or the mini assessment points to one:
 - **New website:** $2,500 once.
 - **AI phone answering:** Priced with you, once you're on Get Found + AI Front Desk.
 - **Operations Math by autoants:** $1,500 30-day pilot, credited to month one.
-- **The AI Opportunity Assessment:** $500 flat.
 
 Prices shown are for our first 3 shops with up to 15 trucks. Bigger or multi-location operations are quoted by size. Every price, with what each includes: [autoants.com/prices](https://autoants.com/prices/).
 
@@ -92,4 +94,4 @@ A plain-text copy of this page is at [/facts/index.md](https://autoants.com/fact
 
 ---
 
-Book a free mini assessment: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/
+autoants is AI consulting for local businesses. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or a free 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/
