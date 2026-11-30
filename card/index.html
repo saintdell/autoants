@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Lane Davis II · autoants</title>
-<meta name="description" content="Lane Davis II, founder of autoants in New Orleans. Get a free mini assessment of your business, see it work, or save his contact.">
+<meta name="description" content="Lane Davis II, founder of autoants in New Orleans. Save his contact, or book a free 15-minute call.">
 <!-- The QR code on printed business cards opens this page. Keep ?ref=card on every link to the homepage and the demos. -->
 <meta name="robots" content="noindex, follow">
 <link rel="canonical" href="https://autoants.com/about-lane/">
@@ -39,6 +39,10 @@
   .social a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
   .home{text-align:center;margin:10px auto 0}
   .home a{display:inline-flex;align-items:center;min-height:44px}
+  .acts.first{margin:22px 0 0}
+  .who .desc{margin:12px auto 0;font-size:14px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+  .links{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px;margin:0 auto 14px;text-align:center}
+  .links a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
 </style>
 </head>
 <body>
@@ -51,20 +55,26 @@
     <a class="ghost" href="/?ref=card#contact">Contact</a>
   </nav>
   <main id="main">
+    <!-- Board memo 2026-11-29, item 3: person-first. Save my contact first, then Lane's intro, the descriptor,
+         the one call to action (data-cta, same wording as the home page), and links home and to prices. -->
+    <div class="acts first">
+      <a class="btn" href="/lane-davis.vcf" type="text/vcard">Save my contact</a>
+    </div>
+
     <section class="who">
       <img class="avatar" src="/assets/lane-davis.jpg" alt="Lane Davis II, founder of autoants" width="112" height="112" fetchpriority="high">
       <h1>Lane Davis II</h1>
       <p class="role">Founder, autoants · New Orleans</p>
-      <p class="line">Automated assistants for local businesses.</p>
-      <p class="line">I keep up with AI so you don't have to.</p>
+      <p class="line">I'm on the AI tools every day, looking for edges a New Orleans business can use. Then I set them up and run them for you.</p>
+      <p class="desc">Digital marketing, social media and AI assistants</p>
     </section>
 
     <div class="acts">
-      <a class="btn" href="/?ref=card&amp;interest=Free+Mini+Assessment#contact">Get your free mini assessment</a>
-      <p class="why">A written report: how your business shows up on Google and in AI answers, next to nearby competitors, and the first things I&rsquo;d fix. Free, from public information. Plus a 15-minute call to walk you through it and name the one fix that would help most. <span style="display:block;margin-top:.5rem;font-size:.85em;opacity:.8">The card calls it a free video breakdown. It&rsquo;s now a written report and a 15-minute call, with a short video when your business is one I make them for.</span></p>
-      <a class="btn ghost-btn" href="/demo/whole-day/?ref=card">See it work</a>
-      <a class="btn ghost-btn" href="/lane-davis.vcf" type="text/vcard">Save my contact</a>
+      <a class="btn ghost-btn" href="/?ref=card&amp;interest=Free+15-minute+call#contact" data-cta>Book a free 15-minute call</a>
+      <p class="why" data-cta>15 minutes on the phone or at your shop. I'll bring a one-page look at how customers find you today.</p>
     </div>
+
+    <p class="links small"><a href="/?ref=card">autoants.com</a><a href="/prices/?ref=card">Prices</a><a href="/demo/whole-day/?ref=card">See it work</a></p>
 
     <ul class="reach" aria-label="Reach Lane">
       <li><a href="tel:+15044991194">Call (504) 499-1194</a></li>
@@ -75,7 +85,6 @@
     <!-- Only accounts with posts. YouTube (0 videos on 2026-11-16) joins after its first upload; Facebook and LinkedIn once they exist (memory: autoants-social). -->
     <p class="social small">Follow autoants: <a href="https://www.instagram.com/autoants/" rel="me noopener" target="_blank">Instagram</a></p>
 
-    <p class="home small"><a href="/?ref=card">Go to autoants.com</a></p>
   </main>
   <footer class="foot">autoants, short for automated assistants · New Orleans · <a href="/privacy.html">Privacy</a> · <a href="mailto:hello@autoants.com">hello@autoants.com</a> · <a href="tel:+15044991194">(504) 499-1194</a> · <a href="https://www.instagram.com/autoants/" rel="me noopener" target="_blank">Instagram</a></footer>
 </div>

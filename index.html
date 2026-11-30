@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="AI consulting for trade and home-service businesses in New Orleans. We get you found on Google and answer the calls you miss: digital marketing, AI assistants and social media, set up and kept running. It starts with a free mini assessment.">
+<meta name="description" content="autoants helps New Orleans trade and home-service shops get found, answer their customers, and put useful AI to work. AI consulting from Lane Davis II. It starts with a free 15-minute call.">
 <meta property="og:title" content="autoants — automated assistants for local businesses">
-<meta property="og:description" content="Digital marketing, AI assistants and social media for local businesses. Missed calls texted back, new leads answered fast, and a review ask after every job. For local businesses. A free mini assessment to start; one assistant on your phone for $500 once.">
+<meta property="og:description" content="autoants helps New Orleans trade and home-service shops get found, answer their customers, and put useful AI to work. It starts with a free 15-minute call with Lane Davis II.">
 <meta property="og:url" content="https://autoants.com/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://autoants.com/brand/2026/web/og-image.png">
@@ -75,6 +75,13 @@
   .offer b{color:var(--ink);font-weight:600}
   .ctas{display:flex;align-items:center;gap:28px;margin-top:34px;flex-wrap:wrap}
   .sample{margin-top:18px;font-size:15px}
+  .ctanote{margin-top:14px;font-size:15px;line-height:1.5;color:var(--muted);max-width:30em}
+  .seemore{margin-top:16px;font-size:15px;color:var(--muted)}
+  .seemore a{color:var(--ink);font-weight:600}
+  .fit{background:var(--card);border:1px solid var(--rule);border-top:3px solid var(--forest);border-radius:10px;padding:28px 30px}
+  .fit .big{font:400 30px/1.2 var(--serif);letter-spacing:-.01em}
+  .fit p{color:var(--muted);font-size:17px;margin-top:12px}
+  .fit p b{color:var(--ink)}
   .side{position:relative;padding-bottom:110px;max-width:380px;justify-self:end;width:100%}
   .portrait{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 18%;display:block;border-radius:10px}
   .hcard{position:absolute;left:-64px;right:48px;bottom:0;background:var(--card);border-radius:10px;border-top:3px solid var(--forest);box-shadow:0 24px 60px rgba(15,42,29,.14);padding:24px 28px 20px}
@@ -114,6 +121,7 @@
   .rows{border-top:1px solid var(--ink)}
   .row{display:grid;grid-template-columns:64px 1fr 190px;gap:24px;padding:30px 0;border-bottom:1px solid var(--rule)}
   .num{font:400 34px/1 var(--serif);color:var(--forest)}
+  .row.two{grid-template-columns:64px 1fr}
   .row h3{font:600 21px var(--sans);margin-bottom:6px}
   .row p{color:var(--muted);font-size:17px}
   .row ul{list-style:none;margin-top:12px;font-size:16px;color:var(--muted)}
@@ -181,7 +189,8 @@
   .cform .consent a{color:inherit}
   .cform button{grid-column:1/-1;justify-self:start}
   .moregrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
-  .moregrid select{min-width:0;width:100%}
+  .moregrid select,.cform select{min-width:0;width:100%}
+  .cform label,.split > *{min-width:0}
   .sent{display:none;grid-column:1/-1;align-items:center;gap:10px;color:var(--forest);font-weight:600}
   .callnow{margin-top:18px;font-size:17px;color:var(--muted)}
   .callnow a{color:var(--ink);font-weight:600}
@@ -209,7 +218,7 @@
     nav .links,nav .btn.sm{display:none} .mmenu{display:block;margin-left:auto}
     h1{font-size:46px} h2{font-size:36px} section{padding:72px 0} .statement{padding-top:64px} .statement blockquote{font-size:30px}
     .split{grid-template-columns:1fr;gap:28px} .split > :first-child{padding-right:0}
-    .row{grid-template-columns:44px 1fr} .price{grid-column:2;text-align:left}
+    .row,.row.two{grid-template-columns:44px 1fr} .price{grid-column:2;text-align:left}
     .plan{flex-direction:column;align-items:flex-start}
     .built{grid-template-columns:1fr} .peek{grid-template-columns:1fr;gap:26px} .who{grid-template-columns:1fr} .who img{max-width:260px}
     .cform{grid-template-columns:1fr;padding:20px} .moregrid{grid-template-columns:1fr} .ctas{gap:18px}
@@ -225,9 +234,9 @@
   <nav aria-label="Main">
     <a class="logo home-hide" href="./"><img src="brand/2026/autoants-logo.svg" alt="autoants home" width="193" height="30"></a>
     <div class="links"><a href="#services">What I do</a><a href="prices/">Prices</a><a href="about-lane/">About Lane</a><a href="faq/">FAQ</a></div>
-    <a class="btn sm" href="#contact" data-interest="Free Mini Assessment">Free mini assessment</a>
+    <a class="btn sm" href="#contact" data-interest="Free 15-minute call" data-cta>Book a free call</a>
     <details class="mmenu"><summary>Menu</summary><div class="mpanel">
-      <a href="#services">What I do</a><a href="prices/">Prices</a><a href="about-lane/">About Lane</a><a href="faq/">FAQ</a><a href="#contact" data-interest="Free Mini Assessment">Free mini assessment</a>
+      <a href="#services">What I do</a><a href="prices/">Prices</a><a href="about-lane/">About Lane</a><a href="faq/">FAQ</a><a href="#contact" data-interest="Free 15-minute call" data-cta>Book a free 15-minute call</a>
     </div></details>
   </nav>
 </div></div>
@@ -236,12 +245,14 @@
   <header class="hero" id="top">
     <div>
       <img class="hero-lockup" src="brand/2026/autoants-logo.svg" alt="autoants" width="360" height="56">
-      <div class="eyebrow hero-eyebrow">AI consulting · New Orleans</div>
-      <h1>You know your business. I know <em>today's</em> AI tools.</h1>
-      <p class="lead">I'm Lane Davis II. I'm on the AI tools every day, looking for edges a New Orleans business can use. Hire me, and I'll show you where you can modernize to bring in more customers, then set it up for you.</p>
-      <p class="offer"><b>It starts with a free mini assessment:</b> a written report on your business from public information, then a 15-minute call. Want the full picture? The paid <a class="tlink" href="#assessment">AI Opportunity Assessment</a> looks inside, at how your week actually runs.</p>
-      <div class="ctas"><a class="btn" href="#contact" data-interest="Free Mini Assessment">Book my free mini assessment</a><a class="tlink" href="prices/">See prices</a></div>
-      <p class="sample"><a class="tlink" href="sample-mini-assessment/">See a sample mini assessment</a></p>
+      <!-- 2026-11-29 (Lane's override of the board memo): no eyebrow; the H1 carries the category. -->
+      <h1>AI consulting for New Orleans trade and <em>home-service</em> businesses.</h1>
+      <p class="lead">I'm Lane Davis II. I find where AI can win your shop more work, then set it up and run it: getting you found on Google, answering the calls you miss, and keeping your social media going.</p>
+      <!-- THE CTA (Lane, 2026-11-29: "switch to the call"). Label and one-line description live here, once.
+           Every other spot that names it carries data-cta (nav, how-it-starts step 1, the form heading and submit,
+           and the ?interest= intro in the script), so a wording change is a search for data-cta, not a layout change. -->
+      <div class="ctas"><a class="btn" href="#contact" data-interest="Free 15-minute call" data-cta>Book a free 15-minute call</a></div>
+      <p class="ctanote" data-cta>15 minutes on the phone or at your shop. I'll bring a one-page look at how customers find you today.</p>
     </div>
     <div class="side">
       <img class="portrait" src="assets/lane-davis.jpg" alt="Lane Davis II, founder of autoants" width="800" height="1000">
@@ -253,7 +264,6 @@
           <button class="tab on" type="button" role="tab" aria-selected="true" data-i="0"><span class="bar"></span>Get Found</button>
           <button class="tab" type="button" role="tab" aria-selected="false" data-i="1"><span class="bar"></span>Front Desk</button>
           <button class="tab" type="button" role="tab" aria-selected="false" data-i="2"><span class="bar"></span>Social</button>
-          <button class="tab" type="button" role="tab" aria-selected="false" data-i="3"><span class="bar"></span>Office</button>
         </div>
       </div>
     </div>
@@ -264,104 +274,61 @@
   <li>One person, start to finish</li><li>Based in New Orleans</li><li>Prices on the page</li><li>Hear the AI Front Desk: <a href="tel:+15044991194">(504) 499-1194</a></li>
 </ul></div></div>
 
-<div class="statement"><div class="wrap rise">
-  <blockquote>Think of me as an employee with an eye on the future. How are you staying ahead of the competition in the age of <em>superintelligence?</em> You're busy running your business. You need a young guy monitoring AI advancements and advising you accordingly.</blockquote>
-  <p class="by">Lane Davis II, founder of autoants</p>
-</div></div>
-
-<section id="sample" class="tight" style="padding-top:112px"><div class="wrap split">
-  <div class="rise"><div class="eyebrow">What you get first</div><h2>The free mini assessment, page by page.</h2>
-    <p class="intro">A written report on your business, made from public information, then a 15-minute call to go over it. Yours to keep either way.</p>
-    <p class="intro"><a class="tlink" href="sample-mini-assessment/">Read the full sample</a></p></div>
-  <div class="peek rise">
-    <a href="sample-mini-assessment/"><img src="sample-mini-assessment/page-1.jpg" alt="Sample mini assessment, the cover" width="1210" height="935" loading="lazy"><span><b>The cover</b>Your business, the date, and what was checked.</span></a>
-    <a href="sample-mini-assessment/"><img src="sample-mini-assessment/page-3.jpg" alt="Sample mini assessment, what we learned before we met" width="1210" height="935" loading="lazy"><span><b>What I found</b>How customers find you today, from public information.</span></a>
-    <a href="sample-mini-assessment/"><img src="sample-mini-assessment/page-15.jpg" alt="Sample mini assessment, three improvements and what does the work" width="1210" height="935" loading="lazy"><span><b>The first fixes</b>Three improvements, and what each one takes.</span></a>
-  </div>
-</div>
-<div class="wrap"><p class="fine" style="margin-top:14px">Sample for a made-up HVAC business.</p></div></section>
-
 <section id="services"><div class="wrap split">
-  <div class="rise"><div class="eyebrow">Where I usually start</div><h2>Every business is different. These three come up often.</h2>
-    <p class="intro">The assessment decides what's worth doing for you. These are the fixes I set up most, each with its price.</p></div>
-  <div>
-    <div class="rows">
-      <div class="row rise"><div class="num">01</div><div><h3>Get Found</h3><p>Your Google profile, your website, and what ChatGPT says when someone asks who to call.</p>
-        <ul><li>Your Google profile fixed, kept current and posted to every week</li><li>Listings matched on Apple, Bing, Yelp and the rest</li><li>A rebuilt site if yours is costing you calls</li><li>Checked against what AI answers say about you</li></ul></div>
-        <div class="price"><b>$750</b>a month alone · $500 setup</div></div>
-      <div class="row rise"><div class="num">02</div><div><h3>AI Front Desk</h3><p>Answers the calls and texts you can't get to, says it's an AI, takes the job and texts it to you to confirm.</p>
-        <ul><li>Missed calls texted back</li><li>AI phone answering on your line (minutes priced with you)</li><li>Web-form leads answered and sent to you to confirm</li><li>A review ask after every job</li></ul></div>
-        <div class="price"><b>$750</b>a month alone · $750 setup</div></div>
-      <div class="row rise"><div class="num">03</div><div><h3>Social Media</h3><p>Posts and short videos from your real jobs, so customers see you more often.</p>
-        <ul><li>Your Facebook and Instagram run for you, approved by text</li><li>Door hangers around every job you finish</li><li>Postcards and reminders to past customers when it's time again</li></ul></div>
-        <div class="price"><b>+$1,250</b>a month · add-on · $500 setup</div></div>
-      <div class="row rise"><div class="num">04</div><div><h3>Anything else you want automated</h3><p>Quoting, scheduling, invoicing, follow-ups, reports, or the AI tools your team uses every day. If it repeats every week, it can probably be automated, or I'll tell you it shouldn't be.</p></div>
-        <div class="price"><b>Quoted</b>after the assessment</div></div>
-    </div>
-    <div class="plan rise"><span><b>Get Found + AI Front Desk together:</b> $1,250 a month + $1,250 setup, $250 a month less than the two alone. Three months, then month to month.</span><a class="tlink" href="prices/">All prices</a></div>
-    <p class="extra rise">Just need a website or design work? Websites up to 10 pages are $2,500 once and yours to keep (they cover the plan's setup if you start one). Logo options, cards, flyers, signs and truck lettering are quoted by the job. <a class="tlink" href="#contact" data-interest="Website or design">Ask me</a></p>
+  <div class="rise"><div class="eyebrow">What I do</div><h2>Three things I set up and run.</h2>
+    <p class="intro">The call decides which are worth doing for your shop. Prices are on <a class="tlink" href="prices/">one page</a>.</p></div>
+  <div class="rows">
+    <div class="row two rise"><div class="num">01</div><div><h3>Get Found</h3><p>Your Google profile, your website, and what ChatGPT says when someone asks who to call, kept current every week.</p></div></div>
+    <div class="row two rise"><div class="num">02</div><div><h3>AI Front Desk</h3><p>An AI assistant that says it's an AI, answers the calls and texts you can't get to, takes the job and texts it to you to confirm.</p></div></div>
+    <div class="row two rise"><div class="num">03</div><div><h3>Social Media</h3><p>Posts and short videos from your real jobs, approved by you by text, so past customers and neighbors see you more often.</p></div></div>
   </div>
 </div></section>
 
-<section id="assessment" class="band"><div class="wrap aoa">
-  <div class="rise">
-    <div class="eyebrow">Paid · $500 flat</div>
-    <h2>The AI Opportunity <em>Assessment</em></h2>
-    <p class="intro" style="max-width:30em">For a bigger operation, or when you want the whole picture before you spend more. The free mini assessment looks at your business from the outside. This one looks inside, at how your week actually runs.</p>
-    <ul>
-      <li>A recorded 45-minute interview: how calls come in, how jobs get quoted, booked, followed up and paid, and where your own hours go</li>
-      <li>A map of where jobs slip, and what's working that you should leave alone</li>
-      <li>What each fix is worth in your own hours and dollars, from your numbers, not industry averages</li>
-      <li>A bound, printed report and a PDF copy, a 30-minute walkthrough, and a 90-day re-check</li>
-    </ul>
-    <p class="cost"><b>$500</b>credited toward setup if you go ahead within 60 days. If your numbers say a build isn't worth it, the report says so.</p>
-    <div class="ctas" style="margin-top:24px"><a class="btn" href="https://buy.stripe.com/aFa5kD7xa6U80IxaORaIM01">Book it · $500</a><a class="tlink" href="assessment/">See what's in it</a></div>
-  </div>
-  <figure class="rise"><img src="assessment/img/sample-summary.jpg" alt="A sample page of the AI Opportunity Assessment report, for a made-up business" loading="lazy"><figcaption>Sample report page, made-up business.</figcaption></figure>
-</div></section>
-
-<section id="built"><div class="wrap split">
-  <div class="rise"><div class="eyebrow">Things I've built</div><h2>See the work before you hire me.</h2>
-    <p class="intro">Every one of these runs today. Call it, read it, or try it on your own business.</p></div>
+<section id="built" class="tight"><div class="wrap split">
+  <div class="rise"><div class="eyebrow">See the work</div><h2>Two samples you can check yourself.</h2>
+    <p class="intro">Call one, read the other. Both are samples for made-up businesses.</p></div>
   <div>
     <div class="built rise">
-      <a class="bcard" href="tel:+15044991194"><span class="chip">Live</span><h3>The AI Front Desk line</h3><p>Call it. It answers, says it's an AI, and takes a message the way it would for your business.</p><span class="go">(504) 499-1194</span></a>
-      <a class="bcard" href="sample-mini-assessment/"><span class="chip sample">Sample</span><h3>A free mini assessment</h3><p>The written report every owner gets, done for a made-up HVAC shop.</p><span class="go">Read the sample →</span></a>
-      <a class="bcard" href="ai-index/"><span class="chip">Live</span><h3>The New Orleans AI Index</h3><p>Who ChatGPT names when a homeowner asks who to call, by trade, every month.</p><span class="go">See this month →</span></a>
-      <a class="bcard" href="tools/first-screen/"><span class="chip">Live</span><h3>The first-screen check</h3><p>See your homepage the way a customer sees it on a phone, with the one fix that would help most.</p><span class="go">Check yours, free →</span></a>
-      <a class="bcard" href="nola/"><span class="chip">Live</span><h3>The New Orleans guides</h3><p>Plain lists of local trades with the facts you can check yourself. Nobody pays to be listed.</p><span class="go">Open the guides →</span></a>
-      <a class="bcard" href="#contact" data-interest="Website or design"><span class="chip sample">Sample</span><h3>A website rebuild</h3><p>Drag the line below: a dated site on the left, what I build on the right.</p><span class="go">Ask about a website →</span></a>
+      <a class="bcard" href="tel:+15044991194"><span class="chip sample">Sample</span><h3>The AI Front Desk demo line</h3><p>Call it. It says it's an AI at the start, then takes a message the way it would for your business.</p><span class="go">(504) 499-1194</span></a>
+      <a class="bcard" href="sample-mini-assessment/"><span class="chip sample">Sample</span><h3>A sample of what I bring to the call</h3><p>The look at how customers find a shop today, done for a made-up HVAC business. Drafted with AI tools from public information, and checked by me.</p><span class="go">Read the sample →</span></a>
     </div>
-    <div class="ba rise" style="--pos:50%">
-      <img src="assets/example/old.jpg" alt="Example of a dated tree-service website" loading="lazy">
-      <img class="after" src="assets/example/new.jpg" alt="The same business on an autoants site" loading="lazy">
-      <div class="handle"></div><span class="lab l">Their site today</span><span class="lab r">Built by autoants</span>
-      <input type="range" min="0" max="100" value="50" aria-label="Compare the old and new site">
-    </div>
-    <p class="fine">Example business, made up for this page.</p>
+    <p class="seemore rise">More I've built: the <a href="tools/first-screen/">first-screen check</a>, the <a href="ai-index/">New Orleans AI Index</a> and the <a href="nola/">New Orleans guides</a>.</p>
   </div>
 </div></section>
 
-<section id="how" class="tight"><div class="wrap split">
-  <div class="rise"><div class="eyebrow">How it works</div><h2>I do the work first. You decide after.</h2></div>
+<section id="how" class="band"><div class="wrap split">
+  <div class="rise"><div class="eyebrow">How it starts</div><h2>I do the work first. You decide after.</h2><p class="intro"><a class="tlink" href="how-it-works/">How it works, in full</a></p></div>
   <div class="rows">
-    <div class="row rise"><div class="num">1</div><div><h3>Free mini assessment</h3><p>A written report on how customers find you today, then a 15-minute call to go over it. Yours to keep either way.</p></div><div class="price">Free</div></div>
-    <div class="row rise"><div class="num">2</div><div><h3>Pick the fix</h3><p>Only what your numbers say is worth doing. If nothing is, I'll say so.</p></div><div class="price">You decide</div></div>
+    <div class="row rise"><div class="num">1</div><div><h3 data-cta>A free 15-minute call</h3><p>We talk about your shop, and I show you what I found. It's yours to keep either way.</p></div><div class="price">Free</div></div>
+    <div class="row rise"><div class="num">2</div><div><h3>Pick the fix</h3><p>Only what's worth doing for your shop. If nothing is, I'll say so.</p></div><div class="price">You decide</div></div>
     <div class="row rise"><div class="num">3</div><div><h3>Setup</h3><p>I set it up on the tools you already use, where a connection is supported. Your number stays the same.</p></div><div class="price">One-time setup</div></div>
-    <div class="row rise"><div class="num">4</div><div><h3>Every Monday</h3><p>A short update on what ran and what it did, and a receipt at 30 days. You can reach me any time.</p></div><div class="price">Monthly</div></div>
+    <div class="row rise"><div class="num">4</div><div><h3>A monthly report</h3><p>A short report on what ran and what it did. You can reach me any time.</p></div><div class="price">Monthly</div></div>
   </div>
 </div></section>
 
-<section id="why" class="band"><div class="wrap split">
-  <div class="rise"><div class="eyebrow">Who's behind autoants</div><h2>A New Orleans company, and the person who answers for it.</h2></div>
+<section id="why"><div class="wrap split">
+  <div class="rise"><div class="eyebrow">Meet Lane</div><h2>A New Orleans company, and the person who answers for it.</h2></div>
   <div class="who rise">
     <img src="assets/lane-davis.jpg" alt="Lane Davis II" loading="lazy" width="800" height="1000">
     <div>
-      <p style="margin-top:0"><b>I'm Lane Davis II.</b> I founded autoants in New Orleans. I sign off on every setup, and you deal with me directly, not a call center.</p>
+      <p style="margin-top:0"><b>I'm Lane Davis II.</b> I'm on the AI tools every day, looking for edges a New Orleans business can use. Hire me, and I'll show you where modernizing can help you win more work, then set it up for you.</p>
+      <p>I founded autoants in New Orleans. I sign off on every setup, and you deal with me directly, not a call center.</p>
+      <p><b>The mission:</b> autoants helps New Orleans trade and home-service shops get found, answer their customers, and put useful AI to work.</p>
       <p><b>The name:</b> autoants is short for <b>auto</b>mated assist<b>ants</b>, AI that handles the small jobs while you're on the big ones.</p>
       <p><b>What I won't do:</b> put claims on your site I can't back up, or sell you a tool that won't earn its keep. Sometimes the answer is "don't automate that."</p>
       <p style="margin-top:20px"><a class="tlink" href="about-lane/">More about Lane</a></p>
     </div>
+  </div>
+</div></section>
+
+<section id="pricing" class="band"><div class="wrap split">
+  <div class="rise"><div class="eyebrow">Pricing and fit</div><h2>Prices on the page.</h2>
+    <p class="intro">For trade and home-service shops in and around New Orleans.</p></div>
+  <div class="fit rise">
+    <p class="big">Get Found + AI Front Desk from $1,250 a month.</p>
+    <p>Plus $1,250 setup. Three months, then month to month, cancel by email. <b>Bigger operations are quoted by size.</b></p>
+    <p>Either one alone, Social Media, websites and the paid <a class="tlink" href="assessment/">AI Opportunity Assessment</a> are on the prices page.</p>
+    <p style="margin-top:20px"><a class="tlink" href="prices/">All prices</a></p>
   </div>
 </div></section>
 
@@ -377,28 +344,33 @@
 </div></section>
 
 <section id="contact" class="band"><div class="wrap split">
-  <div class="rise"><div class="eyebrow">Get started</div><h2>Tell me about your business.</h2>
-    <p class="intro" id="contactIntro">Three fields. I'll start your free mini assessment, or set up a 15-minute call if you'd rather talk first. You hear back from me, a person, usually the same day.</p>
+  <div class="rise"><div class="eyebrow">Get started</div><h2 data-cta>Book a free 15-minute call.</h2>
+    <p class="intro" id="contactIntro">Tell me about your business, and I'll set up the call, on the phone or at your shop. You hear back from me, a person, usually the same day.</p>
     <p class="callnow">Rather talk now? Call <a href="tel:+15044991194">(504) 499-1194</a>.</p>
-    <noscript><p class="callnow">This form needs JavaScript. Email <a href="mailto:hello@autoants.com?subject=Free%20mini%20assessment%20request">hello@autoants.com</a> or call <a href="tel:+15044991194">(504) 499-1194</a>, or see <a href="book/">how to book</a>.</p></noscript>
+    <noscript><p class="callnow">This form needs JavaScript. Email <a href="mailto:hello@autoants.com?subject=Free%2015-minute%20call">hello@autoants.com</a> or call <a href="tel:+15044991194">(504) 499-1194</a>, or see <a href="book/">how to book</a>.</p></noscript>
   </div>
   <form class="cform rise" id="contactForm" novalidate>
     <label class="full">Your name<input name="name" autocomplete="name" required></label>
     <label>Business name<input name="business" autocomplete="organization" required></label>
     <label>Your phone number<input name="phone" type="tel" autocomplete="tel" required></label>
-    <input type="hidden" name="interest" id="interest" value="Free Mini Assessment">
+    <label>Type of business<select name="trade"><option value="">Choose one</option><option>Heating &amp; Air (HVAC)</option><option>Plumbing</option><option>Electrical</option><option>Roofing</option><option>General Contractor &amp; Remodeling</option><option>Landscaping &amp; Lawn Care</option><option>Tree Service</option><option>Pest Control</option><option>Pool &amp; Spa Service</option><option>Cleaning &amp; Maid Service</option><option>Painting</option><option>Flooring</option><option>Garage Doors</option><option>Fencing &amp; Concrete</option><option>Pressure Washing &amp; Gutters</option><option>Handyman</option><option>Moving</option><option>Junk Removal</option><option>Locksmith</option><option>Appliance Repair</option><option>Security &amp; Alarms</option><option>Auto Repair &amp; Body Shop</option><option>Towing</option><option>Salon &amp; Barber</option><option>Spa &amp; Beauty</option><option>Gym &amp; Fitness</option><option>Pet Care &amp; Grooming</option><option>Restaurant &amp; Bar</option><option>Catering &amp; Events</option><option>Retail Store</option><option>Real Estate</option><option>Property Management</option><option>Professional Services (Legal, Accounting, Insurance)</option><option>Other</option></select></label>
+    <!-- Board memo item 6 (COO's intake questions): trade, town and trucks. "town" and "trucks" are folded into msg by the
+         script below, so the leads worker gets the same payload keys as before. -->
+    <label>Town<input name="town" autocomplete="address-level2" placeholder="e.g. Metairie"></label>
+    <label>Trucks on the road<select name="trucks"><option value="" selected>Choose one</option><option>None, it's just me</option><option>1</option><option>2–5</option><option>6–15</option><option>16–50</option><option>More than 50</option></select></label>
+    <input type="hidden" name="interest" id="interest" value="Free 15-minute call">
     <label class="hp" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden">Website<input name="website" tabindex="-1" autocomplete="off"></label>
-    <details class="full more"><summary style="cursor:pointer;font-size:14px;font-weight:600;color:var(--muted)">Add details (optional)</summary><div class="moregrid"><label>Type of business<select name="trade"><option value="">Choose one</option><option>Heating &amp; Air (HVAC)</option><option>Plumbing</option><option>Electrical</option><option>Roofing</option><option>General Contractor &amp; Remodeling</option><option>Landscaping &amp; Lawn Care</option><option>Tree Service</option><option>Pest Control</option><option>Pool &amp; Spa Service</option><option>Cleaning &amp; Maid Service</option><option>Painting</option><option>Flooring</option><option>Garage Doors</option><option>Fencing &amp; Concrete</option><option>Pressure Washing &amp; Gutters</option><option>Handyman</option><option>Moving</option><option>Junk Removal</option><option>Locksmith</option><option>Appliance Repair</option><option>Security &amp; Alarms</option><option>Auto Repair &amp; Body Shop</option><option>Towing</option><option>Salon &amp; Barber</option><option>Spa &amp; Beauty</option><option>Gym &amp; Fitness</option><option>Pet Care &amp; Grooming</option><option>Restaurant &amp; Bar</option><option>Catering &amp; Events</option><option>Retail Store</option><option>Real Estate</option><option>Property Management</option><option>Professional Services (Legal, Accounting, Insurance)</option><option>Other</option></select></label><label>How many people work there?<select name="size"><option value="" selected>Choose one</option><option>Just me</option><option>2–5</option><option>6–15</option><option>16–50</option><option>More than 50</option></select></label><label class="full">Anything I should know?<textarea name="msg" rows="3" placeholder="e.g. we miss calls when we're busy with customers"></textarea></label></div></details>
+    <details class="full more"><summary style="cursor:pointer;font-size:14px;font-weight:600;color:var(--muted)">Add details (optional)</summary><div class="moregrid"><label>How many people work there?<select name="size"><option value="" selected>Choose one</option><option>Just me</option><option>2–5</option><option>6–15</option><option>16–50</option><option>More than 50</option></select></label><label class="full">Anything I should know?<textarea name="msg" rows="3" placeholder="e.g. we miss calls when we're busy with customers"></textarea></label></div></details>
     <label class="full smsbox"><input type="checkbox" name="sms" value="yes"><span>Text me about this request (optional)</span></label>
     <p class="consent full">Ticking the box means autoants may text you about this request: replies, scheduling and follow-ups. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. You don't have to agree to texts to send this form; I'll call or email instead. Nothing is shared or sold. <a href="privacy.html">Privacy &amp; texting terms</a></p>
-    <button class="btn" type="submit">Send</button>
+    <button class="btn" type="submit" data-cta>Book a free 15-minute call</button>
     <p class="sent" id="sentNote"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="sentText">Got it. I'll be in touch, usually the same day.</span></p>
   </form>
 </div></section>
 
 <footer><div class="wrap">
   <div class="cols">
-    <div><img src="brand/2026/autoants-logo.svg" alt="autoants" width="154" height="24" style="height:24px;width:auto;display:block;margin-bottom:14px"><p>AI consulting · New Orleans, Louisiana. autoants is short for automated assistants.</p><p style="margin-top:10px">Free every week: <a href="who-we-help.html#permit-report" style="display:inline;color:var(--ink);font-weight:600">autoants weekly</a>, an email for local business owners.</p></div>
+    <div><img src="brand/2026/autoants-logo.svg" alt="autoants" width="154" height="24" style="height:24px;width:auto;display:block;margin-bottom:14px"><p>autoants helps New Orleans trade and home-service shops get found, answer their customers, and put useful AI to work. Short for automated assistants.</p><p style="margin-top:10px">Free every week: <a href="who-we-help.html#permit-report" style="display:inline;color:var(--ink);font-weight:600">autoants weekly</a>, an email for local business owners.</p></div>
     <div><h4>Work with me</h4><a href="services.html">Services</a><a href="prices/">Prices</a><a href="assessment/">AI Opportunity Assessment</a><a href="sample-mini-assessment/">Sample mini assessment</a><a href="who-we-help.html">Who I help</a><a href="refer/">Refer a business</a></div>
     <div><h4>Straight answers</h4><a href="how-it-works/">How it works</a><a href="faq/">Questions</a><a href="never/">What it never does</a><a href="your-data/">Your data</a><a href="works-with/">What it connects to</a><a href="plain-terms/">Terms</a></div>
     <div><h4>Built here</h4><a href="ai-index/">AI Recommendation Index</a><a href="nola/">New Orleans guides</a><a href="hvac/">For HVAC companies</a><a href="plumbing/">For plumbers</a><a href="roofing/">For roofers</a><a href="electrical/">For electricians</a></div>
@@ -411,8 +383,7 @@
   (function(){
     var T=[["Someone asks Google or ChatGPT who to call, and another shop's name comes up.","How Get Found fixes it"],
            ["The phone rings while you're on a job, and the caller tries the next number.","How the AI Front Desk fixes it"],
-           ["Past customers forget you between jobs, and the neighbors never saw your work.","How Social Media fixes it"],
-           ["Quotes, invoices, scheduling and follow-ups still run on paper and memory.","What I'd automate first"]];
+           ["Past customers forget you between jobs, and the neighbors never saw your work.","How Social Media fixes it"]];
     var tabs=[].slice.call(document.querySelectorAll('.tab')),q=document.getElementById('hq'),l=document.getElementById('hl'),card=document.querySelector('.hcard');
     var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches,i=0,timer,paused=false;
     function show(n){i=n;tabs.forEach(function(t,k){t.classList.toggle('on',k===n);t.setAttribute('aria-selected',k===n?'true':'false');var b=t.querySelector('.bar');b.style.animation='none';void b.offsetWidth;b.style.animation='';});q.textContent=T[n][0];l.textContent=T[n][1];}
@@ -447,7 +418,7 @@
   function pickInterest(want){
     var el = document.getElementById('interest'); if (!el || !want) return false;
     var OLD = {"office manager": "AI Front Desk", "growth": "Get Found + AI Front Desk", "pro": "Social Media",
-               "free company breakdown": "Free Mini Assessment", "free business breakdown": "Free Mini Assessment", "free breakdown": "Free Mini Assessment", "free video breakdown": "Free Mini Assessment", "free mini assessment": "Free Mini Assessment"};
+               "free company breakdown": "Free 15-minute call", "free business breakdown": "Free 15-minute call", "free breakdown": "Free 15-minute call", "free video breakdown": "Free 15-minute call", "free mini assessment": "Free 15-minute call", "free 15-minute call": "Free 15-minute call"};
     el.value = (OLD[want.toLowerCase()] || want).replace(/[^\w +&()$-]/g, '').slice(0, 60);
     return true;
   }
@@ -455,10 +426,10 @@
     var want = ''; try { want = new URLSearchParams(location.search).get('interest') || ''; } catch(e) {}
     if (!pickInterest(want)) return;
     var sel = document.getElementById('interest');
-    if (sel.value === 'Free Mini Assessment') {
+    if (sel.value === 'Free 15-minute call') {
       var intro = document.getElementById('contactIntro');
       if (intro) introText = intro.textContent;
-      if (intro) intro.textContent = "I'll make your free mini assessment: a written report on how your business shows up on Google and in AI answers, plus a 15-minute call to walk you through it and name the one fix that would help most. You hear back from me, a person, usually the same day.";
+      if (intro) intro.textContent = "I'll set up your free 15-minute call, on the phone or at your shop, and bring a one-page look at how customers find you today. You hear back from me, a person, usually the same day."; // data-cta
     }
   })();
   function leadSource(){
@@ -472,9 +443,9 @@
     f.addEventListener('submit', function(e){
       e.preventDefault();
       if (!f.name.value.trim() || !f.phone.value.trim() || !f.business.value.trim()) { f.reportValidity && f.reportValidity(); return; }
-      var size = f.size ? f.size.value : '';
+      var size = f.size ? f.size.value : '', town = f.town ? f.town.value.trim().slice(0, 60) : '', trucks = f.trucks ? f.trucks.value : '';
       var d = {name:f.name.value.trim(), business:f.business.value.trim(), phone:f.phone.value.trim(),
-               trade:f.trade.value, size:size, interest:f.interest.value, msg:((size ? 'People who work there: ' + size + '. ' : '') + f.msg.value.trim()).slice(0, 1000), page:'autoants.com', source:leadSource(), website:(f.website ? f.website.value : ''), sms:(f.sms && f.sms.checked ? 'yes' : 'no')};
+               trade:f.trade.value, size:size, interest:f.interest.value, msg:((town ? 'Town: ' + town + '. ' : '') + (trucks ? 'Trucks: ' + trucks + '. ' : '') + (size ? 'People who work there: ' + size + '. ' : '') + f.msg.value.trim()).slice(0, 1000), page:'autoants.com', source:leadSource(), website:(f.website ? f.website.value : ''), sms:(f.sms && f.sms.checked ? 'yes' : 'no')};
       var done = function(){ document.getElementById('sentNote').style.display='flex'; };
       var btn = f.querySelector('button[type=submit]'); if (btn) btn.disabled = true;
       fetch(LEAD_ENDPOINT, {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(d)})
