@@ -61,9 +61,12 @@
   .mpanel a:hover{background:var(--ground)}
 
   /* hero */
-  .hero-lockup{display:block;width:360px;height:auto;margin:0 0 26px}
+  .hero-lockup{display:block;width:360px;height:auto;margin:0 0 12px}
+  .hero-eyebrow{margin:0 0 26px}
+  .navbar.at-top{background:transparent;border-bottom-color:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
+  .navbar{transition:background .25s,border-color .25s}
   .logo.home-hide{opacity:0;transition:opacity .25s;pointer-events:none} .logo.home-hide.show{opacity:1;pointer-events:auto}
-  @media(max-width:600px){.hero-lockup{width:260px;margin-bottom:18px}}
+  @media(max-width:600px){.hero-lockup{width:260px;margin-bottom:10px}.hero-eyebrow{margin-bottom:20px}}
   .hero{padding:64px 0 80px;display:grid;grid-template-columns:1.3fr .7fr;gap:80px;align-items:center}
   h1{font:400 84px/.98 var(--serif);letter-spacing:-.03em;margin:16px 0 24px}
   h1 em,h2 em{font-style:italic;color:var(--forest)}
@@ -232,10 +235,10 @@
 <div class="wrap">
   <header class="hero" id="top">
     <div>
-      <img class="hero-lockup" src="brand/2026/autoants-lockup.svg" alt="autoants, AI consulting" width="360" height="84">
-      <div class="eyebrow">Lane Davis II · AI consultant · New Orleans</div>
+      <img class="hero-lockup" src="brand/2026/autoants-logo.svg" alt="autoants" width="360" height="56">
+      <div class="eyebrow hero-eyebrow">AI consulting · New Orleans</div>
       <h1>You know your business. I know <em>today's</em> AI tools.</h1>
-      <p class="lead">AI consulting for trade and home-service businesses. We get you found on Google and answer the calls you miss, then keep it all running. I'm on the AI tools every day so you don't have to be.</p>
+      <p class="lead">For trade and home-service businesses: we get you found on Google and answer the calls you miss, then keep it all running. I'm Lane Davis II, and I'm on the AI tools every day so you don't have to be.</p>
       <p class="offer"><b>It starts with a free mini assessment:</b> a written report on your business from public information, then a 15-minute call. Want the full picture? The paid <a class="tlink" href="#assessment">AI Opportunity Assessment</a> looks inside, at how your week actually runs.</p>
       <div class="ctas"><a class="btn" href="#contact" data-interest="Free Mini Assessment">Book my free mini assessment</a><a class="tlink" href="prices/">See prices</a></div>
       <p class="sample"><a class="tlink" href="sample-mini-assessment/">See a sample mini assessment</a></p>
@@ -486,7 +489,8 @@
 // home page: the big lockup is the logo at the top; the nav wordmark fades in once it scrolls away (no logo shown twice)
 (function(){var l=document.querySelector('.logo.home-hide'),h=document.querySelector('.hero-lockup');if(!l||!h)return;
  if(!('IntersectionObserver' in window)){l.classList.add('show');return}
- new IntersectionObserver(function(e){l.classList.toggle('show',!e[0].isIntersecting)},{threshold:0}).observe(h);})();
+ var n=document.querySelector('.navbar');
+ new IntersectionObserver(function(e){var top=e[0].isIntersecting;l.classList.toggle('show',!top);if(n)n.classList.toggle('at-top',top)},{threshold:0}).observe(h);})();
 </script>
 </body>
 </html>
