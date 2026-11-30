@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Lane Davis II, AI consultant in New Orleans. I keep up with AI so you don't have to, find the new tools that can grow your customer base, and set them up: digital marketing, AI assistants, social media and office automation. It starts with a free mini assessment.">
+<meta name="description" content="AI consulting for trade and home-service businesses in New Orleans. We get you found on Google and answer the calls you miss: digital marketing, AI assistants and social media, set up and kept running. It starts with a free mini assessment.">
 <meta property="og:title" content="autoants — automated assistants for local businesses">
 <meta property="og:description" content="Digital marketing, AI assistants and social media for local businesses. Missed calls texted back, new leads answered fast, and a review ask after every job. For local businesses. A free mini assessment to start; one assistant on your phone for $500 once.">
 <meta property="og:url" content="https://autoants.com/">
@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/brand/2026/web/apple-touch-icon.png">
 <link rel="icon" href="brand/2026/web/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="brand/2026/web/apple-touch-icon.png">
-<title>AI Consultant in New Orleans: Digital Marketing, AI Assistants &amp; Social Media · autoants</title>
+<title>AI Consulting for Trade &amp; Home-Service Businesses in New Orleans · autoants</title>
 <link rel="canonical" href="https://autoants.com/">
 <link rel="alternate" type="text/markdown" href="/index.md">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -61,6 +61,9 @@
   .mpanel a:hover{background:var(--ground)}
 
   /* hero */
+  .hero-lockup{display:block;width:360px;height:auto;margin:0 0 26px}
+  .logo.home-hide{opacity:0;transition:opacity .25s;pointer-events:none} .logo.home-hide.show{opacity:1;pointer-events:auto}
+  @media(max-width:600px){.hero-lockup{width:260px;margin-bottom:18px}}
   .hero{padding:64px 0 80px;display:grid;grid-template-columns:1.3fr .7fr;gap:80px;align-items:center}
   h1{font:400 84px/.98 var(--serif);letter-spacing:-.03em;margin:16px 0 24px}
   h1 em,h2 em{font-style:italic;color:var(--forest)}
@@ -217,7 +220,7 @@
 
 <div class="navbar"><div class="wrap">
   <nav aria-label="Main">
-    <a class="logo" href="./"><img src="brand/2026/autoants-logo.svg" alt="autoants home" width="193" height="30"></a>
+    <a class="logo home-hide" href="./"><img src="brand/2026/autoants-logo.svg" alt="autoants home" width="193" height="30"></a>
     <div class="links"><a href="#services">What I do</a><a href="prices/">Prices</a><a href="about-lane/">About Lane</a><a href="faq/">FAQ</a></div>
     <a class="btn sm" href="#contact" data-interest="Free Mini Assessment">Free mini assessment</a>
     <details class="mmenu"><summary>Menu</summary><div class="mpanel">
@@ -229,9 +232,10 @@
 <div class="wrap">
   <header class="hero" id="top">
     <div>
+      <img class="hero-lockup" src="brand/2026/autoants-lockup.svg" alt="autoants, AI consulting" width="360" height="89">
       <div class="eyebrow">Lane Davis II · AI consultant · New Orleans</div>
       <h1>You know your business. I know <em>today's</em> AI tools.</h1>
-      <p class="lead">I'm on the AI tools every day, looking for edges a New Orleans business can use. I'll show you where you can modernize to bring in more customers, then set it up for you.</p>
+      <p class="lead">AI consulting for trade and home-service businesses. We get you found on Google and answer the calls you miss, then keep it all running. I'm on the AI tools every day so you don't have to be.</p>
       <p class="offer"><b>It starts with a free mini assessment:</b> a written report on your business from public information, then a 15-minute call. Want the full picture? The paid <a class="tlink" href="#assessment">AI Opportunity Assessment</a> looks inside, at how your week actually runs.</p>
       <div class="ctas"><a class="btn" href="#contact" data-interest="Free Mini Assessment">Book my free mini assessment</a><a class="tlink" href="prices/">See prices</a></div>
       <p class="sample"><a class="tlink" href="sample-mini-assessment/">See a sample mini assessment</a></p>
@@ -478,5 +482,11 @@
   })();
 </script>
 <script src="assets/newsletter-signup.js" defer></script>
+<script>
+// home page: the big lockup is the logo at the top; the nav wordmark fades in once it scrolls away (no logo shown twice)
+(function(){var l=document.querySelector('.logo.home-hide'),h=document.querySelector('.hero-lockup');if(!l||!h)return;
+ if(!('IntersectionObserver' in window)){l.classList.add('show');return}
+ new IntersectionObserver(function(e){l.classList.toggle('show',!e[0].isIntersecting)},{threshold:0}).observe(h);})();
+</script>
 </body>
 </html>
