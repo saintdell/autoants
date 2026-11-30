@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI readiness check for trades and small offices · autoants</title>
+<meta name="description" content="Twelve quick questions about calls, quotes, invoices, reviews and records. See a score out of 100 and where your business stands in each area, right away. Your answers stay in your browser.">
+<link rel="canonical" href="https://autoants.com/readiness/">
+<meta property="og:title" content="AI readiness check for trades and small offices · autoants">
+<meta property="og:description" content="Twelve quick questions, a score out of 100, and a breakdown by area. Nothing to sign up for; your answers stay in your browser.">
+<meta property="og:url" content="https://autoants.com/readiness/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://autoants.com/brand/2026/web/og-image.png">
+<meta name="theme-color" content="#0b1712">
+<link rel="icon" href="/brand/2026/web/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/brand/2026/web/apple-touch-icon.png">
+<link rel="icon" href="/brand/2026/web/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;700;800&family=JetBrains+Mono:wght@700&display=swap">
+<link rel="stylesheet" href="/assets/trust.css">
+<style>
+  .ctas{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 8px}
+  .btn.ghost2{background:transparent;color:var(--accent-ink);border:2px solid var(--accent)}
+  .area{margin:30px 0 0}
+  .area h2{margin:0 0 4px}
+  .area .num{font:700 12px/1.2 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);display:block;margin-bottom:6px}
+  fieldset.q{border:0;padding:0;margin:18px 0 0;min-width:0}
+  fieldset.q legend{font-weight:800;font-size:18px;line-height:1.3;padding:0;margin:0 0 10px;max-width:62ch}
+  .opts{display:flex;flex-direction:column;gap:8px}
+  .opt{position:relative;display:block;margin:0;cursor:pointer}
+  .opt input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+  .opt span{display:flex;align-items:center;gap:12px;min-height:52px;padding:10px 14px;background:var(--card);border:1px solid var(--line);border-radius:12px;font-size:16px;line-height:1.35}
+  .opt span::before{content:"";flex:none;width:20px;height:20px;border-radius:50%;border:2px solid var(--muted);box-sizing:border-box}
+  .opt input:checked + span{border:2px solid var(--accent);background:var(--soft);padding:9px 13px}
+  .opt input:checked + span::before{border:6px solid var(--accent)}
+  .opt input:focus-visible + span{outline:3px solid var(--mint);outline-offset:2px}
+  .progress{position:sticky;bottom:0;margin:28px -16px 0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:var(--ground);border-top:1px solid var(--line);display:flex;align-items:center;gap:12px;flex-wrap:wrap;z-index:2}
+  .progress .count{font-weight:700;font-size:15px;color:var(--muted);flex:1 1 auto}
+  .progress button[disabled]{opacity:.5;cursor:default}
+  #results{margin-top:34px}
+  #results[hidden]{display:none}
+  .score{background:var(--card);border:2px solid var(--accent);border-radius:16px;padding:18px 16px;margin:12px 0 8px}
+  .score .big{font-weight:800;font-size:clamp(48px,14vw,64px);line-height:1;letter-spacing:-.03em;color:var(--accent-ink)}
+  .score .big small{font-size:20px;color:var(--muted);letter-spacing:0}
+  .score .band{font-weight:800;font-size:20px;margin:8px 0 4px}
+  .score p{margin:0}
+  .bands{list-style:none;padding:0;margin:10px 0 0;font-size:14px;color:var(--muted)}
+  .bands li{margin:2px 0}
+  .bands li.on{color:var(--ink);font-weight:700}
+  .bars{list-style:none;padding:0;margin:0 0 12px;display:flex;flex-direction:column;gap:10px}
+  .bars li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:0;max-width:none}
+  .bars .row{display:flex;justify-content:space-between;gap:12px;font-weight:800}
+  .bars .row b{color:var(--accent-ink);white-space:nowrap}
+  .bars .track{height:10px;border-radius:999px;background:var(--soft);border:1px solid var(--line);margin:8px 0 8px;overflow:hidden}
+  .bars .fill{height:100%;background:var(--accent);border-radius:999px}
+  .bars p{margin:0;font-size:15px;color:var(--muted)}
+  .honest{border-left:4px solid var(--accent);background:var(--soft);border-radius:0 12px 12px 0;padding:12px 14px;margin:16px 0;font-size:15px}
+  .linkbtn{background:none;border:0;padding:8px 0;font:700 15px Onest,system-ui,sans-serif;color:var(--accent-ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:44px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Site">
+    <a class="logo" href="/" aria-label="autoants home"><img class="on-light" src="/brand/2026/autoants-logo.svg" alt="autoants"><img class="on-dark" src="/brand/2026/autoants-logo-reverse.svg" alt="autoants"></a>
+    <span class="sp"></span>
+    <a class="ghost" href="/prices/">Prices</a>
+    <a class="ghost" href="/about-lane/">About</a>
+    <a class="ghost" href="/#contact">Contact</a>
+  </nav>
+  <main id="main">
+    <p class="eyebrow">AI readiness check</p>
+    <h1>How ready is your business for AI help?</h1>
+    <p class="lede">Twelve questions about how calls, quotes, invoices, reviews and records run in your business today. Tap the answer closest to the truth. You'll see a score out of 100 and a breakdown by area right away. It's free, there's nothing to sign up for, and your answers never leave this page.</p>
+
+    <form id="quiz" novalidate>
+      <!-- Questions are built from QUESTIONS below so the page and the scoring can't drift apart. -->
+    </form>
+
+    <div class="progress" role="status" aria-live="polite">
+      <span class="count" id="count">0 of 12 answered</span>
+      <button type="button" class="btn" id="see" disabled>See my results</button>
+    </div>
+
+    <section id="results" hidden aria-labelledby="res-h">
+      <h2 id="res-h" tabindex="-1">Your results</h2>
+      <div class="score">
+        <div class="big"><span id="total">0</span> <small>out of 100</small></div>
+        <p class="band" id="band-name"></p>
+        <p id="band-text"></p>
+        <ul class="bands" id="band-list"></ul>
+      </div>
+
+      <h2>By area</h2>
+      <ul class="bars" id="bars"></ul>
+
+      <p class="honest">This is a rough self-check built only from your own answers. It certifies nothing and doesn't predict savings or results. Your answers stay in this browser: nothing is saved, and nothing is sent anywhere.</p>
+
+      <h2>Want the real numbers?</h2>
+      <p>The AI Opportunity Assessment is a recorded 45-minute interview and a bound, printed report: where calls, jobs and hours slip in your business, what to fix first, and what each fix is worth in your own numbers. If a build isn't worth it for you, the report says so. <a href="/assessment/">What the assessment includes</a>.</p>
+      <div class="ctas">
+        <a class="btn" href="https://buy.stripe.com/aFa5kD7xa6U80IxaORaIM01" data-cta>Book the AI Opportunity Assessment · $500</a>
+        <a class="btn ghost2" href="/?interest=Free%2015-minute%20call#contact" data-cta>Questions first? Book a free 15-minute call</a>
+      </div>
+      <button type="button" class="linkbtn" id="again">Start over</button>
+    </section>
+
+    <p class="sign" style="margin-top:28px;font-weight:700">Lane Davis II<br><span class="small">Founder, autoants · New Orleans</span></p>
+  </main>
+  <nav class="more" aria-label="Straight answers">
+    <p class="small">More straight answers</p>
+    <ul>
+      <li><a href="/assessment/">The assessment</a></li>
+      <li><a href="/prices/">Prices</a></li>
+      <li><a href="/never/">What it never does</a></li>
+      <li><a href="/tested/">How we test it</a></li>
+      <li><a href="/your-data/">Your data</a></li>
+      <li><a href="/about-lane/">About Lane</a></li>
+    </ul>
+  </nav>
+  <footer class="foot">autoants, short for automated assistants · New Orleans · <a href="/privacy.html">Privacy</a> · <a href="mailto:hello@autoants.com">hello@autoants.com</a> · <a href="tel:+15044991194">(504) 499-1194</a> · <a href="https://www.instagram.com/autoants/" rel="me noopener" target="_blank">Instagram</a> · <a href="/follow/">Follow us</a></footer>
+</div>
+<script>
+(function () {
+  // Each answer scores 0-3; higher means that part of the business already runs without someone remembering to do it.
+  var AREAS = [
+    { name: "Calls and booking",
+      low: "What usually helps: every missed call gets a text back within minutes, after-hours callers can book or reach someone for emergencies, and new customers can get on the schedule without waiting for you.",
+      high: "The basics are covered. What usually helps next: seeing which calls turn into booked jobs, so you know which ones still slip." },
+    { name: "Quotes and follow-up",
+      low: "What usually helps: a quote template that goes out the same day, and a follow-up schedule that runs on every open quote until you get a yes or a no.",
+      high: "Quotes go out and get chased. What usually helps next: noticing why the lost ones were lost, so the next quote lands." },
+    { name: "Invoicing and getting paid",
+      low: "What usually helps: sending the invoice from the job with a pay-now link, and payment reminders that go out on a schedule instead of when someone remembers.",
+      high: "Money comes in on time. What usually helps next: one view of who owes what, so nobody has to dig for it." },
+    { name: "Getting found and reviews",
+      low: "What usually helps: a complete, current Google profile, asking every finished customer for a review, and checking what AI assistants say when someone asks who to call.",
+      high: "You're visible and asking for reviews. What usually helps next: checking every month or so what Google and AI answers say about you, since those answers change." },
+    { name: "Records and approvals",
+      low: "What usually helps: one place where customer and job records live, and written rules for who can approve what, so the business doesn't stop when you're on a job.",
+      high: "Records and decisions don't all run through one person. What usually helps next: connecting the tools you already pay for, so the same information isn't typed twice." }
+  ];
+  var QUESTIONS = [
+    { a: 0, q: "When nobody can pick up during the workday, what happens to the call?", o: [
+      "It rings out, or the voicemail is full or generic",
+      "Voicemail, and we call back when we get a chance",
+      "Someone else in the office picks up most of the time",
+      "Every call is answered or returned within minutes, and we keep track of missed ones" ] },
+    { a: 0, q: "What happens to calls after hours and on weekends?", o: [
+      "Nobody hears about them until the next workday",
+      "Voicemail we check the next morning",
+      "An answering service, or the line forwards to someone's cell",
+      "Callers can get answers or book right then, and urgent calls reach a person" ] },
+    { a: 0, q: "How does a new customer get on the schedule?", o: [
+      "Only by reaching me personally",
+      "By phone or text with someone, written down wherever it lands",
+      "Through the office, onto one shared calendar",
+      "They can book by phone, text or online, and it lands on the shared calendar" ] },
+    { a: 1, q: "How long does a quote or estimate usually take to go out?", o: [
+      "Days, and some never go out",
+      "Two or three days",
+      "By the next day",
+      "The same day, often before we leave the site" ] },
+    { a: 1, q: "When a customer doesn't answer a quote, what happens?", o: [
+      "We usually don't follow up",
+      "We follow up when someone remembers",
+      "We follow up by hand, most of the time",
+      "Every open quote gets follow-ups on a schedule until there's an answer" ] },
+    { a: 2, q: "When does the invoice go out after a job is done?", o: [
+      "When someone gets to it, often a week or more",
+      "Within a few days",
+      "The same day",
+      "On the spot, with a way to pay right then" ] },
+    { a: 2, q: "How do you handle invoices that go past due?", o: [
+      "We find out late, or not at all",
+      "Someone chases them now and then",
+      "A regular check, with reminders sent by hand",
+      "Reminders go out on a schedule, and we can see who owes what at a glance" ] },
+    { a: 3, q: "What shape is your Google Business Profile in?", o: [
+      "Not sure we have one, or we've never touched it",
+      "Claimed, but rarely updated",
+      "Hours, services and photos are current",
+      "Kept current, with new photos or posts most months" ] },
+    { a: 3, q: "How do you get reviews?", o: [
+      "We don't ask",
+      "We ask once in a while",
+      "We ask most customers in person",
+      "Every finished job gets a review request, and we answer the reviews we get" ] },
+    { a: 3, q: "If someone asks ChatGPT or Google's AI who to call for your kind of work nearby, what comes up?", o: [
+      "We've never checked",
+      "We checked, and we're not mentioned",
+      "We're mentioned sometimes",
+      "We check now and then, and we know what those answers say about us" ] },
+    { a: 4, q: "Where do customer and job records live?", o: [
+      "Paper, text threads and people's memories",
+      "Spread across spreadsheets, phones and email",
+      "Mostly one system, with some gaps",
+      "One system everyone uses: contacts, jobs, quotes and history" ] },
+    { a: 4, q: "Who approves things like quotes, discounts, purchases and schedule changes?", o: [
+      "Everything waits for me",
+      "Mostly me; a few people can decide small things",
+      "Clear rules, but approvals happen by phone calls and texts",
+      "Written rules, and approvals take a tap and leave a record" ] }
+  ];
+  var BANDS = [
+    { min: 0, name: "Lots of room", text: "Much of the week runs on memory and callbacks. That usually means simple fixes go furthest, and the assessment puts a number on each one." },
+    { min: 40, name: "Partly set up", text: "Some parts run well and others slip. The assessment finds which gap costs you the most, in your own numbers, so you know what to fix first." },
+    { min: 70, name: "Well set up", text: "Your basics are in good shape. What's left is smaller and more specific, and the assessment may conclude a build isn't worth it. If so, it says that." }
+  ];
+  var N = QUESTIONS.length, MAX = N * 3;
+
+  var form = document.getElementById("quiz");
+  var html = "", qn = 0;
+  AREAS.forEach(function (area, ai) {
+    html += '<section class="area" aria-labelledby="area' + ai + '"><span class="num">Area ' + (ai + 1) + ' of ' + AREAS.length + '</span><h2 id="area' + ai + '">' + area.name + '</h2>';
+    QUESTIONS.forEach(function (item, qi) {
+      if (item.a !== ai) return;
+      qn++;
+      html += '<fieldset class="q"><legend>' + qn + '. ' + item.q + '</legend><div class="opts">';
+      item.o.forEach(function (label, v) {
+        html += '<label class="opt"><input type="radio" name="q' + qi + '" value="' + v + '"><span>' + label + '</span></label>';
+      });
+      html += '</div></fieldset>';
+    });
+    html += '</section>';
+  });
+  form.innerHTML = html;
+
+  var count = document.getElementById("count"), see = document.getElementById("see"), results = document.getElementById("results");
+
+  function answers() {
+    var out = [];
+    for (var i = 0; i < N; i++) {
+      var c = form.querySelector('input[name="q' + i + '"]:checked');
+      out.push(c ? Number(c.value) : null);
+    }
+    return out;
+  }
+  function score(ans) {
+    var sum = 0, per = AREAS.map(function () { return { got: 0, max: 0 }; });
+    ans.forEach(function (v, i) { sum += v; per[QUESTIONS[i].a].got += v; per[QUESTIONS[i].a].max += 3; });
+    var total = Math.round(sum / MAX * 100), band = BANDS[0];
+    BANDS.forEach(function (b) { if (total >= b.min) band = b; });
+    return { total: total, band: band, per: per.map(function (p) { return Math.round(p.got / p.max * 100); }) };
+  }
+  window.readinessScore = score; // exposed for checking the math; holds no data
+
+  function render() {
+    var ans = answers(), done = ans.filter(function (v) { return v !== null; }).length;
+    count.textContent = done + " of " + N + " answered";
+    see.disabled = done < N;
+    if (done < N) { results.hidden = true; return null; }
+    var s = score(ans);
+    document.getElementById("total").textContent = s.total;
+    document.getElementById("band-name").textContent = s.band.name;
+    document.getElementById("band-text").textContent = s.band.text;
+    document.getElementById("band-list").innerHTML = BANDS.map(function (b, i) {
+      var hi = i + 1 < BANDS.length ? BANDS[i + 1].min - 1 : 100;
+      return '<li' + (b === s.band ? ' class="on"' : '') + '>' + b.min + '–' + hi + ': ' + b.name + '</li>';
+    }).join("");
+    document.getElementById("bars").innerHTML = AREAS.map(function (area, i) {
+      var pct = s.per[i];
+      return '<li><div class="row"><span>' + area.name + '</span><b>' + pct + ' / 100</b></div>' +
+        '<div class="track" role="img" aria-label="' + area.name + ': ' + pct + ' out of 100"><div class="fill" style="width:' + pct + '%"></div></div>' +
+        '<p>' + (pct >= 67 ? area.high : area.low) + '</p></li>';
+    }).join("");
+    results.hidden = false;
+    return s;
+  }
+  form.addEventListener("change", render);
+  see.addEventListener("click", function () {
+    if (!render()) return;
+    var h = document.getElementById("res-h");
+    h.scrollIntoView({ behavior: "smooth", block: "start" });
+    h.focus({ preventScroll: true });
+  });
+  document.getElementById("again").addEventListener("click", function () {
+    form.reset(); render(); window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+  render();
+})();
+</script>
+<script src="/assets/v.js" defer></script>
+</body>
+</html>
