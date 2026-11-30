@@ -77,6 +77,8 @@
   .sample{margin-top:18px;font-size:15px}
   .ctanote{margin-top:14px;font-size:15px;line-height:1.5;color:var(--muted);max-width:30em}
   .seemore{margin-top:16px;font-size:15px;color:var(--muted)}
+  .row p.now{margin-top:8px;color:var(--ink)}
+  .row p b{font-weight:600;color:var(--ink)}
   .seemore a{color:var(--ink);font-weight:600}
   .fit{background:var(--card);border:1px solid var(--rule);border-top:3px solid var(--forest);border-radius:10px;padding:28px 30px}
   .fit .big{font:400 30px/1.2 var(--serif);letter-spacing:-.01em}
@@ -274,9 +276,11 @@
   <li>One person, start to finish</li><li>Based in New Orleans</li><li>Prices on the page</li><li>Hear the AI Front Desk: <a href="tel:+15044991194">(504) 499-1194</a></li>
 </ul></div></div>
 
+<!-- Lane, 2026-11-29: plainly named sections, in this order: What I do · How I can improve your business ·
+     How working with me works, start to finish · Who I am. Then pricing, FAQ, form. -->
 <section id="services"><div class="wrap split">
-  <div class="rise"><div class="eyebrow">What I do</div><h2>Three things I set up and run.</h2>
-    <p class="intro">The call decides which are worth doing for your shop. Prices are on <a class="tlink" href="prices/">one page</a>.</p></div>
+  <div class="rise"><h2>What I do</h2>
+    <p class="intro">Three things I set up and run for your shop. The call decides which are worth doing.</p></div>
   <div class="rows">
     <div class="row two rise"><div class="num">01</div><div><h3>Get Found</h3><p>Your Google profile, your website, and what ChatGPT says when someone asks who to call, kept current every week.</p></div></div>
     <div class="row two rise"><div class="num">02</div><div><h3>AI Front Desk</h3><p>An AI assistant that says it's an AI, answers the calls and texts you can't get to, takes the job and texts it to you to confirm.</p></div></div>
@@ -284,10 +288,16 @@
   </div>
 </div></section>
 
-<section id="built" class="tight"><div class="wrap split">
-  <div class="rise"><div class="eyebrow">See the work</div><h2>Two samples you can check yourself.</h2>
-    <p class="intro">Call one, read the other. Both are samples for made-up businesses.</p></div>
+<section id="improve" class="band"><div class="wrap split">
+  <div class="rise"><h2>How I can improve your business</h2>
+    <p class="intro">What changes in your shop, day to day. No promised numbers: every month you see your own.</p></div>
   <div>
+    <div class="rows">
+      <div class="row two rise"><div class="num">01</div><div><h3>Missed calls</h3><p class="was"><b>Today:</b> the phone rings while you're on a job, it goes to voicemail, and the caller tries the next shop.</p><p class="now"><b>With autoants:</b> the call is answered by an AI that says it's an AI. It takes the job and texts it to you to confirm, and missed calls get a text back.</p></div></div>
+      <div class="row two rise"><div class="num">02</div><div><h3>Google</h3><p class="was"><b>Today:</b> your Google profile and listings drift out of date, and nobody has time to post.</p><p class="now"><b>With autoants:</b> your Google profile and your listings on Apple, Bing and Yelp are kept right, and your profile is posted to every week.</p></div></div>
+      <div class="row two rise"><div class="num">03</div><div><h3>Social media</h3><p class="was"><b>Today:</b> good work gets finished, and nobody outside the job sees it.</p><p class="now"><b>With autoants:</b> posts and short videos go out from your real job photos, approved by you by text.</p></div></div>
+    </div>
+    <p class="eyebrow rise" style="margin:44px 0 16px">See it for yourself · two samples</p>
     <div class="built rise">
       <a class="bcard" href="tel:+15044991194"><span class="chip sample">Sample</span><h3>The AI Front Desk demo line</h3><p>Call it. It says it's an AI at the start, then takes a message the way it would for your business.</p><span class="go">(504) 499-1194</span></a>
       <a class="bcard" href="sample-mini-assessment/"><span class="chip sample">Sample</span><h3>A sample of what I bring to the call</h3><p>The look at how customers find a shop today, done for a made-up HVAC business. Drafted with AI tools from public information, and checked by me.</p><span class="go">Read the sample →</span></a>
@@ -296,18 +306,20 @@
   </div>
 </div></section>
 
-<section id="how" class="band"><div class="wrap split">
-  <div class="rise"><div class="eyebrow">How it starts</div><h2>I do the work first. You decide after.</h2><p class="intro"><a class="tlink" href="how-it-works/">How it works, in full</a></p></div>
+<section id="how"><div class="wrap split">
+  <div class="rise"><h2>How working with me works, start to finish</h2><p class="intro">I do the work first. You decide after. <a class="tlink" href="how-it-works/">More detail</a></p></div>
   <div class="rows">
-    <div class="row rise"><div class="num">1</div><div><h3 data-cta>A free 15-minute call</h3><p>We talk about your shop, and I show you what I found. It's yours to keep either way.</p></div><div class="price">Free</div></div>
-    <div class="row rise"><div class="num">2</div><div><h3>Pick the fix</h3><p>Only what's worth doing for your shop. If nothing is, I'll say so.</p></div><div class="price">You decide</div></div>
+    <!-- Steps 4 and 5: terms taken only from the /prices fine print (read 2026-11-29). -->
+    <div class="row rise"><div class="num">1</div><div><h3 data-cta>A free 15-minute call</h3><p>On the phone or at your shop. I bring a one-page look at how customers find you.</p></div><div class="price">Free</div></div>
+    <div class="row rise"><div class="num">2</div><div><h3>We pick the fix</h3><p>Only what's worth doing for your shop. If nothing is, I'll say so.</p></div><div class="price">You decide</div></div>
     <div class="row rise"><div class="num">3</div><div><h3>Setup</h3><p>I set it up on the tools you already use, where a connection is supported. Your number stays the same.</p></div><div class="price">One-time setup</div></div>
-    <div class="row rise"><div class="num">4</div><div><h3>A monthly report</h3><p>A short report on what ran and what it did. You can reach me any time.</p></div><div class="price">Monthly</div></div>
+    <div class="row rise"><div class="num">4</div><div><h3>Every month, a report</h3><p>We count your calls and jobs before and after, and every month you get a report in booked jobs and dollars. You can reach me any time.</p></div><div class="price">Monthly</div></div>
+    <div class="row rise"><div class="num">5</div><div><h3>Three months, then month to month</h3><p>No 12-month contract. Cancel by email. You own everything: your accounts, pages and customer list.</p></div><div class="price">Your call</div></div>
   </div>
 </div></section>
 
-<section id="why"><div class="wrap split">
-  <div class="rise"><div class="eyebrow">Meet Lane</div><h2>A New Orleans company, and the person who answers for it.</h2></div>
+<section id="why" class="band"><div class="wrap split">
+  <div class="rise"><h2>Who I am</h2><p class="intro">A New Orleans company, and the person who answers for it.</p></div>
   <div class="who rise">
     <img src="assets/lane-davis.jpg" alt="Lane Davis II" loading="lazy" width="800" height="1000">
     <div>
@@ -321,7 +333,7 @@
   </div>
 </div></section>
 
-<section id="pricing" class="band"><div class="wrap split">
+<section id="pricing"><div class="wrap split">
   <div class="rise"><div class="eyebrow">Pricing and fit</div><h2>Prices on the page.</h2>
     <p class="intro">For trade and home-service shops in and around New Orleans.</p></div>
   <div class="fit rise">
