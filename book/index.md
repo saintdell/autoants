@@ -14,7 +14,7 @@ autoants is AI consulting for local businesses. It starts with the AI Opportunit
 
 ## Or start with a free 15-minute call
 
-15 minutes on the phone or in person. Lane brings a one-page look at how customers find your business today, and tells you plainly whether the assessment is worth it for you.
+15 minutes on the phone or in person, before you pay anything. Ask what you want about AI and your business, and Lane tells you plainly whether the assessment is worth it for you, or whether one fix is enough.
 
 - **Email:** [hello@autoants.com](mailto:hello@autoants.com?subject=15-minute%20call&body=Business%20name%3A%0ATown%3A%0ABest%20number%20to%20call%20back%3A%0A), subject "15-minute call". Include your business name, your town and a number to call you back.
 - **Call:** [(504) 499-1194](tel:+15044991194), Monday to Friday, 8:30 am to 6:00 pm Central.
@@ -24,7 +24,7 @@ autoants is AI consulting for local businesses. It starts with the AI Opportunit
 
 1. The free call, if you want one: is the assessment worth it for your business? You talk with Lane Davis II, the founder, a person.
 2. The assessment: a one-on-one interview, in person or over Zoom, then a bound, printed report and a walkthrough. Yours to keep, even if you never hire autoants.
-3. autoants sets up what the report recommends, most often Get Found + AI Front Desk, $1,250 a month + $1,250 setup. The $500 counts toward setup within 60 days. [Every price](https://autoants.com/prices/).
+3. autoants sets up what the report recommends. The report can point to Get Found + AI Front Desk, $1,250 a month + $1,250 setup. The $500 counts toward setup within 60 days. [Every price](https://autoants.com/prices/).
 
 Nothing is charged until you see the price in writing. We don't promise calls, rankings or jobs.
 

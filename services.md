@@ -118,7 +118,7 @@ Most shops need both. When your assessment shows you only need one, or you're re
   Priced with you
 - **Operations Math by autoants** For big operations: routes, schedules, cutting and loads, planned from your own weeks. A 30-day pilot, credited to month one; then priced by the size of the operation.
   $1,500 30-day pilot
-- **The AI Opportunity Assessment** A one-on-one interview, in person or over Zoom, about how your week runs, then a bound, printed report with its own report number: what to fix first and what each fix is worth in your own numbers. Credited toward your setup if you continue within 60 days; whatever the setup doesn't use comes off your first month. It becomes $750 after two reference clients with measured before-and-after numbers, then $1,000 after five. The assessment may conclude that a build isn't worth it.
+- **The AI Opportunity Assessment** A one-on-one interview, in person or over Zoom, about how your week runs, then a bound, printed report with its own report number: what to fix first and what each fix is worth in your own numbers. Credited toward your setup if you continue within 60 days; whatever the setup doesn't use comes off your first month. The assessment may conclude that a build isn't worth it.
   $500 flat
 
 Prices for our first 3 shops on each. [Everything that's included, and the prices after that](https://autoants.com/prices/#details).

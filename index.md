@@ -132,7 +132,7 @@ How it works
 
 ### A free 15-minute call
 
-By phone or in person. I bring a one-page look at how customers find you today and tell you plainly whether the assessment is worth it.
+By phone or in person. Ask what you want about AI and your business, and I'll tell you plainly whether the assessment is worth it.
 
 Free
 

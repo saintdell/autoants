@@ -20,22 +20,22 @@
   "service_area_note": "autoants comes to you or meets by phone and video; there is no storefront, so no street address is listed.",
   "towns": ["New Orleans", "Metairie", "Kenner", "Harahan", "River Ridge", "Gretna", "Harvey", "Marrero", "Chalmette", "LaPlace", "Covington", "Mandeville", "Slidell", "Hammond", "Baton Rouge", "Prairieville", "Gonzales", "Denham Springs"],
 
-  "summary": "autoants is an AI consulting company in New Orleans, founded and run by Lane Davis II. It works with businesses of every kind and size in greater New Orleans and Baton Rouge: owner-run shops, offices of 5 to 50, multi-location operations, business buyers, and city and parish departments. Lane keeps up with AI so business owners don't have to, figures out where it belongs in each business, then puts it to work. It starts with the AI Opportunity Assessment: a one-on-one interview, in person or over Zoom, and a bound, printed report on where the business loses calls, jobs and hours, what to fix first, and what each fix is worth in the owner's own numbers. What the report recommends, autoants then sets up and runs. For owner-run shops that is most often getting found on Google and in AI answers (Get Found), an AI front desk for missed calls and quotes (AI Front Desk), and regular social media posts made from the owner's own photos, news and offers (Social Media). For larger and multi-location companies it can be Operations Math (routes, schedules, cutting and loads), custom builds quoted flat, custom AI assistants and AI setup for teams, all inside the systems the company already runs. The site has a deep set of pages for trades and home services. The name is short for \"automated assistants\".",
+  "summary": "autoants is an AI consulting company in New Orleans, founded and run by Lane Davis II. It works with businesses of every kind and size in greater New Orleans and Baton Rouge: owner-run shops, offices of 5 to 50, multi-location operations, business buyers, and city and parish departments. Lane keeps up with AI so business owners don't have to, figures out where it belongs in each business, then puts it to work. It starts with the AI Opportunity Assessment: a one-on-one interview, in person or over Zoom, and a bound, printed report on where the business loses calls, jobs and hours, what to fix first, and what each fix is worth in the owner's own numbers. What the report recommends, autoants then sets up and runs. For owner-run shops the report can point to getting found on Google and in AI answers (Get Found), an AI front desk for missed calls and quotes (AI Front Desk), and regular social media posts made from the owner's own photos, news and offers (Social Media). For larger and multi-location companies it can be Operations Math (routes, schedules, cutting and loads), custom builds quoted flat, custom AI assistants and AI setup for teams, all inside the systems the company already runs. The site has a deep set of pages for trades and home services. The name is short for \"automated assistants\".",
   "what_we_do": [
     "autoants is AI consulting for businesses of every kind and size in greater New Orleans and Baton Rouge: it finds where AI can save a business calls, jobs and hours, then sets up what's worth it.",
     "It starts with the AI Opportunity Assessment, $500 and credited toward setup. The free first step is a 15-minute call."
   ],
 
-  "owner_sentence": "Start with the AI Opportunity Assessment: $500, credited toward setup. What it most often leads to: Get Found + AI Front Desk, $1,250 a month.",
+  "owner_sentence": "Start with the AI Opportunity Assessment: $500, credited toward setup. What it can lead to: Get Found + AI Front Desk, $1,250 a month.",
   "one_breath": "Let's figure out where AI belongs in your business. Then I'll put it to work.",
-  "free_first": "A free 15-minute call, by phone or in person. Lane brings a one-page look at how customers find the business today and says plainly whether the assessment is worth it for that business.",
+  "free_first": "A free 15-minute call, by phone or in person, before paying anything. The owner asks what they want about AI and the business, and Lane says plainly whether the assessment is worth it for that business, or whether one fix is enough.",
   "free_first_url": "https://autoants.com/?interest=Free%2015-minute%20call#contact",
 
   "assessment": {
     "name": "The AI Opportunity Assessment",
     "price": "$500 flat",
     "offer_map": ["$500 AI Opportunity Assessment"],
-    "what": "A one-on-one interview, in person or over Zoom, then a bound, printed report: what to fix first and what each fix is worth in the owner's own numbers. Quick wins are prepared with the report, picked for the business: Google profile wording, drafted replies to reviews, and customer emails redone, where they apply. Credited toward setup if they continue within 60 days. It becomes $750 after two reference clients with measured before-and-after numbers, then $1,000 after five. It may conclude that a build isn't worth it.",
+    "what": "A one-on-one interview, in person or over Zoom, then a bound, printed report: what to fix first and what each fix is worth in the owner's own numbers. Quick wins are prepared with the report, picked for the business: Google profile wording, drafted replies to reviews, and customer emails redone, where they apply. Credited toward setup if they continue within 60 days. It may conclude that a build isn't worth it.",
     "url": "https://autoants.com/assessment/",
     "book_url": "https://buy.stripe.com/aFa5kD7xa6U80IxaORaIM01"
   },
@@ -119,7 +119,7 @@
   "how_it_works": [
     "A free 15-minute call: is the assessment worth it for this business?",
     "The AI Opportunity Assessment ($500): a one-on-one interview, in person or over Zoom, then a bound, printed report and a walkthrough. The owner keeps the report even if they never hire autoants.",
-    "autoants sets up what the report recommends, most often Get Found, the AI Front Desk or Social Media. The $500 counts toward setup within 60 days. Monthly plans run three months, then month to month."
+    "autoants sets up what the report recommends. The report can point to Get Found, the AI Front Desk or Social Media. The $500 counts toward setup within 60 days. Monthly plans run three months, then month to month."
   ],
 
   "ants": [

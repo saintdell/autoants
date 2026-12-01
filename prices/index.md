@@ -61,7 +61,7 @@ Fifteen minutes on the phone or in person, before you pay anything. I'll tell yo
 
 Free
 
-- **What happens**: 15 minutes on the phone or in person. I bring a one-page look at how customers find you today.
+- **What happens**: 15 minutes on the phone or in person. Ask what you want about AI and your business.
 - **Answers**: "Is the assessment worth it for my business?"
 
 ### The AI Opportunity Assessment

@@ -517,7 +517,7 @@ def build_facts():
     <h2>Prices, in short</h2>
     <p>Start here: <b>{E(a['name'])}</b>, {E(a['price'])}. {E(a['what'])} <a href="/assessment/">autoants.com/assessment</a></p>
     <p>Free first step: {E(lower1(F['free_first']))}</p>
-    <p>What the assessment most often leads to:</p>
+    <p>What the assessment can lead to:</p>
     <ul>
 {ch}
     </ul>
@@ -562,7 +562,7 @@ def build_book():
     </ul>
 
     <h2>Or start with a free 15-minute call</h2>
-    <p>15 minutes on the phone or in person. Lane brings a one-page look at how customers find your business today, and tells you plainly whether the assessment is worth it for you.</p>
+    <p>15 minutes on the phone or in person, before you pay anything. Ask what you want about AI and your business, and Lane tells you plainly whether the assessment is worth it for you, or whether one fix is enough.</p>
     <ul>
       <li><b>Email:</b> <a href="{E(call15)}">{F['email']}</a>, subject &ldquo;15-minute call&rdquo;. Include your business name, your town and a number to call you back.</li>
       <li><b>Call:</b> <a href="tel:{F['phone_e164']}">{F['phone']}</a>, {E(F['hours'])}.</li>
@@ -573,7 +573,7 @@ def build_book():
     <ol>
       <li>The free call, if you want one: is the assessment worth it for your business? You talk with Lane Davis II, the founder, a person.</li>
       <li>The assessment: a one-on-one interview, in person or over Zoom, then a bound, printed report and a walkthrough. Yours to keep, even if you never hire autoants.</li>
-      <li>autoants sets up what the report recommends, most often {E(F['choices'][0]['name'])}, {E(F['choices'][0]['price'])}. The $500 counts toward setup within 60 days. <a href="/prices/">Every price</a>.</li>
+      <li>autoants sets up what the report recommends. The report can point to {E(F['choices'][0]['name'])}, {E(F['choices'][0]['price'])}. The $500 counts toward setup within 60 days. <a href="/prices/">Every price</a>.</li>
     </ol>
     <p>Nothing is charged until you see the price in writing. We don't promise calls, rankings or jobs.</p>
 
@@ -593,7 +593,7 @@ def build_llms():
          f"- In one breath: \"{F['one_breath']}\"",
          f"- Start here: {a['name']}, {a['price']}. {a['what']} {a['url']}",
          f"- Free first step: {F['free_first']}",
-         "- What the assessment most often leads to (published prices for owner-run shops, up to 15 trucks; larger and "
+         "- What the assessment can lead to (published prices for owner-run shops, up to 15 trucks; larger and "
          "multi-location companies are quoted after the assessment: https://autoants.com/larger-companies/; full list: "
          "https://autoants.com/prices/):"]
     for i, c in enumerate(F["choices"], 1):

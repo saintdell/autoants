@@ -43,7 +43,7 @@ Pages from a sample report for a made-up HVAC company. Every name and number in 
 
 Free
 
-- **What happens**: 15 minutes on the phone or in person. I bring a one-page look at how customers find you today.
+- **What happens**: 15 minutes on the phone or in person. Ask what you want about AI and your business.
 - **Answers**: "Is the assessment worth it for my business?"
 
 ### The AI Opportunity Assessment
@@ -63,7 +63,7 @@ Established local businesses with a phone that rings with jobs and an office tha
 
 ## What it costs
 
-- **The AI Opportunity Assessment**: $500 flat. The interview and the bound report. Credited toward setup if you continue within 60 days, up to the whole setup; any remainder comes off your first month. It becomes $750 after two reference clients with measured before-and-after numbers, then $1,000 after five. The assessment may conclude that a build isn't worth it.
+- **The AI Opportunity Assessment**: $500 flat. The interview and the bound report. Credited toward setup if you continue within 60 days, up to the whole setup; any remainder comes off your first month. The assessment may conclude that a build isn't worth it.
 
 If the report shows less than about three times the monthly fee in time and jobs recovered, I'll recommend the smaller option. Every price is on [one page](https://autoants.com/prices/).
 

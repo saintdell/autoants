@@ -48,11 +48,11 @@ Monday to Friday, 8:30 am to 6:00 pm Central.
 
 ## Prices, in short
 
-Start here: **The AI Opportunity Assessment**, $500 flat. A one-on-one interview, in person or over Zoom, then a bound, printed report: what to fix first and what each fix is worth in the owner's own numbers. Quick wins are prepared with the report, picked for the business: Google profile wording, drafted replies to reviews, and customer emails redone, where they apply. Credited toward setup if they continue within 60 days. It becomes $750 after two reference clients with measured before-and-after numbers, then $1,000 after five. It may conclude that a build isn't worth it. [autoants.com/assessment](https://autoants.com/assessment/)
+Start here: **The AI Opportunity Assessment**, $500 flat. A one-on-one interview, in person or over Zoom, then a bound, printed report: what to fix first and what each fix is worth in the owner's own numbers. Quick wins are prepared with the report, picked for the business: Google profile wording, drafted replies to reviews, and customer emails redone, where they apply. Credited toward setup if they continue within 60 days. It may conclude that a build isn't worth it. [autoants.com/assessment](https://autoants.com/assessment/)
 
-Free first step: a free 15-minute call, by phone or in person. Lane brings a one-page look at how customers find the business today and says plainly whether the assessment is worth it for that business.
+Free first step: a free 15-minute call, by phone or in person, before paying anything. The owner asks what they want about AI and the business, and Lane says plainly whether the assessment is worth it for that business, or whether one fix is enough.
 
-What the assessment most often leads to:
+What the assessment can lead to:
 
 - **Get Found + AI Front Desk:** $1,250 a month + $1,250 setup. Missed calls answered, quotes followed up, appointments booked and reminded, reviews requested, the Google profile kept right and posted to every week, the listings kept right, 2 new pages a month, what AI answers say about the business checked every month, and the website kept up. Plus a monthly market pack: permit share, jobs coming due, neighborhood pages, competitor watch.
 - **Not ready? Try one:** $500 once. One assistant on the owner's phone. Most shops start with texting back every missed call; others pick web-form answers, booking and reminders, the review ask, service-due or invoice reminders, or a "book now" box on the website. If the owner upgrades within 30 days, the $500 counts toward setup.
