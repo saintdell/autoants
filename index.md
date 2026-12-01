@@ -31,7 +31,7 @@ What you get
 
 ## The assessment report, page by page.
 
-A one-on-one interview, in person or over Zoom, then a bound, printed report. Yours to keep, even if you never hire me.
+A one-on-one interview, in person or over Zoom, then a bound, printed report. The report is yours to keep. Then I set it all up for you.
 
 [More about the assessment](https://autoants.com/assessment/)
 
@@ -75,7 +75,7 @@ Answers the calls and texts you can't get to, says it's an AI, takes the job and
 
 ### Social Media
 
-Posts and short videos from your real jobs, so customers see you more often.
+Regular posts for Facebook, Instagram, TikTok, YouTube Shorts and your Google profile, made from your own photos, news and offers, so customers see you more often.
 
 - Your Facebook and Instagram run for you, approved by text
 - Door hangers around every job you finish
@@ -114,7 +114,7 @@ Sample report page, made-up business.
 
 Things I've built
 
-## See the work before you hire me.
+## See the work before you decide.
 
 Every one of these runs today. Call it, read it, or try it on your own business.
 

@@ -48,7 +48,7 @@ Monday to Friday, 8:30 am to 6:00 pm Central.
 
 ## Prices, in short
 
-Start here: **The AI Opportunity Assessment**, $500 flat. A one-on-one interview, in person or over Zoom, then a bound, printed report: what to fix first and what each fix is worth in the owner's own numbers. Credited toward setup if they continue within 60 days. It becomes $750 after two reference clients with measured before-and-after numbers, then $1,000 after five. It may conclude that a build isn't worth it. [autoants.com/assessment](https://autoants.com/assessment/)
+Start here: **The AI Opportunity Assessment**, $500 flat. A one-on-one interview, in person or over Zoom, then a bound, printed report: what to fix first and what each fix is worth in the owner's own numbers. Quick wins are prepared with the report, picked for the business: Google profile wording, drafted replies to reviews, and customer emails redone, where they apply. Credited toward setup if they continue within 60 days. It becomes $750 after two reference clients with measured before-and-after numbers, then $1,000 after five. It may conclude that a build isn't worth it. [autoants.com/assessment](https://autoants.com/assessment/)
 
 Free first step: a free 15-minute call, by phone or in person. Lane brings a one-page look at how customers find the business today and says plainly whether the assessment is worth it for that business.
 

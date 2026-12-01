@@ -45,7 +45,7 @@ $1,250 a month, with Get Found · or Try one for $500
 
 The neighbors, your past customers and your own work bring in the next one.
 
-- Posts from your real jobs, approved by text
+- Regular posts for Facebook, Instagram, TikTok, YouTube Shorts and your Google profile, from your own photos, news and offers
 - Postcards to homes that just had the job before yours
 - Reminders to past customers when it's time again
 - Hangers on the doors around every job you finish
@@ -58,15 +58,15 @@ Add-on · when you're ready
 
 We get you found on Google and answer the calls you miss: $1,250 a month. Not ready? Try one assistant for $500.
 
-Free first
+First step
 
-A mini assessment of your business
+The AI Opportunity Assessment
 
-A written report on how customers find you: the 3 questions they ask Google and ChatGPT about your trade, who gets named today, and the 3 fixes we'd make first, made only from public information and walked through with you in 15 minutes. Yours to keep either way.
+A one-on-one interview, in person or over Zoom, about how your business runs, then a report on where AI belongs, as a PDF and a bound copy. Credited toward setup if you go ahead within 60 days. Questions first? [Book a free 15-minute call](https://autoants.com/index.html?interest=Free%2015-minute%20call#contact).
 
-Free
+$500 flat
 
-[Book my free mini assessment](https://autoants.com/index.html?interest=free%20mini%20assessment#contact)
+[See the assessment](https://autoants.com/assessment/)
 
 MOST SHOPS
 
@@ -104,7 +104,7 @@ You own everything: your accounts, pages and customer list. Three months, then m
 
 **Other options**
 
-Most shops need both. When your mini assessment shows you only need one, or you're ready for more, these are here too. Need both? Get Found + AI Front Desk is $1,250 a month. That's $250 a month less than buying them one at a time.
+Most shops need both. When your assessment shows you only need one, or you're ready for more, these are here too. Need both? Get Found + AI Front Desk is $1,250 a month. That's $250 a month less than buying them one at a time.
 
 - **AI Front Desk** Just the calls: missed calls answered, quotes followed up, appointments booked and reminded, reviews requested, Facebook and Instagram messages answered, plus a "book now" box on your site.
   $750 a month + $750 setup
@@ -112,7 +112,7 @@ Most shops need both. When your mini assessment shows you only need one, or you'
   $750 a month + $500 setup
 - **Pay per job** Prefer to pay per job? AI Front Desk is also $250 a month + $25 for each job we save from a call you missed. Never more than $750.
   $250 a month + $25 a job
-- **Add-on: Social Media** Social and marketing, on top of Get Found + AI Front Desk: weekly posts and short videos from your real jobs, postcards to the neighbors, door hangers around every job, postcards to past customers, and New Owner Week: offers to people who just bought a house near you.
+- **Add-on: Social Media** Social and marketing, on top of Get Found + AI Front Desk: posts for Facebook, Instagram, LinkedIn, TikTok, YouTube Shorts and your Google Business Profile, made from your own photos, news and offers, written in your voice, on a regular schedule you approve; postcards to the neighbors, door hangers around every job, postcards to past customers, and New Owner Week: offers to people who just bought a house near you.
   + $1,250 a month + $500 setup; $2,500 a month in all; $1,750 setup in all
 - **AI phone answering** An AI that answers when nobody can, always says it's an AI, and texts you the job. Scoped with you once you're on Get Found + AI Front Desk; its minutes are written into the agreement.
   Priced with you
@@ -127,9 +127,9 @@ Prices for our first 3 shops on each. [Everything that's included, and the price
 
 01
 
-#### Free mini assessment
+#### The AI Opportunity Assessment
 
-A written report on your business, from public information, before you pay anything.
+A one-on-one interview and a report on where AI belongs. Questions first? A free 15-minute call.
 
 02
 
@@ -145,11 +145,11 @@ We report the numbers from your own records. You decide whether to keep it, or a
 
 **Results, coming soon.** We're onboarding our first clients now — real numbers and their words will live here. Want to be one of them? [Let's talk.](https://autoants.com/index.html#contact)
 
-## See it before you pay for it.
+## Questions first?
 
-We'll make you a free mini assessment of your business from public information. Yours to keep either way.
+Fifteen minutes on the phone or in person, before you pay anything. I'll tell you plainly whether the AI Opportunity Assessment is worth it for your business, or whether one fix is enough.
 
-[Book my free mini assessment](https://autoants.com/index.html?interest=free%20mini%20assessment#contact)
+[Book a free 15-minute call](https://autoants.com/index.html?interest=Free%2015-minute%20call#contact)
 
 ---
 

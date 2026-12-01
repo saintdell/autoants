@@ -6,7 +6,7 @@ The AI Opportunity Assessment
 
 # Let's figure out where AI belongs in your business.
 
-A one-on-one interview, in person or over Zoom, about how your week runs, then a bound, printed report: where you lose calls, jobs and hours, what to fix first and what it's worth in your own numbers, and what AI can and can't take off your plate. Yours to keep, even if you never hire me.
+A one-on-one interview, in person or over Zoom, about how your week runs, then a bound, printed report: where you lose calls, jobs and hours, what to fix first and what it's worth in your own numbers, and what AI can and can't take off your plate. The report is yours to keep. Then I set it all up for you.
 
 Not sure yet? [Take the 2-minute readiness check.](https://autoants.com/readiness/)
 
@@ -19,6 +19,7 @@ Not sure yet? [Take the 2-minute readiness check.](https://autoants.com/readines
 - **A money table built only from the numbers you give me:** hours back, jobs recovered, monthly costs subtracted, and when each fix pays for itself. No industry averages.
 - **How your market looks from public records:** city permits, the businesses around you, and what AI assistants say when your customers ask who to call.
 - **A plan:** what to do first, a short plan you can start this week without me, and 3–7 ready-made AI tools you could set up yourself in under 30 minutes.
+- **Quick wins prepared with your report,** picked for your business: your Google profile wording, drafted replies to your reviews, and your customer emails redone, where they apply.
 - **A bound, printed copy** with its own report number, a PDF, and a 30-minute call where I walk you through it.
 - **A 90-day re-check:** the same checks again, the same way, and a before-and-after page added to your report. Included in the $500.
 
@@ -28,7 +29,9 @@ Pages from a sample report for a made-up HVAC company. Every name and number in 
 
 **Sample report, fictional business**The cover: the three numbers that matter most.
 
-**Sample report, fictional business**The summary: the one fix to start with, and why.
+**Sample report, fictional business**The contents page: what went into the report and every section. The short answer comes first; the length depends on what we find in your business.
+
+**Sample report, fictional business**The summary: the one fix to start with, why, and what it can lead to.
 
 **Sample report, fictional business**Where jobs slip, from the first call to the review.
 
@@ -84,7 +87,7 @@ No one can honestly promise that; the answers change from one search to the next
 
 **Is this a sales pitch?**
 
-It's a paid report you keep, whether or not you hire me. If your numbers are small, it says so and recommends the smaller option, or doing it yourself.
+It's a paid report, and it's yours to keep whether or not you go ahead. If your numbers are small, it says so and recommends the smaller option, or doing it yourself.
 
 **Is the interview recorded?**
 

@@ -8,7 +8,7 @@ autoants works with businesses of every kind and size in greater New Orleans and
 
 ## The usual setup, by business
 
-What I'd usually set up for these five. Your free mini assessment decides what comes first.
+What I'd usually set up for these five. Your AI Opportunity Assessment decides what comes first.
 
 ### Home services
 
@@ -16,7 +16,7 @@ HVAC, plumbing, electrical, roofing, pool
 
 - **Get Found:** show up when someone searches "AC repair near me" or asks ChatGPT who to call.
 - **AI Front Desk:** calls you can't get to on a job or after hours are answered, and the job is texted to you to confirm.
-- **Social Media:** before-and-after posts from your real jobs.
+- **Social Media:** regular posts for Facebook, Instagram and your Google profile, from your own photos, news and offers.
 
 Full pages: [HVAC](https://autoants.com/hvac/) · [Plumbing](https://autoants.com/plumbing/) · [Electrical](https://autoants.com/electrical/) · [Roofing](https://autoants.com/roofing/)
 
@@ -155,13 +155,13 @@ Probably. Here's the honest version.
 - Anyone who wants strangers cold-called or cold-texted.
 - IT support: networks, laptops, a help desk. That's a different job.
 
-**Not sure what you need?** Start with a free mini assessment, a written report on your business from public information, or [the AI Opportunity Assessment](https://autoants.com/assessment/) ($500, credited toward setup, any remainder to the first month): a bound, printed report on what to automate first, and what each fix is worth. For owner-run shops (up to 15 trucks), the published prices come down to two choices: we get you found on Google and answer the calls you miss, $1,250 a month; or, not ready, try one assistant for $500. [Larger and multi-location companies](https://autoants.com/larger-companies/) are quoted after the assessment. [Every price](https://autoants.com/prices/).
+**Not sure what you need?** Start with [the AI Opportunity Assessment](https://autoants.com/assessment/) ($500, credited toward setup, any remainder to the first month): a one-on-one interview, in person or over Zoom, and a bound, printed report on what to automate first, and what each fix is worth. Questions first? [Book a free 15-minute call](https://autoants.com/index.html?interest=Free%2015-minute%20call#contact). For owner-run shops (up to 15 trucks), the published prices come down to two choices: we get you found on Google and answer the calls you miss, $1,250 a month; or, not ready, try one assistant for $500. [Larger and multi-location companies](https://autoants.com/larger-companies/) are quoted after the assessment. [Every price](https://autoants.com/prices/).
 
 ## How it works
 
 1. **Reach out** Fill out the form, or call or text.
-2. **See your free mini assessment** A written report on your business from public information, before you pay anything.
-3. **Pick what fits** Get Found + AI Front Desk, $1,250 a month, or try one assistant for $500: a 15-minute call to choose.
+2. **Talk it through** A free 15-minute call, by phone or in person. I'll tell you plainly whether the AI Opportunity Assessment is worth it for your business.
+3. **Pick what fits** The AI Opportunity Assessment for $500, Get Found + AI Front Desk at $1,250 a month, or try one assistant for $500.
 
 ---
 
