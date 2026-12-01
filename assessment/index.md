@@ -6,13 +6,13 @@ The AI Opportunity Assessment
 
 # Let's figure out where AI belongs in your business.
 
-A recorded 45-minute interview about how your week runs, then a bound, printed report: where you lose calls, jobs and hours, what to fix first and what it's worth in your own numbers, and what AI can and can't take off your plate. Yours to keep, even if you never hire me.
+A one-on-one interview, in person or over Zoom, about how your week runs, then a bound, printed report: where you lose calls, jobs and hours, what to fix first and what it's worth in your own numbers, and what AI can and can't take off your plate. Yours to keep, even if you never hire me.
 
 Not sure yet? [Take the 2-minute readiness check.](https://autoants.com/readiness/)
 
 ## What you get
 
-- **A 45-minute interview,** recorded with your OK: how calls come in, how jobs get booked, quoted, followed up, paid and reviewed, and where you spend your own hours.
+- **A one-on-one interview,** in person or over Zoom, recorded with your OK so nothing gets missed: how calls come in, how jobs get booked, quoted, followed up, paid and reviewed, and where you spend your own hours. Usually about 45 minutes for an owner-run business; as long as a larger operation needs, scoped and quoted in writing before we start.
 - **A map of where jobs slip,** from the first call to the review, and what's working that you should leave alone.
 - **What AI can and can't take over** in your business, in plain words.
 - **Our own checks, before we talk:** I contact your business the way a customer would, ask AI assistants who to call in your area, and count your recent Google reviews against the busiest competitor near you. Every result is dated, and nothing is estimated.
@@ -48,7 +48,7 @@ Free
 $500 flat, credited toward setup
 
 - **Looks at**: How your week actually runs: calls, quotes, follow-up, your software
-- **Made from**: A 45-minute interview, with the numbers you choose to share
+- **Made from**: A one-on-one interview (usually about 45 minutes for an owner-run business; as long as a larger operation needs), with the numbers you choose to share
 - **You get**: A bound, printed report: what to fix first, what each fix is worth, what AI can and can't do, and a plan in order
 - **Answers**: "What should I change, and what first?"
 
@@ -68,7 +68,7 @@ If the report shows less than about three times the monthly fee in time and jobs
 
 1. **Book it.** Pay online, or tell me about your business first and we'll set a time.
 2. **A short prep text** with the few numbers worth having handy: roughly how many calls, quotes and jobs in a normal week.
-3. **The 45-minute interview,** by phone or in person, recorded with your OK.
+3. **The interview,** in person or over Zoom, recorded with your OK so nothing gets missed: usually about 45 minutes for an owner-run business; as long as a larger operation needs.
 4. **I confirm the numbers with you** before anything goes in the report.
 5. **A 30-minute review call** where I walk you through the report, and you get your bound copy and the PDF.
 

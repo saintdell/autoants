@@ -4,7 +4,7 @@ AI consulting · New Orleans
 
 # You know your business. I know *today's* AI tools.
 
-Most owners don't have time to keep up with AI. That's my job. I'm Lane Davis II, and I help New Orleans businesses of every kind and size use AI to grow: get found by more customers, answer the calls they'd otherwise miss, and spend less time on busywork. I set it all up.
+Most owners don't have time to keep up with AI. That's my job. I'm Lane Davis II. I help New Orleans businesses of every kind and size use AI to grow. That can mean getting found by more customers, answering calls you'd otherwise miss, or cutting busywork. I set it all up for you.
 
 **It starts with our AI Opportunity Assessment.** We meet one-on-one, in person or over Zoom, and you walk me through your business: how it runs day to day, how you market it, and where you want to grow or cut overhead. You get a report on where AI belongs, as a PDF and a bound copy. Not sure yet? Book a free 15-minute call first.
 
@@ -31,7 +31,7 @@ What you get
 
 ## The assessment report, page by page.
 
-A recorded 45-minute interview, then a bound, printed report. Yours to keep, even if you never hire me.
+A one-on-one interview, in person or over Zoom, then a bound, printed report. Yours to keep, even if you never hire me.
 
 [More about the assessment](https://autoants.com/assessment/)
 
@@ -101,7 +101,7 @@ Paid · $500 flat
 
 For a bigger operation, or when you want the whole picture before you spend more. It looks inside your business, at how your week actually runs.
 
-- A recorded 45-minute interview: how calls come in, how jobs get quoted, booked, followed up and paid, and where your own hours go
+- A one-on-one interview, in person or over Zoom: how calls come in, how jobs get quoted, booked, followed up and paid, and where your own hours go
 - A map of where jobs slip, and what's working that you should leave alone
 - What each fix is worth in your own hours and dollars, from your numbers, not industry averages
 - A bound, printed report and a PDF copy, a 30-minute walkthrough, and a 90-day re-check
@@ -140,7 +140,7 @@ Free
 
 ### The AI Opportunity Assessment
 
-A recorded interview and a bound report: what to fix first and what it's worth. If nothing is worth doing, I'll say so.
+A one-on-one interview, in person or over Zoom, and a bound report: what to fix first and what it's worth. If nothing is worth doing, I'll say so.
 
 $500
 

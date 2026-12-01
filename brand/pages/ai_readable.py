@@ -32,7 +32,7 @@ TWINS = [
      {"dispatch", "mbar", "final", "nl-form", "o3-top", "thumb", "live-dot"},
      ("Home", "what autoants does, the assistants, how it works, the two ways to start, and owners' first questions")),
     ("assessment/index.html", "assessment/index.md", "main", set(), set(),
-     ("The AI Opportunity Assessment", "the main offer: a recorded 45-minute interview and a bound, printed report, what's in it, "
+     ("The AI Opportunity Assessment", "the main offer: a one-on-one interview, in person or over Zoom, and a bound, printed report, what's in it, "
       "what it costs and the free 15-minute call before it")),
     ("prices/index.html", "prices/index.md", "main", set(), set(),
      ("Prices", "every price, the fine print and the other options")),
@@ -552,7 +552,7 @@ def build_book():
     call15 = mailto("15-minute call")
     body = f"""    <p class="eyebrow">Book</p>
     <h1>Book the AI Opportunity Assessment, or a free 15-minute call</h1>
-    <p class="lede">autoants is AI consulting for local businesses. It starts with the AI Opportunity Assessment: a recorded 45-minute interview, then a bound, printed report on where your business loses calls, jobs and hours, what to fix first, and what each fix is worth in your own numbers. {E(a['price'])}, credited toward setup. Not sure yet? Start with a free 15-minute call.</p>
+    <p class="lede">autoants is AI consulting for local businesses. It starts with the AI Opportunity Assessment: a one-on-one interview, in person or over Zoom, then a bound, printed report on where your business loses calls, jobs and hours, what to fix first, and what each fix is worth in your own numbers. {E(a['price'])}, credited toward setup. Not sure yet? Start with a free 15-minute call.</p>
 
     <h2>Book the assessment</h2>
     <ul>
@@ -572,7 +572,7 @@ def build_book():
     <h2>What happens next</h2>
     <ol>
       <li>The free call, if you want one: is the assessment worth it for your business? You talk with Lane Davis II, the founder, a person.</li>
-      <li>The assessment: a recorded 45-minute interview, then a bound, printed report and a walkthrough. Yours to keep, even if you never hire autoants.</li>
+      <li>The assessment: a one-on-one interview, in person or over Zoom, then a bound, printed report and a walkthrough. Yours to keep, even if you never hire autoants.</li>
       <li>autoants sets up what the report recommends, most often {E(F['choices'][0]['name'])}, {E(F['choices'][0]['price'])}. The $500 counts toward setup within 60 days. <a href="/prices/">Every price</a>.</li>
     </ol>
     <p>Nothing is charged until you see the price in writing. We don't promise calls, rankings or jobs.</p>

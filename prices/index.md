@@ -29,7 +29,7 @@ Most shops need both. When your mini assessment shows you only need one, or you'
 - **Add-on: Social Media**: + $1,250 a month + $500 setup ($2,500 a month in all; $1,750 setup in all). Social and marketing, on top of Get Found + AI Front Desk: weekly posts and short videos from your real jobs, postcards to the neighbors, door hangers around every job, postcards and emails to past customers, and New Owner Week: offers to people who just bought a house near you.
 - **New website**: $2,500 once. A page for everything you sell, up to 10 pages, built for you. You own it and your domain. Start Get Found or Get Found + AI Front Desk with it and it covers that plan's setup.
 - **Operations Math by autoants**: $1,500 30-day pilot, credited to month one. For big operations: routes, schedules, cutting and loads, planned from your own weeks. Then priced by the size of the operation, written into the agreement.
-- **The AI Opportunity Assessment**: $500 flat. A recorded 45-minute interview, then a bound, printed report with its own report number: what to fix first, in your own numbers, and how your market looks from public records. Yours to keep. Credited toward setup if you continue within 60 days, up to the whole setup; any remainder comes off your first month. It becomes $750 after two reference clients with measured before-and-after numbers, then $1,000 after five. The assessment may conclude that a build isn't worth it.
+- **The AI Opportunity Assessment**: $500 flat. A one-on-one interview, in person or over Zoom, recorded with your OK so nothing gets missed (usually about 45 minutes for an owner-run business; as long as a larger operation needs, scoped and quoted in writing before we start), then a bound, printed report with its own report number: what to fix first, in your own numbers, and how your market looks from public records. Yours to keep. Credited toward setup if you continue within 60 days, up to the whole setup; any remainder comes off your first month. It becomes $750 after two reference clients with measured before-and-after numbers, then $1,000 after five. The assessment may conclude that a build isn't worth it.
 
 ## After our first 3 shops
 
@@ -71,7 +71,7 @@ Free
 $500 flat, credited toward setup
 
 - **Looks at**: How your week actually runs: calls, quotes, follow-up, your software
-- **Made from**: A 45-minute interview, with the numbers you choose to share
+- **Made from**: A one-on-one interview (usually about 45 minutes for an owner-run business; as long as a larger operation needs), with the numbers you choose to share
 - **You get**: A bound, printed report: what to fix first, what each fix is worth, what AI can and can't do, and a plan in order
 - **Answers**: "What should I change, and what first?"
 

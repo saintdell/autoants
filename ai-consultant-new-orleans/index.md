@@ -19,7 +19,7 @@ I look at how your week actually runs: how calls come in, how jobs get quoted, b
 - **Who:** Lane Davis II, founder of autoants (AutoAnts LLC). One person, start to finish.
 - **Where:** New Orleans, Metairie, Kenner and the rest of Orleans and Jefferson parishes. In person or by phone.
 - **Starts with:** The [AI Opportunity Assessment](https://autoants.com/assessment/?ref=ai-consultant-page), $500 flat.
-- **You get:** A recorded 45-minute interview, a bound, printed report, a 30-minute walkthrough and a 90-day re-check.
+- **You get:** A one-on-one interview (in person or over Zoom), a bound, printed report, a 30-minute walkthrough and a 90-day re-check.
 - **After that:** Anything I set up is quoted as a flat price first. Nothing starts without your OK. Never hourly.
 - **Contact:** [(504) 499-1194](tel:+15044991194) · [hello@autoants.com](mailto:hello@autoants.com)
 

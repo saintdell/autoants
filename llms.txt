@@ -1,10 +1,10 @@
 # AutoAnts
 
-> autoants is an AI consulting company in New Orleans, founded and run by Lane Davis II. It works with businesses of every kind and size in greater New Orleans and Baton Rouge: owner-run shops, offices of 5 to 50, multi-location operations, business buyers, and city and parish departments. Lane keeps up with AI so business owners don't have to, figures out where it belongs in each business, then puts it to work. It starts with the AI Opportunity Assessment: a recorded 45-minute interview and a bound, printed report on where the business loses calls, jobs and hours, what to fix first, and what each fix is worth in the owner's own numbers. What the report recommends, autoants then sets up and runs. For owner-run shops that is most often getting found on Google and in AI answers (Get Found), an AI front desk for missed calls and quotes (AI Front Desk), and social media from real jobs. For larger and multi-location companies it can be Operations Math (routes, schedules, cutting and loads), custom builds quoted flat, custom AI assistants and AI setup for teams, all inside the systems the company already runs. The site has a deep set of pages for trades and home services. The name is short for "automated assistants".
+> autoants is an AI consulting company in New Orleans, founded and run by Lane Davis II. It works with businesses of every kind and size in greater New Orleans and Baton Rouge: owner-run shops, offices of 5 to 50, multi-location operations, business buyers, and city and parish departments. Lane keeps up with AI so business owners don't have to, figures out where it belongs in each business, then puts it to work. It starts with the AI Opportunity Assessment: a one-on-one interview, in person or over Zoom, and a bound, printed report on where the business loses calls, jobs and hours, what to fix first, and what each fix is worth in the owner's own numbers. What the report recommends, autoants then sets up and runs. For owner-run shops that is most often getting found on Google and in AI answers (Get Found), an AI front desk for missed calls and quotes (AI Front Desk), and social media from real jobs. For larger and multi-location companies it can be Operations Math (routes, schedules, cutting and loads), custom builds quoted flat, custom AI assistants and AI setup for teams, all inside the systems the company already runs. The site has a deep set of pages for trades and home services. The name is short for "automated assistants".
 
 ## What autoants does
 - In one breath: "Let's figure out where AI belongs in your business. Then I'll put it to work."
-- Start here: The AI Opportunity Assessment, $500 flat. A recorded 45-minute interview, then a bound, printed report: what to fix first and what each fix is worth in the owner's own numbers. Credited toward setup if they continue within 60 days. It becomes $750 after two reference clients with measured before-and-after numbers, then $1,000 after five. It may conclude that a build isn't worth it. https://autoants.com/assessment/
+- Start here: The AI Opportunity Assessment, $500 flat. A one-on-one interview, in person or over Zoom, then a bound, printed report: what to fix first and what each fix is worth in the owner's own numbers. Credited toward setup if they continue within 60 days. It becomes $750 after two reference clients with measured before-and-after numbers, then $1,000 after five. It may conclude that a build isn't worth it. https://autoants.com/assessment/
 - Free first step: A free 15-minute call, by phone or in person. Lane brings a one-page look at how customers find the business today and says plainly whether the assessment is worth it for that business.
 - What the assessment most often leads to (published prices for owner-run shops, up to 15 trucks; larger and multi-location companies are quoted after the assessment: https://autoants.com/larger-companies/; full list: https://autoants.com/prices/):
   1. Get Found + AI Front Desk: $1,250 a month + $1,250 setup. Missed calls answered, quotes followed up, appointments booked and reminded, reviews requested, the Google profile kept right and posted to every week, the listings kept right, 2 new pages a month, what AI answers say about the business checked every month, and the website kept up. Plus a monthly market pack: permit share, jobs coming due, neighborhood pages, competitor watch.
@@ -36,7 +36,7 @@
 
 ## How it works
 1. A free 15-minute call: is the assessment worth it for this business?
-2. The AI Opportunity Assessment ($500): a recorded 45-minute interview, then a bound, printed report and a walkthrough. The owner keeps the report even if they never hire autoants.
+2. The AI Opportunity Assessment ($500): a one-on-one interview, in person or over Zoom, then a bound, printed report and a walkthrough. The owner keeps the report even if they never hire autoants.
 3. autoants sets up what the report recommends, most often Get Found, the AI Front Desk or Social Media. The $500 counts toward setup within 60 days. Monthly plans run three months, then month to month.
 
 ## Who it's for
@@ -82,7 +82,7 @@
 
 ## Plain-text versions of key pages (markdown)
 - [Home](https://autoants.com/index.md): what autoants does, the assistants, how it works, the two ways to start, and owners' first questions
-- [The AI Opportunity Assessment](https://autoants.com/assessment/index.md): the main offer: a recorded 45-minute interview and a bound, printed report, what's in it, what it costs and the free 15-minute call before it
+- [The AI Opportunity Assessment](https://autoants.com/assessment/index.md): the main offer: a one-on-one interview, in person or over Zoom, and a bound, printed report, what's in it, what it costs and the free 15-minute call before it
 - [Prices](https://autoants.com/prices/index.md): every price, the fine print and the other options
 - [What we do](https://autoants.com/services.md): Get Found, AI Front Desk and Social Media, and what each includes
 - [Who we help](https://autoants.com/who-we-help.md): every kind of local business we work with, and what we automate for each
@@ -101,7 +101,7 @@
 - Website: https://autoants.com
 - AI assistant information page: https://autoants.com/ai/
 - Facts page (name, founder, service area, hours, contact, prices in short, the rules we keep): https://autoants.com/facts/
-- The AI Opportunity Assessment, the main offer (a recorded 45-minute interview and a bound, printed report): https://autoants.com/assessment/
+- The AI Opportunity Assessment, the main offer (a one-on-one interview, in person or over Zoom, and a bound, printed report): https://autoants.com/assessment/
 - AI consultant in New Orleans (Lane Davis II: what an AI consultant does for a small business, and how to start): https://autoants.com/ai-consultant-new-orleans/
 - Book the assessment or a free 15-minute call (plain page, no script): https://autoants.com/book/
 - Who we help (businesses of every kind and size; trades and home services have a deep set of pages): https://autoants.com/who-we-help.html
