@@ -4,7 +4,7 @@ AI consulting · New Orleans
 
 # You know your business. I know *today's* AI tools.
 
-Most owners don't have time to keep up with AI. That's my job. I'm Lane Davis II, and I help businesses of every kind and size in New Orleans use AI to grow: getting found by more customers, answering the calls you miss, and taking busywork off your plate. Then I set it up for you.
+Most owners don't have time to keep up with AI. That's my job. I'm Lane Davis II, and I help New Orleans businesses of every kind and size use AI to grow: get found by more customers, answer the calls they'd otherwise miss, and spend less time on busywork. I set it all up.
 
 **It starts with our AI Opportunity Assessment.** We meet one-on-one, in person or over Zoom, and you walk me through your business: how it runs day to day, how you market it, and where you want to grow or cut overhead. You get a report on where AI belongs, as a PDF and a bound copy. Not sure yet? Book a free 15-minute call first.
 
