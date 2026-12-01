@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Every krewe&#x27;s build on one board | autoants</title>
+<meta name="description" content="A rough version of one idea for Kern Studios, on sample data. Built by Lane Davis II, autoants.">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgNTEyIDUxMiI+PHRpdGxlPmF1dG9hbnRzIGZhdmljb248L3RpdGxlPjxjaXJjbGUgY3g9IjI1Ni4wMCIgY3k9IjI1Ni4wMCIgcj0iMjU2LjAwIiBmaWxsPSIjMGY1MTMyIi8+PHBhdGggZmlsbD0iI2ViZThlMiIgZD0iTTMxNC42OCAzNTUuMjNIMzgxLjg4TDM2OS42OSAyNTZMMzgxLjg4IDE1Ni43N0gzMTQuNjhMMzA5LjY2IDE5OC41NFEyOTUuMjEgMTc2LjcyIDI3My45NSAxNjQuMjZRMjUxLjY2IDE1MS4yIDIyMy44MSAxNTEuMlExOTQuNTcgMTUxLjIgMTcyLjQ2IDE2NC40M1ExNTAuMzUgMTc3LjY2IDEzNy44MiAyMDEuMTZRMTI1LjI4IDIyNC42NyAxMjUuMjggMjU2UTEyNS4yOCAyODcuMzMgMTM3LjgyIDMxMC44NFExNTAuMzUgMzM0LjM0IDE3Mi40NiAzNDcuNTdRMTk0LjU3IDM2MC44IDIyMy44MSAzNjAuOFEyNTEuNjYgMzYwLjggMjczLjk1IDM0Ny43NFEyOTUuMjkgMzM1LjI0IDMwOS42IDMxMy4xNVpNMTkwLjc0IDI1NlExOTAuNzQgMjM5Ljk4IDE5Ny4zNSAyMjcuNjJRMjAzLjk3IDIxNS4yNyAyMTUuNjMgMjA4LjEzUTIyNy4yOSAyMDAuOTkgMjQyLjYxIDIwMC45OVEyNTcuOTMgMjAwLjk5IDI3MS42OCAyMDguMTNRMjg1LjQ0IDIxNS4yNyAyOTUuODggMjI3LjYyUTMwNi4zMyAyMzkuOTggMzExLjU1IDI1NlEzMDYuMzMgMjcyLjAyIDI5NS44OCAyODQuMzhRMjg1LjQ0IDI5Ni43MyAyNzEuNjggMzAzLjg3UTI1Ny45MyAzMTEuMDEgMjQyLjYxIDMxMS4wMVEyMjcuMjkgMzExLjAxIDIxNS42MyAzMDMuODdRMjAzLjk3IDI5Ni43MyAxOTcuMzUgMjg0LjM4UTE5MC43NCAyNzIuMDIgMTkwLjc0IDI1NloiLz48L3N2Zz4K" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0b1712;--forest:#0f5132;--mint:#3ddcae;--stone:#ebe8e2;
+  --bg:#f5f3ee;--card:#fff;--ink:#0f2a1d;--muted:#4f5e55;--line:#d9d5cc;--soft:#e4efe9;--field:#fbfaf7;
+  --accent:#0f5132;--on-accent:#fff;--accent-ink:#0f5132;--hero:#0b1712;--hero-ink:#f5f3ee;--hero-muted:#a9c2b4;
+  --banner:#3ddcae;--banner-ink:#0b1712;--warn:#fff3dc;--warn-ink:#6b4400;--warn-line:#e8c27a;
+  --stop:#fde9e6;--stop-ink:#7d1d12;--stop-line:#e9a89e;--good:#e4f5ee;--good-ink:#0f5132;--bar:#0f5132;--bar2:#3ddcae}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0b1712;--card:#13211a;--ink:#e6ece7;--muted:#a3b5a9;--line:#26372d;--soft:#17291f;--field:#0f1c16;
+  --accent:#3ddcae;--on-accent:#0b1712;--accent-ink:#3ddcae;--hero:#0f2a1d;--hero-ink:#eef3ef;--hero-muted:#a3b5a9;
+  --warn:#2e2410;--warn-ink:#f1d39a;--warn-line:#6b5420;--stop:#331512;--stop-ink:#f4b9ae;--stop-line:#6e2a22;
+  --good:#123326;--good-ink:#9de8cd;--bar:#3ddcae;--bar2:#1f7a5a}}
+:root[data-theme="dark"]{--bg:#0b1712;--card:#13211a;--ink:#e6ece7;--muted:#a3b5a9;--line:#26372d;--soft:#17291f;--field:#0f1c16;
+  --accent:#3ddcae;--on-accent:#0b1712;--accent-ink:#3ddcae;--hero:#0f2a1d;--hero-ink:#eef3ef;--hero-muted:#a3b5a9;
+  --warn:#2e2410;--warn-ink:#f1d39a;--warn-line:#6b5420;--stop:#331512;--stop-ink:#f4b9ae;--stop-line:#6e2a22;
+  --good:#123326;--good-ink:#9de8cd;--bar:#3ddcae;--bar2:#1f7a5a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 Onest,system-ui,-apple-system,sans-serif;overflow-wrap:break-word}
+a{color:var(--accent-ink)}
+:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.banner{background:var(--banner);color:var(--banner-ink);font-size:14px;line-height:1.4;padding:9px 0}
+.banner b{font-weight:800}
+.hero{background:var(--hero);color:var(--hero-ink);padding:22px 0 30px}
+.logo svg{display:block;height:24px;width:auto}
+.label{font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mint);margin:24px 0 8px}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.06;letter-spacing:-.025em;margin:0;font-weight:800;max-width:860px;text-wrap:balance}
+.lede{color:var(--hero-ink);opacity:.9;margin:14px 0 0;font-size:17px;max-width:760px}
+.fact{color:var(--hero-muted);margin:14px 0 0;font-size:14px;max-width:760px}
+.fact a{color:var(--hero-muted)}
+section{padding:30px 0 0}
+h2{font-size:24px;line-height:1.15;letter-spacing:-.02em;margin:0 0 6px;font-weight:800;text-wrap:balance}
+h2 .n{color:var(--accent-ink)}
+h3{font-size:16px;margin:22px 0 8px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 14px;max-width:760px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.inputs{display:grid;gap:14px}
+@media (min-width:860px){.inputs.two{grid-template-columns:1.4fr 1fr}}
+.inputs label{display:block;font-weight:700;font-size:14px;margin:0 0 6px}
+.inputs label span{font-weight:400;color:var(--muted)}
+textarea{width:100%;min-height:260px;resize:vertical;background:var(--field);color:var(--ink);border:1px solid var(--line);
+  border-radius:10px;padding:12px;font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
+button{font:700 15px/1 Onest,system-ui,sans-serif;border-radius:10px;padding:12px 16px;cursor:pointer;border:1px solid var(--accent);
+  background:var(--accent);color:var(--on-accent);min-height:44px}
+input[type=number],input[type=text]{min-height:44px}
+button.ghost{background:transparent;color:var(--accent-ink)}
+#status{font-size:14px;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:0 0 6px}
+.stat{background:var(--soft);border-radius:12px;padding:12px 14px}
+.stat b{display:block;font-size:26px;line-height:1.1;font-weight:800;letter-spacing:-.02em}
+.stat span{font-size:13px;color:var(--muted)}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);font-weight:700;background:var(--soft);white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+td{white-space:nowrap}
+td.w{white-space:normal;min-width:200px}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tfoot td{font-weight:800;border-top:2px solid var(--line);border-bottom:0}
+tr.hl td{background:var(--warn)}
+.pill{display:inline-block;font-size:12px;font-weight:700;border-radius:99px;padding:2px 8px;white-space:nowrap;background:var(--soft);color:var(--accent-ink)}
+.pill.p1{background:var(--stop);color:var(--stop-ink)}
+.pill.p2{background:var(--warn);color:var(--warn-ink)}
+.pill.wait{background:var(--warn);color:var(--warn-ink)}
+.flags{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.flags li{border:1px solid var(--warn-line);background:var(--warn);color:var(--warn-ink);border-radius:12px;padding:12px 14px}
+.flags li.stop{border-color:var(--stop-line);background:var(--stop);color:var(--stop-ink)}
+.flags li b{display:block;font-size:15px}
+.flags li span{display:block;font-size:14px;margin-top:2px}
+.flags li .unsure{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border:1px solid currentColor;border-radius:6px;padding:1px 6px;margin:0 0 4px}
+.flags li em{display:block;font-style:normal;font-size:13px;margin-top:6px;font-weight:600}
+.ok{background:var(--good);color:var(--good-ink);border-radius:12px;padding:12px 14px;margin:0}
+.est{display:grid;gap:16px}
+@media (min-width:860px){.est{grid-template-columns:1fr 1.2fr}}
+.est .f{display:grid;grid-template-columns:1fr 96px;align-items:center;gap:10px;margin:0 0 10px;font-size:14px}
+.est input{width:96px;min-height:44px;font:600 16px Onest,system-ui,sans-serif;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--field);color:var(--ink)}
+.bars{display:grid;gap:12px}
+.bar .t{display:flex;justify-content:space-between;gap:10px;font-size:14px;margin-bottom:4px}
+.bar .t b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar .track{height:14px;background:var(--soft);border-radius:99px;overflow:hidden}
+.bar .fill{height:100%;background:var(--bar);border-radius:99px}
+.bar.after .fill{background:var(--bar2)}
+.diff{font-size:20px;font-weight:800;margin:6px 0 0;letter-spacing:-.01em}
+.fine{font-size:13px;color:var(--muted);margin:10px 0 0}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--warn);color:var(--warn-ink);border-radius:6px;padding:3px 7px;margin-bottom:8px}
+.how{display:grid;gap:12px}
+@media (min-width:700px){.how{grid-template-columns:1fr 1fr}}
+.how .card h3{margin:0 0 8px;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink)}
+.how ul{margin:0;padding-left:18px}
+.how li{margin:0 0 6px;font-size:15px}
+.how .never{border-color:var(--stop-line)}
+.how .never h3{color:var(--stop-ink)}
+.note{background:var(--soft);border-radius:12px;padding:12px 14px;font-size:14px;margin:14px 0 0}
+ol.q{margin:0;padding-left:22px}
+ol.q li{margin:0 0 8px}
+.bigcta{margin:18px 0 0;background:var(--hero);color:var(--hero-ink);border-radius:14px;padding:18px}
+.bigcta p{margin:0 0 6px}
+.bigcta a{color:var(--mint);font-weight:700}
+.grid2{display:grid;gap:14px}
+.grid2>*,.inputs>*,.est>*,.how>*{min-width:0}
+@media (min-width:860px){.grid2{grid-template-columns:1fr 1fr}}
+.kcard h3{margin:0 0 4px}
+.kcard .meta{font-size:13px;color:var(--muted);margin:0 0 10px}
+.prog{height:8px;background:var(--soft);border-radius:99px;overflow:hidden;margin:4px 0 0}
+.prog i{display:block;height:100%;background:var(--bar)}
+.prog.over i{background:#c0392b}
+.small{font-size:13px;color:var(--muted)}
+footer{margin-top:40px;padding:22px 0 40px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer p{margin:0 0 6px}
+@media (max-width:520px){h2{font-size:21px} .lede{font-size:16px} th,td{padding:7px 8px} table{font-size:13px}}
+</style>
+</head>
+<body>
+<div class="banner" role="note"><div class="wrap"><b>Independent concept demo by autoants, built from public information. Not commissioned, approved or operated by Kern Studios. Sample data.</b> Built by Lane Davis II on his own time to show the idea. Not connected to any Kern Studios system. Every person, order and customer here is made up, and nothing on this page sends anything.</div></div>
+<header class="hero"><div class="wrap">
+<div class="logo" role="img" aria-label="autoants"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 311"><title>autoants master, stone</title><path fill="#ebe8e2" d="M269.22 172.66 280.38 81.74H214.78L209.88 122.52Q195.78 101.22 175.02 89.05Q153.26 76.3 126.07 76.3Q97.52 76.3 75.94 89.22Q54.35 102.14 42.12 125.08Q31.09 145.76 30 172.66H94.03Q95.04 160.63 100.24 150.91Q106.7 138.85 118.08 131.88Q129.47 124.91 144.43 124.91Q159.38 124.91 172.81 131.88Q186.23 138.85 196.43 150.91Q204.64 160.63 209.55 172.66H269.22ZM1014.67 172.66H1078.7Q1079.71 160.63 1084.91 150.91Q1091.37 138.85 1102.76 131.88Q1114.15 124.91 1129.1 124.91Q1144.06 124.91 1157.48 131.88Q1170.91 138.85 1181.1 150.91Q1189.32 160.63 1194.22 172.66H1253.89L1265.06 81.74H1199.46L1194.56 122.52Q1180.45 101.22 1159.69 89.05Q1137.94 76.3 1110.75 76.3Q1082.2 76.3 1060.61 89.22Q1039.03 102.14 1026.79 125.08Q1015.76 145.76 1014.67 172.66ZM214.78 275.48H280.38L269.22 184.56H209.55Q204.64 196.6 196.43 206.31Q186.23 218.38 172.81 225.35Q159.38 232.32 144.43 232.32Q129.47 232.32 118.08 225.35Q106.7 218.38 100.24 206.31Q95.04 196.6 94.03 184.56H30Q31.09 211.46 42.12 232.15Q54.35 255.09 75.94 268.01Q97.52 280.92 126.07 280.92Q153.26 280.92 175.02 268.18Q195.85 255.97 209.82 234.41ZM1199.46 275.48H1265.06L1253.89 184.56H1194.22Q1189.32 196.6 1181.1 206.31Q1170.91 218.38 1157.48 225.35Q1144.06 232.32 1129.1 232.32Q1114.15 232.32 1102.76 225.35Q1091.37 218.38 1084.91 206.31Q1079.71 196.6 1078.7 184.56H1014.67Q1015.76 211.46 1026.79 232.15Q1039.03 255.09 1060.61 268.01Q1082.2 280.92 1110.75 280.92Q1137.94 280.92 1159.69 268.18Q1180.52 255.97 1194.5 234.41ZM1288.17 81.74 1300.41 147.68V172.66H1364.17Q1365.47 161.83 1369.92 153.29Q1376.2 141.22 1387.59 134.6Q1398.98 127.97 1414.61 127.97Q1436.71 127.97 1448.6 140.37Q1459.43 151.66 1460.4 172.66H1523.72V167.4Q1523.72 139.19 1513.35 118.79Q1502.98 98.4 1483.44 87.35Q1463.9 76.3 1436.03 76.3Q1412.57 76.3 1393.03 87.35Q1373.48 98.4 1360.4 119.47Q1359.17 121.46 1358.02 123.53L1351.05 81.74ZM395.27 280.58Q418.38 280.58 437.59 269.7Q456.79 258.83 469.54 237.58Q470.55 235.9 471.5 234.15L478.2 275.48H541.42L529.19 209.54V184.56H465.46Q464.23 195.44 460.02 204.1Q454.07 216.34 443.19 222.8Q432.32 229.26 416.68 229.26Q395.61 229.26 384.39 216.68Q374.13 205.17 373.26 184.56H309.95V189.83Q309.95 217.7 319.98 238.09Q330.01 258.49 349.04 269.53Q368.08 280.58 395.27 280.58ZM1970 213.28Q1970 196.74 1962.29 184.56H1771.87Q1776.5 187.2 1782.04 189.49Q1801.75 197.65 1835.06 200.03L1870.41 202.75Q1891.82 204.44 1900.15 208.18Q1908.48 211.92 1908.48 219.06Q1908.48 228.58 1896.92 233.34Q1885.37 238.09 1862.93 238.09Q1846.28 238.09 1834.04 234.87Q1821.81 231.64 1814.16 225.18Q1806.51 218.72 1804.47 210.22H1740.23Q1741.25 231.3 1756.21 247.27Q1771.16 263.25 1798.01 272.08Q1824.86 280.92 1860.55 280.92Q1895.56 280.92 1920.04 273.1Q1944.51 265.29 1957.25 250.16Q1970 235.04 1970 213.28ZM750.61 172.66H814.25Q815.3 159.42 821.16 149.38Q828.29 137.15 841.55 130.52Q854.81 123.89 872.82 123.89Q891.51 123.89 904.6 130.52Q917.69 137.15 924.65 149.38Q930.37 159.42 931.4 172.66H995.37Q994.02 145.76 980.23 125.08Q964.93 102.14 937.23 89.22Q909.53 76.3 872.82 76.3Q836.45 76.3 808.75 89.22Q781.05 102.14 765.75 125.08Q751.96 145.76 750.61 172.66ZM872.82 280.92Q909.53 280.92 937.23 268.01Q964.93 255.09 980.23 232.15Q994.02 211.46 995.37 184.56H931.4Q930.37 197.8 924.65 207.84Q917.69 220.08 904.6 226.71Q891.51 233.34 872.82 233.34Q854.81 233.34 841.55 226.71Q828.29 220.08 821.16 207.84Q815.3 197.8 814.25 184.56H750.61Q751.98 211.16 765.75 231.98Q781.05 255.09 808.58 268.01Q836.11 280.92 872.82 280.92ZM1756.95 172.66H1950.83Q1944.5 168.08 1935.84 164.51Q1917.32 156.86 1884.69 154.14L1838.8 150.74Q1820.79 149.04 1814.33 145.3Q1807.87 141.56 1807.87 135.11Q1807.87 126.61 1818.41 122.19Q1828.94 117.77 1849 117.77Q1866.67 117.77 1877.72 121.34Q1888.77 124.91 1894.71 130.69Q1900.66 136.47 1902.02 143.26H1966.26Q1964.22 123.21 1949.1 108.25Q1933.97 93.3 1908.99 84.8Q1884.01 76.3 1852.06 76.3Q1820.11 76.3 1796.31 83.44Q1772.52 90.58 1759.1 104.86Q1745.67 119.13 1745.67 140.54Q1745.67 156.18 1754 168.76Q1755.33 170.77 1756.95 172.66ZM550.26 128.65H590.37V172.66H653.59V128.65H737.2V81.74H653.59V30.08H617.56L590.37 86.5L550.26 101.12ZM1536.63 128.65H1576.74V172.66H1639.96V128.65H1723.58V81.74H1639.96V30.08H1603.93L1576.74 86.5L1536.63 101.12ZM1639.96 184.56H1576.74V201.39Q1576.74 225.52 1586.09 243.36Q1595.44 261.21 1615.32 271.06Q1635.2 280.92 1666.13 280.92Q1683.81 280.92 1700.29 277.52Q1716.78 274.12 1726.98 270.04V222.12Q1717.12 226.54 1706.07 229.09Q1695.03 231.64 1680.41 231.64Q1657.64 231.64 1648.8 222.97Q1639.96 214.3 1639.96 192.55V184.56ZM653.59 184.56H590.37V201.39Q590.37 225.52 599.71 243.36Q609.06 261.21 628.95 271.06Q648.83 280.92 679.76 280.92Q697.43 280.92 713.92 277.52Q730.4 274.12 740.6 270.04V222.12Q730.74 226.54 719.7 229.09Q708.65 231.64 694.04 231.64Q671.26 231.64 662.43 222.97Q653.59 214.3 653.59 192.55V184.56ZM309.95 172.66H373.18V81.74H309.95V172.66ZM465.97 172.66H529.19V81.74H465.97V172.66ZM1363.63 184.56H1300.41V275.48H1363.63V184.56ZM1460.5 184.56V275.48H1523.72V184.56H1460.5Z"/></svg></div>
+<p class="label">A rough version for Kern Studios</p>
+<h1>Each krewe&#x27;s build schedule, materials and costs in one place, across the warehouses.</h1>
+<p class="lede">Updates from each den, purchase orders and krewe change requests go in as they come. Out comes one board: every float&#x27;s stage, the work left against the parade date, materials charged to each krewe, and what is stuck or unpriced.</p>
+<p class="fact">Why this idea: Kern Studios builds parades for 18 krewes, and Mardi Gras World draws over 200,000 guests a year. (public information: <a href="https://www.kernstudios.com/about-us/history/" rel="noopener noreferrer">kernstudios.com, History</a>)</p>
+</div></header>
+<main class="wrap">
+<section id="try">
+<h2><span class="n">1.</span> The pile: two days of updates from the dens (sample)</h2>
+<p class="sub">Den leads' texts, purchase orders and a krewe's change request, the way they come in. Five made-up krewes, a few floats each. Edit anything and press Run.</p>
+<div class="card">
+<div class="inputs">
+<div><label for="src">Updates <span>· made-up krewes, dens, floats and costs</span></label>
+<textarea id="src" data-sample spellcheck="false">[Mon, Den 3 lead] Krewe A float 4 sculpt done, going to paper tmrw. need 6 more sheets 4x8 foam
+[Mon, Purchasing] PO 7712: 120 sheets EPS foam 4x8, $3,960.00, split Krewe A 40 / Krewe C 80
+[Mon, Krewe B captain, email] change on float 2: swap the alligator head for a pelican, same size
+[Tue, Den 1 lead] Krewe C float 1 paint 80%. used 22 gal white base
+[Tue, Purchasing] PO 7720: 40 rolls LED strip, $1,880.00, for "the Tuesday krewe"
+[Tue, Den 5 lead] Krewe D float 3 still waiting on design sign-off from the krewe, 9 days now
+[Tue, Den 2 lead] Krewe E float 2 lights done, ready to roll</textarea></div>
+</div>
+<div class="actions"><button id="run" type="button">Run it</button><button id="reset" class="ghost" type="button">Put the sample back</button><span id="status" aria-live="polite"></span></div>
+</div>
+</section>
+<section id="out">
+<h2><span class="n">2.</span> What it writes</h2>
+<p class="sub">One board, as of Tuesday, December 1 (sample). Each float's stage, the crew-days of work left in each den against the parade dates, and the materials charged to each krewe.</p>
+<div id="o-stats"></div>
+<h3>Needs a person</h3>
+<div id="o-flags"></div>
+<h3>By krewe</h3>
+<div id="o-krewes"></div>
+<h3>By den: work left against the parades</h3>
+<div id="o-dens"></div>
+<h3>What it did with each update</h3>
+<div id="o-log"></div>
+<p class="small">Sample assumptions: one crew per den, working weekdays; stage lengths in crew-days (design sign-off 2, sculpt 12, paper 6, paint 9, lights 4); floats ready 5 days before their parade; each den works its floats in parade order, blocked floats last. Krewes, dates, budgets and costs are made up.</p>
+</section>
+
+<section id="estimate">
+<h2><span class="n">3.</span> Before and after: an estimate</h2>
+<p class="sub">Minutes of retyping before, minutes of checking after. These numbers are sample assumptions. Change them to yours.</p>
+<div class="card"><span class="tag">Estimate, not a promise</span><div id="est"></div></div>
+</section>
+<section id="how">
+<h2><span class="n">4.</span> How it would work in your business</h2>
+<p class="sub">It drafts. A person approves. Nothing goes out, gets paid or changes in your systems without a yes.</p>
+<div class="how">
+<div class="card"><h3>What it reads</h3><ul><li>Den leads&#x27; updates (texts, photos, quick notes)</li><li>Purchase orders and receipts</li><li>Krewe emails and change requests, and each krewe&#x27;s schedule and budget</li></ul></div>
+<div class="card"><h3>What it writes</h3><ul><li>One board: every float&#x27;s stage and the work left, by den</li><li>Materials and cost charged to each krewe against its budget</li><li>A list of what is blocked, unpriced or charged to no one</li></ul></div>
+<div class="card"><h3>What a person approves</h3><ul><li>The studio manager approves stage changes and schedule moves</li><li>Charges to a krewe are confirmed by a person before billing</li><li>Change requests are priced by a person before work starts</li></ul></div>
+<div class="card never"><h3>What it never does</h3><ul><li>Never answers a krewe or agrees to a change on its own</li><li>Never orders materials or moves money</li><li>Never changes your accounting or purchasing system without a yes</li></ul></div>
+</div>
+<p class="note">How this rough version works: simple rules in your browser read the sample text above. Nothing leaves this page. A real version would use an AI model to read photos, handwriting and loose wording, then run the same checks, set up inside the systems you already use.</p>
+</section>
+<section id="questions">
+<h2><span class="n">5.</span> What I'd want to learn first</h2>
+<p class="sub">The sample is my guess. These questions are how I'd find out what's true at Kern Studios.</p>
+<div class="card"><ol class="q"><li>With 18 krewes, each with its own designs, deadlines and changes, how are build schedules, materials and costs tracked across the warehouses?</li><li>How long does it take to quote a commercial prop or theming job, and how much of each quote starts from scratch?</li><li>How do tour tickets, group bookings and event-venue inquiries come together, and who answers the repeat questions?</li></ol></div>
+<div class="bigcta"><p><b>If I've got this wrong for how Kern Studios actually works, that's the useful part.</b></p>
+<p>Tell me over coffee: <a href="mailto:lane@autoants.com">lane@autoants.com</a> · <a href="tel:+15044991194">(504) 499-1194</a> · <a href="https://autoants.com/book/?ref=mail-kern-studios-demo">autoants.com/book</a></p></div>
+</section>
+</main>
+<footer><div class="wrap">
+<p>Lane Davis II · Founder, autoants · lane@autoants.com · (504) 499-1194 · autoants.com/book</p>
+<p>Sample data throughout. Names, numbers, jobs and prices on this page are made up to show the idea; none of it comes from Kern Studios.</p>
+</div></footer>
+<script>
+"use strict";
+/* Shared helpers for the builder-letter demos. Everything runs in the browser; nothing is sent anywhere. */
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const fmt = (n, d = 0) => Number(n).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+const money = (n) => (n < 0 ? "-" : "") + "$" + fmt(Math.abs(n), 2);
+const signedMoney = (n) => (n > 0 ? "+" : n < 0 ? "-" : "") + "$" + fmt(Math.abs(n), 2);
+const pct = (n) => (n > 0 ? "+" : "") + fmt(n * 100, 1) + "%";
+const pl = (n, w, p) => `${n} ${n === 1 ? w : p || w + "s"}`;
+const lines = (t) => t.split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+
+/* cols: [{k, label, num, html}] ; rows: objects (row._cls adds a class) ; foot: object keyed like a row */
+function table(cols, rows, foot) {
+  // short columns never wrap (IDs, dates, job numbers); a column with long text wraps, so phones scroll the table sideways instead of breaking "24-117"
+  cols.forEach((c) => { c.w = !c.num && rows.some((r) => String(c.html ? String(r[c.k] ?? "").replace(/<[^>]+>/g, "") : r[c.k] ?? "").length > 28); });
+  const cls = (c) => (c.num ? ' class="n"' : c.w ? ' class="w"' : "");
+  const td = (c, r) => `<td${cls(c)}>${c.html ? (r[c.k] ?? "") : esc(r[c.k])}</td>`;
+  let h = '<div class="tw"><table><thead><tr>' + cols.map((c) => `<th${cls(c)} scope="col">${esc(c.label)}</th>`).join("") + "</tr></thead><tbody>";
+  h += rows.map((r) => `<tr${r._cls ? ` class="${r._cls}"` : ""}>` + cols.map((c) => td(c, r)).join("") + "</tr>").join("");
+  h += "</tbody>";
+  if (foot) h += "<tfoot><tr>" + cols.map((c) => td(c, foot)).join("") + "</tr></tfoot>";
+  return h + "</table></div>";
+}
+
+/* list: [{title, detail, next, level:'stop'|undefined, unsure:true when the rules can't tell and hand it to a person}] */
+function flagList(list) {
+  if (!list.length) return '<p class="ok">Nothing on this sample needs a person.</p>';
+  return '<ul class="flags">' + list.map((f) =>
+    `<li class="${f.level || ""}">${f.unsure ? '<span class="unsure">It doesn\'t know, so it asks a person</span>' : ""}<b>${esc(f.title)}</b><span>${esc(f.detail)}</span>${f.next ? `<em>For a person: ${esc(f.next)}</em>` : ""}</li>`).join("") + "</ul>";
+}
+
+function stats(items) {
+  return '<div class="stats">' + items.map(([n, l]) => `<div class="stat"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join("") + "</div>";
+}
+
+/* Wire the Run / Put-the-sample-back buttons; run() returns the status line. */
+function setupDemo(run) {
+  const tas = [...document.querySelectorAll("textarea[data-sample]")];
+  tas.forEach((t) => (t.dataset.orig = t.value));
+  const go = () => {
+    try { $("#status").textContent = run(); }
+    catch (err) { $("#status").textContent = "Couldn't read that: " + err.message; }
+  };
+  $("#run").addEventListener("click", go);
+  $("#reset").addEventListener("click", () => { tas.forEach((t) => (t.value = t.dataset.orig)); go(); });
+  go();
+}
+
+/* fields: [{id, label, value, step}] ; calc(v) -> {before, after} in minutes a week, plus optional note */
+function estimate(fields, calc, who) {
+  const box = $("#est");
+  box.innerHTML = '<div class="est"><div>' + fields.map((f) =>
+    `<label class="f" for="e-${f.id}"><span>${esc(f.label)}</span><input id="e-${f.id}" type="number" inputmode="decimal" min="0" step="${f.step || 1}" value="${f.value}"></label>`).join("") +
+    '</div><div class="bars" id="est-out"></div></div>' +
+    `<p class="fine">An estimate from the sample's assumptions, not a promise. The real figure comes from timing a normal week at ${esc(who)}${who.endsWith(".") ? "" : "."}</p>`;
+  const hrs = (m) => fmt(m / 60, 1) + " hours a week";
+  const draw = () => {
+    const v = {};
+    fields.forEach((f) => (v[f.id] = Math.max(0, parseFloat($("#e-" + f.id).value) || 0)));
+    const r = calc(v);
+    const max = Math.max(r.before, r.after, 1);
+    $("#est-out").innerHTML =
+      `<div class="bar"><div class="t"><span>Before: retyping and chasing</span><b>${hrs(r.before)}</b></div><div class="track"><div class="fill" style="width:${(r.before / max) * 100}%"></div></div></div>` +
+      `<div class="bar after"><div class="t"><span>After: checking and approving</span><b>${hrs(r.after)}</b></div><div class="track"><div class="fill" style="width:${(r.after / max) * 100}%"></div></div></div>` +
+      `<p class="diff">About ${fmt(Math.max(0, r.before - r.after) / 60, 0)} hours a week back, on these assumptions.</p>` +
+      (r.note ? `<p class="fine">${esc(r.note)}</p>` : "");
+  };
+  box.addEventListener("input", draw);
+  draw();
+}
+
+/* Kern Studios demo: den updates, POs and change requests -> one board of krewes, floats, dens and costs. Sample data only. */
+const ASOF = new Date(2026, 11, 1);
+const STAGES = [["Design sign-off", 2], ["Sculpt", 12], ["Paper", 6], ["Paint", 9], ["Lights", 4]];
+const TOTAL = STAGES.reduce((s, x) => s + x[1], 0);
+const KREWES = {
+  A: { parade: new Date(2027, 0, 30), budget: 42000, spent: 41200 },
+  B: { parade: new Date(2027, 1, 3), budget: 38000, spent: 22900 },
+  C: { parade: new Date(2027, 1, 5), budget: 55000, spent: 31400 },
+  D: { parade: new Date(2027, 1, 6), budget: 47000, spent: 18600 },
+  E: { parade: new Date(2027, 1, 8), budget: 36000, spent: 30100 },
+};
+// [krewe, float, den, stage index (5 = done), % of that stage done]
+const START = [
+  ["A", 1, 1, 3, 60], ["C", 1, 1, 3, 50], ["C", 2, 1, 2, 0],
+  ["E", 1, 2, 5, 0], ["E", 2, 2, 4, 70], ["E", 3, 2, 3, 30], ["D", 3, 2, 0, 0],
+  ["A", 2, 3, 4, 50], ["A", 3, 3, 3, 0], ["A", 4, 3, 1, 90],
+  ["B", 1, 4, 3, 20], ["B", 2, 4, 3, 0], ["B", 3, 4, 4, 80],
+  ["C", 3, 5, 2, 50], ["D", 1, 5, 1, 30], ["D", 2, 5, 4, 0],
+];
+const HOLIDAYS = ["2026-12-24", "2026-12-25", "2026-12-31", "2027-01-01"];
+const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+const day = (d) => d.toLocaleDateString("en-US", { weekday: "short", month: "numeric", day: "numeric" });
+function workdays(to) { let n = 0; const d = new Date(ASOF); while (d < to) { d.setDate(d.getDate() + 1); const w = d.getDay(); if (w && w < 6 && !HOLIDAYS.includes(iso(d))) n++; } return n; }
+const readyBy = (k) => { const d = new Date(KREWES[k].parade); d.setDate(d.getDate() - 5); return d; };
+const left = (f) => f.stage >= STAGES.length ? 0 : STAGES[f.stage][1] * (1 - f.pct / 100) + STAGES.slice(f.stage + 1).reduce((s, x) => s + x[1], 0);
+const stageName = (f) => (f.stage >= STAGES.length ? "Done" : `${STAGES[f.stage][0]} ${f.pct}%`);
+
+function runKern() {
+  const floats = START.map(([k, n, den, stage, pct]) => ({ k, n, den, stage, pct, blocked: null, change: null }));
+  const F = (k, n) => floats.find((f) => f.k === k && f.n === n);
+  const spent = Object.fromEntries(Object.entries(KREWES).map(([k, v]) => [k, v.spent]));
+  const flags = [], log = [];
+  for (const l of lines($("#src").value)) {
+    const m = l.match(/^\[(.*?)\]\s*(.*)$/), src = m ? m[1] : "note", body = m ? m[2] : l;
+    const km = (body.match(/krewe\s+([A-E])\b/i) || src.match(/krewe\s+([A-E])\b/i) || [])[1];
+    const k = km ? km.toUpperCase() : null, fn = +((body.match(/float\s+(\d+)/i) || [])[1] || 0), f = k && fn ? F(k, fn) : null;
+    const po = body.match(/PO\s*(\d+):\s*(.*?),\s*\$?([\d,]+\.\d{2})/i);
+    if (po) {
+      const amt = parseFloat(po[3].replace(/,/g, "")), what = po[2];
+      const sp = body.match(/split\s+krewe\s+([A-E])\s+(\d+)\s*\/\s*krewe\s+([A-E])\s+(\d+)/i), one = body.match(/for\s+krewe\s+([A-E])\b/i);
+      if (sp) {
+        const a = +sp[2], b = +sp[4], ka = sp[1].toUpperCase(), kb = sp[3].toUpperCase();
+        spent[ka] += (amt * a) / (a + b); spent[kb] += (amt * b) / (a + b);
+        log.push({ src, did: `PO ${po[1]} (${what}, ${money(amt)}): charged ${money((amt * a) / (a + b))} to Krewe ${ka} and ${money((amt * b) / (a + b))} to Krewe ${kb}, by quantity` });
+      } else if (one) { spent[one[1].toUpperCase()] += amt; log.push({ src, did: `PO ${po[1]}: ${money(amt)} charged to Krewe ${one[1].toUpperCase()}` }); }
+      else {
+        const hint = (body.match(/"([^"]+)"/) || [])[1];
+        flags.push({ unsure: true, title: `PO ${po[1]} (${money(amt)}) isn't charged to anyone`, detail: `${what}, marked ${hint ? `"${hint}"` : "with no krewe"}. No krewe in the sample parades on a Tuesday, so it can't tell which one.`, next: "purchasing says which krewe; until then it's held, not charged" });
+        log.push({ src, did: `PO ${po[1]}: held, krewe unknown` });
+      }
+      continue;
+    }
+    if (/\b(change|swap|instead)\b/i.test(body) && k) {
+      if (f) f.change = body.replace(/^change on float \d+:\s*/i, "");
+      flags.push({ title: `Change request, Krewe ${k} float ${fn || "?"}: not priced yet`, detail: `"${body}" (${src})`, next: "price it and get the krewe's yes before the den starts on it" });
+      log.push({ src, did: `Logged an open change on Krewe ${k} float ${fn || "?"}` }); continue;
+    }
+    const wait = body.match(/waiting on (.*?)(?:,|$).*?(\d+)\s*days/i);
+    if (wait && f) {
+      f.blocked = { what: wait[1], days: +wait[2] };
+      log.push({ src, did: `Marked Krewe ${k} float ${fn} blocked: ${wait[1]}, ${wait[2]} days` }); continue;
+    }
+    const st = body.match(/float\s+\d+\s+(design|sculpt|paper|paint|lights)\s+(done|\d+%)/i);
+    if (st && f) {
+      const i = STAGES.findIndex((s) => s[0].toLowerCase().startsWith(st[1].toLowerCase()));
+      if (/done/i.test(st[2])) { f.stage = i + 1; f.pct = 0; } else { f.stage = i; f.pct = parseInt(st[2]); }
+      log.push({ src, did: `Krewe ${k} float ${fn} now: ${stageName(f)}` });
+      const need = body.match(/need\s+(\d+)\s+more\s+(.*)$/i);
+      if (need) flags.push({ title: `Material request: ${need[1]} ${need[2]} for Krewe ${k} float ${fn}`, detail: `From ${src}.`, next: "approve it, then purchasing orders it and charges Krewe " + k });
+      const used = body.match(/used\s+(\d+(?:\.\d+)?)\s*(gal|sheets?|rolls?|lbs?)\s+(.*)$/i);
+      if (used) log.push({ src, did: `Logged ${used[1]} ${used[2]} ${used[3]} used on Krewe ${k} float ${fn}` });
+      continue;
+    }
+    flags.push({ unsure: true, title: "An update it couldn't place", detail: `"${body}" (${src})`, next: "read it and update the board by hand" });
+  }
+  // dens: one crew, floats worked in parade order
+  const dens = {};
+  floats.forEach((f) => (dens[f.den] = dens[f.den] || []).push(f));
+  const denRows = [];
+  Object.keys(dens).sort().forEach((d) => {
+    let cum = 0; const late = [];
+    dens[d].sort((a, b) => !!a.blocked - !!b.blocked || KREWES[a.k].parade - KREWES[b.k].parade).forEach((f) => {
+      cum += left(f); f.finish = cum; f.avail = workdays(readyBy(f.k)); f.slack = f.avail - cum;
+      if (f.slack < 0) late.push(f);
+    });
+    denRows.push({ den: "Den " + d, fl: dens[d].map((f) => `${f.k}${f.n}`).join(", "), left: fmt(cum, 1), first: Math.min(...dens[d].map((f) => f.avail)),
+      st: late.length ? `<span class="pill p1">${late.length} late</span>` : dens[d].some((f) => f.slack < 3 && f.stage < 5) ? '<span class="pill p2">tight</span>' : '<span class="pill">on track</span>', _cls: late.length ? "hl" : "" });
+    if (late.length) flags.unshift({ level: "stop", title: `Den ${d}: ${late.length} float${late.length > 1 ? "s" : ""} won't be ready at one crew`,
+      detail: late.map((f) => `Krewe ${f.k} float ${f.n} needs about ${fmt(f.finish, 0)} crew-days, has ${f.avail} before it must roll`).join("; ") + ".",
+      next: "move a float to another den or add a crew; the studio manager decides", _den: d });
+  });
+  // where is there room? the den with the most slack and nothing late
+  const room = Object.keys(dens).map((d) => ({ d, s: Math.min(...dens[d].filter((f) => f.stage < 5).map((f) => f.slack)) })).filter((x) => x.s > 0).sort((a, b) => b.s - a.s)[0];
+  flags.forEach((fl) => { if (fl._den && room && room.d !== fl._den) fl.next = `Den ${room.d} has about ${fmt(room.s, 0)} crew-days of slack; moving a float there is one option. The studio manager decides.`; });
+  floats.filter((f) => f.blocked).forEach((f) => flags.unshift({ level: f.blocked.days >= 7 ? "stop" : "", title: `Krewe ${f.k} float ${f.n}: blocked ${f.blocked.days} days on ${f.blocked.what}`,
+    detail: `Nothing can start on it until that clears. It's ${f.slack < 0 ? fmt(-f.slack, 0) + " crew-days behind already" : "still inside its slack"}.`, next: "call the krewe for the sign-off" }));
+  Object.entries(KREWES).forEach(([k, v]) => { const r = spent[k] / v.budget; if (r > 1) flags.push({ level: "stop", title: `Krewe ${k} materials over budget: ${money(spent[k])} of ${money(v.budget)}`, detail: `${fmt(r * 100, 0)}% of the materials budget, with floats still in progress.`, next: "decide whether to talk to the krewe or absorb it" }); });
+
+  const late = floats.filter((f) => f.slack < 0).length;
+  $("#o-stats").innerHTML = stats([[floats.length, "floats on the board"], [late, "won't be ready at this pace"], [floats.filter((f) => f.change).length, "changes not priced"], [flags.length, "need a person"]]);
+  $("#o-flags").innerHTML = flagList(flags);
+  $("#o-krewes").innerHTML = '<div class="grid2">' + Object.entries(KREWES).map(([k, v]) => {
+    const r = spent[k] / v.budget, fs = floats.filter((f) => f.k === k).sort((a, b) => a.n - b.n);
+    return `<div class="card kcard"><h3>Krewe ${k} (sample)</h3><p class="meta">Parade ${day(v.parade)} · ready by ${day(readyBy(k))} · ${workdays(readyBy(k))} work days left</p>` +
+      `<p class="small" style="margin:0">Materials: <b>${money(spent[k])}</b> of ${money(v.budget)} (${fmt(r * 100, 0)}%)</p><div class="prog${r > 1 ? " over" : ""}"><i style="width:${Math.min(100, r * 100)}%"></i></div>` +
+      table([{ k: "f", label: "Float" }, { k: "den", label: "Den" }, { k: "st", label: "Stage" }, { k: "pr", label: "Done", html: 1 }, { k: "note", label: "Note" }],
+        fs.map((f) => ({ f: "Float " + f.n, den: f.den, st: stageName(f), pr: `<div class="prog" style="min-width:70px"><i style="width:${(100 * (TOTAL - left(f))) / TOTAL}%"></i></div>`,
+          note: f.blocked ? `Blocked ${f.blocked.days} days` : f.change ? "Change not priced" : f.slack < 0 ? "Late at this pace" : "", _cls: f.blocked || f.slack < 0 ? "hl" : "" }))) + "</div>";
+  }).join("") + "</div>";
+  $("#o-dens").innerHTML = table([{ k: "den", label: "Den" }, { k: "fl", label: "Floats, in work order" }, { k: "left", label: "Crew-days left", num: 1 }, { k: "first", label: "Days to first roll-out", num: 1 }, { k: "st", label: "Status", html: 1 }], denRows);
+  $("#o-log").innerHTML = table([{ k: "src", label: "From" }, { k: "did", label: "What it did" }], log);
+  return `Read ${pl(lines($("#src").value).length, "update")}. Board rebuilt for ${floats.length} floats in ${Object.keys(dens).length} dens. ${flags.length} need a person.`;
+}
+
+setupDemo(runKern);
+estimate([
+  { id: "upd", label: "Updates a week (texts, POs, krewe emails)", value: 150 },
+  { id: "before", label: "Minutes each today: chasing it, keying it into the sheets", value: 6 },
+  { id: "after", label: "Minutes each after: reading the board's change", value: 1 },
+  { id: "meet", label: "Minutes a week pulling the status together for meetings", value: 180 },
+], (v) => ({ before: v.upd * v.before + v.meet, after: v.upd * v.after + v.meet * 0.2,
+  note: "After assumes the status is a page someone reads, at about a fifth of the time it takes to assemble it." }), "Kern Studios");
+
+</script>
+</body>
+</html>

@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Field paperwork to payroll and DOTD lines | autoants</title>
+<meta name="description" content="A rough version of one idea for Boh Bros., on sample data. Built by Lane Davis II, autoants.">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB2aWV3Qm94PSIwIDAgNTEyIDUxMiI+PHRpdGxlPmF1dG9hbnRzIGZhdmljb248L3RpdGxlPjxjaXJjbGUgY3g9IjI1Ni4wMCIgY3k9IjI1Ni4wMCIgcj0iMjU2LjAwIiBmaWxsPSIjMGY1MTMyIi8+PHBhdGggZmlsbD0iI2ViZThlMiIgZD0iTTMxNC42OCAzNTUuMjNIMzgxLjg4TDM2OS42OSAyNTZMMzgxLjg4IDE1Ni43N0gzMTQuNjhMMzA5LjY2IDE5OC41NFEyOTUuMjEgMTc2LjcyIDI3My45NSAxNjQuMjZRMjUxLjY2IDE1MS4yIDIyMy44MSAxNTEuMlExOTQuNTcgMTUxLjIgMTcyLjQ2IDE2NC40M1ExNTAuMzUgMTc3LjY2IDEzNy44MiAyMDEuMTZRMTI1LjI4IDIyNC42NyAxMjUuMjggMjU2UTEyNS4yOCAyODcuMzMgMTM3LjgyIDMxMC44NFExNTAuMzUgMzM0LjM0IDE3Mi40NiAzNDcuNTdRMTk0LjU3IDM2MC44IDIyMy44MSAzNjAuOFEyNTEuNjYgMzYwLjggMjczLjk1IDM0Ny43NFEyOTUuMjkgMzM1LjI0IDMwOS42IDMxMy4xNVpNMTkwLjc0IDI1NlExOTAuNzQgMjM5Ljk4IDE5Ny4zNSAyMjcuNjJRMjAzLjk3IDIxNS4yNyAyMTUuNjMgMjA4LjEzUTIyNy4yOSAyMDAuOTkgMjQyLjYxIDIwMC45OVEyNTcuOTMgMjAwLjk5IDI3MS42OCAyMDguMTNRMjg1LjQ0IDIxNS4yNyAyOTUuODggMjI3LjYyUTMwNi4zMyAyMzkuOTggMzExLjU1IDI1NlEzMDYuMzMgMjcyLjAyIDI5NS44OCAyODQuMzhRMjg1LjQ0IDI5Ni43MyAyNzEuNjggMzAzLjg3UTI1Ny45MyAzMTEuMDEgMjQyLjYxIDMxMS4wMVEyMjcuMjkgMzExLjAxIDIxNS42MyAzMDMuODdRMjAzLjk3IDI5Ni43MyAxOTcuMzUgMjg0LjM4UTE5MC43NCAyNzIuMDIgMTkwLjc0IDI1NloiLz48L3N2Zz4K" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--night:#0b1712;--forest:#0f5132;--mint:#3ddcae;--stone:#ebe8e2;
+  --bg:#f5f3ee;--card:#fff;--ink:#0f2a1d;--muted:#4f5e55;--line:#d9d5cc;--soft:#e4efe9;--field:#fbfaf7;
+  --accent:#0f5132;--on-accent:#fff;--accent-ink:#0f5132;--hero:#0b1712;--hero-ink:#f5f3ee;--hero-muted:#a9c2b4;
+  --banner:#3ddcae;--banner-ink:#0b1712;--warn:#fff3dc;--warn-ink:#6b4400;--warn-line:#e8c27a;
+  --stop:#fde9e6;--stop-ink:#7d1d12;--stop-line:#e9a89e;--good:#e4f5ee;--good-ink:#0f5132;--bar:#0f5132;--bar2:#3ddcae}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0b1712;--card:#13211a;--ink:#e6ece7;--muted:#a3b5a9;--line:#26372d;--soft:#17291f;--field:#0f1c16;
+  --accent:#3ddcae;--on-accent:#0b1712;--accent-ink:#3ddcae;--hero:#0f2a1d;--hero-ink:#eef3ef;--hero-muted:#a3b5a9;
+  --warn:#2e2410;--warn-ink:#f1d39a;--warn-line:#6b5420;--stop:#331512;--stop-ink:#f4b9ae;--stop-line:#6e2a22;
+  --good:#123326;--good-ink:#9de8cd;--bar:#3ddcae;--bar2:#1f7a5a}}
+:root[data-theme="dark"]{--bg:#0b1712;--card:#13211a;--ink:#e6ece7;--muted:#a3b5a9;--line:#26372d;--soft:#17291f;--field:#0f1c16;
+  --accent:#3ddcae;--on-accent:#0b1712;--accent-ink:#3ddcae;--hero:#0f2a1d;--hero-ink:#eef3ef;--hero-muted:#a3b5a9;
+  --warn:#2e2410;--warn-ink:#f1d39a;--warn-line:#6b5420;--stop:#331512;--stop-ink:#f4b9ae;--stop-line:#6e2a22;
+  --good:#123326;--good-ink:#9de8cd;--bar:#3ddcae;--bar2:#1f7a5a}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 Onest,system-ui,-apple-system,sans-serif;overflow-wrap:break-word}
+a{color:var(--accent-ink)}
+:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+.banner{background:var(--banner);color:var(--banner-ink);font-size:14px;line-height:1.4;padding:9px 0}
+.banner b{font-weight:800}
+.hero{background:var(--hero);color:var(--hero-ink);padding:22px 0 30px}
+.logo svg{display:block;height:24px;width:auto}
+.label{font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mint);margin:24px 0 8px}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.06;letter-spacing:-.025em;margin:0;font-weight:800;max-width:860px;text-wrap:balance}
+.lede{color:var(--hero-ink);opacity:.9;margin:14px 0 0;font-size:17px;max-width:760px}
+.fact{color:var(--hero-muted);margin:14px 0 0;font-size:14px;max-width:760px}
+.fact a{color:var(--hero-muted)}
+section{padding:30px 0 0}
+h2{font-size:24px;line-height:1.15;letter-spacing:-.02em;margin:0 0 6px;font-weight:800;text-wrap:balance}
+h2 .n{color:var(--accent-ink)}
+h3{font-size:16px;margin:22px 0 8px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 14px;max-width:760px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.inputs{display:grid;gap:14px}
+@media (min-width:860px){.inputs.two{grid-template-columns:1.4fr 1fr}}
+.inputs label{display:block;font-weight:700;font-size:14px;margin:0 0 6px}
+.inputs label span{font-weight:400;color:var(--muted)}
+textarea{width:100%;min-height:260px;resize:vertical;background:var(--field);color:var(--ink);border:1px solid var(--line);
+  border-radius:10px;padding:12px;font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
+button{font:700 15px/1 Onest,system-ui,sans-serif;border-radius:10px;padding:12px 16px;cursor:pointer;border:1px solid var(--accent);
+  background:var(--accent);color:var(--on-accent);min-height:44px}
+input[type=number],input[type=text]{min-height:44px}
+button.ghost{background:transparent;color:var(--accent-ink)}
+#status{font-size:14px;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:0 0 6px}
+.stat{background:var(--soft);border-radius:12px;padding:12px 14px}
+.stat b{display:block;font-size:26px;line-height:1.1;font-weight:800;letter-spacing:-.02em}
+.stat span{font-size:13px;color:var(--muted)}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);font-weight:700;background:var(--soft);white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+td{white-space:nowrap}
+td.w{white-space:normal;min-width:200px}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tfoot td{font-weight:800;border-top:2px solid var(--line);border-bottom:0}
+tr.hl td{background:var(--warn)}
+.pill{display:inline-block;font-size:12px;font-weight:700;border-radius:99px;padding:2px 8px;white-space:nowrap;background:var(--soft);color:var(--accent-ink)}
+.pill.p1{background:var(--stop);color:var(--stop-ink)}
+.pill.p2{background:var(--warn);color:var(--warn-ink)}
+.pill.wait{background:var(--warn);color:var(--warn-ink)}
+.flags{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.flags li{border:1px solid var(--warn-line);background:var(--warn);color:var(--warn-ink);border-radius:12px;padding:12px 14px}
+.flags li.stop{border-color:var(--stop-line);background:var(--stop);color:var(--stop-ink)}
+.flags li b{display:block;font-size:15px}
+.flags li span{display:block;font-size:14px;margin-top:2px}
+.flags li .unsure{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border:1px solid currentColor;border-radius:6px;padding:1px 6px;margin:0 0 4px}
+.flags li em{display:block;font-style:normal;font-size:13px;margin-top:6px;font-weight:600}
+.ok{background:var(--good);color:var(--good-ink);border-radius:12px;padding:12px 14px;margin:0}
+.est{display:grid;gap:16px}
+@media (min-width:860px){.est{grid-template-columns:1fr 1.2fr}}
+.est .f{display:grid;grid-template-columns:1fr 96px;align-items:center;gap:10px;margin:0 0 10px;font-size:14px}
+.est input{width:96px;min-height:44px;font:600 16px Onest,system-ui,sans-serif;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--field);color:var(--ink)}
+.bars{display:grid;gap:12px}
+.bar .t{display:flex;justify-content:space-between;gap:10px;font-size:14px;margin-bottom:4px}
+.bar .t b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar .track{height:14px;background:var(--soft);border-radius:99px;overflow:hidden}
+.bar .fill{height:100%;background:var(--bar);border-radius:99px}
+.bar.after .fill{background:var(--bar2)}
+.diff{font-size:20px;font-weight:800;margin:6px 0 0;letter-spacing:-.01em}
+.fine{font-size:13px;color:var(--muted);margin:10px 0 0}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--warn);color:var(--warn-ink);border-radius:6px;padding:3px 7px;margin-bottom:8px}
+.how{display:grid;gap:12px}
+@media (min-width:700px){.how{grid-template-columns:1fr 1fr}}
+.how .card h3{margin:0 0 8px;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink)}
+.how ul{margin:0;padding-left:18px}
+.how li{margin:0 0 6px;font-size:15px}
+.how .never{border-color:var(--stop-line)}
+.how .never h3{color:var(--stop-ink)}
+.note{background:var(--soft);border-radius:12px;padding:12px 14px;font-size:14px;margin:14px 0 0}
+ol.q{margin:0;padding-left:22px}
+ol.q li{margin:0 0 8px}
+.bigcta{margin:18px 0 0;background:var(--hero);color:var(--hero-ink);border-radius:14px;padding:18px}
+.bigcta p{margin:0 0 6px}
+.bigcta a{color:var(--mint);font-weight:700}
+.grid2{display:grid;gap:14px}
+.grid2>*,.inputs>*,.est>*,.how>*{min-width:0}
+@media (min-width:860px){.grid2{grid-template-columns:1fr 1fr}}
+.kcard h3{margin:0 0 4px}
+.kcard .meta{font-size:13px;color:var(--muted);margin:0 0 10px}
+.prog{height:8px;background:var(--soft);border-radius:99px;overflow:hidden;margin:4px 0 0}
+.prog i{display:block;height:100%;background:var(--bar)}
+.prog.over i{background:#c0392b}
+.small{font-size:13px;color:var(--muted)}
+footer{margin-top:40px;padding:22px 0 40px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer p{margin:0 0 6px}
+@media (max-width:520px){h2{font-size:21px} .lede{font-size:16px} th,td{padding:7px 8px} table{font-size:13px}}
+</style>
+</head>
+<body>
+<div class="banner" role="note"><div class="wrap"><b>Independent concept demo by autoants, built from public information. Not commissioned, approved or operated by Boh Bros. Sample data.</b> Built by Lane Davis II on his own time to show the idea. Not connected to any Boh Bros. system. Every person, order and customer here is made up, and nothing on this page sends anything.</div></div>
+<header class="hero"><div class="wrap">
+<div class="logo" role="img" aria-label="autoants"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 311"><title>autoants master, stone</title><path fill="#ebe8e2" d="M269.22 172.66 280.38 81.74H214.78L209.88 122.52Q195.78 101.22 175.02 89.05Q153.26 76.3 126.07 76.3Q97.52 76.3 75.94 89.22Q54.35 102.14 42.12 125.08Q31.09 145.76 30 172.66H94.03Q95.04 160.63 100.24 150.91Q106.7 138.85 118.08 131.88Q129.47 124.91 144.43 124.91Q159.38 124.91 172.81 131.88Q186.23 138.85 196.43 150.91Q204.64 160.63 209.55 172.66H269.22ZM1014.67 172.66H1078.7Q1079.71 160.63 1084.91 150.91Q1091.37 138.85 1102.76 131.88Q1114.15 124.91 1129.1 124.91Q1144.06 124.91 1157.48 131.88Q1170.91 138.85 1181.1 150.91Q1189.32 160.63 1194.22 172.66H1253.89L1265.06 81.74H1199.46L1194.56 122.52Q1180.45 101.22 1159.69 89.05Q1137.94 76.3 1110.75 76.3Q1082.2 76.3 1060.61 89.22Q1039.03 102.14 1026.79 125.08Q1015.76 145.76 1014.67 172.66ZM214.78 275.48H280.38L269.22 184.56H209.55Q204.64 196.6 196.43 206.31Q186.23 218.38 172.81 225.35Q159.38 232.32 144.43 232.32Q129.47 232.32 118.08 225.35Q106.7 218.38 100.24 206.31Q95.04 196.6 94.03 184.56H30Q31.09 211.46 42.12 232.15Q54.35 255.09 75.94 268.01Q97.52 280.92 126.07 280.92Q153.26 280.92 175.02 268.18Q195.85 255.97 209.82 234.41ZM1199.46 275.48H1265.06L1253.89 184.56H1194.22Q1189.32 196.6 1181.1 206.31Q1170.91 218.38 1157.48 225.35Q1144.06 232.32 1129.1 232.32Q1114.15 232.32 1102.76 225.35Q1091.37 218.38 1084.91 206.31Q1079.71 196.6 1078.7 184.56H1014.67Q1015.76 211.46 1026.79 232.15Q1039.03 255.09 1060.61 268.01Q1082.2 280.92 1110.75 280.92Q1137.94 280.92 1159.69 268.18Q1180.52 255.97 1194.5 234.41ZM1288.17 81.74 1300.41 147.68V172.66H1364.17Q1365.47 161.83 1369.92 153.29Q1376.2 141.22 1387.59 134.6Q1398.98 127.97 1414.61 127.97Q1436.71 127.97 1448.6 140.37Q1459.43 151.66 1460.4 172.66H1523.72V167.4Q1523.72 139.19 1513.35 118.79Q1502.98 98.4 1483.44 87.35Q1463.9 76.3 1436.03 76.3Q1412.57 76.3 1393.03 87.35Q1373.48 98.4 1360.4 119.47Q1359.17 121.46 1358.02 123.53L1351.05 81.74ZM395.27 280.58Q418.38 280.58 437.59 269.7Q456.79 258.83 469.54 237.58Q470.55 235.9 471.5 234.15L478.2 275.48H541.42L529.19 209.54V184.56H465.46Q464.23 195.44 460.02 204.1Q454.07 216.34 443.19 222.8Q432.32 229.26 416.68 229.26Q395.61 229.26 384.39 216.68Q374.13 205.17 373.26 184.56H309.95V189.83Q309.95 217.7 319.98 238.09Q330.01 258.49 349.04 269.53Q368.08 280.58 395.27 280.58ZM1970 213.28Q1970 196.74 1962.29 184.56H1771.87Q1776.5 187.2 1782.04 189.49Q1801.75 197.65 1835.06 200.03L1870.41 202.75Q1891.82 204.44 1900.15 208.18Q1908.48 211.92 1908.48 219.06Q1908.48 228.58 1896.92 233.34Q1885.37 238.09 1862.93 238.09Q1846.28 238.09 1834.04 234.87Q1821.81 231.64 1814.16 225.18Q1806.51 218.72 1804.47 210.22H1740.23Q1741.25 231.3 1756.21 247.27Q1771.16 263.25 1798.01 272.08Q1824.86 280.92 1860.55 280.92Q1895.56 280.92 1920.04 273.1Q1944.51 265.29 1957.25 250.16Q1970 235.04 1970 213.28ZM750.61 172.66H814.25Q815.3 159.42 821.16 149.38Q828.29 137.15 841.55 130.52Q854.81 123.89 872.82 123.89Q891.51 123.89 904.6 130.52Q917.69 137.15 924.65 149.38Q930.37 159.42 931.4 172.66H995.37Q994.02 145.76 980.23 125.08Q964.93 102.14 937.23 89.22Q909.53 76.3 872.82 76.3Q836.45 76.3 808.75 89.22Q781.05 102.14 765.75 125.08Q751.96 145.76 750.61 172.66ZM872.82 280.92Q909.53 280.92 937.23 268.01Q964.93 255.09 980.23 232.15Q994.02 211.46 995.37 184.56H931.4Q930.37 197.8 924.65 207.84Q917.69 220.08 904.6 226.71Q891.51 233.34 872.82 233.34Q854.81 233.34 841.55 226.71Q828.29 220.08 821.16 207.84Q815.3 197.8 814.25 184.56H750.61Q751.98 211.16 765.75 231.98Q781.05 255.09 808.58 268.01Q836.11 280.92 872.82 280.92ZM1756.95 172.66H1950.83Q1944.5 168.08 1935.84 164.51Q1917.32 156.86 1884.69 154.14L1838.8 150.74Q1820.79 149.04 1814.33 145.3Q1807.87 141.56 1807.87 135.11Q1807.87 126.61 1818.41 122.19Q1828.94 117.77 1849 117.77Q1866.67 117.77 1877.72 121.34Q1888.77 124.91 1894.71 130.69Q1900.66 136.47 1902.02 143.26H1966.26Q1964.22 123.21 1949.1 108.25Q1933.97 93.3 1908.99 84.8Q1884.01 76.3 1852.06 76.3Q1820.11 76.3 1796.31 83.44Q1772.52 90.58 1759.1 104.86Q1745.67 119.13 1745.67 140.54Q1745.67 156.18 1754 168.76Q1755.33 170.77 1756.95 172.66ZM550.26 128.65H590.37V172.66H653.59V128.65H737.2V81.74H653.59V30.08H617.56L590.37 86.5L550.26 101.12ZM1536.63 128.65H1576.74V172.66H1639.96V128.65H1723.58V81.74H1639.96V30.08H1603.93L1576.74 86.5L1536.63 101.12ZM1639.96 184.56H1576.74V201.39Q1576.74 225.52 1586.09 243.36Q1595.44 261.21 1615.32 271.06Q1635.2 280.92 1666.13 280.92Q1683.81 280.92 1700.29 277.52Q1716.78 274.12 1726.98 270.04V222.12Q1717.12 226.54 1706.07 229.09Q1695.03 231.64 1680.41 231.64Q1657.64 231.64 1648.8 222.97Q1639.96 214.3 1639.96 192.55V184.56ZM653.59 184.56H590.37V201.39Q590.37 225.52 599.71 243.36Q609.06 261.21 628.95 271.06Q648.83 280.92 679.76 280.92Q697.43 280.92 713.92 277.52Q730.4 274.12 740.6 270.04V222.12Q730.74 226.54 719.7 229.09Q708.65 231.64 694.04 231.64Q671.26 231.64 662.43 222.97Q653.59 214.3 653.59 192.55V184.56ZM309.95 172.66H373.18V81.74H309.95V172.66ZM465.97 172.66H529.19V81.74H465.97V172.66ZM1363.63 184.56H1300.41V275.48H1363.63V184.56ZM1460.5 184.56V275.48H1523.72V184.56H1460.5Z"/></svg></div>
+<p class="label">A rough version for Boh Bros.</p>
+<h1>Daily field paperwork in. Payroll and DOTD report lines out.</h1>
+<p class="lede">Foremen&#x27;s daily reports, texts and plant tickets go in as they are. Out come payroll lines, equipment hours by job and DOTD daily report lines, plus a short list of what doesn&#x27;t match, so nobody retypes the same numbers three times.</p>
+<p class="fact">Why this idea: Boh Bros. has built in New Orleans since 1909, and your team is now over 1,300 people with three shops at the Almonaster yard. (public information: <a href="https://www.bohbros.com/" rel="noopener noreferrer">bohbros.com</a>)</p>
+</div></header>
+<main class="wrap">
+<section id="try">
+<h2><span class="n">1.</span> The pile: one day of field paperwork (sample)</h2>
+<p class="sub">Three crews' daily reports, typed the way they come in (a form, a photo of a clipboard, a text), plus the plant's ticket export. Edit anything and press Run.</p>
+<div class="card">
+<div class="inputs">
+<div><label for="src">Daily reports and tickets <span>· made-up crews, jobs and numbers</span></label>
+<textarea id="src" data-sample spellcheck="false">--- Crew 12 · foreman T. Guidry · Mon 11/30
+Job 24-117 state highway overlay
+Guidry T 9 foreman
+Landry J 10 hrs (2 OT) laborer
+Pham M 8 hrs operator
+Cortez R 8 operator
+Batiste D 8 laborer
+paver 4417 9 hrs, roller 3302 8.5 hrs
+placed 412.6 tons 12.5mm asphalt, tickets 88231-88262 (no 88240?)
+milled 1,850 SY
+
+--- Crew 7 · foreman K. Bourgeois · 11/30
+job 24-103 city drainage line
+K Bourgeois 9h foreman
+A. Thibodeaux 9h (1 ot) pipe layer
+S. Nguyen 9 laborer
+J. Landry 4h laborer
+laid 96 LF 48in RCP
+backfill 140 CY, tickets 5521-5527
+excavator 2210 8h
+
+--- Crew 3 text 6:12pm
+24-117 striping prep. Wiltz 12h, Ortiz 12h. sweeper 118 6h
+
+--- Plant ticket export · 11/30
+tickets 88231-88262 job 24-117 32 loads 425.1 tons</textarea></div>
+</div>
+<div class="actions"><button id="run" type="button">Run it</button><button id="reset" class="ghost" type="button">Put the sample back</button><span id="status" aria-live="polite"></span></div>
+</div>
+</section>
+<section id="out">
+<h2><span class="n">2.</span> What it writes</h2>
+<p class="sub">Each report is read once. Payroll, DOTD and job cost all come from that one reading, and every line keeps a pointer to the paper it came from.</p>
+<div id="o-stats"></div>
+<h3>Needs a person before anything is filed</h3>
+<div id="o-flags"></div>
+<h3>Payroll lines (draft, for the payroll clerk)</h3>
+<div id="o-pay"></div>
+<h3>DOTD daily report lines (draft, for the project manager)</h3>
+<div id="o-dotd"></div>
+<h3>Job cost quantities, other owners</h3>
+<div id="o-cost"></div>
+<h3>Equipment hours by job</h3>
+<div id="o-eq"></div>
+<p class="small">Sample rule for overtime: hours over 8 in a day, unless the foreman wrote the overtime. Your agreements and rules would replace it.</p>
+</section>
+
+<section id="estimate">
+<h2><span class="n">3.</span> Before and after: an estimate</h2>
+<p class="sub">Minutes of retyping before, minutes of checking after. These numbers are sample assumptions. Change them to yours.</p>
+<div class="card"><span class="tag">Estimate, not a promise</span><div id="est"></div></div>
+</section>
+<section id="how">
+<h2><span class="n">4.</span> How it would work in your business</h2>
+<p class="sub">It drafts. A person approves. Nothing goes out, gets paid or changes in your systems without a yes.</p>
+<div class="how">
+<div class="card"><h3>What it reads</h3><ul><li>Foremen&#x27;s daily reports: paper photos, texts, forms</li><li>Plant ticket exports and delivery tickets</li><li>Your job list, cost codes, pay items and crew roster</li></ul></div>
+<div class="card"><h3>What it writes</h3><ul><li>Draft payroll lines (regular and overtime) in your payroll system&#x27;s import format</li><li>Draft DOTD daily report lines with the tickets behind each quantity</li><li>Equipment hours by job for job cost</li><li>A list of what doesn&#x27;t match, with the paper it came from</li></ul></div>
+<div class="card"><h3>What a person approves</h3><ul><li>The payroll clerk approves each day&#x27;s lines before they&#x27;re imported</li><li>The project manager reviews and signs DOTD reports, as today</li><li>Anyone can open the source photo behind any line</li></ul></div>
+<div class="card never"><h3>What it never does</h3><ul><li>Never submits anything to DOTD</li><li>Never runs payroll or changes a rate, class or cost code</li><li>Never changes your payroll or accounting system without a yes</li></ul></div>
+</div>
+<p class="note">How this rough version works: simple rules in your browser read the sample text above. Nothing leaves this page. A real version would use an AI model to read photos, handwriting and loose wording, then run the same checks, set up inside the systems you already use.</p>
+</section>
+<section id="questions">
+<h2><span class="n">5.</span> What I'd want to learn first</h2>
+<p class="sub">The sample is my guess. These questions are how I'd find out what's true at Boh Bros.</p>
+<div class="card"><ol class="q"><li>How many hours a week go to turning daily field paperwork (time, quantities, material tickets) into payroll, certified payroll and DOTD reports?</li><li>With three shops, an asphalt plant and a large equipment fleet, how is equipment time logged, maintained and charged to each job, and how much of it is keyed by hand?</li><li>How long does a public-works bid take, from reading the documents and pulling quantities to collecting subcontractor and supplier quotes?</li></ol></div>
+<div class="bigcta"><p><b>If I've got this wrong for how Boh Bros. actually works, that's the useful part.</b></p>
+<p>Tell me over coffee: <a href="mailto:lane@autoants.com">lane@autoants.com</a> · <a href="tel:+15044991194">(504) 499-1194</a> · <a href="https://autoants.com/book/?ref=mail-boh-bros-demo">autoants.com/book</a></p></div>
+</section>
+</main>
+<footer><div class="wrap">
+<p>Lane Davis II · Founder, autoants · lane@autoants.com · (504) 499-1194 · autoants.com/book</p>
+<p>Sample data throughout. Names, numbers, jobs and prices on this page are made up to show the idea; none of it comes from Boh Bros.</p>
+</div></footer>
+<script>
+"use strict";
+/* Shared helpers for the builder-letter demos. Everything runs in the browser; nothing is sent anywhere. */
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s == null ? "" : s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const fmt = (n, d = 0) => Number(n).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
+const money = (n) => (n < 0 ? "-" : "") + "$" + fmt(Math.abs(n), 2);
+const signedMoney = (n) => (n > 0 ? "+" : n < 0 ? "-" : "") + "$" + fmt(Math.abs(n), 2);
+const pct = (n) => (n > 0 ? "+" : "") + fmt(n * 100, 1) + "%";
+const pl = (n, w, p) => `${n} ${n === 1 ? w : p || w + "s"}`;
+const lines = (t) => t.split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+
+/* cols: [{k, label, num, html}] ; rows: objects (row._cls adds a class) ; foot: object keyed like a row */
+function table(cols, rows, foot) {
+  // short columns never wrap (IDs, dates, job numbers); a column with long text wraps, so phones scroll the table sideways instead of breaking "24-117"
+  cols.forEach((c) => { c.w = !c.num && rows.some((r) => String(c.html ? String(r[c.k] ?? "").replace(/<[^>]+>/g, "") : r[c.k] ?? "").length > 28); });
+  const cls = (c) => (c.num ? ' class="n"' : c.w ? ' class="w"' : "");
+  const td = (c, r) => `<td${cls(c)}>${c.html ? (r[c.k] ?? "") : esc(r[c.k])}</td>`;
+  let h = '<div class="tw"><table><thead><tr>' + cols.map((c) => `<th${cls(c)} scope="col">${esc(c.label)}</th>`).join("") + "</tr></thead><tbody>";
+  h += rows.map((r) => `<tr${r._cls ? ` class="${r._cls}"` : ""}>` + cols.map((c) => td(c, r)).join("") + "</tr>").join("");
+  h += "</tbody>";
+  if (foot) h += "<tfoot><tr>" + cols.map((c) => td(c, foot)).join("") + "</tr></tfoot>";
+  return h + "</table></div>";
+}
+
+/* list: [{title, detail, next, level:'stop'|undefined, unsure:true when the rules can't tell and hand it to a person}] */
+function flagList(list) {
+  if (!list.length) return '<p class="ok">Nothing on this sample needs a person.</p>';
+  return '<ul class="flags">' + list.map((f) =>
+    `<li class="${f.level || ""}">${f.unsure ? '<span class="unsure">It doesn\'t know, so it asks a person</span>' : ""}<b>${esc(f.title)}</b><span>${esc(f.detail)}</span>${f.next ? `<em>For a person: ${esc(f.next)}</em>` : ""}</li>`).join("") + "</ul>";
+}
+
+function stats(items) {
+  return '<div class="stats">' + items.map(([n, l]) => `<div class="stat"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join("") + "</div>";
+}
+
+/* Wire the Run / Put-the-sample-back buttons; run() returns the status line. */
+function setupDemo(run) {
+  const tas = [...document.querySelectorAll("textarea[data-sample]")];
+  tas.forEach((t) => (t.dataset.orig = t.value));
+  const go = () => {
+    try { $("#status").textContent = run(); }
+    catch (err) { $("#status").textContent = "Couldn't read that: " + err.message; }
+  };
+  $("#run").addEventListener("click", go);
+  $("#reset").addEventListener("click", () => { tas.forEach((t) => (t.value = t.dataset.orig)); go(); });
+  go();
+}
+
+/* fields: [{id, label, value, step}] ; calc(v) -> {before, after} in minutes a week, plus optional note */
+function estimate(fields, calc, who) {
+  const box = $("#est");
+  box.innerHTML = '<div class="est"><div>' + fields.map((f) =>
+    `<label class="f" for="e-${f.id}"><span>${esc(f.label)}</span><input id="e-${f.id}" type="number" inputmode="decimal" min="0" step="${f.step || 1}" value="${f.value}"></label>`).join("") +
+    '</div><div class="bars" id="est-out"></div></div>' +
+    `<p class="fine">An estimate from the sample's assumptions, not a promise. The real figure comes from timing a normal week at ${esc(who)}${who.endsWith(".") ? "" : "."}</p>`;
+  const hrs = (m) => fmt(m / 60, 1) + " hours a week";
+  const draw = () => {
+    const v = {};
+    fields.forEach((f) => (v[f.id] = Math.max(0, parseFloat($("#e-" + f.id).value) || 0)));
+    const r = calc(v);
+    const max = Math.max(r.before, r.after, 1);
+    $("#est-out").innerHTML =
+      `<div class="bar"><div class="t"><span>Before: retyping and chasing</span><b>${hrs(r.before)}</b></div><div class="track"><div class="fill" style="width:${(r.before / max) * 100}%"></div></div></div>` +
+      `<div class="bar after"><div class="t"><span>After: checking and approving</span><b>${hrs(r.after)}</b></div><div class="track"><div class="fill" style="width:${(r.after / max) * 100}%"></div></div></div>` +
+      `<p class="diff">About ${fmt(Math.max(0, r.before - r.after) / 60, 0)} hours a week back, on these assumptions.</p>` +
+      (r.note ? `<p class="fine">${esc(r.note)}</p>` : "");
+  };
+  box.addEventListener("input", draw);
+  draw();
+}
+
+/* Boh Bros. demo: daily field paperwork -> payroll lines, DOTD report lines, equipment hours, mismatches. Sample data only. */
+const ROSTER = {
+  Guidry: { f: "T", id: "E-1007", cls: "Foreman" }, Landry: { f: "J", id: "E-1043", cls: "Laborer" },
+  Pham: { f: "M", id: "E-1118", cls: "Operator" }, Cortez: { f: "R", id: "E-1121", cls: "Operator" },
+  Batiste: { f: "D", id: "E-1150", cls: "Laborer" }, Bourgeois: { f: "K", id: "E-1012", cls: "Foreman" },
+  Thibodeaux: { f: "A", id: "E-1066", cls: "Pipe layer" }, Nguyen: { f: "S", id: "E-1172", cls: "Laborer" },
+  Wiltz: { f: "L", id: "E-1190", cls: "Laborer" }, Ortiz: { f: "E", id: "E-1194", cls: "Operator" },
+};
+const JOBS = { "24-117": { name: "State highway overlay", owner: "DOTD" }, "24-103": { name: "City drainage line", owner: "City" } };
+const CLASSES = /^\s*(foreman|laborer|operator|pipe layer|finisher|driver)/i;
+
+function itemFor(line, unit) {
+  const u = unit.toUpperCase().replace(/S$/, "");
+  if (u === "TON" && /asphalt/i.test(line)) { const mm = line.match(/(\d+(?:\.\d+)?)\s*mm/i); return "Asphalt concrete, " + (mm ? mm[1] + " mm" : "mix") + " mixture"; }
+  if (u === "SY" && /mill|plan/i.test(line)) return "Cold planing, asphalt pavement";
+  if (u === "LF" && /rcp|pipe/i.test(line)) { const d = line.match(/(\d+)\s*in/i); return (d ? d[1] + " in. " : "") + "reinforced concrete pipe"; }
+  if (u === "CY" && /backfill/i.test(line)) return "Backfill";
+  return line.replace(/[,(].*$/, "").trim();
+}
+
+function runBoh() {
+  const text = $("#src").value;
+  const blocks = text.split(/^\s*---/m).map((b) => b.trim()).filter(Boolean);
+  const pay = [], dotd = [], cost = [], eq = [], plant = [], flags = [];
+  let lastDate = null, nLines = 0;
+  for (const b of blocks) {
+    const ls = lines(b); const head = ls.shift() || ""; nLines += ls.length;
+    const dm = head.match(/(\d{1,2}\/\d{1,2})/);
+    let date = dm ? dm[1] : lastDate;
+    const crew = (head.match(/crew\s*(\d+)/i) || [])[1];
+    const who = crew ? "Crew " + crew : head.replace(/[·].*$/, "").trim();
+    if (!dm) flags.push({ unsure: true, title: `${who}: no date on the report`, detail: `Read as ${date || "unknown"}, the date of the report before it.`, next: "confirm the date with the foreman before payroll" });
+    lastDate = date;
+    if (/plant|ticket export/i.test(head)) {
+      for (const l of ls) {
+        const r = l.match(/(\d{3,})\s*[-–]\s*(\d{3,})/), j = l.match(/\b(\d{2}-\d{3})\b/), ld = l.match(/(\d+)\s*loads?/i), t = l.match(/(\d[\d,]*(?:\.\d+)?)\s*tons?/i);
+        if (r && t) plant.push({ a: +r[1], z: +r[2], job: j ? j[1] : "", loads: ld ? +ld[1] : null, tons: parseFloat(t[1].replace(/,/g, "")), date });
+      }
+      continue;
+    }
+    let job = null;
+    for (let l of ls) {
+      const orig = l;
+      const jm = l.match(/\b(\d{2}-\d{3})\b/);
+      if (jm) { job = jm[1]; l = l.replace(jm[0], " "); if (!JOBS[job]) flags.push({ title: `${who}: job ${job} isn't on the job list`, detail: "Lines were drafted but not coded.", next: "check the job number" }); }
+      // equipment
+      l = l.replace(/\b(paver|roller|excavator|sweeper|loader|dozer|truck|distributor)\s+#?(\d{2,5})\s+(\d+(?:\.\d+)?)\s*(?:h|hrs?|hours)\b/gi, (m, kind, unit, h) => {
+        eq.push({ unit: kind[0].toUpperCase() + kind.slice(1).toLowerCase() + " " + unit, job: job || "?", date, hrs: +h, src: who }); return " ";
+      });
+      // tickets
+      let tickets = null;
+      const tr = l.match(/tickets?\s+#?(\d{3,})\s*[-–]\s*(\d{3,})/i);
+      if (tr) {
+        const a = +tr[1], z = +tr[2], missing = [...l.matchAll(/(?:\bno|missing)\s+#?(\d{3,})/gi)].map((m) => +m[1]);
+        tickets = { a, z, missing, count: z - a + 1 - missing.length };
+        if (missing.length) flags.push({ title: `${who}: ticket ${missing.join(", ")} missing from ${a}-${z}`, detail: `The foreman listed ${tickets.count} of ${z - a + 1} tickets in the range.`, next: "find the ticket, or confirm the load was rejected" });
+        l = l.replace(tr[0], " ").replace(/\((?:no|missing)[^)]*\)/gi, " ");
+      }
+      // quantities
+      l = l.replace(/(\d[\d,]*(?:\.\d+)?)\s*(tons?|SY|LF|CY)\b/gi, (m, q, u) => {
+        const unit = u.toUpperCase().replace(/^TONS?$/, "TON");
+        const row = { job: job || "?", date, item: itemFor(orig, u), qty: parseFloat(q.replace(/,/g, "")), unit,
+          support: tickets ? `Tickets ${tickets.a}-${tickets.z} (${tickets.count} listed)` : "Foreman's report", _t: tickets, src: who };
+        ((JOBS[job] || {}).owner === "DOTD" ? dotd : cost).push(row); return " ";
+      });
+      // workers
+      const rx = /\b(?:([A-Z])\.?\s+([A-Z][a-z]+)|([A-Z][a-z]+)(?:\s+([A-Z])\b\.?)?)\s+(\d{1,2}(?:\.\d+)?)\s*(?:h\b|hrs?\b|hours\b)?(?:\s*\((\d+(?:\.\d+)?)\s*[oO][tT]\))?/g;
+      let m;
+      while ((m = rx.exec(l))) {
+        const last = m[2] || m[3], hrs = parseFloat(m[5]);
+        const r = ROSTER[last];
+        if (!r || hrs > 24) continue;
+        const after = l.slice(rx.lastIndex), cm = after.match(CLASSES);
+        const otW = m[6] != null ? parseFloat(m[6]) : null;
+        const ot = otW != null ? otW : Math.max(0, hrs - 8);
+        if (otW == null && hrs > 10) flags.push({ title: `${r.f}. ${last}: ${hrs} hours, no overtime written`, detail: `${who} on ${job || "?"}. Drafted with the sample rule: ${hrs - ot} regular, ${ot} overtime.`, next: "confirm the hours and the overtime split" });
+        pay.push({ name: `${r.f}. ${last}`, id: r.id, date, job: job || "?", cls: cm ? cm[1].replace(/\b\w/g, (c) => c.toUpperCase()) : r.cls, reg: hrs - ot, ot, hrs, src: who });
+      }
+    }
+  }
+  // same person, same day, more than one report
+  const byDay = {};
+  pay.forEach((p) => { const k = p.name + "|" + p.date; (byDay[k] = byDay[k] || []).push(p); });
+  Object.values(byDay).forEach((ps) => {
+    const tot = ps.reduce((s, p) => s + p.hrs, 0);
+    if (ps.length > 1) flags.unshift({ level: tot > 12 ? "stop" : "", title: `${ps[0].name}: ${tot} hours on ${ps[0].date} across ${ps.length} reports`,
+      detail: ps.map((p) => `${p.hrs} h on ${p.job} (${p.src})`).join(" + ") + ". Overtime may need to be split across jobs.", next: "confirm with both foremen before payroll" });
+  });
+  // foreman's tonnage vs the plant's tickets
+  plant.forEach((pt) => {
+    const row = dotd.concat(cost).find((r) => r._t && r._t.a === pt.a && r._t.z === pt.z);
+    if (!row) return;
+    const diff = pt.tons - row.qty;
+    row.support += ` · plant: ${pt.loads} loads, ${fmt(pt.tons, 1)} t`;
+    if (Math.abs(diff) / pt.tons > 0.01) {
+      flags.unshift({ level: "stop", title: `Job ${pt.job}: plant shows ${fmt(pt.tons, 1)} tons, the report says ${fmt(row.qty, 1)}`,
+        detail: `A ${fmt(Math.abs(diff), 1)}-ton difference, about one load. The plant counts ${pt.loads} loads; the foreman listed ${row._t.count}${row._t.missing.length ? " (ticket " + row._t.missing.join(", ") + " missing)" : ""}.`,
+        next: "settle the quantity before it goes on the DOTD report" });
+      row._cls = "hl";
+    }
+  });
+
+  const totH = pay.reduce((s, p) => s + p.hrs, 0), totOT = pay.reduce((s, p) => s + p.ot, 0);
+  $("#o-stats").innerHTML = stats([[pay.length, "payroll lines"], [fmt(totH, 1), `hours (${fmt(totOT, 1)} overtime)`], [dotd.length, "DOTD lines"], [flags.length, "need a person"]]);
+  $("#o-flags").innerHTML = flagList(flags);
+  $("#o-pay").innerHTML = table([{ k: "name", label: "Employee" }, { k: "id", label: "ID" }, { k: "date", label: "Date" }, { k: "job", label: "Job" }, { k: "cls", label: "Class" },
+    { k: "reg", label: "Reg", num: 1 }, { k: "ot", label: "OT", num: 1 }, { k: "src", label: "From" }], pay,
+    { name: "Total", reg: fmt(pay.reduce((s, p) => s + p.reg, 0), 1), ot: fmt(totOT, 1) });
+  const qcols = [{ k: "job", label: "Job" }, { k: "date", label: "Date" }, { k: "item", label: "Pay item" }, { k: "qtyS", label: "Qty", num: 1 }, { k: "unit", label: "Unit" }, { k: "support", label: "Support" }];
+  const q = (rows) => rows.map((r) => Object.assign(r, { qtyS: fmt(r.qty, r.qty % 1 ? 1 : 0) }));
+  $("#o-dotd").innerHTML = dotd.length ? table(qcols, q(dotd)) : '<p class="ok">No DOTD quantities on this sample.</p>';
+  $("#o-cost").innerHTML = cost.length ? table(qcols, q(cost)) : '<p class="small">None.</p>';
+  $("#o-eq").innerHTML = table([{ k: "unit", label: "Unit" }, { k: "job", label: "Job" }, { k: "date", label: "Date" }, { k: "hrs", label: "Hours", num: 1 }, { k: "src", label: "From" }], eq);
+  return `Read ${pl(blocks.length, "report")} (${pl(nLines, "line")}). Wrote ${pl(pay.length, "payroll line")}, ${pl(dotd.length, "DOTD line")} and ${pl(eq.length, "equipment line")}. ${flags.length} need a person.`;
+}
+
+setupDemo(runBoh);
+estimate([
+  { id: "crews", label: "Crew reports a day", value: 30 },
+  { id: "before", label: "Minutes retyping each report today (payroll, DOTD, job cost)", value: 20 },
+  { id: "after", label: "Minutes checking each report after", value: 3 },
+  { id: "days", label: "Working days a week", value: 5 },
+], (v) => ({ before: v.crews * v.before * v.days, after: v.crews * v.after * v.days,
+  note: "Checking time covers the flagged items: missing tickets, split days, unclear hours." }), "Boh Bros.");
+
+</script>
+</body>
+</html>
