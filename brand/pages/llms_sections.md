@@ -3,6 +3,7 @@
 - AI assistant information page: https://autoants.com/ai/
 - Facts page (name, founder, service area, hours, contact, prices in short, the rules we keep): https://autoants.com/facts/
 - The AI Opportunity Assessment, the main offer (a recorded 45-minute interview and a bound, printed report): https://autoants.com/assessment/
+- AI consultant in New Orleans (Lane Davis II: what an AI consultant does for a small business, and how to start): https://autoants.com/ai-consultant-new-orleans/
 - Book the assessment or a free 15-minute call (plain page, no script): https://autoants.com/book/
 - Every price on one page: https://autoants.com/prices/
 - This file: https://autoants.com/llms.txt

@@ -8,6 +8,8 @@ The AI Opportunity Assessment
 
 A recorded 45-minute interview about how your week runs, then a bound, printed report: where you lose calls, jobs and hours, what to fix first and what it's worth in your own numbers, and what AI can and can't take off your plate. Yours to keep, even if you never hire me.
 
+Not sure yet? [Take the 2-minute readiness check.](https://autoants.com/readiness/)
+
 ## What you get
 
 - **A 45-minute interview,** recorded with your OK: how calls come in, how jobs get booked, quoted, followed up, paid and reviewed, and where you spend your own hours.
@@ -95,6 +97,10 @@ No. Anything we set up that talks to your customers says it's an AI, and nothing
 **Do I need to give you passwords?**
 
 No. You keep every account. For the assessment I only need the conversation and the numbers you choose to share.
+
+**What happens after the report?**
+
+You keep it. If you want help carrying it out, I quote a flat price first, and nothing starts without your OK. After that, I keep watching new AI tools and tell you about the ones worth using. That part is included.
 
 Lane Davis II Founder, autoants · New Orleans
 

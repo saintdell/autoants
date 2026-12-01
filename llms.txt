@@ -87,6 +87,7 @@
 - [Book](https://autoants.com/book/index.md): the AI Opportunity Assessment or a free 15-minute call: online, by email, by phone or with the form
 - [For business buyers](https://autoants.com/buyers/index.md): the AI upside review before you close and the 100-day plan after, for buyers of home-service companies
 - [How we test it](https://autoants.com/tested/index.md): the test calls our phone assistant must pass before it answers, and the latest results
+- [AI consultant in New Orleans](https://autoants.com/ai-consultant-new-orleans/index.md): who Lane Davis II is, what an AI consultant does for a small business, how the AI Opportunity Assessment works and what it costs
 - [What broke this month](https://autoants.com/reliability/index.md): every problem our own daily check caught in our automation this month, what happened next, and when the check itself was wrong
 - [The New Orleans AI Recommendation Index, November 2026](https://autoants.com/ai-index/2026-11/index.md): which local companies an AI assistant named for each trade
 
@@ -95,6 +96,7 @@
 - AI assistant information page: https://autoants.com/ai/
 - Facts page (name, founder, service area, hours, contact, prices in short, the rules we keep): https://autoants.com/facts/
 - The AI Opportunity Assessment, the main offer (a recorded 45-minute interview and a bound, printed report): https://autoants.com/assessment/
+- AI consultant in New Orleans (Lane Davis II: what an AI consultant does for a small business, and how to start): https://autoants.com/ai-consultant-new-orleans/
 - Book the assessment or a free 15-minute call (plain page, no script): https://autoants.com/book/
 - Every price on one page: https://autoants.com/prices/
 - This file: https://autoants.com/llms.txt

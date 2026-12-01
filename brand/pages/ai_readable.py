@@ -58,6 +58,8 @@ TWINS = [
 
 # Markdown pages made by another generator (not converted here), listed in llms.txt after the twins, before the last one.
 OTHER_MD = [
+    ("ai-consultant-new-orleans/index.md", ("AI consultant in New Orleans", "who Lane Davis II is, what an AI consultant does "
+                                            "for a small business, how the AI Opportunity Assessment works and what it costs")),
     ("reliability/index.md", ("What broke this month", "every problem our own daily check caught in our automation this "
                               "month, what happened next, and when the check itself was wrong")),
 ]
