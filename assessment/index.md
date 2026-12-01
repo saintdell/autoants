@@ -29,9 +29,9 @@ Pages from a sample report for a made-up HVAC company. Every name and number in 
 
 **Sample report, fictional business**The cover: the three numbers that matter most.
 
-**Sample report, fictional business**The contents page: what went into the report and every section. The short answer comes first; the length depends on what we find in your business.
-
 **Sample report, fictional business**The summary: the one fix to start with, why, and what it can lead to.
+
+**Sample report, fictional business**The contents page: what went into the report and every section. The short answer comes first; the length depends on what we find in your business.
 
 **Sample report, fictional business**Where jobs slip, from the first call to the review.
 

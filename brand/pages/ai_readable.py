@@ -603,7 +603,8 @@ def build_llms():
         extra = f" ({c['url']})" if c.get("url") else ""
         L.append(f"  - {c['name']}{extra}: {c['price']}. {c['what']}")
     L.append(f"- The offer, simply: \"{F['owner_sentence']}\"")
-    L += [f"- {F['both_saving']}", f"- {F['first_3_note']}", f"- {F['after_first_3']}",
+    # after-founding price pairs are said on /prices/ only (tle-main docs/brand/MESSAGE.md §4, 2026-12-01)
+    L += [f"- {F['both_saving']}", f"- {F['first_3_note']}",
           "- On every monthly plan: " + " ".join(F["terms"]), "",
           "## The assistants (\"Ants\")", f"- {F['ants_note']}"]
     L += [f"- {a}: {b}" for a, b in F["ants"]]
@@ -680,6 +681,16 @@ def check(outputs):
     for s in F["after_first_3_check"] + F["terms_check"] + [F["first_3_note"], F["both_saving"]]:
         if norm(s) not in prices_txt:
             errs.append(f"/prices/ does not say {s!r}")
+    # ...and only /prices/ says the after-founding pairs (MESSAGE.md §4): not llms.txt, /facts/, /book/ or any twin,
+    # /ai/ included (its twin is converted from the page, so a pair on the page shows up here too)
+    for rel, text in outputs.items():
+        if rel.startswith("prices/"):
+            continue
+        for s in F["after_first_3_check"]:
+            if norm(s) in norm(text):
+                errs.append(f"{rel}: says the after-founding price {s!r}; that belongs on /prices/ only")
+        if re.search(r"\(then \$\d|\bafter the first 3 shops\b", norm(text), re.I):
+            errs.append(f"{rel}: has an after-founding price pair; that belongs on /prices/ only")
     om = os.environ.get("OFFER_MAP")
     if om:
         omt = norm(open(om, encoding="utf-8").read()).lower()

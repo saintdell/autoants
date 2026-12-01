@@ -9,9 +9,11 @@ Each FAQ answer is printed on the page and in the FAQPage JSON-LD from the same 
 
 Copy rules (Lane's, for every autoants page): plain words; "autoants" lowercase; no "#1", "best", "guarantee",
 "never miss", no rank or result promises and no timing promises (the go-live promise was removed 2026-11-12); no
-prices ending in 9; the receptionist is always "an AI" and says so; no attorney credential. The free mini assessment is "a
-written report" plus a 15-minute call (Lane, 2026-11-27: no video promised). Prices exactly as on /prices/ (checked TODAY). Every number carries its source and
-date. Trade traps (from the trade-assessment-engine playbook): plumbing "callback" means a failed-fix return trip, so
+prices ending in 9; the receptionist is always "an AI" and says so; no attorney credential. The first step is the AI Opportunity
+Assessment ($500 flat: a one-on-one interview, then a report as a PDF and a bound copy); "Questions first?" is the free
+15-minute call, which promises no free report (tle-main docs/brand/MESSAGE.md §3 and §6, 2026-12-01: "mini assessment"
+is retired). Prices exactly as on /prices/ (checked TODAY), founding prices only: the after-founding pairs live on
+/prices/ alone (MESSAGE.md §4). Every number carries its source and date. Trade traps (from the trade-assessment-engine playbook): plumbing "callback" means a failed-fix return trip, so
 the page never offers to "handle callbacks"; electrical "the service" means the utility connection, so the page says
 "trouble call" for a repair visit; roofing stays clear of storm and insurance-claim work entirely (no claims,
 deductibles, adjusters or storm deadlines) and says "a look at the roof", not "inspection".
@@ -39,7 +41,10 @@ P_TRY = "$500 once"
 P_NMJ = "$750 a month + $750 setup"
 P_GF = "$750 a month + $500 setup"
 P_PPJ = "$250 a month + $25 for each job we save from a call you missed, never more than $750 a month"
-BREAKDOWN = "a written report"
+P_ASSESS = "$500 flat"
+# the first step, in the words of /prices/ and the home page (MESSAGE.md §3)
+ASSESS = ("a one-on-one interview, in person or over Zoom, and a report on where AI belongs in your business, as a PDF "
+          "and a bound copy")
 
 SRC_COMMON = {
     "cbp": ("U.S. Census Bureau, County Business Patterns 2023, establishments with paid employees in Orleans and "
@@ -72,10 +77,10 @@ TRADES = {
              "Your Google profile and listings kept right, 2 new pages a month about the work you do and where you "
              "do it, and a monthly check of what ChatGPT and other AI assistants say when someone asks for a "
              "plumber."),
-            ("Reviews and posts from finished jobs",
+            ("Reviews and a weekly Google post",
              "The same review ask after every finished job, with your link. It never picks who gets asked and never "
-             "pays for reviews. A Google post every week, made from your real job photos and sent to you by text to "
-             "approve."),
+             "pays for reviews. A Google post every week, made from your own photos, news and offers and sent to you "
+             "by text to approve."),
             ("Booking from a phone",
              "A Book button or a “next opening” box at the top of your site as it shows on a phone, tied to times "
              "your plumbers will keep."),
@@ -111,7 +116,7 @@ TRADES = {
         "answer": [
             "<b>autoants</b> helps roofing companies in New Orleans and Jefferson Parish get found on Google and in "
             "AI answers like ChatGPT, answers the leak calls you can't take from a roof (an AI that says it's an AI, "
-            "day or night), follows up your estimates and turns finished roofs into reviews and posts.",
+            "day or night), follows up your estimates and asks every finished roof for a review.",
         ],
         "cards": [
             ("Leak calls while you're on a roof",
@@ -125,10 +130,10 @@ TRADES = {
              "Your Google profile and listings kept right, 2 new pages a month about the roofs you do and where you "
              "do them, and a monthly check of what ChatGPT and other AI assistants say when someone asks for a "
              "local roofer."),
-            ("Reviews and posts from finished roofs",
+            ("Reviews and a weekly Google post",
              "The same review ask after every finished job, with your link. It never picks who gets asked and never "
-             "pays for reviews. A Google post every week, made from the job photos your crew already takes and sent "
-             "to you by text to approve."),
+             "pays for reviews. A Google post every week, made from your own photos, news and offers and sent to you "
+             "by text to approve."),
             ("Booking from a phone",
              "A Book button or a “next opening” box at the top of your site as it shows on a phone, so a homeowner "
              "can ask for a look at the roof without calling."),
@@ -174,10 +179,10 @@ TRADES = {
              "Your Google profile and listings kept right, 2 new pages a month about the work you do and where you "
              "do it, and a monthly check of what ChatGPT and other AI assistants say when someone asks for an "
              "electrician."),
-            ("Reviews and posts from finished jobs",
+            ("Reviews and a weekly Google post",
              "The same review ask after every finished job, with your link. It never picks who gets asked and never "
-             "pays for reviews. A Google post every week, made from your real job photos and sent to you by text to "
-             "approve."),
+             "pays for reviews. A Google post every week, made from your own photos, news and offers and sent to you "
+             "by text to approve."),
             ("Booking from a phone",
              "A Book button or a “next opening” box at the top of your site as it shows on a phone, tied to times "
              "your electricians will keep."),
@@ -211,15 +216,15 @@ TRADES = {
 
 
 def cta_href(p, slug):
-    return f"{p}index.html?interest=Free%20mini%20assessment&amp;ref={slug}#contact"
+    return f"{p}index.html?interest=Free%2015-minute%20call&amp;ref={slug}#contact"
 
 
 def faq(t):
     return [
-        ("What is the free mini assessment?",
-         f"It's {BREAKDOWN} about your {t['shop']}, made only from public information: how you show up on Google and "
-         "in AI answers like ChatGPT, your reviews and listings next to the shops around you, and what we'd fix "
-         "first. It's yours to keep either way."),
+        ("How do we start?",
+         f"With the AI Opportunity Assessment: {ASSESS}, about how your {t['shop']} runs and where it could grow. "
+         f"It's {P_ASSESS}, credited toward setup if you go ahead within 60 days. Questions first? Book a free "
+         "15-minute call, and we'll tell you plainly whether the assessment is worth it for you."),
         ("Does the AI pretend to be a person?", t["faq_ai"]),
         t["faq_extra"],
         ("Do I have to change my software?", t["software"]),
@@ -228,8 +233,9 @@ def faq(t):
          "included, and we show you the same numbers every month after."),
         ("What does it cost, and for how long?",
          f"Get Found + AI Front Desk is {P_BOTH}; to try one assistant first, it's {P_TRY}. Those are the "
-         "prices for our first 3 shops with up to 15 trucks. Monthly plans are three months, then month to month, and "
-         "you cancel by email. You own your accounts, pages and customer list."),
+         "prices for our first 3 shops with up to 15 trucks. Monthly plans have no 12-month contract: three months, then "
+         "month to month, and you cancel by email. Try one counts toward setup if you upgrade within 30 days, and setup "
+         "is free if you pay for a year up front. You own your accounts, pages and customer list."),
     ]
 
 
@@ -240,10 +246,10 @@ def page(slug):
     h1 = f"Missed-call text-back and AI answering for {t['who']} in New Orleans"
     title = h1 + " · autoants"
     desc = (f"For {t['owners']} in New Orleans and Jefferson Parish: get found on Google and ChatGPT, an AI that "
-            f"answers when you can't, and reviews from finished jobs. Starts with a free mini assessment.")
+            f"answers when you can't, and reviews from finished jobs. It starts with the AI Opportunity Assessment.")
     answer = t["answer"] + [
-        f"It starts with a free mini assessment of your business, {BREAKDOWN}. Then it's {P_BOTH} for both, or {P_TRY} "
-        "to try one assistant."]
+        f"It starts with the AI Opportunity Assessment, {P_ASSESS}: {ASSESS}. Questions first? Book a free 15-minute "
+        f"call. Then it's {P_BOTH} for both, or {P_TRY} to try one assistant."]
     qa = faq(t)
     cards = '<div class="cards">' + "".join(
         f'<div class="card"><h3>{E(h)}</h3><p>{E(b)}</p></div>' for h, b in t["cards"]) + "</div>"
@@ -253,8 +259,9 @@ def page(slug):
              hp.stat(fs_n, fs_l, "autoants check, Oct 14, 2026") +
              hp.stat(cbp_n, cbp_l, "Census County Business Patterns 2023") + "</div>")
     prices = hp.table(["What", "Price"], [
-        [f"<b>The free mini assessment</b>: {BREAKDOWN} on how you show up on Google, in AI answers and next to the shops "
-         "around you, made from public information", "Free"],
+        [f"<b>The AI Opportunity Assessment</b>: {ASSESS}. Credited toward setup if you go ahead within 60 days",
+         P_ASSESS],
+        ["<b>Questions first?</b> A free 15-minute call, by phone or in person", "Free"],
         ["<b>Get Found + AI Front Desk</b>: missed calls answered, quotes followed up, appointments booked and "
          "reminded, reviews requested, your Google profile kept right and posted to every week, your listings kept "
          "right, 2 new pages a month, what AI answers say about you checked every month, and your website kept up",
@@ -280,7 +287,7 @@ def page(slug):
         for _, (w, u, when) in srcs) + "</ol>"
     faq_html = '<h2 id="questions">Questions ' + E(t["owners"]) + ' ask</h2>\n<div class="faq">' + "".join(
         f"<h3>{E(q)}</h3><p>{E(a)}</p>" for q, a in qa) + "</div>"
-    btn = f'<a class="btn" href="{cta_href(p, slug)}">Get my free mini assessment</a>'
+    btn = f'<a class="btn" href="{cta_href(p, slug)}">Book a free 15-minute call</a>'
     graph = [
         hp.ORG,
         {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": h1, "description": desc,
@@ -298,8 +305,8 @@ def page(slug):
               "description": P_BOTH + ", for our first 3 shops", "url": BASE + "/prices/"},
              {"@type": "Offer", "name": "Try one", "price": "500", "priceCurrency": "USD",
               "description": "One assistant, $500 once, for our first 3 shops", "url": BASE + "/prices/"},
-             {"@type": "Offer", "name": "The free mini assessment", "price": "0", "priceCurrency": "USD",
-              "description": BREAKDOWN[0].upper() + BREAKDOWN[1:], "url": url}]},
+             {"@type": "Offer", "name": "AI Opportunity Assessment", "price": "500", "priceCurrency": "USD",
+              "description": ASSESS[0].upper() + ASSESS[1:] + ", $500 flat", "url": BASE + "/assessment/"}]},
         {"@type": "BreadcrumbList", "@id": url + "#breadcrumb", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "autoants", "item": BASE + "/"},
             {"@type": "ListItem", "position": 2, "name": t["crumb"], "item": url}]},
@@ -382,7 +389,7 @@ def page(slug):
   <h2>More for {E(t['owners'])}</h2>
   <ul>{"".join(more)}</ul>
 
-<div class="more"><p><b>Want to see it for your {E(t['shop'])} first?</b> Start with the free mini assessment: {BREAKDOWN} on how you show up on Google, in AI answers and next to the shops around you, made from public information. Every price is written down before anything starts.</p>{btn}</div>
+<div class="more"><p><b>Want to know where AI fits your {E(t['shop'])}?</b> It starts with the <a class="in" href="{p}assessment/">AI Opportunity Assessment</a>: {ASSESS}, {P_ASSESS}. Questions first? Book a free 15-minute call. Every price is written down before anything starts.</p>{btn}</div>
 {sources}
   </main>
   <footer>
@@ -391,6 +398,7 @@ def page(slug):
     <p>&mdash; autoants</p>
   </footer>
 </div>
+<script src="/assets/v.js" defer></script>
 </body>
 </html>
 """

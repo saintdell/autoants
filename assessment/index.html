@@ -29,7 +29,7 @@
   .steps li::before{content:counter(s);position:absolute;left:14px;top:14px;width:26px;height:26px;border-radius:50%;background:var(--accent);color:var(--on-accent);font:800 14px/26px Onest,system-ui,sans-serif;text-align:center}
   .gets li{margin:.5em 0}
   .samples{display:grid;grid-template-columns:1fr;gap:16px;margin:12px 0 8px}
-  @media(min-width:640px){.samples{grid-template-columns:1fr 1fr}}
+  @media(min-width:640px){.samples{grid-template-columns:1fr 1fr}.samples .wide{grid-column:1/-1}}
   .samples figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
   .samples img{display:block;width:100%;height:auto}
   .samples figcaption{font-size:14px;color:var(--muted);padding:10px 12px}
@@ -93,8 +93,8 @@
     <p class="muted">Pages from a sample report for a made-up HVAC company. Every name and number in it is fictional; your report is built from your own.</p>
     <div class="samples">
       <figure><img src="img/sample-cover.jpg" alt="Sample AI Opportunity Assessment cover for a fictional HVAC company, marked EXAMPLE, with its three headline numbers" width="1210" height="935" loading="lazy"><figcaption><b>Sample report, fictional business</b>The cover: the three numbers that matter most.</figcaption></figure>
-      <figure><img src="img/sample-contents.jpg" alt="Sample contents page: what went into the report, the quick wins prepared with it, and every section with its page number" width="1210" height="935" loading="lazy"><figcaption><b>Sample report, fictional business</b>The contents page: what went into the report and every section. The short answer comes first; the length depends on what we find in your business.</figcaption></figure>
       <figure><img src="img/sample-summary.jpg" alt="Sample summary page: the recommended first fix, what each fix is worth, and what the findings can lead to" width="1210" height="935" loading="lazy"><figcaption><b>Sample report, fictional business</b>The summary: the one fix to start with, why, and what it can lead to.</figcaption></figure>
+      <figure class="wide"><img src="img/sample-contents.jpg" alt="Sample contents page: what went into the report, the quick wins prepared with it, and every section with its page number" width="1210" height="935" loading="lazy"><figcaption><b>Sample report, fictional business</b>The contents page: what went into the report and every section. The short answer comes first; the length depends on what we find in your business.</figcaption></figure>
       <figure><img src="img/sample-leak-map.jpg" alt="Sample page mapping five points where jobs slip between the first call and the review" width="1210" height="935" loading="lazy"><figcaption><b>Sample report, fictional business</b>Where jobs slip, from the first call to the review.</figcaption></figure>
       <figure><img src="img/sample-money.jpg" alt="Sample page showing monthly value after costs, built from the owner's own numbers" width="1210" height="935" loading="lazy"><figcaption><b>Sample report, fictional business</b>What the fixes are worth, after costs.</figcaption></figure>
     </div>

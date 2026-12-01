@@ -56,7 +56,7 @@ Add-on · when you're ready
 
 ## Two ways to start
 
-We get you found on Google and answer the calls you miss: $1,250 a month. Not ready? Try one assistant for $500.
+It starts with the AI Opportunity Assessment. The report can point to Get Found + AI Front Desk, $1,250 a month. Not ready? Try one assistant for $500.
 
 First step
 

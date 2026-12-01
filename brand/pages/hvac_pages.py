@@ -8,7 +8,9 @@ two can't drift (the seo skill's character-for-character rule), and a price chan
 
 Copy rules (Lane's, for every autoants page): plain words; no "#1", no rank or result promises; no prices ending
 in 9; the receptionist is always "an AI" and says so; no Google ratings or reviews of named businesses and no
-competitor named in a negative way (these pages name none); no attorney credential; signed autoants. Every number
+competitor named in a negative way (these pages name none); no attorney credential; signed autoants. The first step is
+the AI Opportunity Assessment ($500 flat); "Questions first?" is the free 15-minute call, with no free report promised
+(tle-main docs/brand/MESSAGE.md §3 and §6, 2026-12-01: "mini assessment" is retired). Every number
 carries its source and the date it was pulled. The numbers come from tle-main's stats ledger
 (products/assessment/stats/stats.jsonl), the language-targeting run (data/language-targeting/stats-2026-10-20.json),
 the AI-visibility scans (data/aivis/*/hvac*) and NOAA's 1991-2020 normals, each read on the date in SRC.
@@ -82,11 +84,16 @@ SRC = {
 }
 
 # ---------------------------------------------------------------- prices (as on /prices, checked TODAY)
-P_BOTH = "$1,250 a month + $1,000 setup"
+P_BOTH = "$1,250 a month + $1,250 setup"
 P_TRY = "$500 once"
 P_NMJ = "$750 a month + $750 setup"
-P_GF = "$750 a month + $250 setup"
+P_GF = "$750 a month + $500 setup"
 P_PPJ = "$250 a month + $25 for each job we save from a call you missed, never more than $750 a month"
+P_ASSESS = "$500 flat"
+# the first step, in the words of /prices/ and the home page (MESSAGE.md §3)
+ASSESS = ("a one-on-one interview, in person or over Zoom, and a report on where AI belongs in your business, as a PDF "
+          "and a bound copy")
+CALL = "index.html?interest=Free%2015-minute%20call&amp;ref=hvac#contact"
 
 PAGES = [
     ("missed-calls-summer", "How does an HVAC company stop missing calls in the July rush?"),
@@ -233,14 +240,14 @@ def faq_block(faq):
 
 
 def cta(p):
-    return (f'<div class="more"><p><b>Want to see it for your shop first?</b> Start with the free mini assessment: how you '
-            f'show up on Google, in AI answers and next to the shops around you, made from public information. Every '
-            f'price is written down before anything starts.</p>'
-            f'<a class="btn" href="{p}index.html?interest=Free%20mini%20assessment&amp;ref=hvac#contact">Get my free '
-            f'breakdown</a></div>')
+    return (f'<div class="more"><p><b>Want to know where AI fits your shop?</b> It starts with the '
+            f'<a class="in" href="{p}assessment/">AI Opportunity Assessment</a>: {ASSESS}, {P_ASSESS}. Questions '
+            f'first? Book a free 15-minute call. Every price is written down before anything starts.</p>'
+            f'<a class="btn" href="{p}{CALL}">Book a free 15-minute call</a></div>')
 
 
-def page(path, title, desc, h1, crumbs_html, answer_paras, body, faq, srcs, graph, p, top_cta=False):
+def page(path, title, desc, h1, crumbs_html, answer_paras, body, faq, srcs, graph, p, top_cta=False, counter=False):
+    """counter: load the site's private visit counter (/assets/v.js), as the key pages do; the hub has it."""
     canon = f"{BASE}/{path}"
     ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False)
     ans = "".join(f"<p>{a}</p>" for a in answer_paras)
@@ -279,7 +286,7 @@ def page(path, title, desc, h1, crumbs_html, answer_paras, body, faq, srcs, grap
   <h1>{E(h1)}</h1>
   <div class="answer">{ans}</div>
   <p class="stamp">By autoants · checked {TODAY_WORDS} · prices for our first 3 shops</p>
-{f'  <p><a class="btn" href="{p}index.html?interest=Free%20mini%20assessment&amp;ref=hvac#contact">Get my free mini assessment</a></p>' if top_cta else ""}
+{f'  <p><a class="btn" href="{p}{CALL}">Book a free 15-minute call</a></p>' if top_cta else ""}
 {body}
 {faq_block(faq) if faq else ""}
 {cta(p)}
@@ -291,7 +298,7 @@ def page(path, title, desc, h1, crumbs_html, answer_paras, body, faq, srcs, grap
     <p>&mdash; autoants</p>
   </footer>
 </div>
-</body>
+{'<script src="/assets/v.js" defer></script>' + chr(10) if counter else ""}</body>
 </html>
 """
 
@@ -337,9 +344,9 @@ def hub():
         "<b>autoants</b> answers the calls your HVAC shop misses, follows up your quotes, lets customers book from "
         "the first phone screen and asks every customer for a review. We also keep your Google profile right and "
         "check what AI assistants say about you.",
-        "We work with HVAC owners in New Orleans, Metairie, Kenner and the Northshore. It starts with a free "
-        f"breakdown of your business; then it's {P_BOTH} for both, or {P_TRY} to try one "
-        "assistant.",
+        "We work with HVAC owners in New Orleans, Metairie, Kenner and the Northshore. It starts with the AI "
+        f"Opportunity Assessment, {P_ASSESS}: {ASSESS}. Questions first? Book a free 15-minute call. Then it's "
+        f"{P_BOTH} for both, or {P_TRY} to try one assistant.",
     ]
     cards = [
         ("Missed calls answered",
@@ -388,8 +395,9 @@ def hub():
         ["Kenner residents (5 and over) who speak Spanish at home", "23%", "Census ACS 2020-2024, table C16001"],
     ])
     prices = table(["What", "Price"], [
-        ["<b>The free mini assessment</b>: a 10-14 page look at how you show up on Google, in AI answers and next to the "
-         "shops around you, made from public information", "Free"],
+        [f"<b>The AI Opportunity Assessment</b>: {ASSESS}. Credited toward setup if you go ahead within 60 days",
+         P_ASSESS],
+        ["<b>Questions first?</b> A free 15-minute call, by phone or in person", "Free"],
         ["<b>Get Found + AI Front Desk</b>: missed calls answered, quotes followed up, appointments booked and "
          "reminded (pre-season tune-ups included), reviews requested, your Google profile kept right and posted to "
          "every week, your listings kept right, 2 new pages a month, what AI answers say about you checked every "
@@ -454,13 +462,13 @@ def hub():
               "description": P_BOTH + ", for our first 3 shops", "url": BASE + "/prices/"},
              {"@type": "Offer", "name": "Try one", "price": "500", "priceCurrency": "USD",
               "description": "One assistant, $500 once, for our first 3 shops", "url": BASE + "/prices/"},
-             {"@type": "Offer", "name": "The free mini assessment", "price": "0", "priceCurrency": "USD",
-              "url": BASE + "/prices/"}]},
+             {"@type": "Offer", "name": "AI Opportunity Assessment", "price": "500", "priceCurrency": "USD",
+              "description": ASSESS[0].upper() + ASSESS[1:] + ", $500 flat", "url": BASE + "/assessment/"}]},
         breadcrumb(None, None),
     ]
     srcs = ["noaa", "firstscreen", "spanishsites", "aien", "permits", "acs", "prices"]
     return page("hvac/", title + " · autoants", desc, title, crumbs(p), answer, body, None, srcs, graph, p,
-                top_cta=True)
+                top_cta=True, counter=True)
 
 
 # ---------------------------------------------------------------- problem pages
@@ -740,8 +748,8 @@ def p_ai():
          "There's no honest way to buy a place in an AI answer, and we don't sell one. No paid placements, no fake "
          "reviews and no planted mentions."),
         ("What does it cost at autoants?",
-         "The monthly AI-answer check is part of Get Found, $750 a month + $250 setup, and of Get Found and never "
-         "miss a job, $1,250 a month + $1,000 setup. Both are prices for our first 3 shops."),
+         "The monthly AI-answer check is part of Get Found, $750 a month + $500 setup, and of Get Found + AI "
+         "Front Desk, $1,250 a month + $1,250 setup. Both are prices for our first 3 shops."),
     ]
     body = f"""
   <h2>What one AI said when we asked</h2>
