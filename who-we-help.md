@@ -1,10 +1,10 @@
-> Plain-text version of https://autoants.com/who-we-help.html (Who We Help · autoants), made from that page. If the two ever differ, the page is right.
+> Plain-text version of https://autoants.com/who-we-help.html (Who We Help: businesses of every kind and size · autoants), made from that page. If the two ever differ, the page is right.
 
 Who we help
 
-# If your phone rings and your calendar matters, *the crew fits.*
+# Businesses of *every kind and size.*
 
-autoants builds automated assistants for local businesses that run on calls, messages and appointments. Here are the businesses we help.
+autoants works with businesses of every kind and size in greater New Orleans and Baton Rouge: owner-run shops, offices of 5 to 50, multi-location operations, business buyers, and city and parish departments. Trades and home services have a deep set of pages of their own. Here is who we help, and how.
 
 ## The usual setup, by business
 
@@ -108,6 +108,34 @@ Patient information needs a HIPAA program and signed agreements first, so we're 
 
 Dental offices, Chiropractors, Physical therapy, Med spas, Optometry, Clinics
 
+## Bigger than one shop?
+
+The same start, scoped to your company: the AI Opportunity Assessment, then what it points to, inside the systems you already run.
+
+### Larger and multi-location companies
+
+The assessment scoped to your company, Operations Math for routes, schedules, cutting and loads, custom builds quoted flat, custom AI assistants and AI setup for teams.
+
+[AI consulting for larger companies →](https://autoants.com/larger-companies/)
+
+### Offices of 5 to 50
+
+Each person's AI assistant set up, shared office uses, and your own procedures turned into assistants your team can run.
+
+[How it works for teams →](https://autoants.com/larger-companies/)
+
+### Business buyers
+
+An AI upside review of the company you're buying, before you close, and a 100-day plan after.
+
+[For business buyers →](https://autoants.com/buyers/)
+
+### City and parish departments
+
+AI setup for a department's staff, on the tools the office already approves, with no personal data in consumer AI tools.
+
+[Ask about your department →](https://autoants.com/book/)
+
 ## Will Lane work with my business?
 
 Probably. Here's the honest version.
@@ -118,6 +146,7 @@ Probably. Here's the honest version.
 - You're busy doing the work and miss calls or follow-ups.
 - You want more customers without more hours.
 - You're in New Orleans or the parishes around it.
+- You run a larger or multi-location company and want AI working inside the systems you already have. [Larger companies](https://autoants.com/larger-companies/).
 
 ### Not a fit yet
 
@@ -126,7 +155,7 @@ Probably. Here's the honest version.
 - Anyone who wants strangers cold-called or cold-texted.
 - IT support: networks, laptops, a help desk. That's a different job.
 
-**Not sure what you need?** Start with a free mini assessment, a written report on your business from public information, or [the AI Opportunity Assessment](https://autoants.com/assessment/) ($500, credited toward setup, any remainder to the first month): a bound, printed report on what to automate first, and what each fix is worth. Every business above gets the same two choices: we get you found on Google and answer the calls you miss, $1,250 a month; or, not ready, try one assistant for $500. [Every price](https://autoants.com/prices/).
+**Not sure what you need?** Start with a free mini assessment, a written report on your business from public information, or [the AI Opportunity Assessment](https://autoants.com/assessment/) ($500, credited toward setup, any remainder to the first month): a bound, printed report on what to automate first, and what each fix is worth. For owner-run shops (up to 15 trucks), the published prices come down to two choices: we get you found on Google and answer the calls you miss, $1,250 a month; or, not ready, try one assistant for $500. [Larger and multi-location companies](https://autoants.com/larger-companies/) are quoted after the assessment. [Every price](https://autoants.com/prices/).
 
 ## How it works
 
@@ -136,4 +165,4 @@ Probably. Here's the honest version.
 
 ---
 
-autoants is AI consulting for local businesses. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or a free 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/
+autoants is AI consulting for businesses of every kind and size in greater New Orleans and Baton Rouge. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or a free 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/

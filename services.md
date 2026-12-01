@@ -100,7 +100,7 @@ One assistant on your phone. $500 once.
 
 [Try one](https://autoants.com/index.html?interest=Try%20one%20(%24500)#contact)
 
-You own everything: your accounts, pages and customer list. Three months, then month to month, cancel by email. We don't promise results; we count your calls and jobs before and after and show you every month. Prices shown are for our first 3 shops with up to 15 trucks. Bigger or multi-location operations are quoted by size.
+You own everything: your accounts, pages and customer list. Three months, then month to month, cancel by email. We don't promise results; we count your calls and jobs before and after and show you every month. Published prices are for owner-run shops (up to 15 trucks), and the prices shown are for our first 3 shops on each. [Larger and multi-location companies](https://autoants.com/larger-companies/) are quoted after the assessment.
 
 **Other options**
 
@@ -153,4 +153,4 @@ We'll make you a free mini assessment of your business from public information. 
 
 ---
 
-autoants is AI consulting for local businesses. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or a free 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/
+autoants is AI consulting for businesses of every kind and size in greater New Orleans and Baton Rouge. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or a free 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/

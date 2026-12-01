@@ -17,7 +17,7 @@ We get you found on Google and answer the calls you miss: $1,250 a month. Not re
 - We don't promise results. We count your calls and jobs before and after, and every month you get a report in booked jobs and dollars.
 - A person steps in for emergencies and for callers who want one.
 - We work with the software you already use, like Jobber, Housecall Pro or ServiceTitan. You don't switch.
-- Prices shown are for our first 3 shops with up to 15 trucks. Bigger or multi-location operations are quoted by size.
+- Published prices are for owner-run shops (up to 15 trucks), and the prices shown are for our first 3 shops on each. [Larger and multi-location companies](https://autoants.com/larger-companies/) are quoted after the assessment.
 
 **Other options**
 
@@ -86,4 +86,4 @@ You'd see the price in writing before anything is charged. [The terms, in plain 
 
 ---
 
-autoants is AI consulting for local businesses. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or a free 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/
+autoants is AI consulting for businesses of every kind and size in greater New Orleans and Baton Rouge. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or a free 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/

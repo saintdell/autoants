@@ -4,7 +4,7 @@ Facts
 
 # autoants, the facts
 
-The short version, kept in one place. Checked 2026-11-30.
+The short version, kept in one place. Checked 2026-12-01.
 
 ## Name
 
@@ -16,15 +16,18 @@ autoants, short for "automated assistants". Legal name: AutoAnts LLC.
 
 ## What we do
 
-autoants is AI consulting for local businesses: it finds where AI can save an owner calls, jobs and hours, then sets up what's worth it. It starts with the AI Opportunity Assessment, $500 and credited toward setup. The free first step is a 15-minute call.
+autoants is AI consulting for businesses of every kind and size in greater New Orleans and Baton Rouge: it finds where AI can save a business calls, jobs and hours, then sets up what's worth it. It starts with the AI Opportunity Assessment, $500 and credited toward setup. The free first step is a 15-minute call.
 
 ## Who we help
 
-- Home services and trades (HVAC, plumbing, roofing, electrical, tree, landscaping): the core focus
-- Also auto shops, salons and nail spas, gyms and studios, pet businesses, restaurants and event businesses, and professional services (accountants, insurance, real estate, tutors)
+- Businesses of every kind and size in greater New Orleans and Baton Rouge: owner-run shops, offices of 5 to 50, multi-location operations, business buyers, and city and parish departments
+- Trades and home services (HVAC, plumbing, roofing, electrical, tree, landscaping): a deep set of pages for trades and home services
+- Auto shops, salons and nail spas, gyms and studios, pet businesses, restaurants and event businesses, property owners and managers, and professional services (accountants, insurance, real estate, law firms, tutors)
+- Larger and multi-location companies: the assessment scoped to the company, Operations Math, custom builds quoted flat, custom AI assistants and AI setup for teams, inside the systems the company already runs
+- Business buyers: an AI upside review before closing and a 100-day plan after
 - Dental and medical offices: not yet; patient information needs a HIPAA program first
 
-[Every kind of business we help](https://autoants.com/who-we-help.html).
+[Every kind of business we help](https://autoants.com/who-we-help.html) · [Larger and multi-location companies](https://autoants.com/larger-companies/) · [Business buyers](https://autoants.com/buyers/).
 
 ## Service area
 
@@ -64,7 +67,7 @@ Other options, when the owner asks or the assessment points to one:
 - **AI phone answering:** Priced with you, once you're on Get Found + AI Front Desk.
 - **Operations Math by autoants:** $1,500 30-day pilot, credited to month one.
 
-Prices shown are for our first 3 shops with up to 15 trucks. Bigger or multi-location operations are quoted by size. Every price, with what each includes: [autoants.com/prices](https://autoants.com/prices/).
+Published prices are for owner-run shops (up to 15 trucks), and the prices shown are for our first 3 shops on each. Larger and multi-location companies are quoted after the assessment. Every price, with what each includes: [autoants.com/prices](https://autoants.com/prices/).
 
 - No 12-month contract: three months, then month to month. Cancel by email.
 - Try one's $500 counts toward setup if the owner upgrades within 30 days.
@@ -94,4 +97,4 @@ A plain-text copy of this page is at [/facts/index.md](https://autoants.com/fact
 
 ---
 
-autoants is AI consulting for local businesses. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or a free 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/
+autoants is AI consulting for businesses of every kind and size in greater New Orleans and Baton Rouge. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or a free 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/

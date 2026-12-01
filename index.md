@@ -87,7 +87,7 @@ Posts and short videos from your real jobs, so customers see you more often.
 
 ### Anything else you want automated
 
-Quoting, scheduling, invoicing, follow-ups, reports, or the AI tools your team uses every day. If it repeats every week, it can probably be automated, or I'll tell you it shouldn't be.
+Quoting, scheduling, invoicing, follow-ups, reports, or the AI tools your team uses every day. If it repeats every week, it can probably be automated, or I'll tell you it shouldn't be. Larger or multi-location company? [How I work with larger companies](https://autoants.com/larger-companies/).
 
 **Quoted**after the assessment
 
@@ -200,4 +200,4 @@ Your Google Business Profile, about 20 minutes on the phone, and a few photos of
 
 ---
 
-autoants is AI consulting for local businesses. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or a free 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/
+autoants is AI consulting for businesses of every kind and size in greater New Orleans and Baton Rouge. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or a free 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/

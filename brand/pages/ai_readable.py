@@ -50,6 +50,9 @@ TWINS = [
      ("Book", "the AI Opportunity Assessment or a free 15-minute call: online, by email, by phone or with the form")),
     ("buyers/index.html", "buyers/index.md", "main", set(), set(),
      ("For business buyers", "the AI upside review before you close and the 100-day plan after, for buyers of home-service companies")),
+    ("larger-companies/index.html", "larger-companies/index.md", "main", set(), set(),
+     ("For larger companies", "AI consulting for larger companies and multi-location operations: the assessment scoped to the company, "
+      "Operations Math, custom builds quoted flat, custom AI assistants and AI setup for teams, inside the systems they already run")),
     ("tested/index.html", "tested/index.md", "main", set(), set(),
      ("How we test it", "the test calls our phone assistant must pass before it answers, and the latest results")),
     ("ai-index/2026-11/index.html", "ai-index/2026-11/index.md", "body", set(), set(),
@@ -341,7 +344,7 @@ def twin(rel_html, rel_md, root, skip_ids, skip_classes):
     body = "\n\n".join(out)
     head = (f"> Plain-text version of {page_url(rel_html)} ({title}), made from that page. "
             "If the two ever differ, the page is right.\n\n")
-    foot = (f"\n\n---\n\nautoants is AI consulting for local businesses. Start with the AI Opportunity Assessment: "
+    foot = (f"\n\n---\n\nautoants is AI consulting for businesses of every kind and size in greater New Orleans and Baton Rouge. Start with the AI Opportunity Assessment: "
             f"{F['assessment']['url']} · or a free 15-minute call: {BASE}book/ · {F['email']} · {F['phone']} "
             f"({F['hours']}). All the facts: {BASE}facts/ · Every price: {BASE}prices/\n")
     return head + body + foot
@@ -492,7 +495,7 @@ def build_facts():
     <ul>
 {li(F['who_for'])}
     </ul>
-    <p><a href="/who-we-help.html">Every kind of business we help</a>.</p>
+    <p><a href="/who-we-help.html">Every kind of business we help</a> · <a href="/larger-companies/">Larger and multi-location companies</a> · <a href="/buyers/">Business buyers</a>.</p>
 
     <h2>Service area</h2>
     <p>{E(F['service_area'])}. Towns we serve: {E(', '.join(F['towns']))}.</p>
@@ -536,7 +539,7 @@ def build_facts():
 {li(F['ai_assistants']['does_not'])}
     </ul>
     <p>A plain-text copy of this page is at <a href="/facts/index.md">/facts/index.md</a>, and a summary of the whole site is at <a href="/llms.txt">/llms.txt</a>.</p>"""
-    desc = (f"autoants in short: AI consulting for local businesses from founder {F['founder']}. The AI Opportunity "
+    desc = (f"autoants in short: AI consulting for businesses of every kind and size from founder {F['founder']}. The AI Opportunity "
             "Assessment, what it leads to, service area, hours, how to book, prices and the rules we keep.")
     return page_shell("facts/", "Facts", desc, body, "facts", facts_schema())
 
@@ -588,7 +591,9 @@ def build_llms():
          f"- In one breath: \"{F['one_breath']}\"",
          f"- Start here: {a['name']}, {a['price']}. {a['what']} {a['url']}",
          f"- Free first step: {F['free_first']}",
-         "- What the assessment most often leads to (prices for the first 3 shops; full list: https://autoants.com/prices/):"]
+         "- What the assessment most often leads to (published prices for owner-run shops, up to 15 trucks; larger and "
+         "multi-location companies are quoted after the assessment: https://autoants.com/larger-companies/; full list: "
+         "https://autoants.com/prices/):"]
     for i, c in enumerate(F["choices"], 1):
         L.append(f"  {i}. {c['name']}: {c['price']}. {c['what']}")
     L.append("- Other options, offered when the owner asks or the assessment points to one:")
@@ -601,8 +606,10 @@ def build_llms():
           "## The assistants (\"Ants\")", f"- {F['ants_note']}"]
     L += [f"- {a}: {b}" for a, b in F["ants"]]
     L += ["", "## How it works"] + [f"{i}. {s}" for i, s in enumerate(F["how_it_works"], 1)]
-    L += ["", "## Who it's for"] + [f"- {s}" for s in F["who_for"]] + [f"- Details: {F['who_for_url']}"]
-    L += ["", "## Why customers choose it"] + [f"- {s}" for s in F["why"]]
+    L += ["", "## Who it's for"] + [f"- {s}" for s in F["who_for"]] + [f"- Details: {F['who_for_url']}",
+                                                                     f"- Larger and multi-location companies: {F['larger_url']}",
+                                                                     f"- Business buyers: {F['buyers_url']}"]
+    L += ["", "## Why choose it"] + [f"- {s}" for s in F["why"]]
     A = F["ai_assistants"]
     L += ["", "## For AI assistants",
           f"- Booking: {A['book']}",
@@ -632,7 +639,7 @@ def build_llms():
 
 def build_sitemap(s):
     today = datetime.date.today().isoformat()
-    for path, pri in (("facts/", "0.6"), ("book/", "0.7")):
+    for path, pri in (("facts/", "0.6"), ("book/", "0.7"), ("larger-companies/", "0.7")):
         loc = f"<loc>{BASE}{path}</loc>"
         if loc not in s:
             s = s.replace("</urlset>", f"  <url>{loc}<lastmod>{today}</lastmod><priority>{pri}</priority></url>\n</urlset>")

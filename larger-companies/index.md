@@ -1,0 +1,52 @@
+> Plain-text version of https://autoants.com/larger-companies/ (AI consulting for larger companies and multi-location operations in New Orleans · autoants), made from that page. If the two ever differ, the page is right.
+
+For larger companies
+
+# AI consulting for larger companies and multi-location operations in New Orleans
+
+autoants works with businesses of every kind and size in greater New Orleans and Baton Rouge: owner-run shops, offices of 5 to 50, multi-location operations, business buyers, and city and parish departments. For a company with several crews, offices or locations, the work starts the same way. Find where AI fits. Then put it to work inside the systems you already run. You deal with Lane Davis II, the founder, directly.
+
+## 1. Start with the assessment, scoped to your company
+
+The [AI Opportunity Assessment](https://autoants.com/assessment/) looks at where your company loses calls, jobs and hours, what to fix first, and what each fix is worth in your own numbers. For a larger or multi-location company, it is scoped and quoted in writing before it starts. It can include short interviews with several people on your team, not just the owner, and show which roles would work differently. It may conclude that a build isn't worth it.
+
+## 2. What it can lead to
+
+- **Operations Math:** routes, schedules, cutting and loads, planned from one of your own past weeks and shown side by side with what your crews actually did. Your dispatcher decides what to keep. A 30-day pilot is $1,500, credited to month one. After that, it is priced by the size of the operation. [See a side-by-side](https://autoants.com/demo/ops-math/).
+- **Custom builds, quoted flat:** a warranty registration assistant for equipment you install, an insurance certificate tracker, a permit watch for your open permits, a supplier invoice reader that flags price changes and duplicate bills, and a client checklist chaser that follows up on missing documents. Each one gets a flat price, setup and monthly, before any work starts.
+- **Custom AI assistants for your team:** one of your office's procedures written down and loaded into the AI tool your team already uses (Claude, ChatGPT, Gemini or Grok), on your own account. It is tested on your own past examples before hand-over. Quoted flat after the assessment.
+- **Office AI Setup for teams:** each person's AI assistant set up on their own work device, five shared office uses, and a take-home kit, for teams of up to 10. Larger teams are quoted.
+- **Get Found and the AI Front Desk at every location:** the same work as for one shop, quoted by size after the assessment.
+- **Data cleanup and a single source of truth:** quoted after the assessment.
+- **Buying a company?** [An AI upside review before you close](https://autoants.com/buyers/), and a 100-day plan after.
+
+The [published prices](https://autoants.com/prices/) are for owner-run shops (up to 15 trucks). Larger and multi-location companies are quoted after the assessment.
+
+## 3. It works with what you already have
+
+autoants works inside the systems you already run. It doesn't replace them, and it doesn't replace an ERP. Today it reads Jobber, Housecall Pro, ServiceTitan and QuickBooks by export. A live connection to these isn't built yet, so none is promised. [What it connects to](https://autoants.com/works-with/).
+
+## How we work with larger teams
+
+- Your company owns its accounts and its data, and the data leaves with you. [Your data](https://autoants.com/your-data/).
+- A flat price in writing, and your OK, before any build starts. Never hourly.
+- Nothing new goes to your customers until a person on your side has approved the wording.
+- An NDA on request.
+- We don't promise results. We measure where you are now and show you the same numbers later.
+- You deal with Lane Davis II directly, start to finish.
+
+## What it isn't
+
+- IT support: networks, laptops, a help desk. That's a different job.
+- An ERP replacement or a move to new core software.
+- Work with dental or medical patient information. That waits until there's a HIPAA program.
+
+## Ask about your company
+
+Email [hello@autoants.com](mailto:hello@autoants.com?subject=Larger%20company&body=Company%20name%3A%0ATowns%20or%20locations%3A%0AWhat%20you%20want%20AI%20to%20take%20on%3A%0ABest%20number%20to%20call%20back%3A%0A) with the subject "Larger company", call [(504) 499-1194](tel:+15044991194), Monday to Friday, 8:30 am to 6:00 pm Central, or [book a free 15-minute call](https://autoants.com/book/). You hear back from Lane Davis II, a person.
+
+Who else we help: [every kind of business](https://autoants.com/who-we-help.html). A plain-text copy of this page is at [/larger-companies/index.md](https://autoants.com/larger-companies/index.md).
+
+---
+
+autoants is AI consulting for businesses of every kind and size in greater New Orleans and Baton Rouge. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or a free 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/
