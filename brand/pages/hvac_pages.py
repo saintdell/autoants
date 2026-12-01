@@ -172,7 +172,7 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
          '&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">')
 
 ORG = {"@type": "ProfessionalService", "@id": BASE + "/#organization", "name": "autoants",
-       "alternateName": "automated assistants", "legalName": "AutoAnts, LLC", "url": BASE + "/",
+       "alternateName": "automated assistants", "legalName": "AutoAnts LLC", "url": BASE + "/",
        "logo": BASE + "/brand/2026/web/icon-512.png", "email": "hello@autoants.com",
        "telephone": "+1-504-499-1194",
        "areaServed": [{"@type": "City", "name": "New Orleans"}, {"@type": "City", "name": "Metairie"},

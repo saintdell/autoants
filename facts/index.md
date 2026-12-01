@@ -8,7 +8,7 @@ The short version, kept in one place. Checked 2026-11-30.
 
 ## Name
 
-autoants, short for "automated assistants". Legal name: AutoAnts, LLC.
+autoants, short for "automated assistants". Legal name: AutoAnts LLC.
 
 ## Founder
 
