@@ -8,7 +8,7 @@ I'm Lane Davis II, an AI consultant in New Orleans and the founder of autoants. 
 
 **Lane Davis II** Founder, autoants [(504) 499-1194](tel:+15044991194)
 
-[Start with the AI Opportunity Assessment](https://autoants.com/assessment/?src=ai-consultant-page)
+[Start with the AI Opportunity Assessment](https://autoants.com/assessment/?ref=ai-consultant-page)
 
 $500 flat, credited toward setup if you go ahead within 60 days. Not sure yet? [Take the 2-minute readiness check.](https://autoants.com/readiness/)
 
@@ -18,7 +18,7 @@ I look at how your week actually runs: how calls come in, how jobs get quoted, b
 
 - **Who:** Lane Davis II, founder of autoants (AutoAnts, LLC). One person, start to finish.
 - **Where:** New Orleans, Metairie, Kenner and the rest of Orleans and Jefferson parishes. In person or by phone.
-- **Starts with:** The [AI Opportunity Assessment](https://autoants.com/assessment/?src=ai-consultant-page), $500 flat.
+- **Starts with:** The [AI Opportunity Assessment](https://autoants.com/assessment/?ref=ai-consultant-page), $500 flat.
 - **You get:** A recorded 45-minute interview, a bound, printed report, a 30-minute walkthrough and a 90-day re-check.
 - **After that:** Anything I set up is quoted as a flat price first. Nothing starts without your OK. Never hourly.
 - **Contact:** [(504) 499-1194](tel:+15044991194) · [hello@autoants.com](mailto:hello@autoants.com)
@@ -31,7 +31,7 @@ I look at how your week actually runs: how calls come in, how jobs get quoted, b
 - **A short plan you can start without me,** and 3–7 ready-made AI tools you could set up yourself.
 - **A four-week rollout** on the last page, so the report is the start of the work, not a file for a drawer.
 
-Pages from a sample report for a made-up HVAC company are on the page. Every name and number in it is fictional; your report is built from your own. [See everything in the assessment](https://autoants.com/assessment/?src=ai-consultant-page)
+Pages from a sample report for a made-up HVAC company are on the page. Every name and number in it is fictional; your report is built from your own. [See everything in the assessment](https://autoants.com/assessment/?ref=ai-consultant-page)
 
 ## The four-week rollout
 
@@ -70,8 +70,8 @@ About 90 days after the report, I run the same checks again, the same way, and a
 
 **Do you promise results?** No. The report shows what I found and what each fix is worth in your own numbers. What happens after that depends on your business, and I won't promise an outcome I can't control.
 
-[Start with the AI Opportunity Assessment](https://autoants.com/assessment/?src=ai-consultant-page)
+[Start with the AI Opportunity Assessment](https://autoants.com/assessment/?ref=ai-consultant-page)
 
-Questions first? [Book a free 15-minute call.](https://autoants.com/?interest=Free%2015-minute%20call&src=ai-consultant-page#contact)
+Questions first? [Book a free 15-minute call.](https://autoants.com/?interest=Free%2015-minute%20call&ref=ai-consultant-page#contact)
 
 Lane Davis II, founder, autoants · New Orleans
