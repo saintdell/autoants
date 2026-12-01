@@ -16,7 +16,7 @@ $500 flat, credited toward setup if you go ahead within 60 days. Not sure yet? [
 
 I look at how your week actually runs: how calls come in, how jobs get quoted, booked, followed up and paid, and where your own hours go. Then I tell you where AI tools save time or win work, and where they don't. You decide what to do. If you want help, I set it up.
 
-- **Who:** Lane Davis II, founder of autoants (AutoAnts, LLC). One person, start to finish.
+- **Who:** Lane Davis II, founder of autoants (AutoAnts LLC). One person, start to finish.
 - **Where:** New Orleans, Metairie, Kenner and the rest of Orleans and Jefferson parishes. In person or by phone.
 - **Starts with:** The [AI Opportunity Assessment](https://autoants.com/assessment/?ref=ai-consultant-page), $500 flat.
 - **You get:** A recorded 45-minute interview, a bound, printed report, a 30-minute walkthrough and a 90-day re-check.
