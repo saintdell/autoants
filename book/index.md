@@ -23,7 +23,7 @@ autoants is AI consulting for local businesses. It starts with the AI Opportunit
 ## What happens next
 
 1. The free call, if you want one: is the assessment worth it for your business? You talk with Lane Davis II, the founder, a person.
-2. The assessment: a one-on-one interview, in person or over Zoom, then a bound, printed report and a walkthrough. Yours to keep, even if you never hire autoants.
+2. The assessment: a one-on-one interview, in person or over Zoom, then a bound, printed report and a walkthrough. Yours to keep, either way.
 3. autoants sets up what the report recommends. The report can point to Get Found + AI Front Desk, $1,250 a month + $1,250 setup. The $500 counts toward setup within 60 days. [Every price](https://autoants.com/prices/).
 
 Nothing is charged until you see the price in writing. We don't promise calls, rankings or jobs.
