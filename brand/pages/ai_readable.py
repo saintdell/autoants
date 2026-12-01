@@ -52,7 +52,9 @@ TWINS = [
      ("For business buyers", "the AI upside review before you close and the 100-day plan after, for buyers of home-service companies")),
     ("larger-companies/index.html", "larger-companies/index.md", "main", set(), set(),
      ("For larger companies", "AI consulting for larger companies and multi-location operations: the assessment scoped to the company, "
-      "Operations Math, custom builds quoted flat, custom AI assistants and AI setup for teams, inside the systems they already run")),
+      "Operations Math, custom builds quoted flat, back-office work for companies with an accounting or office staff "
+      "(supplier bills, payment reminders, insurance certificates and paperwork, software bills), custom AI assistants and "
+      "AI setup for teams, inside the systems they already run")),
     ("tested/index.html", "tested/index.md", "main", set(), set(),
      ("How we test it", "the test calls our phone assistant must pass before it answers, and the latest results")),
     ("ai-index/2026-11/index.html", "ai-index/2026-11/index.md", "body", set(), set(),

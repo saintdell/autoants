@@ -22,7 +22,21 @@ The [AI Opportunity Assessment](https://autoants.com/assessment/) looks at where
 
 The [published prices](https://autoants.com/prices/) are for owner-run shops (up to 15 trucks). Larger and multi-location companies are quoted after the assessment.
 
-## 3. It works with what you already have
+## 3. Back office, for companies with an accounting or office staff
+
+If people in your office key in bills, chase paperwork and answer the same questions every week, these are jobs the assessment can look at. Each one is quoted flat after the assessment. Nothing is paid or posted to your books, and nothing goes to your customers or suppliers in wording a person on your side hasn't approved.
+
+- **Supplier bills that don't match:** a price above the quote or the purchase order, a price change since the last order, the same bill sent twice, and a bill whose payment details changed. That last one is held so someone calls the supplier at the number you already have. Done by the supplier invoice reader, which turns emailed bills into one sheet and a QuickBooks bill file, and the supplier invoice check, which compares each line with your quotes and purchase orders.
+- **Getting paid:** polite reminders on your unpaid invoices, in your company's name, with your own pay link, on a schedule and in wording you approve. They stop when the invoice shows paid or the customer replies. Done by the invoice reminders. [See the reminders](https://autoants.com/demo/invoice-follow-up/).
+- **Supplier and subcontractor paperwork:** insurance certificates read from the emails they arrive in, every expiration date in one list and on your calendar, and a reminder email drafted for your staff to send before one lapses. Missing paperwork, such as a W-9, followed up with a checklist that lists only what's still open. Done by the certificate tracker and the checklist chaser. They report the dates; they don't judge coverage.
+- **Contract and renewal dates:** software renewals coming up soon are listed in the bill review below. Keeping track of your other contract dates is a custom build, quoted after the assessment. It tracks dates only. We don't review what a contract says.
+- **Staff questions answered from your own policies:** your written procedures and policies loaded into the AI tool your team already uses, on your own account, and tested on real past questions before hand-over. A custom AI assistant, quoted flat after the assessment.
+- **Supplier and customer records in one place you own:** what lives in inboxes and spreadsheets brought into one sheet in your own account, each row linked to the email or file it came from, with anything unsure set aside for a person to check. Quoted after the assessment.
+- **Software and service bills you may be overpaying:** who you pay for what, from your statements and invoices, with duplicates, overlapping tools and unused seats flagged and a keep, reduce or cancel suggestion on each. You make every change from your own accounts; we never log in to them. Done by the bill review.
+
+Not part of it: paying bills, payroll or HR records, and reviewing contracts.
+
+## 4. It works with what you already have
 
 autoants works inside the systems you already run. It doesn't replace them, and it doesn't replace an ERP. Today it reads Jobber, Housecall Pro, ServiceTitan and QuickBooks by export. A live connection to these isn't built yet, so none is promised. [What it connects to](https://autoants.com/works-with/).
 
