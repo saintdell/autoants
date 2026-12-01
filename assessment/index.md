@@ -103,7 +103,7 @@ No. You keep every account. For the assessment I only need the conversation and 
 
 **What happens after the report?**
 
-You keep it. If you want help carrying it out, I quote a flat price first, and nothing starts without your OK. After that, I keep watching new AI tools and tell you about the ones worth using. That part is included.
+You keep it. If you want help carrying it out, I quote a flat price first, and nothing starts without your OK.
 
 Lane Davis II Founder, autoants · New Orleans
 
