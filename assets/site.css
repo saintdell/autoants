@@ -145,3 +145,11 @@ main.about.bio > *{grid-column:auto}
   main.about.bio > .bio-side{grid-column:1;grid-row:1 / span 2}
   main.about.bio > .bio-main{grid-column:2;grid-row:2}
 }
+/* 2026-12-02 (Lane): About - photo and credentials on the right, story on the left (desktop) */
+@media (min-width:1000px){
+  main.about.bio{grid-template-columns:minmax(0,1fr) 340px}
+  main.about.bio > .bio-head{grid-column:1}
+  main.about.bio > .bio-main{grid-column:1}
+  main.about.bio > .bio-side{grid-column:2}
+}
+@media (min-width:1000px){main.about.bio{grid-template-columns:minmax(0,760px) 340px;justify-content:space-between}}
