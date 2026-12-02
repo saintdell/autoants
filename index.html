@@ -415,6 +415,21 @@
   .hero2 .path span{padding:4px 10px}
   .hero2 .stack{margin-top:16px}
   @media (max-width:1700px) and (min-width:981px){.hero2 .three{gap:6px;margin:12px 0}.hero2 .lead.keep{margin-top:0}}
+  /* 2026-12-02 (Lane: "build it"): the report as a layered stack, cover on top */
+  .rstack-fig{margin:0}
+  .rstack{position:relative;display:block;aspect-ratio:1210/935;margin:28px 40px 44px 8px}
+  .rstack img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:6px;box-shadow:0 1px 0 rgba(0,0,0,.08),0 28px 60px -24px rgba(0,0,0,.45);transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+  .rstack .p3{transform:translate(34px,30px) rotate(4deg)}
+  .rstack .p2{transform:translate(17px,15px) rotate(2deg)}
+  .rstack .p1{transform:rotate(-1.5deg)}
+  @media (hover:hover){
+    .rstack:hover .p3{transform:translate(64px,44px) rotate(7deg)}
+    .rstack:hover .p2{transform:translate(32px,22px) rotate(3.5deg)}
+    .rstack:hover .p1{transform:translate(-6px,-6px) rotate(-3deg)}
+  }
+  #assessment .rstack-fig figcaption{color:#9fb8aa;font-size:13px}
+  @media (max-width:760px){.rstack{margin:20px 30px 34px 4px}.rstack .p3{transform:translate(20px,18px) rotate(4deg)}.rstack .p2{transform:translate(10px,9px) rotate(2deg)}}
+  @media (prefers-reduced-motion:reduce){.rstack img{transition:none}}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rise{opacity:1;transform:none;transition:none}.tab.on .bar{animation:none;width:100%}}
 
   @media (max-width:980px){
@@ -480,26 +495,6 @@
   <p class="by">Lane Davis II, founder of autoants</p>
 </div></div>
 
-<section id="sample" class="tight" style="padding-top:112px"><div class="wrap split">
-  <div class="rise"><div class="eyebrow">What you get</div><h2>The assessment report, page by page.</h2>
-    <p class="intro">Three pages from a sample report, for a made-up business.</p>
-    <p class="intro"><a class="tlink" href="assessment/">More about the assessment</a></p></div>
-  <div class="peek rise">
-    <a href="assessment/"><img src="assessment/img/sample-cover.jpg" alt="Sample assessment report, the cover" width="1210" height="935" loading="lazy"><span><b>The cover</b>Your business, bound and printed.</span></a>
-    <a href="assessment/"><img src="assessment/img/sample-leak-map.jpg" alt="Sample assessment report, where calls, jobs and hours slip" width="1210" height="935" loading="lazy"><span><b>Where it slips</b>Where calls, jobs and hours get lost.</span></a>
-    <a href="assessment/"><img src="assessment/img/sample-money.jpg" alt="Sample assessment report, what the fixes are worth after costs" width="1210" height="935" loading="lazy"><span><b>What it's worth</b>Each fix in your own numbers, after costs.</span></a>
-  </div>
-</div>
-<div class="wrap"><p class="fine" style="margin-top:14px">Sample report for a made-up business.</p></div></section>
-
-
-
-
-
-
-
-
-
 <section id="assessment" class="band"><div class="wrap aoa">
   <div class="rise">
     <div class="eyebrow">Paid · $500 flat</div>
@@ -514,7 +509,11 @@
     <p class="cost"><b>$500</b>credited toward setup if you go ahead within 60 days. If your numbers say a build isn't worth it, the report says so.</p>
     <div class="ctas" style="margin-top:24px"><a class="btn" href="https://buy.stripe.com/aFa5kD7xa6U80IxaORaIM01">Book it · $500</a><a class="tlink" href="assessment/">See what's in it</a></div>
   </div>
-  <figure class="rise"><img src="assessment/img/sample-summary.jpg" alt="A sample page of the AI Opportunity Assessment report, for a made-up business" loading="lazy"><figcaption>Sample report page, made-up business.</figcaption></figure>
+  <figure class="rise rstack-fig"><a class="rstack" href="assessment/" aria-label="See the sample assessment report">
+    <img class="p3" src="assessment/img/sample-money.jpg" alt="" loading="lazy">
+    <img class="p2" src="assessment/img/sample-leak-map.jpg" alt="" loading="lazy">
+    <img class="p1" src="assessment/img/sample-cover.jpg" alt="The cover of a sample AI Opportunity Assessment report, for a made-up business" loading="lazy">
+  </a><figcaption>Sample report, made-up business. The cover, where it slips, and what it's worth.</figcaption></figure>
 </div></section>
 
 <section id="built"><div class="wrap split">
@@ -697,6 +696,6 @@
 (function(){var n=document.querySelector('.navbar');if(!n)return;function f(){n.classList.toggle('at-top',window.scrollY<8)}f();addEventListener('scroll',f,{passive:true});})();
 </script>
 <script src="/assets/v.js" defer></script>
-<div class="mbar"><a class="b" href="#contact" data-interest="Free 15-minute call">Book a free 15-minute call</a><a class="c" href="tel:+15044991194">Call</a></div>
+<div class="mbar"><a class="b" href="#contact" data-interest="Free 15-minute call">Book a free call</a><a class="c" href="tel:+15044991194">Call (504) 499-1194</a></div>
 </body>
 </html>
