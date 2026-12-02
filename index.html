@@ -407,7 +407,7 @@
     body{padding-bottom:76px}
   }
   /* 2026-12-02 (Lane): the staying-ahead quote set like the founder statement, above the form */
-  #contact .cquote{text-align:center;padding:8px 0 56px;margin-bottom:56px;border-bottom:1px solid rgba(255,255,255,.18)}
+  #contact .cquote{text-align:center;padding-top:8px;padding-bottom:56px;margin-bottom:56px;border-bottom:1px solid rgba(255,255,255,.18)}
   #contact .cquote blockquote{font:400 clamp(28px,3vw,48px)/1.2 var(--serif);letter-spacing:-.015em;color:#fff;text-wrap:balance;max-width:28em;margin:0 auto}
   #contact .cquote .by{margin-top:22px;font:500 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#cfe0d6}
   /* keep the Book button above the fold on laptops with the path line added */
@@ -506,6 +506,20 @@
   #assessment .covers .sometimes b{color:#fff}
   #assessment .covers .more-info{border-left:3px solid #e6ece7;padding-left:18px}
   #assessment .covers .more-info b{display:block;font:400 24px/1.3 var(--serif);margin-bottom:8px}
+  /* 2026-12-02 (Lane: "better style the quote section"): an editorial pull quote - big quote mark, a measured column, the author with his face */
+  .statement{padding:120px 0 104px}
+  .statement .wrap,#contact .cquote{position:relative;text-align:center}
+  .qmark{display:block;font:400 clamp(96px,9vw,150px)/.6 var(--serif);color:var(--forest);height:.45em;margin:0 auto 6px;opacity:.9}
+  #contact .qmark{color:#e6ece7;opacity:.55}
+  #contact .cquote{padding-top:48px!important}
+  .statement blockquote{font-size:clamp(28px,2.7vw,44px)!important;line-height:1.28!important;max-width:24em;margin:0 auto;text-wrap:balance}
+  #contact .cquote blockquote{font-size:clamp(26px,2.4vw,40px);line-height:1.3;max-width:26em}
+  .statement .by,#contact .cquote .by{display:inline-flex;align-items:center;gap:14px;margin-top:34px;text-align:left;font:400 15px/1.35 var(--sans);letter-spacing:0;text-transform:none;color:var(--muted)}
+  .statement .by img,#contact .cquote .by img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:50% 20%}
+  .statement .by b,#contact .cquote .by b{display:block;font-weight:600;color:var(--ink)}
+  #contact .cquote .by{color:#cfe0d6}
+  #contact .cquote .by b{color:#fff}
+  .statement .wrap::after{content:"";display:block;width:64px;height:2px;background:var(--forest);margin:44px auto 0;opacity:.5}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rise{opacity:1;transform:none;transition:none}.tab.on .bar{animation:none;width:100%}}
 
   @media (max-width:980px){
@@ -566,9 +580,9 @@
   <li>Taking my first clients now</li><li>Based in New Orleans</li><li>Flat prices, in writing before any work starts</li>
 </ul></div></div>
 
-<div class="statement"><div class="wrap rise">
+<div class="statement"><div class="wrap rise"><span class="qmark" aria-hidden="true">&ldquo;</span>
   <blockquote>I started autoants because I saw a big opportunity. AI capabilities have exploded in recent months, but most owners and their teams haven't had time to find out what AI can do for them. Getting them up to speed is the work I want to do.</blockquote>
-  <p class="by">Lane Davis II, founder of autoants</p>
+  <p class="by"><img src="assets/lane-davis-264.jpg" alt="" width="52" height="52"><span><b>Lane Davis II</b>Founder, autoants · New Orleans</span></p>
 </div></div>
 
 <section id="assessment" class="band"><div class="wrap aoa">
@@ -658,7 +672,7 @@
   </div>
 </div></section>
 
-<section id="contact" class="band"><div class="wrap cquote"><blockquote>Think of me as an employee with an eye on the future. How are you staying ahead of the competition in the age of superintelligence? You're busy running your business. You need someone monitoring AI advancements and advising you accordingly.</blockquote><p class="by">Lane Davis II, founder of autoants</p></div><div class="wrap split">
+<section id="contact" class="band"><div class="wrap cquote"><span class="qmark" aria-hidden="true">&ldquo;</span><blockquote>Think of me as an employee with an eye on the future. How are you staying ahead of the competition in the age of superintelligence? You're busy running your business. You need someone monitoring AI advancements and advising you accordingly.</blockquote><p class="by"><img src="assets/lane-davis-264.jpg" alt="" width="52" height="52"><span><b>Lane Davis II</b>Founder, autoants · New Orleans</span></p></div><div class="wrap split">
   <div class="rise"><div class="eyebrow">Get started</div><h2>Book a free 15&#8209;minute call.</h2>
     <p class="intro" id="contactIntro">Three fields. I'll set up a free 15-minute call, or book your assessment if you're ready. You hear back from me, a person, within one business day.</p>
     <p class="callnow">Rather talk now? Call <a href="tel:+15044991194">(504) 499-1194</a>.</p>
@@ -785,7 +799,7 @@
 // report flip-stack: the "What the report covers" item in the middle of the screen brings its page to the top; tap the stack to flip forward
 (function(){var st=document.querySelector('.rflip');if(!st)return;var pages=[].slice.call(st.querySelectorAll('.rs')),items=[].slice.call(document.querySelectorAll('#assessment .rcov li')),k=0;
  function show(n){k=Math.max(0,Math.min(pages.length-1,n));pages.forEach(function(p,i){var d=i-k;p.classList.toggle('gone',d<0);
-   p.style.zIndex=String(20-Math.abs(d));p.style.transform=d<0?'translate(-6%,-18%) rotate(-7deg)':'translate('+(d*2.2)+'%,'+(d*2.6)+'%) rotate('+(d%2?1.4:-1)*Math.min(d,3)*.8+'deg) scale('+(1-d*.025)+')';});
+   var dd=Math.min(d,3);p.style.zIndex=String(20-Math.abs(d));p.style.opacity=d>3?'0':'';p.style.transform=d<0?'translate(-6%,-18%) rotate(-7deg)':'translate('+(dd*1.6)+'%,'+(dd*2.4)+'%) rotate('+(d%2?1.2:-.8)*dd+'deg) scale('+(1-dd*.02)+')';});
    items.forEach(function(li,i){li.classList.toggle('on',i===k)});}
  var phone=matchMedia('(max-width:980px)').matches;
  if(phone){var fig=st.closest('figure'),ol=document.querySelector('#assessment .rcov');if(fig&&ol)ol.parentNode.insertBefore(fig,ol);}
