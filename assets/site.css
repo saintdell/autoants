@@ -111,3 +111,11 @@ main{padding-top:12px}
 .sn .navphone{font:600 16px var(--sans);color:var(--forest);text-decoration:none;white-space:nowrap}
 .sn .links{gap:36px}
 @media (max-width:1180px){.sn .navphone{display:none}}
+
+/* About: background facts */
+.bg{display:grid;grid-template-columns:max-content 1fr;gap:6px 28px;margin:6px 0 14px;max-width:62ch}
+.bg dt{grid-column:1;font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--forest);padding-top:5px}
+.bg dd{grid-column:2;margin:0;font-size:17px}
+.bg dt:not(:first-child){margin-top:14px}
+.bg dt:not(:first-child)+dd{margin-top:14px}
+@media (max-width:600px){.bg{grid-template-columns:1fr}.bg dt,.bg dd{grid-column:1}.bg dt:not(:first-child)+dd{margin-top:0}}
