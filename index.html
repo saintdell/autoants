@@ -479,6 +479,27 @@
   .rstack.red.wait .rs{opacity:0}
   .rstack.red.go:hover .rs{animation:none}
   @media (prefers-reduced-motion:reduce){.rstack.red.go .rs,.rstack.red.go .rs-redact{animation:none}.rstack.red.wait .rs{opacity:1}}
+  /* 2026-12-02 (Lane): a stack of report pages the visitor scrolls through; each "What the report covers" item flips to its page */
+  #assessment .aoa{align-items:start}
+  #assessment .covers{margin-top:56px;padding-top:36px;border-top:1px solid rgba(255,255,255,.18)}
+  #assessment .covers ol.rcov{display:block;grid-template-columns:none}
+  #assessment .covers ol.rcov li{padding:22px 0 22px 0;border-top:1px solid rgba(255,255,255,.14);opacity:.45;transition:opacity .3s}
+  #assessment .covers ol.rcov li.on{opacity:1}
+  .rflip-fig{margin:0}
+  .rflip{position:relative;aspect-ratio:1210/935;cursor:pointer}
+  .rflip .rs{position:absolute;inset:0;background:#fbfaf7;border-radius:6px;padding:4.5% 5.5% 3.5%;display:flex;flex-direction:column;gap:3%;box-shadow:0 1px 0 rgba(0,0,0,.08),0 26px 56px -24px rgba(0,0,0,.5);transition:transform .6s cubic-bezier(.2,.7,.2,1),opacity .5s;color:var(--ink);overflow:hidden;will-change:transform}
+  .rflip .rs.gone{opacity:0;pointer-events:none}
+  .rflip .rs-redact{margin-top:auto}
+  .rflip .rs-redact+.rs-foot{margin-top:2%}
+  .rs-big{display:flex;gap:6%;align-items:flex-end}.rs-big i{height:clamp(18px,2.4vw,40px)!important;background:var(--forest)!important}
+  .rs-weeks{display:grid;grid-template-columns:1fr 1fr;gap:4%}.rs-weeks div{border:1px solid #e2ded6;border-radius:4px;padding:4%;display:flex;flex-direction:column;gap:6px}.rs-weeks b{font:600 clamp(8px,.8vw,12px) var(--sans);color:var(--forest)}
+  .rs-table.refs i:first-child{background:#9aa39d}
+  .rflip-fig figcaption{color:#9fb8aa;font-size:13px;margin-top:18px}
+  @media (min-width:981px){#assessment .rflip-fig{position:sticky;top:120px}}
+  @media (max-width:980px){#assessment .rflip-fig{position:sticky;top:76px;z-index:2;margin-top:8px}#assessment .covers ol.rcov li{min-height:0}}
+  #assessment .covers ol.rcov li{padding-left:0}
+  #assessment .covers ol.rcov li::before{display:none}
+  @media (max-width:980px){#assessment .covers .rflip-fig{position:sticky;top:72px;z-index:3;margin:0 0 18px;background:var(--forest);padding:8px 0 10px}#assessment .covers .rflip-fig figcaption{display:none}}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rise{opacity:1;transform:none;transition:none}.tab.on .bar{animation:none;width:100%}}
 
   @media (max-width:980px){
@@ -557,11 +578,9 @@
     </ul>
     <p class="cost"><b>$500</b>credited toward setup if you go ahead within 60 days. If your numbers say a build isn't worth it, the report says so.</p>
     <div class="ctas" style="margin-top:24px"><a class="btn" href="https://buy.stripe.com/aFa5kD7xa6U80IxaORaIM01">Book it · $500</a><a class="tlink" href="assessment/">See what's in it</a></div>
-  </div>
-  <figure class="rise rstack-fig"><a class="rstack red" href="assessment/" aria-label="See how the assessment report is laid out"><div class="rs p3"><div class="rs-tabs"><span>Summary</span><span>Findings</span><span class=on>Market</span><span>Recommendation</span><span>Plan</span></div><p class="rs-title">Your market and competitors, side by side</p><div class="rs-bars"><i style="width:92%"></i><i style="width:78%"></i><i style="width:85%"></i><i style="width:60%"></i></div><div class="rs-table"><div><i style="width:34%"></i><i style="width:18%"></i><i style="width:22%"></i></div><div><i style="width:34%"></i><i style="width:18%"></i><i style="width:22%"></i></div><div><i style="width:34%"></i><i style="width:18%"></i><i style="width:22%"></i></div><div><i style="width:34%"></i><i style="width:18%"></i><i style="width:22%"></i></div><div><i style="width:34%"></i><i style="width:18%"></i><i style="width:22%"></i></div></div><div class="rs-foot"><b>autoants</b><span>AI Opportunity Assessment · confidential</span></div></div><div class="rs p2"><div class="rs-tabs"><span>Summary</span><span class=on>Findings</span><span>Market</span><span>Recommendation</span><span>Plan</span></div><p class="rs-title">Where calls and work slip</p><div class="rs-flow"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rs-bars"><i style="width:95%"></i><i style="width:88%"></i><i style="width:70%"></i><i style="width:91%"></i><i style="width:64%"></i><i style="width:80%"></i></div><div class="rs-foot"><b>autoants</b><span>AI Opportunity Assessment · confidential</span></div></div><div class="rs p1"><div class="rs-tabs"><span>Summary</span><span>Findings</span><span>Market</span><span class=on>Recommendation</span><span>Plan</span></div><p class="rs-title">What each fix is worth, after costs</p><div class="rs-chart"><span style="height:38%"></span><span style="height:56%"></span><span class="neg" style="height:18%"></span><span class="tot" style="height:82%"></span></div><div class="rs-bars"><i style="width:90%"></i><i style="width:76%"></i><i style="width:84%"></i><i style="width:58%"></i></div><div class="rs-redact">Redacted. Yours is written from your interview.</div><div class="rs-foot"><b>autoants</b><span>AI Opportunity Assessment · confidential</span></div></div></a><figcaption>Real page titles from the report, details redacted. Yours is written from your interview.</figcaption></figure>
-</div><div class="wrap covers rise">
+  <div class="covers">
   <h3>What the report covers</h3>
-  <ol>
+  <ol class="rcov">
     <li><b>Summary</b>The short answer, and what the fixes worth doing add up to, by the numbers.</li>
     <li><b>Findings</b>How you're found and answered today: your website, listings, reviews, what AI assistants say about you, and where calls and work slip.</li>
     <li><b>Market</b>Your competitors side by side, your local market, and rule changes in your field.</li>
@@ -571,7 +590,9 @@
   </ol>
   <p class="more-info">Before we meet, I read what's public about your business. The interview fills in the rest: the more you share about your numbers, your software and how work moves through your office, the more complete and accurate the report.</p>
 </div>
-</section>
+  </div>
+  <figure class="rflip-fig"><div class="rflip" role="img" aria-label="The six parts of the report, with titles shown and details redacted"><div class="rs" data-i="0"><div class="rs-tabs"><span class=on>Summary</span><span>Findings</span><span>Market</span><span>Recommendation</span><span>Plan</span><span>Reference</span></div><p class="rs-title">The short answer</p><div class="rs-big"><i style="width:38%"></i><i style="width:24%"></i></div><div class="rs-bars"><i style="width:94%"></i><i style="width:82%"></i><i style="width:88%"></i><i style="width:61%"></i></div><div class="rs-redact">Redacted. Yours is written from your interview.</div><div class="rs-foot"><b>autoants</b><span>AI Opportunity Assessment · confidential · page 2</span></div></div><div class="rs" data-i="1"><div class="rs-tabs"><span>Summary</span><span class=on>Findings</span><span>Market</span><span>Recommendation</span><span>Plan</span><span>Reference</span></div><p class="rs-title">Where calls and work slip</p><div class="rs-flow"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="rs-bars"><i style="width:95%"></i><i style="width:88%"></i><i style="width:70%"></i><i style="width:91%"></i><i style="width:64%"></i></div><div class="rs-redact">Redacted. Yours is written from your interview.</div><div class="rs-foot"><b>autoants</b><span>AI Opportunity Assessment · confidential · page 6</span></div></div><div class="rs" data-i="2"><div class="rs-tabs"><span>Summary</span><span>Findings</span><span class=on>Market</span><span>Recommendation</span><span>Plan</span><span>Reference</span></div><p class="rs-title">Your market and competitors, side by side</p><div class="rs-table"><div><i style="width:34%"></i><i style="width:18%"></i><i style="width:22%"></i></div><div><i style="width:34%"></i><i style="width:18%"></i><i style="width:22%"></i></div><div><i style="width:34%"></i><i style="width:18%"></i><i style="width:22%"></i></div><div><i style="width:34%"></i><i style="width:18%"></i><i style="width:22%"></i></div><div><i style="width:34%"></i><i style="width:18%"></i><i style="width:22%"></i></div></div><div class="rs-bars"><i style="width:86%"></i><i style="width:72%"></i></div><div class="rs-redact">Redacted. Yours is written from your interview.</div><div class="rs-foot"><b>autoants</b><span>AI Opportunity Assessment · confidential · page 19</span></div></div><div class="rs" data-i="3"><div class="rs-tabs"><span>Summary</span><span>Findings</span><span>Market</span><span class=on>Recommendation</span><span>Plan</span><span>Reference</span></div><p class="rs-title">What each fix is worth, after costs</p><div class="rs-chart"><span style="height:38%"></span><span style="height:56%"></span><span class="neg" style="height:18%"></span><span class="tot" style="height:82%"></span></div><div class="rs-bars"><i style="width:90%"></i><i style="width:76%"></i><i style="width:84%"></i></div><div class="rs-redact">Redacted. Yours is written from your interview.</div><div class="rs-foot"><b>autoants</b><span>AI Opportunity Assessment · confidential · page 29</span></div></div><div class="rs" data-i="4"><div class="rs-tabs"><span>Summary</span><span>Findings</span><span>Market</span><span>Recommendation</span><span class=on>Plan</span><span>Reference</span></div><p class="rs-title">Your first four weeks</p><div class="rs-weeks"><div><b>Week 1</b><i style="width:80%"></i><i style="width:62%"></i><i style="width:70%"></i></div><div><b>Week 2</b><i style="width:80%"></i><i style="width:62%"></i><i style="width:70%"></i></div><div><b>Week 3</b><i style="width:80%"></i><i style="width:62%"></i><i style="width:70%"></i></div><div><b>Week 4</b><i style="width:80%"></i><i style="width:62%"></i><i style="width:70%"></i></div></div><div class="rs-redact">Redacted. Yours is written from your interview.</div><div class="rs-foot"><b>autoants</b><span>AI Opportunity Assessment · confidential · page 35</span></div></div><div class="rs" data-i="5"><div class="rs-tabs"><span>Summary</span><span>Findings</span><span>Market</span><span>Recommendation</span><span>Plan</span><span class=on>Reference</span></div><p class="rs-title">Every figure, with its source and date</p><div class="rs-table refs"><div><i style="width:10%"></i><i style="width:52%"></i><i style="width:20%"></i></div><div><i style="width:10%"></i><i style="width:52%"></i><i style="width:20%"></i></div><div><i style="width:10%"></i><i style="width:52%"></i><i style="width:20%"></i></div><div><i style="width:10%"></i><i style="width:52%"></i><i style="width:20%"></i></div><div><i style="width:10%"></i><i style="width:52%"></i><i style="width:20%"></i></div><div><i style="width:10%"></i><i style="width:52%"></i><i style="width:20%"></i></div><div><i style="width:10%"></i><i style="width:52%"></i><i style="width:20%"></i></div></div><div class="rs-redact">Redacted. Yours is written from your interview.</div><div class="rs-foot"><b>autoants</b><span>AI Opportunity Assessment · confidential · page 42</span></div></div></div><figcaption>Real page titles from the report, details redacted. Scroll to flip through. Yours is written from your interview.</figcaption></figure>
+</div></section>
 
 <section id="built"><div class="wrap split">
   <div class="rise"><div class="eyebrow">Things I've built</div><h2>See the work before you decide.</h2>
@@ -760,6 +781,19 @@
  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
  st.classList.add('wait');
  new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){st.classList.remove('wait');st.classList.add('go');o.disconnect()}})},{threshold:.35}).observe(st);})();
+</script>
+<script>
+// report flip-stack: the "What the report covers" item in the middle of the screen brings its page to the top; tap the stack to flip forward
+(function(){var st=document.querySelector('.rflip');if(!st)return;var pages=[].slice.call(st.querySelectorAll('.rs')),items=[].slice.call(document.querySelectorAll('#assessment .rcov li')),k=0;
+ function show(n){k=Math.max(0,Math.min(pages.length-1,n));pages.forEach(function(p,i){var d=i-k;p.classList.toggle('gone',d<0);
+   p.style.zIndex=String(20-Math.abs(d));p.style.transform=d<0?'translate(-6%,-18%) rotate(-7deg)':'translate('+(d*2.2)+'%,'+(d*2.6)+'%) rotate('+(d%2?1.4:-1)*Math.min(d,3)*.8+'deg) scale('+(1-d*.025)+')';});
+   items.forEach(function(li,i){li.classList.toggle('on',i===k)});}
+ var phone=matchMedia('(max-width:980px)').matches;
+ if(phone){var fig=st.closest('figure'),ol=document.querySelector('#assessment .rcov');if(fig&&ol)ol.parentNode.insertBefore(fig,ol);}
+ show(0);
+ st.addEventListener('click',function(){show(k+1>=pages.length?0:k+1)});
+ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)show(items.indexOf(e.target))})},{rootMargin:phone?'-62% 0px -28% 0px':'-45% 0px -45% 0px'});items.forEach(function(li){io.observe(li)});}
+})();
 </script>
 </body>
 </html>
