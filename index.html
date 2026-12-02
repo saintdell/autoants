@@ -98,7 +98,8 @@
   .strip a{color:var(--ink);font-weight:600;text-decoration:none}
 
   .statement{padding:112px 0 0}
-  .statement blockquote{font:400 44px/1.18 var(--serif);letter-spacing:-.015em;max-width:none;text-wrap:pretty}
+  .statement blockquote{font:400 44px/1.18 var(--serif);letter-spacing:-.015em;max-width:none;text-wrap:balance;text-align:center;margin:0 auto}
+  .statement .by{text-align:center}
   @media (min-width:1280px){.statement blockquote{font-size:clamp(48px,3.3vw,60px)}}
   .statement blockquote em{font-style:italic;color:var(--forest)}
   .statement .by{margin-top:22px;font:500 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
@@ -225,6 +226,27 @@
   h1 .ln{display:block;white-space:nowrap}
   .hero > div:first-child{container-type:inline-size}
   .hero h1{font-size:min(86px,9.3cqi)}
+  /* 2026-12-02 (Lane): the report section reads top-down: heading and text across the top, the three pages full width below */
+  @media (min-width:981px){
+    #sample .split{grid-template-columns:1fr;row-gap:44px}
+    #sample .split > :first-child{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);column-gap:64px;padding-right:0}
+    #sample .split > :first-child > .eyebrow{grid-column:1;grid-row:1}
+    #sample .split > :first-child > h2{grid-column:1;grid-row:2;max-width:none}
+    #sample .split > :first-child > p:nth-of-type(1){grid-column:2;grid-row:1 / 3;align-self:end;max-width:none}
+    #sample .split > :first-child > p:nth-of-type(2){grid-column:2;grid-row:3}
+    #sample .peek{gap:28px}
+  }
+  /* 2026-12-02 (Lane): "lack of color" in Where I usually start: stone band, white cards, forest accents; heading follows on scroll */
+  #services{background:var(--band)}
+  #services .rows{border-top:0;display:flex;flex-direction:column;gap:16px}
+  #services .row{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--forest);border-radius:10px;padding:28px 30px;align-items:start}
+  #services .num{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;background:var(--forest);color:#fff;font:400 22px/1 var(--serif)}
+  #services .row h3{color:var(--forest)}
+  #services .row li::before{width:7px;height:7px;border-radius:50%;background:var(--mint);top:.62em}
+  #services .price b{color:var(--forest)}
+  #services .row:last-child{border-top-color:var(--mint)}
+  #services .row:last-child .num{background:var(--mint);color:var(--ink)}
+  @media (min-width:981px){#services .split > :first-child{position:sticky;top:120px;align-self:start}}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rise{opacity:1;transform:none;transition:none}.tab.on .bar{animation:none;width:100%}}
 
   @media (max-width:980px){
