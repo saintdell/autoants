@@ -550,6 +550,12 @@
   @media (max-width:980px){#assessment .covers .rflip-fig{background:var(--band)!important}}
   #assessment .wyg{margin:22px 0;padding:16px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);font-size:17px;line-height:1.6;color:var(--muted);max-width:40em}
   #assessment .wyg b{color:var(--ink)}
+  /* 2026-12-02 (Lane: "make the quote section smaller"): tighter band, smaller type, no closing rule */
+  .statement{padding:64px 0 60px!important}
+  .statement .qmark{font-size:clamp(64px,5.5vw,96px);margin-bottom:0}
+  .statement blockquote{font-size:clamp(22px,2vw,32px)!important;line-height:1.32!important;max-width:30em}
+  .statement .by{margin-top:22px!important}
+  .statement .wrap::after{display:none}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rise{opacity:1;transform:none;transition:none}.tab.on .bar{animation:none;width:100%}}
 
   @media (max-width:980px){
