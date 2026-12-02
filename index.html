@@ -430,6 +430,16 @@
   #assessment .rstack-fig figcaption{color:#9fb8aa;font-size:13px}
   @media (max-width:760px){.rstack{margin:20px 30px 34px 4px}.rstack .p3{transform:translate(20px,18px) rotate(4deg)}.rstack .p2{transform:translate(10px,9px) rotate(2deg)}}
   @media (prefers-reduced-motion:reduce){.rstack img{transition:none}}
+  /* 2026-12-02 (Lane): the report's sections, to show how thorough it is */
+  #assessment .covers{margin-top:56px;padding-top:40px;border-top:1px solid rgba(255,255,255,.18)}
+  #assessment .covers h3{font:400 30px/1.2 var(--serif);color:#fff;margin:0 0 22px}
+  #assessment .covers ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:22px 40px;counter-reset:c}
+  #assessment .covers li{counter-increment:c;color:#cfe0d6;font-size:16px;line-height:1.55;padding-top:14px;border-top:1px solid rgba(255,255,255,.18)}
+  #assessment .covers li b{display:block;color:#fff;font:600 17px var(--sans);margin-bottom:4px}
+  #assessment .covers li b::before{content:"0" counter(c) "  ";font:500 12px var(--mono);letter-spacing:.12em;color:#9fb8aa}
+  #assessment .covers .more-info{margin:30px 0 0;max-width:52em;color:#fff;font-size:18px;line-height:1.6}
+  @media (max-width:980px){#assessment .covers ol{grid-template-columns:1fr 1fr}}
+  @media (max-width:600px){#assessment .covers ol{grid-template-columns:1fr}}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rise{opacity:1;transform:none;transition:none}.tab.on .bar{animation:none;width:100%}}
 
   @media (max-width:980px){
@@ -514,7 +524,19 @@
     <img class="p2" src="assessment/img/sample-leak-map.jpg" alt="" loading="lazy">
     <img class="p1" src="assessment/img/sample-cover.jpg" alt="The cover of a sample AI Opportunity Assessment report, for a made-up business" loading="lazy">
   </a><figcaption>Sample report, made-up business. The cover, where it slips, and what it's worth.</figcaption></figure>
-</div></section>
+</div><div class="wrap covers rise">
+  <h3>What the report covers</h3>
+  <ol>
+    <li><b>Summary</b>The short answer, and what the fixes worth doing add up to, by the numbers.</li>
+    <li><b>Findings</b>How you're found and answered today: your website, listings, reviews, what AI assistants say about you, and where calls and work slip.</li>
+    <li><b>Market</b>Your competitors side by side, your local market, and rule changes in your field.</li>
+    <li><b>Recommendation</b>What to fix first, what each fix is worth after costs, and your options.</li>
+    <li><b>Plan</b>What starting looks like, how much of your time it takes, and the first four weeks.</li>
+    <li><b>Reference</b>The evidence and fine print. Every figure has its source and date.</li>
+  </ol>
+  <p class="more-info">Before we meet, I read what's public about your business. The interview fills in the rest: the more you share about your numbers, your software and how work moves through your office, the more complete and accurate the report.</p>
+</div>
+</section>
 
 <section id="built"><div class="wrap split">
   <div class="rise"><div class="eyebrow">Things I've built</div><h2>See the work before you decide.</h2>
