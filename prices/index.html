@@ -23,6 +23,18 @@
 .cmp dl{margin:0}.cmp dt{font-weight:700;font-size:13px;color:var(--muted);margin-top:8px;text-transform:uppercase;letter-spacing:.04em}
 .cmp dd{margin:2px 0 0}
 @media (max-width:640px){.cmp{grid-template-columns:1fr}}
+@media (min-width:1000px){
+  /* Lane 2026-12-02: "the prices page is formatted for an iphone": wider page and side-by-side plans on desktop; phones unchanged */
+  .wrap{max-width:1080px}
+  .lede{max-width:62ch}
+  .card.free p{max-width:none}
+  .prices.plans{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;align-items:start}
+  .prices.plans li{margin:0}
+  main > h2 + ul{columns:2;column-gap:48px}
+  main > h2 + ul li{break-inside:avoid;max-width:none}
+  details.included .prices{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  details.included .prices li{margin:0}
+}
 </style>
 <meta property="og:image" content="https://autoants.com/brand/2026/web/og-image.png">
 </head>
@@ -44,7 +56,7 @@
     <p class="lede">The first step is our AI Opportunity Assessment. After it, any work it points to is quoted as a flat price, in writing, before anything starts.</p>
 
     <div class="card free">
-      <p><b>It starts with our <a href="/assessment/">AI Opportunity Assessment</a>:</b> a one-on-one interview, in person or over Zoom, and a report on where AI belongs in your business, as a PDF and a bound copy. $500 flat, credited toward setup. <b>Questions first?</b> Book a free 15-minute call and I&rsquo;ll tell you plainly whether the assessment is worth it for you.</p>
+      <p><b>It starts with our <a href="/assessment/">AI Opportunity Assessment</a>:</b> a one-on-one interview, in person or over Zoom, and a report on where AI belongs in your business, as a PDF and a bound copy. $500 flat for an owner-run business, credited toward setup. Larger or multi-location? Scoped and quoted in writing first. <b>Questions first?</b> Book a free 15-minute call and I&rsquo;ll tell you plainly whether the assessment is worth it for you.</p>
       <div class="acts" style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn" href="/assessment/">See the assessment</a><a class="btn ghost-btn" href="/?interest=Free%2015-minute%20call#contact">Book a free 15-minute call</a></div>
     </div>
 
@@ -88,7 +100,7 @@
         <li><span class="name">New website</span><span class="amt">$2,500 once</span><span class="what">A page for everything you sell, up to 10 pages, built for you. You own it and your domain. Start Get Found or Get Found + AI Front Desk with it and it covers that plan's setup.</span></li>
         <!-- /plan:website -->
         <li><span class="name">Operations Math by autoants</span><span class="amt">$1,500 30-day pilot, credited to month one</span><span class="what">For big operations: routes, schedules, cutting and loads, planned from your own weeks. Then priced by the size of the operation, written into the agreement.</span></li>
-        <li><span class="name">The AI Opportunity Assessment</span><span class="amt">$500 flat</span><span class="what">A one-on-one interview, in person or over Zoom, recorded with your OK so nothing gets missed (usually about 45 minutes for an owner-run business; as long as a larger operation needs, scoped and quoted in writing before we start), then a bound, printed report with its own report number: what to fix first, in your own numbers, and how your market looks from public records. Quick wins prepared with your report, picked for your business: your Google profile wording, drafted replies to your reviews, and your customer emails redone, where they apply. Yours to keep. Credited toward setup if you continue within 60 days, up to the whole setup; any remainder comes off your first month. It becomes $750 after two reference clients with measured before-and-after numbers, then $1,000 after five. The assessment may conclude that a build isn't worth it.</span></li>
+        <li><span class="name">The AI Opportunity Assessment</span><span class="amt">$500 flat for an owner-run business; larger operations quoted in writing first</span><span class="what">A one-on-one interview, in person or over Zoom, recorded with your OK so nothing gets missed (usually about 45 minutes for an owner-run business; as long as a larger operation needs, scoped and quoted in writing before we start), then a bound, printed report with its own report number: what to fix first, in your own numbers, and how your market looks from public records. Quick wins prepared with your report, picked for your business: your Google profile wording, drafted replies to your reviews, and your customer emails redone, where they apply. Yours to keep. Credited toward setup if you continue within 60 days, up to the whole setup; any remainder comes off your first month. It becomes $750 after two reference clients with measured before-and-after numbers, then $1,000 after five. The assessment may conclude that a build isn't worth it.</span></li>
       </ul>
 
       <h2>After our first 3 shops</h2>
