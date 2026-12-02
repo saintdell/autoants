@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
-<title>Card Check · AutoAnts</title>
+<title>Card Check · autoants</title>
 <meta name="description" content="See how much a trades business leaves on the table with the card it uses now. Rewards math from card terms checked on the issuers' own pages.">
 <link rel="icon" href="/brand/2026/web/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/brand/2026/web/apple-touch-icon.png">
@@ -137,7 +137,7 @@ function render() {
     ${monthlySpend.materials_home_improvement > 0 ? `<p class="sub">Buying mostly at Lowe's? The Lowe's pro cards take 5% off there (not on Contractor Pack or volume pricing). It's a store discount, so it isn't in the math above.</p>` : ""}`;
 }
 $("f").addEventListener("input", render);
-$("foot").innerHTML = `Card terms checked ${table.checked_on} on each issuer's own page: ${table.cards.filter(c => !c.generic).map(c => `<a href="${c.source_url}" target="_blank" rel="noopener">${c.name}</a>`).join(", ")}. Terms change; we re-check before every review. This is arithmetic on published rewards rates, not advice on whether to open credit. AutoAnts takes no commission from any issuer. <a href="/">AutoAnts</a>.`;
+$("foot").innerHTML = `Card terms checked ${table.checked_on} on each issuer's own page: ${table.cards.filter(c => !c.generic).map(c => `<a href="${c.source_url}" target="_blank" rel="noopener">${c.name}</a>`).join(", ")}. Terms change; we re-check before every review. This is arithmetic on published rewards rates, not advice on whether to open credit. autoants takes no commission from any issuer. <a href="/">autoants</a>.`;
 render();
 </script>
 </body>
