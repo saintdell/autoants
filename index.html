@@ -247,6 +247,48 @@
   #services .row:last-child{border-top-color:var(--mint)}
   #services .row:last-child .num{background:var(--mint);color:var(--ink)}
   @media (min-width:981px){#services .split > :first-child{position:sticky;top:120px;align-self:start}}
+  /* 2026-12-02 (Lane): color in How it works: pale green band, four steps as connected cards */
+  #how{background:#dfe9e3;padding:96px 0}
+  #how .rows{border-top:0;display:grid;grid-template-columns:1fr;gap:16px;counter-reset:none;position:relative}
+  #how .row{background:var(--card);border:1px solid rgba(15,81,50,.18);border-radius:12px;padding:26px 26px 24px;grid-template-columns:1fr;gap:12px;position:relative}
+  #how .num{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:var(--forest);color:#fff;font:400 22px/1 var(--serif)}
+  #how .row h3{color:var(--forest);font-size:20px}
+  #how .row p{font-size:16px}
+  #how .price{position:absolute;top:34px;right:24px;margin:0;line-height:1.3;height:auto;background:var(--mint);color:var(--ink);font:600 13px var(--sans);padding:6px 12px;border-radius:999px;text-align:center}
+  #how .row:first-child .price{background:var(--forest);color:#fff}
+  @media (min-width:981px){
+    #how .split{grid-template-columns:1fr;row-gap:40px}
+    #how .split > :first-child{padding-right:0}
+    #how .rows{grid-template-columns:repeat(4,1fr);gap:22px}
+    #how .rows::before{content:"";position:absolute;left:48px;right:48px;top:50px;height:2px;background:var(--forest);opacity:.25;z-index:0}
+    #how .row{z-index:1}
+  }
+  /* 2026-12-02 (Lane): "a general lack of color... more forest green": forest bands for the facts strip, the assessment, the contact form and the footer */
+  .strip{background:var(--forest);border:0}
+  .strip ul{color:#dfe9e3}
+  .strip a{color:#fff}
+  #assessment,#contact{background:var(--forest);color:#e6ece7}
+  #assessment .eyebrow,#contact .eyebrow{color:var(--mint)}
+  #assessment h2,#contact h2{color:#fff}
+  #assessment h2 em{color:var(--mint)}
+  #assessment .intro,#contact .intro,#contact .callnow{color:#cfe0d6}
+  #contact .callnow a{color:#fff}
+  #contact .cform{color:var(--ink)}
+  #assessment .aoa ul{border-top-color:rgba(255,255,255,.18)}
+  #assessment .aoa li{color:#cfe0d6;border-bottom-color:rgba(255,255,255,.18)}
+  #assessment .aoa li::before{border-color:var(--mint)}
+  #assessment .cost{color:#cfe0d6}
+  #assessment .cost b{color:#fff}
+  #assessment .btn,#contact .cform button{background:var(--mint);color:#0b1712}
+  #assessment .btn:hover,#contact .cform button:hover{background:#5fe6be}
+  #assessment .tlink{color:#fff}
+  #assessment figcaption{color:#9fb8aa}
+  #assessment .aoa figure img{box-shadow:0 30px 70px rgba(0,0,0,.35)}
+  footer{background:#0b3d26;color:#b9cdc1;border-top:0}
+  footer h4{color:#fff}
+  footer a:hover{color:#fff}
+  footer .base{border-top-color:rgba(255,255,255,.15)}
+  footer .base a,footer p a{color:#fff!important}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rise{opacity:1;transform:none;transition:none}.tab.on .bar{animation:none;width:100%}}
 
   @media (max-width:980px){
@@ -407,19 +449,6 @@
   </div>
 </div></section>
 
-<section id="why" class="band"><div class="wrap split">
-  <div class="rise"><div class="eyebrow">Who's behind autoants</div><h2>A New Orleans company, and the person who answers for it.</h2></div>
-  <div class="who rise">
-    <img src="assets/lane-davis.jpg" alt="Lane Davis II" loading="lazy" width="800" height="1000">
-    <div>
-      <p style="margin-top:0"><b>I'm Lane Davis II.</b> I founded autoants in New Orleans. I sign off on every setup, and you deal with me directly, not a call center.</p>
-      <p><b>The name:</b> autoants is short for <b>auto</b>mated assist<b>ants</b>, AI that handles the small jobs while you're on the big ones.</p>
-      <p><b>What I won't do:</b> put claims on your site I can't back up, or sell you a tool that won't earn its keep. Sometimes the answer is "don't automate that."</p>
-      <p style="margin-top:20px"><a class="tlink" href="about-lane/">More about Lane</a></p>
-    </div>
-  </div>
-</div></section>
-
 <section id="faq"><div class="wrap split">
   <div class="rise"><div class="eyebrow">Questions</div><h2>What owners ask first.</h2><p class="intro"><a class="tlink" href="faq/">All the questions</a></p></div>
   <div class="faq rows rise">
@@ -453,7 +482,7 @@
 
 <footer><div class="wrap">
   <div class="cols">
-    <div><img src="brand/2026/autoants-logo.svg" alt="autoants" width="154" height="24" style="height:24px;width:auto;display:block;margin-bottom:14px"><p>autoants · AI consulting &amp; implementation · New Orleans.</p><p style="margin-top:10px">Free every week: <a href="who-we-help.html#permit-report" style="display:inline;color:var(--ink);font-weight:600">autoants weekly</a>, an email for local business owners.</p></div>
+    <div><img src="brand/2026/autoants-logo-reverse.svg" alt="autoants" width="154" height="24" style="height:24px;width:auto;display:block;margin-bottom:14px"><p>autoants · AI consulting &amp; implementation · New Orleans.</p><p style="margin-top:10px">Free every week: <a href="who-we-help.html#permit-report" style="display:inline;color:var(--ink);font-weight:600">autoants weekly</a>, an email for local business owners.</p></div>
     <div><h4>Work with me</h4><a href="services.html">Services</a><a href="prices/">Prices</a><a href="assessment/">AI Opportunity Assessment</a><a href="who-we-help.html">Who I help</a><a href="larger-companies/">Larger companies</a><a href="buyers/">Business buyers</a><a href="refer/">Refer a business</a></div>
     <div><h4>Straight answers</h4><a href="how-it-works/">How it works</a><a href="faq/">Questions</a><a href="never/">What it never does</a><a href="your-data/">Your data</a><a href="works-with/">What it connects to</a><a href="plain-terms/">Terms</a></div>
     <div><h4>Built here</h4><a href="ai-index/">AI Recommendation Index</a><a href="nola/">New Orleans guides</a><a href="hvac/">For HVAC companies</a><a href="plumbing/">For plumbers</a><a href="roofing/">For roofers</a><a href="electrical/">For electricians</a></div>
@@ -541,11 +570,8 @@
 </script>
 <script src="assets/newsletter-signup.js" defer></script>
 <script>
-// home page: the big lockup is the logo at the top; the nav wordmark fades in once it scrolls away (no logo shown twice)
-(function(){var l=document.querySelector('.logo.home-hide'),h=document.querySelector('.hero-lockup');if(!l||!h)return;
- if(!('IntersectionObserver' in window)){l.classList.add('show');return}
- var n=document.querySelector('.navbar');
- new IntersectionObserver(function(e){var top=e[0].isIntersecting;l.classList.toggle('show',!top);if(n)n.classList.toggle('at-top',top)},{threshold:0}).observe(h);})();
+// home page: the menu bar is see-through only at the very top; it gets its solid background once you scroll
+(function(){var n=document.querySelector('.navbar');if(!n)return;function f(){n.classList.toggle('at-top',window.scrollY<8)}f();addEventListener('scroll',f,{passive:true});})();
 </script>
 <script src="/assets/v.js" defer></script>
 </body>

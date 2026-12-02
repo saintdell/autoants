@@ -86,3 +86,10 @@ main{padding-top:12px}
   .sn-in,.sf-in{max-width:1680px;padding:0 64px}
   body .wrap{max-width:1680px;padding:0 64px 72px}
 }
+
+/* 2026-12-02 (Lane): more forest green: the shared footer is forest on every page */
+.sf{background:#0b3d26;color:#b9cdc1;border-top:0}
+.sf h4{color:#fff}
+.sf a:hover{color:#fff}
+.sf .base{border-top-color:rgba(255,255,255,.15)}
+.sf .base a{color:#fff}
