@@ -44,9 +44,9 @@
   .btn.sm{padding:10px 16px;font-size:15px}
   .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--rule)}
   .btn.ghost:hover{border-color:var(--ink);background:transparent}
-  .tlink{font-weight:600;text-decoration:none;border-bottom:2px solid var(--mint);padding-bottom:2px;transition:border-color .2s var(--ease)}
+  .tlink{font-weight:600;text-decoration:none;border-bottom:2px solid var(--forest);padding-bottom:2px;transition:border-color .2s var(--ease)}
   .tlink:hover{border-color:var(--forest)}
-  :focus-visible{outline:3px solid var(--mint);outline-offset:3px;border-radius:4px}
+  :focus-visible{outline:3px solid var(--forest);outline-offset:3px;border-radius:4px}
 
   /* nav */
   .navbar{position:sticky;top:0;z-index:40;background:rgba(247,245,240,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--rule)}
@@ -94,7 +94,7 @@
   .strip{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
   .strip ul{list-style:none;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px 28px;padding:20px 0;font-size:15px;color:var(--muted)}
   .strip li{display:flex;align-items:center;gap:10px}
-  .strip li::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--mint);flex:0 0 auto}
+  .strip li::before{content:"";width:10px;height:10px;border-radius:50%;background:#e6ece7;flex:0 0 auto}
   .strip a{color:var(--ink);font-weight:600;text-decoration:none}
 
   .statement{padding:112px 0 0}
@@ -242,10 +242,10 @@
   #services .row{background:var(--card);border:1px solid var(--rule);border-top:4px solid var(--forest);border-radius:10px;padding:28px 30px;align-items:start}
   #services .num{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;background:var(--forest);color:#fff;font:400 22px/1 var(--serif)}
   #services .row h3{color:var(--forest)}
-  #services .row li::before{width:7px;height:7px;border-radius:50%;background:var(--mint);top:.62em}
+  #services .row li::before{width:7px;height:7px;border-radius:50%;background:var(--forest);top:.62em}
   #services .price b{color:var(--forest)}
-  #services .row:last-child{border-top-color:var(--mint)}
-  #services .row:last-child .num{background:var(--mint);color:var(--ink)}
+  #services .row:last-child{border-top-color:var(--forest-deep)}
+  #services .row:last-child .num{background:#fff;color:var(--forest);box-shadow:inset 0 0 0 2px var(--forest)}
   @media (min-width:981px){#services .split > :first-child{position:sticky;top:120px;align-self:start}}
   /* 2026-12-02 (Lane): color in How it works: pale green band, four steps as connected cards */
   #how{background:#dfe9e3;padding:96px 0}
@@ -254,8 +254,8 @@
   #how .num{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:var(--forest);color:#fff;font:400 22px/1 var(--serif)}
   #how .row h3{color:var(--forest);font-size:20px}
   #how .row p{font-size:16px}
-  #how .price{position:absolute;top:34px;right:24px;margin:0;line-height:1.3;height:auto;background:var(--mint);color:var(--ink);font:600 13px var(--sans);padding:6px 12px;border-radius:999px;text-align:center}
-  #how .row:first-child .price{background:var(--forest);color:#fff}
+  #how .price{position:absolute;top:34px;right:24px;margin:0;line-height:1.3;height:auto;background:var(--forest);color:#fff;font:600 13px var(--sans);padding:6px 12px;border-radius:999px;text-align:center}
+  #how .row:first-child .price{background:var(--forest-deep);color:#fff}
   @media (min-width:981px){
     #how .split{grid-template-columns:1fr;row-gap:40px}
     #how .split > :first-child{padding-right:0}
@@ -268,20 +268,22 @@
   .strip ul{color:#dfe9e3}
   .strip a{color:#fff}
   #assessment,#contact{background:var(--forest);color:#e6ece7}
-  #assessment .eyebrow,#contact .eyebrow{color:var(--mint)}
+  #assessment .eyebrow,#contact .eyebrow{color:#e6ece7}
   #assessment h2,#contact h2{color:#fff}
-  #assessment h2 em{color:var(--mint)}
+  #assessment h2 em{color:#e6ece7}
   #assessment .intro,#contact .intro,#contact .callnow{color:#cfe0d6}
   #contact .callnow a{color:#fff}
   #contact .cform{color:var(--ink)}
   #assessment .aoa ul{border-top-color:rgba(255,255,255,.18)}
   #assessment .aoa li{color:#cfe0d6;border-bottom-color:rgba(255,255,255,.18)}
-  #assessment .aoa li::before{border-color:var(--mint)}
+  #assessment .aoa li::before{border-color:#e6ece7}
   #assessment .cost{color:#cfe0d6}
   #assessment .cost b{color:#fff}
-  #assessment .btn,#contact .cform button{background:var(--mint);color:#0b1712}
-  #assessment .btn:hover,#contact .cform button:hover{background:#5fe6be}
-  #assessment .tlink{color:#fff}
+  #assessment .btn,#contact .cform button{background:#f7f5f0;color:var(--forest)}
+  #assessment .btn:hover,#assessment .btn:focus-visible{background:#fff}
+  #contact .cform button{background:var(--forest);color:#fff}
+  #contact .cform button:hover{background:var(--forest-deep)}
+  #assessment .tlink{color:#fff;border-bottom-color:#e6ece7}
   #assessment figcaption{color:#9fb8aa}
   #assessment .aoa figure img{box-shadow:0 30px 70px rgba(0,0,0,.35)}
   footer{background:#0b3d26;color:#b9cdc1;border-top:0}

@@ -93,3 +93,6 @@ main{padding-top:12px}
 .sf a:hover{color:#fff}
 .sf .base{border-top-color:rgba(255,255,255,.15)}
 .sf .base a{color:#fff}
+
+/* 2026-12-02 (Lane: "I do not like the mint green"): focus ring and accents in forest, no mint */
+:focus-visible{outline-color:var(--forest)}
