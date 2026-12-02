@@ -467,6 +467,18 @@
   .rstack.red .p2{transform:translate(4.5%,-23%) rotate(1deg)}
   .rstack.red .p1{transform:rotate(-1deg)}
   @media (hover:hover){.rstack.red:hover .p3{transform:translate(11%,-50%) rotate(3deg)}.rstack.red:hover .p2{transform:translate(5.5%,-25.5%) rotate(1.6deg)}.rstack.red:hover .p1{transform:translate(-1%,1%) rotate(-1.6deg)}}
+  /* 2026-12-02 (Lane: the Succession Firm's stacking animation): pages drop and settle into the pile one after another, then the stamp presses on */
+  @keyframes rsSettle3{from{transform:translate(9%,-58%) rotate(-2deg);opacity:0}to{transform:translate(9%,-46%) rotate(2deg);opacity:1}}
+  @keyframes rsSettle2{from{transform:translate(4.5%,-35%) rotate(-3deg);opacity:0}to{transform:translate(4.5%,-23%) rotate(1deg);opacity:1}}
+  @keyframes rsSettle1{from{transform:translateY(-12%) rotate(-5deg);opacity:0}to{transform:rotate(-1deg);opacity:1}}
+  @keyframes rsPress{from{transform:rotate(-2deg) scale(1.35);opacity:0}to{transform:rotate(-2deg) scale(1);opacity:1}}
+  .rstack.red.go .p3{animation:rsSettle3 .9s cubic-bezier(.2,.7,.2,1) both}
+  .rstack.red.go .p2{animation:rsSettle2 .9s cubic-bezier(.2,.7,.2,1) .15s both}
+  .rstack.red.go .p1{animation:rsSettle1 .9s cubic-bezier(.2,.7,.2,1) .3s both}
+  .rstack.red.go .rs-redact{animation:rsPress .45s cubic-bezier(.2,.7,.2,1) 1.15s both}
+  .rstack.red.wait .rs{opacity:0}
+  .rstack.red.go:hover .rs{animation:none}
+  @media (prefers-reduced-motion:reduce){.rstack.red.go .rs,.rstack.red.go .rs-redact{animation:none}.rstack.red.wait .rs{opacity:1}}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rise{opacity:1;transform:none;transition:none}.tab.on .bar{animation:none;width:100%}}
 
   @media (max-width:980px){
@@ -742,5 +754,12 @@
 </script>
 <script src="/assets/v.js" defer></script>
 <div class="mbar"><a class="b" href="#contact" data-interest="Free 15-minute call">Book a free call</a><a class="c" href="tel:+15044991194">Call (504) 499-1194</a></div>
+<script>
+// report stack: drop and settle the pages when the stack scrolls into view (once)
+(function(){var st=document.querySelector('.rstack.red');if(!st)return;
+ if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ st.classList.add('wait');
+ new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){st.classList.remove('wait');st.classList.add('go');o.disconnect()}})},{threshold:.35}).observe(st);})();
+</script>
 </body>
 </html>
