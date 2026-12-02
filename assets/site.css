@@ -1,0 +1,63 @@
+/* Shared site chrome (2026-12-02): the homepage's nav, footer and type on every inside page that loads trust.css.
+   Loaded after trust.css. Brand: forest #0f5132, mint #3ddcae, stone ground, Newsreader headings, Onest body. */
+:root{--rule:rgba(15,42,29,.14);--serif:"Newsreader",Georgia,serif;--sans:"Onest",system-ui,-apple-system,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;--ground:#f7f5f0;--muted:#4b5a52}
+body{font-family:var(--sans)}
+
+/* nav */
+.sn{position:sticky;top:0;z-index:40;background:rgba(247,245,240,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--rule)}
+.sn-in,.sf-in{max-width:1180px;margin:0 auto;padding:0 18px}
+.sn nav{display:flex;align-items:center;gap:20px;height:68px}
+.sn .logo{display:block;line-height:0}
+.sn .logo img{height:26px;width:auto;display:block}
+.sn .links{margin-left:auto;display:none;gap:28px;font-size:15px;font-weight:500}
+.sn .links a{text-decoration:none;color:var(--muted)}
+.sn .links a:hover,.sn .links a[aria-current="page"]{color:var(--ink)}
+.sn .btn.sm{display:none;min-height:0;padding:10px 16px;font:600 15px var(--sans);border-radius:10px;background:var(--forest);color:#fff}
+.sn .btn.sm:hover{background:#0b3d26}
+.mmenu{position:relative;margin-left:auto}
+.mmenu summary{list-style:none;cursor:pointer;border:1px solid var(--rule);border-radius:10px;padding:9px 13px;font:600 15px var(--sans);min-height:44px;display:flex;align-items:center}
+.mmenu summary::-webkit-details-marker{display:none}
+.mpanel{position:absolute;right:0;top:calc(100% + 8px);width:min(16rem,calc(100vw - 2rem));background:#fff;border:1px solid var(--rule);border-radius:12px;padding:6px;box-shadow:0 20px 50px rgba(15,42,29,.14);display:flex;flex-direction:column}
+.mpanel a{padding:11px 12px;border-radius:8px;text-decoration:none;font-weight:500;color:var(--ink)}
+.mpanel a:hover{background:var(--ground)}
+@media (min-width:860px){.sn-in,.sf-in{padding:0 32px}.sn .links,.sn .btn.sm{display:flex}.sn .btn.sm{display:inline-flex}.mmenu{display:none}.sn .logo img{height:30px}}
+
+/* footer */
+.sf{border-top:1px solid var(--rule);padding:48px 0 60px;font-size:14px;color:var(--muted);margin-top:56px;background:var(--ground)}
+.sf .cols{display:grid;grid-template-columns:1fr;gap:28px}
+.sf h4{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin:0 0 12px}
+.sf p{margin:0;max-width:none}
+.sf a{display:block;text-decoration:none;padding:3px 0;color:inherit}
+.sf a:hover{color:var(--ink)}
+.sf .base{margin-top:36px;padding-top:20px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.sf .base a{display:inline}
+@media (min-width:640px){.sf .cols{grid-template-columns:1fr 1fr}}
+@media (min-width:1000px){.sf .cols{grid-template-columns:1.2fr 1fr 1fr 1fr;gap:32px}}
+
+/* type: serif headings like the homepage */
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.02em}
+h1{font-size:clamp(36px,9vw,46px);line-height:1.04}
+h2{font-size:clamp(26px,6vw,30px);line-height:1.12;margin-top:40px}
+h1 em,h2 em{font-style:italic;color:var(--forest)}
+.btn{font-family:var(--sans);font-weight:600;border-radius:10px}
+
+/* FAQ: the whole card row is the tap target */
+details.card > summary{display:block;cursor:pointer;padding:12px 0;min-height:44px}
+details.card{padding-top:4px;padding-bottom:4px}
+
+/* desktop: use the screen instead of a phone-width strip */
+@media (min-width:1000px){
+  .wrap{max-width:1080px;padding:0 32px 72px}
+  .eyebrow{margin-top:56px}
+  h1{font-size:60px;line-height:1;max-width:16em}
+  .lede{font-size:21px;max-width:60ch}
+  p,li{max-width:68ch}
+  main > .card,main > details.card,main > .copy-box,main > .rform,main > .promise,main > .draft{max-width:820px}
+  .never,.days{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .more{margin-top:56px}
+  .portrait{justify-content:flex-start}
+}
+
+/* breathing room under the sticky nav on pages that open straight on the h1 */
+main{padding-top:12px}
+@media (min-width:1000px){main{padding-top:40px}.eyebrow{margin-top:8px}}

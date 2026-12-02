@@ -23,7 +23,7 @@ autoants is an AI consulting company in New Orleans, founded and run by Lane Dav
 
 In one breath: "Let's figure out where AI belongs in your business. Then I'll put it to work."
 
-The offer, simply: "Start with the AI Opportunity Assessment: $500, credited toward setup. What it can lead to: Get Found + AI Front Desk, $1,250 a month." Published prices are for owner-run shops (up to 15 trucks), and the monthly prices shown are for the first 3 shops on each. Larger and multi-location companies are quoted after the assessment ([larger companies](https://autoants.com/larger-companies/)). Full list: [autoants.com/prices](https://autoants.com/prices/).
+The offer, simply: "Start with the AI Opportunity Assessment: $500, credited toward setup. What it can lead to: Get Found + AI Front Desk, $1,250 a month." Published prices are for owner-run businesses, and the monthly prices shown are for the first 3 shops on each. Larger and multi-location companies are quoted after the assessment ([larger companies](https://autoants.com/larger-companies/)). Full list: [autoants.com/prices](https://autoants.com/prices/).
 
 | Service | Pricing |
 |---|---|
