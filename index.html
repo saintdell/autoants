@@ -523,6 +523,31 @@
   /* 2026-12-02 (Lane: "I like it on the left"): photo on the left, text on the right, on desktop; phones keep text first */
   @media (min-width:981px){.hero.hero2{grid-template-columns:minmax(0,440px) minmax(0,1fr)}.hero2 .side{order:-1}.hero2 .hl{order:2}}
   @media (min-width:1280px){.hero.hero2{grid-template-columns:minmax(0,1fr) minmax(0,760px)}}
+  /* 2026-12-02 (Lane: "B"): light facts strip, the founder quote on forest, the assessment on beige */
+  .strip{background:var(--ground)!important;border-top:1px solid var(--rule)!important;border-bottom:1px solid var(--rule)!important}
+  .strip ul{color:var(--muted)!important}
+  .strip li::before{background:var(--forest)!important}
+  .statement{background:var(--forest)}
+  .statement blockquote{color:#fff}
+  .statement .qmark{color:#e6ece7;opacity:.55}
+  .statement .by{color:#cfe0d6!important}
+  .statement .by b{color:#fff!important}
+  .statement .wrap::after{background:#e6ece7}
+  #assessment{background:var(--band)!important;color:var(--ink)!important}
+  #assessment h2,#assessment .covers h3{color:var(--ink)!important}
+  #assessment h2 em{color:var(--forest)!important}
+  #assessment .eyebrow{color:var(--forest)!important}
+  #assessment .intro,#assessment .aoa li,#assessment .cost,#assessment .covers li,#assessment .covers .sometimes{color:var(--muted)!important}
+  #assessment .covers li b,#assessment .covers .sometimes b,#assessment .cost b,#assessment .covers .more-info{color:var(--ink)!important}
+  #assessment .covers li b::before{color:var(--muted)!important}
+  #assessment .aoa ul,#assessment .aoa li,#assessment .covers,#assessment .covers ol.rcov li{border-color:var(--rule)!important}
+  #assessment .aoa li::before{border-color:var(--forest)!important}
+  #assessment .covers .more-info{border-left-color:var(--forest)!important}
+  #assessment .btn{background:var(--forest)!important;color:#fff!important}
+  #assessment .btn:hover{background:var(--forest-deep)!important}
+  #assessment .tlink{color:var(--ink)!important;border-bottom-color:var(--forest)!important}
+  #assessment .rflip-fig figcaption{color:var(--muted)!important}
+  @media (max-width:980px){#assessment .covers .rflip-fig{background:var(--band)!important}}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rise{opacity:1;transform:none;transition:none}.tab.on .bar{animation:none;width:100%}}
 
   @media (max-width:980px){
