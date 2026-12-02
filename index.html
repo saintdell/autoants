@@ -211,6 +211,13 @@
   .starts .offer .offer-h b{font-weight:400}
   .starts .hcard{margin:0}
   @media (max-width:980px){.hero{grid-template-columns:1fr}.starts-in{grid-template-columns:1fr;gap:32px}.side{justify-self:start}}
+  /* 2026-12-02 (Lane): the AI CONSULTING lockup top left, headline right under it, less empty margin on wide screens */
+  nav{height:104px}
+  nav .logo img.lk{height:70px;width:auto;display:block}
+  nav .logo img.sm{display:none}
+  .wrap .hero{padding-top:12px}
+  @media (min-width:1280px){.wrap{max-width:1680px;padding:0 64px}.hero,.starts-in{grid-template-columns:minmax(0,1fr) 460px}.side{max-width:460px}h1{font-size:clamp(84px,5.6vw,104px)}}
+  @media (max-width:760px){nav{height:68px}nav .logo img.lk{display:none}nav .logo img.sm{display:block;height:26px}}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rise{opacity:1;transform:none;transition:none}.tab.on .bar{animation:none;width:100%}}
 
   @media (max-width:980px){
@@ -238,7 +245,7 @@
 
 <div class="navbar at-top"><div class="wrap">
   <nav aria-label="Main">
-    <a class="logo" href="./"><img src="brand/2026/autoants-logo.svg" alt="autoants home" width="193" height="30"></a>
+    <a class="logo" href="./"><img class="lk" src="brand/2026/autoants-lockup.svg" alt="autoants, AI consulting: home" width="300" height="70"><img class="sm" src="brand/2026/autoants-logo.svg" alt="autoants home" width="193" height="30"></a>
     <div class="links"><a href="#services">What I do</a><a href="prices/">Prices</a><a href="about-lane/">About Lane</a><a href="faq/">FAQ</a></div>
     <a class="btn sm" href="#contact" data-interest="Free 15-minute call">Book a free call</a>
     <details class="mmenu"><summary>Menu</summary><div class="mpanel">
@@ -250,7 +257,6 @@
 <div class="wrap">
   <header class="hero" id="top">
     <div>
-      <div class="eyebrow hero-eyebrow">AI consulting &amp; implementation · New&nbsp;Orleans</div>
       <h1>You know your business. I know <em>today's</em> AI tools.</h1>
       <p class="lead hook">Most owners don't have time to keep up with AI. That's my job.</p>
       <p class="lead">I'm Lane Davis II. I help New Orleans businesses of every kind and size use AI to grow: getting found by more customers, answering calls you'd otherwise miss, and cutting busywork. I set it all up for you.</p>
