@@ -376,6 +376,19 @@
   nav .navphone:hover{text-decoration:underline;text-underline-offset:4px}
   nav .links{gap:36px}
   @media (max-width:1180px){nav .navphone{display:none}}
+  /* 2026-12-02 (Lane's screenshot): the Book button fell just below the fold on a 1040px-tall screen; tighten the vertical rhythm. List lines stay left-aligned (short justified lines open big gaps) */
+  .wrap .hero.hero2{padding-top:36px;padding-bottom:56px}
+  .hero2 .lead.big{margin-top:18px}
+  .hero2 .lead.big,.hero2 .lead.keep,.hero2 .three li{line-height:1.6}
+  .hero2 .three{margin:16px 0;gap:10px}
+  .hero2 .three li{text-align:left}
+  .hero2 .stack{margin-top:24px}
+  @media (max-width:1700px) and (min-width:981px){
+    .hero2 .lead.big,.hero2 .lead.keep,.hero2 .three li{font-size:17.5px;line-height:1.58}
+    .hero .hl h1,.hero2 h1{font-size:min(64px,8.6cqi)}
+    .wrap .hero.hero2{padding-top:28px}
+  }
+  .hero2 .lead a.tlink{white-space:nowrap}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rise{opacity:1;transform:none;transition:none}.tab.on .bar{animation:none;width:100%}}
 
   @media (max-width:980px){
