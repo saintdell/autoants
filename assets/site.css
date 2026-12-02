@@ -119,3 +119,29 @@ main{padding-top:12px}
 .bg dt:not(:first-child){margin-top:14px}
 .bg dt:not(:first-child)+dd{margin-top:14px}
 @media (max-width:600px){.bg{grid-template-columns:1fr}.bg dt,.bg dd{grid-column:1}.bg dt:not(:first-child)+dd{margin-top:0}}
+
+/* 2026-12-02 (Lane): About as a partner bio page - photo and credentials on the left, the story on the right */
+main.about.bio{display:block}
+main.about.bio > *{grid-column:auto}
+.bio-side .portrait{position:static;margin:24px 0 18px}
+.bio-side .bg{grid-template-columns:1fr;gap:4px;margin:0 0 12px}
+.bio-side .bg dt,.bio-side .bg dd{grid-column:1}
+.bio-side .bg dd{font-size:15px;line-height:1.45}
+.bio-side .bg dt:not(:first-child){margin-top:16px}
+.bio-side .bg dt:not(:first-child)+dd{margin-top:0}
+.bio-main p{max-width:62ch}
+@media (min-width:1000px){
+  main.about.bio{display:grid;grid-template-columns:340px minmax(0,1fr);column-gap:72px;align-items:start}
+  main.about.bio > .bio-side{grid-column:1;grid-row:1}
+  main.about.bio > .bio-main{grid-column:2;grid-row:1}
+  .bio-side .portrait{margin-top:8px}
+  .bio-side .photo{width:100%}
+}
+.bio-side .portrait{display:block!important}
+.bio-side .portrait figcaption{text-align:left;margin-top:10px}
+@media (min-width:1000px){
+  main.about.bio{grid-template-rows:auto 1fr}
+  main.about.bio > .bio-head{grid-column:2;grid-row:1}
+  main.about.bio > .bio-side{grid-column:1;grid-row:1 / span 2}
+  main.about.bio > .bio-main{grid-column:2;grid-row:2}
+}
