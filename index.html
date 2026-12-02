@@ -389,6 +389,11 @@
     .wrap .hero.hero2{padding-top:28px}
   }
   .hero2 .lead a.tlink{white-space:nowrap}
+  /* name badge sits inside the photo, 16px from its left and bottom edges */
+  .hero2 .capcard{left:16px;bottom:16px;right:auto}
+  .hero2 .side{position:relative}
+  /* the photo never sets the row height: it fills whatever the text column measures, so both end on the same line */
+  @media (min-width:981px){.hero2 .side{min-height:0}.hero2 .portrait{position:absolute;inset:0;width:100%;height:100%}}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rise{opacity:1;transform:none;transition:none}.tab.on .bar{animation:none;width:100%}}
 
   @media (max-width:980px){
