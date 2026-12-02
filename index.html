@@ -370,6 +370,12 @@
     .hero2 .portrait{height:100%;aspect-ratio:auto;object-fit:cover;object-position:50% 15%}
   }
   @media (min-width:1280px){.hero.hero2{grid-template-columns:minmax(0,760px) minmax(0,1fr)}.hero2 .side{max-width:none}.hero2 .hl{max-width:760px}}
+  /* 2026-12-02 (Lane, design review 2): no eyebrow, four links, the phone number top right, more air above the headline */
+  .wrap .hero.hero2{padding-top:72px}
+  nav .navphone{font:600 16px var(--sans);color:var(--forest);text-decoration:none;white-space:nowrap}
+  nav .navphone:hover{text-decoration:underline;text-underline-offset:4px}
+  nav .links{gap:36px}
+  @media (max-width:1180px){nav .navphone{display:none}}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rise{opacity:1;transform:none;transition:none}.tab.on .bar{animation:none;width:100%}}
 
   @media (max-width:980px){
@@ -398,9 +404,9 @@
 <div class="navbar at-top"><div class="wrap">
   <nav aria-label="Main">
     <a class="logo" href="./"><img class="wm" src="brand/2026/autoants-logo.svg" alt="autoants home" width="193" height="30"></a>
-    <div class="links"><a href="#services">Services</a><a href="#how">How it works</a><a href="prices/">Pricing</a><a href="about-lane/">About</a><a href="faq/">FAQ</a></div>
-    <a class="btn sm" href="#contact" data-interest="Free 15-minute call">Book a free call</a>
-    <details class="mmenu"><summary>Menu</summary><div class="mpanel"><a href="#services">Services</a><a href="#how">How it works</a><a href="prices/">Pricing</a><a href="about-lane/">About</a><a href="faq/">FAQ</a><a href="#contact" data-interest="Free 15-minute call">Book a free call</a>
+    <div class="links"><a href="#services">Services</a><a href="prices/">Pricing</a><a href="faq/">FAQ</a><a href="about-lane/">About</a></div>
+    <a class="navphone" href="tel:+15044991194">(504) 499-1194</a>
+    <details class="mmenu"><summary>Menu</summary><div class="mpanel"><a href="#services">Services</a><a href="prices/">Pricing</a><a href="faq/">FAQ</a><a href="about-lane/">About</a><a href="#contact" data-interest="Free 15-minute call">Book a free call</a>
     </div></details>
   </nav>
 </div></div>
@@ -408,7 +414,6 @@
 <div class="wrap">
   <header class="hero hero2" id="top">
     <div class="hl">
-      <div class="eyebrow">AI consulting &amp; implementation · New&nbsp;Orleans</div>
       <h1><span class="ln">You know your business.</span> <span class="ln g">I know <em>today's</em> AI tools.</span></h1>
       <p class="lead big">I'm on the AI tools every day looking for edges a New Orleans business can use. I'll show you where you can modernize to bring in more business and cut costs.</p>
       <p class="lead small">It starts with our <a class="tlink" href="#assessment">AI Opportunity Assessment</a>: we meet one-on-one, in person or over Zoom, and you walk me through how your business runs day to day, how you market it in public and online, and where you could grow or cut overhead. You get a report on where AI belongs, as a PDF and a bound copy. The report can point to areas like these:</p>
@@ -423,7 +428,7 @@
     </div>
     <div class="side">
       <img class="portrait" src="assets/lane-davis.jpg" alt="Lane Davis II, founder of autoants" width="800" height="1000">
-      <div class="capcard"><b>Lane Davis II</b>, founder of autoants. I keep up with AI so you don't have to.</div>
+      <div class="capcard"><b>Lane Davis II</b>, founder of autoants in New Orleans. I keep up with AI so you don't have to.</div>
     </div>
   </header>
   </div>

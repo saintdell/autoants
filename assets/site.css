@@ -106,3 +106,8 @@ main{padding-top:12px}
 @media (min-width:1181px){.sn .mmenu{display:none}}
 
 .sn .links{gap:30px}
+
+/* 2026-12-02: phone number top right instead of the button */
+.sn .navphone{font:600 16px var(--sans);color:var(--forest);text-decoration:none;white-space:nowrap}
+.sn .links{gap:36px}
+@media (max-width:1180px){.sn .navphone{display:none}}
