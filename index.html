@@ -302,7 +302,8 @@
   .hero-ctas .btn.ghost:hover{background:var(--forest);color:#fff}
   .hoffer .tlink{white-space:nowrap}
   /* 2026-12-02 (Lane, from the 11-27 layout he liked): name line, two-tone headline, numbered three, stacked buttons, big photo with a caption card */
-  .hero2{align-items:end}
+  .hero2{align-items:start}
+  .hero2 .side{margin-top:6px}
   .hero2 .eyebrow{margin:0 0 18px}
   .hero2 h1 .g{color:var(--forest)}
   .hero2 .lead.big{font-size:21px;line-height:1.55;max-width:34em;margin:22px 0 0;color:var(--muted)}
@@ -350,6 +351,8 @@
   .hero2 .three li::before{top:6px}
   .hero2 .three li b{font-weight:600;color:var(--ink)}
   .hero2 .lead a.tlink{font-weight:600;color:var(--ink)}
+  /* every hero text block runs the same width, so the right edges line up */
+  .hero2 .lead.big,.hero2 .lead.small,.hero2 .lead.keep,.hero2 .three{max-width:none;width:100%}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rise{opacity:1;transform:none;transition:none}.tab.on .bar{animation:none;width:100%}}
 
   @media (max-width:980px){
