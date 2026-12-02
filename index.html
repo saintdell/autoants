@@ -79,9 +79,9 @@
   .offer b{color:var(--ink);font-weight:600}
   .ctas{display:flex;align-items:center;gap:28px;margin-top:28px;flex-wrap:wrap}
   .sample{margin-top:18px;font-size:15px}
-  .side{position:relative;padding-bottom:110px;max-width:380px;justify-self:end;width:100%}
+  .side{position:relative;max-width:380px;justify-self:end;width:100%}
   .portrait{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 18%;display:block;border-radius:10px}
-  .hcard{position:absolute;left:-64px;right:48px;bottom:0;background:var(--card);border-radius:10px;border-top:3px solid var(--forest);box-shadow:0 24px 60px rgba(15,42,29,.14);padding:24px 28px 20px}
+  .hcard{position:relative;margin-top:16px;background:var(--card);border-radius:10px;border-top:3px solid var(--forest);box-shadow:0 24px 60px rgba(15,42,29,.14);padding:24px 28px 20px}
   .hcard .k{font-size:14px;color:var(--faint)}
   .hcard p.big{font:400 24px/1.25 var(--serif);margin:10px 0 16px;min-height:3.75em}
   .tabs{display:flex;gap:12px;margin-top:22px;border-top:1px solid var(--rule)}
@@ -204,7 +204,7 @@
 
   @media (max-width:980px){
     .hero{grid-template-columns:1fr;gap:48px;padding:56px 0 64px} h1{font-size:60px}
-    .side{max-width:460px;padding-bottom:0} .hcard{position:relative;left:auto;right:auto;margin:-60px 14px 0}
+    .side{max-width:460px;padding-bottom:0} .hcard{position:relative;margin:16px 0 0}
     .aoa{grid-template-columns:1fr} .who{grid-template-columns:200px 1fr}
     footer .cols{grid-template-columns:1fr 1fr}
   }
@@ -340,11 +340,11 @@
       <a class="bcard" href="nola/"><span class="chip">Live</span><h3>The New Orleans guides</h3><p>Plain lists of local trades with the facts you can check yourself. Nobody pays to be listed.</p><span class="go">Open the guides →</span></a>
       <a class="bcard" href="#contact" data-interest="Website or design"><span class="chip sample">Sample</span><h3>A website rebuild</h3><p>Drag the line below: a dated site on the left, what I build on the right.</p><span class="go">Ask about a website →</span></a>
     </div>
-    <div class="ba rise" style="--pos:50%">
+    <div class="ba rise" style="--pos:18%">
       <img src="assets/example/old.jpg" alt="Example of a dated tree-service website" loading="lazy">
       <img class="after" src="assets/example/new.jpg" alt="The same business on an autoants site" loading="lazy">
       <div class="handle"></div><span class="lab l">Their site today</span><span class="lab r">Built by autoants</span>
-      <input type="range" min="0" max="100" value="50" aria-label="Compare the old and new site">
+      <input type="range" min="0" max="100" value="18" aria-label="Compare the old and new site">
     </div>
     <p class="fine">Example business, made up for this page.</p>
   </div>

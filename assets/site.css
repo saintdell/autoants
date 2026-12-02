@@ -61,3 +61,16 @@ details.card{padding-top:4px;padding-bottom:4px}
 /* breathing room under the sticky nav on pages that open straight on the h1 */
 main{padding-top:12px}
 @media (min-width:1000px){main{padding-top:40px}.eyebrow{margin-top:8px}}
+
+/* About Lane (2026-12-02): portrait beside the story on desktop, like a firm's partner page */
+.about .portrait figcaption{margin-top:10px;font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:center}
+.about .photo{width:min(260px,70vw);border-radius:4px}
+@media (min-width:1000px){
+  main.about{display:grid;grid-template-columns:340px minmax(0,1fr);column-gap:72px;align-items:start}
+  main.about > *{grid-column:2}
+  main.about > .portrait{grid-column:1;grid-row:1 / span 40;position:sticky;top:104px;margin:8px 0 0;display:block}
+  main.about .photo{width:100%;border-radius:4px}
+  main.about .portrait figcaption{text-align:left}
+  main.about h1{font-size:72px}
+  main.about > .more{grid-column:1 / -1}
+}
