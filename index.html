@@ -69,13 +69,15 @@
   .navbar{transition:background .25s,border-color .25s}
   .logo.home-hide{opacity:0;transition:opacity .25s;pointer-events:none} .logo.home-hide.show{opacity:1;pointer-events:auto}
   @media(max-width:600px){.wrap .hero{padding-top:0}.hero-lockup{width:220px;margin:-54px 0 22px;position:relative}.hero-eyebrow{margin-bottom:20px}}
-  .hero{padding:64px 0 80px;display:grid;grid-template-columns:1.3fr .7fr;gap:80px;align-items:center}
-  h1{font:400 84px/.98 var(--serif);letter-spacing:-.03em;margin:16px 0 24px}
+  .hero{padding:28px 0 80px;display:grid;grid-template-columns:1.3fr .7fr;gap:80px;align-items:center}
+  h1{font:400 84px/.98 var(--serif);letter-spacing:-.03em;margin:16px 0 26px}
   h1 em,h2 em{font-style:italic;color:var(--forest)}
-  .lead{color:var(--muted);max-width:34em}
-  .offer{margin-top:16px;max-width:34em;color:var(--muted)}
+  .lead{color:var(--muted);max-width:34em;margin:0}
+  .lead.hook{color:var(--ink);font-size:22px;line-height:1.45;font-weight:500;margin:0 0 14px}
+  .offer{margin-top:24px;padding-top:20px;border-top:1px solid var(--rule);max-width:34em;color:var(--muted)}
+  .offer p{margin:0} .offer .offer-h{margin:0 0 8px}
   .offer b{color:var(--ink);font-weight:600}
-  .ctas{display:flex;align-items:center;gap:28px;margin-top:34px;flex-wrap:wrap}
+  .ctas{display:flex;align-items:center;gap:28px;margin-top:28px;flex-wrap:wrap}
   .sample{margin-top:18px;font-size:15px}
   .side{position:relative;padding-bottom:110px;max-width:380px;justify-self:end;width:100%}
   .portrait{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 18%;display:block;border-radius:10px}
@@ -240,8 +242,12 @@
       <img class="hero-lockup" src="brand/2026/autoants-logo.svg" alt="autoants" width="360" height="56">
       <div class="eyebrow hero-eyebrow">AI consulting &amp; implementation · New&nbsp;Orleans</div>
       <h1>You know your business. I know <em>today's</em> AI tools.</h1>
-      <p class="lead">Most owners don't have time to keep up with AI. That's my job. I'm Lane Davis II. I help New Orleans businesses of every kind and size use AI to grow. That can mean getting found by more customers, answering calls you'd otherwise miss, or cutting busywork. I set it all up for you.</p>
-      <p class="offer"><b>It starts with our <a class="tlink" href="#assessment">AI Opportunity Assessment</a>.</b> We meet one-on-one, in person or over Zoom, and you walk me through your business: how it runs day to day, how you market it, and where you want to grow or cut overhead. You get a report on where AI belongs, as a PDF and a bound copy. Not sure yet? Book a free 15-minute call first.</p>
+      <p class="lead hook">Most owners don't have time to keep up with AI. That's my job.</p>
+      <p class="lead">I'm Lane Davis II. I help New Orleans businesses of every kind and size use AI to grow: getting found by more customers, answering calls you'd otherwise miss, and cutting busywork. I set it all up for you.</p>
+      <div class="offer">
+        <p class="offer-h"><b>It starts with our <a class="tlink" href="#assessment">AI Opportunity Assessment</a>.</b></p>
+        <p>We meet one-on-one, in person or over Zoom. You walk me through your business: how it runs day to day, how you market it, and where you want to grow or cut overhead. You get a report on where AI belongs, as a PDF and a bound copy.</p>
+      </div>
       <div class="ctas"><a class="btn" href="#contact" data-interest="Free 15-minute call">Book a free 15-minute call</a><a class="tlink" href="prices/">See prices</a></div>
       <p class="sample"><a class="tlink" href="assessment/">See a sample assessment report</a></p>
     </div>
