@@ -321,6 +321,13 @@
   .hero2 .capcard b{color:var(--forest)}
   @media (min-width:1280px){.hero.hero2{grid-template-columns:minmax(0,1fr) 560px;gap:80px}.hero2 .side{max-width:560px}}
   @media (max-width:980px){.hero2 .capcard{left:12px;right:12px;bottom:12px;max-width:none}}
+  /* 2026-12-02 (Lane): top bar like the 11-27 site: autoants wordmark left, eight links, the button right */
+  nav{height:72px;gap:28px}
+  nav .logo img.wm{height:32px;width:auto;display:block}
+  nav .links{margin:0 auto;gap:24px;font-size:15px}
+  nav .btn.sm{font-size:15px;padding:11px 18px}
+  @media (max-width:1180px){nav .links,nav .btn.sm{display:none!important}.mmenu{display:block!important;margin-left:auto}}
+  @media (min-width:1181px){nav .links{display:flex!important}nav .btn.sm{display:inline-flex!important}.mmenu{display:none!important}}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rise{opacity:1;transform:none;transition:none}.tab.on .bar{animation:none;width:100%}}
 
   @media (max-width:980px){
@@ -348,11 +355,11 @@
 
 <div class="navbar at-top"><div class="wrap">
   <nav aria-label="Main">
-    <a class="logo" href="./"><img class="lk" src="brand/2026/autoants-lockup.svg" alt="autoants, AI consulting: home" width="300" height="70"><img class="sm" src="brand/2026/autoants-logo.svg" alt="autoants home" width="193" height="30"></a>
-    <div class="links"><a href="#services">What I do</a><a href="prices/">Prices</a><a href="about-lane/">About Lane</a><a href="faq/">FAQ</a></div>
+    <a class="logo" href="./"><img class="wm" src="brand/2026/autoants-logo.svg" alt="autoants home" width="193" height="30"></a>
+    <div class="links"><a href="#services">What we do</a><a href="services.html">Services</a><a href="who-we-help.html">Who we help</a><a href="#built">See it work</a><a href="#how">How it works</a><a href="prices/">Pricing</a><a href="faq/">FAQ</a><a href="about-lane/">About</a></div>
     <a class="btn sm" href="#contact" data-interest="Free 15-minute call">Book a free call</a>
     <details class="mmenu"><summary>Menu</summary><div class="mpanel">
-      <a href="#services">What I do</a><a href="prices/">Prices</a><a href="about-lane/">About Lane</a><a href="faq/">FAQ</a><a href="#contact" data-interest="Free 15-minute call">Book a free call</a>
+      <a href="#services">What we do</a><a href="services.html">Services</a><a href="who-we-help.html">Who we help</a><a href="#built">See it work</a><a href="#how">How it works</a><a href="prices/">Pricing</a><a href="faq/">FAQ</a><a href="about-lane/">About</a><a href="#contact" data-interest="Free 15-minute call">Book a free call</a>
     </div></details>
   </nav>
 </div></div>
@@ -360,10 +367,10 @@
 <div class="wrap">
   <header class="hero hero2" id="top">
     <div class="hl">
-      <div class="eyebrow">Lane Davis II · AI consulting &amp; implementation · New&nbsp;Orleans</div>
+      <div class="eyebrow">AI consulting &amp; implementation · New&nbsp;Orleans</div>
       <h1><span class="ln">You know your business.</span> <span class="ln g">I know <em>today's</em> AI tools.</span></h1>
-      <p class="lead big">Most owners don't have time to keep up with AI. That's my job. I help New Orleans businesses of every kind and size use AI to grow, and I set it all up for you.</p>
-      <p class="lead small">It starts with our <a class="tlink" href="#assessment">AI Opportunity Assessment</a>: we meet one-on-one, in person or over Zoom, and you walk me through how your business runs day to day, how you market it, and where you want to grow or cut overhead. You get a report on where AI belongs, as a PDF and a bound copy (<a class="tlink" href="assessment/">see a sample</a>). The report can point to:</p>
+      <p class="lead big">I'm on the AI tools every day looking for edges a New Orleans business can use. I'll show you where you can modernize to bring in more business and cut costs.</p>
+      <p class="lead small">It starts with our <a class="tlink" href="#assessment">AI Opportunity Assessment</a>: we meet one-on-one, in person or over Zoom, and you walk me through how your business runs day to day, how you market it, and where you want to grow or cut overhead. You get a report on where AI belongs, as a PDF and a bound copy (<a class="tlink" href="assessment/">see a sample</a>). Most fixes will point to:</p>
       <ol class="three">
         <li><b>Get Found.</b> Show up on Google and in ChatGPT's answers.</li>
         <li><b>AI Front Desk.</b> Answers the calls and texts you can't get to, follows up on quotes, and lines up appointments for you to confirm.</li>

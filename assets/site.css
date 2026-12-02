@@ -96,3 +96,11 @@ main{padding-top:12px}
 
 /* 2026-12-02 (Lane: "I do not like the mint green"): focus ring and accents in forest, no mint */
 :focus-visible{outline-color:var(--forest)}
+
+/* 2026-12-02 (Lane): top bar like the 11-27 site: autoants wordmark left, eight links, the button right */
+.sn nav{height:72px!important;gap:28px}
+.sn .logo img.wm{height:32px;width:auto;display:block}
+.sn .links{margin:0 auto;gap:24px;font-size:15px}
+.sn .btn.sm{font-size:15px}
+@media (max-width:1180px){.sn .links,.sn .btn.sm{display:none!important}.sn .mmenu{display:block;margin-left:auto}}
+@media (min-width:1181px){.sn .mmenu{display:none}}
