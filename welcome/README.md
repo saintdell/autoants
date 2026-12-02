@@ -67,8 +67,8 @@ public, so it must never show a client's name or details from the URL. The clien
 
 ## `MANAGER_EMAIL`
 
-The address clients add as a manager on their Google Business Profile. It is `lane@autoants.com` for now; Lane still
-decides between `lane@` and `clients@`. Change the one constant in the script; the page fills it in everywhere.
+The address clients add as a manager on their Google Business Profile. It is `lane@autoants.com` (decided 2026-12-01).
+Change the one constant in the script; the page fills it in everywhere.
 
 ## Testing
 

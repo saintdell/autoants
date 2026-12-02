@@ -1,4 +1,4 @@
-> Plain-text version of https://autoants.com/services.html (Services and prices · autoants | Get Found + AI Front Desk), made from that page. If the two ever differ, the page is right.
+> Plain-text version of https://autoants.com/services.html (Services and prices: Get Found + AI Front Desk · autoants), made from that page. If the two ever differ, the page is right.
 
 Services and prices
 
@@ -106,7 +106,7 @@ You own everything: your accounts, pages and customer list. Three months, then m
 
 Most shops need both. When your assessment shows you only need one, or you're ready for more, these are here too. Need both? Get Found + AI Front Desk is $1,250 a month. That's $250 a month less than buying them one at a time.
 
-- **AI Front Desk** Just the calls: missed calls answered, quotes followed up, appointments booked and reminded, reviews requested, Facebook and Instagram messages answered, plus a "book now" box on your site.
+- **AI Front Desk** Just the calls: missed calls answered, quotes followed up, appointments lined up for you to confirm, with reminders, reviews requested, Facebook and Instagram messages answered, plus a "book now" box on your site.
   $750 a month + $750 setup
 - **Get Found** Just Google: your Google profile kept right and posted to every week, your listings kept right, 2 new pages a month, what AI answers say about you checked every month, review replies drafted, and your website kept up.
   $750 a month + $500 setup

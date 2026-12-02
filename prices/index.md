@@ -2,11 +2,11 @@
 
 # Prices
 
-We get you found on Google and answer the calls you miss: $1,250 a month. Not ready? Try one assistant for $500.
+The first step is our AI Opportunity Assessment. After it, any work it points to is quoted as a flat price, in writing, before anything starts.
 
 **It starts with our [AI Opportunity Assessment](https://autoants.com/assessment/):** a one-on-one interview, in person or over Zoom, and a report on where AI belongs in your business, as a PDF and a bound copy. $500 flat, credited toward setup. **Questions first?** Book a free 15-minute call and I'll tell you plainly whether the assessment is worth it for you.
 
-- **Get Found + AI Front Desk**: $1,250 a month + $1,250 setup. We get you found on Google and answer the calls you miss. Missed calls answered, quotes followed up, appointments booked and reminded, reviews requested, your Google profile kept right and posted to every week, your listings kept right, 2 new pages a month, what AI answers say about you checked every month, and your website kept up. Plus a monthly market pack: permit share, jobs coming due, neighborhood pages, competitor watch.
+- **Get Found + AI Front Desk**: $1,250 a month + $1,250 setup. We get you found on Google and answer the calls you miss. Missed calls answered, quotes followed up, appointments lined up for you to confirm, with reminders, reviews requested, your Google profile kept right and posted to every week, your listings kept right, 2 new pages a month, what AI answers say about you checked every month, and your website kept up. Plus a monthly market pack: permit share, jobs coming due, neighborhood pages, competitor watch.
 - **Not ready? Try one**: $500 once. One assistant on your phone. If you upgrade within 30 days, the $500 counts toward setup.
 
 ## Fine print
@@ -24,7 +24,7 @@ We get you found on Google and answer the calls you miss: $1,250 a month. Not re
 Most shops need both. When your assessment shows you only need one, or you're ready for more, these are here too. Need both? Get Found + AI Front Desk is $1,250 a month. That's $250 a month less than buying them one at a time.
 
 - **Get Found**: $750 a month + $500 setup. Just Google: your Google profile kept right and posted to every week, your listings kept right, 2 new pages a month, what AI answers say about you checked every month, review replies drafted, and your website kept up. Setup includes business email on your own domain set up so quotes don't land in spam.
-- **AI Front Desk**: $750 a month + $750 setup. Just the calls: missed calls answered, quotes followed up, appointments booked and reminded, reviews requested, Facebook and Instagram messages answered, plus a "book now" box on your site.
+- **AI Front Desk**: $750 a month + $750 setup. Just the calls: missed calls answered, quotes followed up, appointments lined up for you to confirm, with reminders, reviews requested, Facebook and Instagram messages answered, plus a "book now" box on your site.
 - **Pay per job**: $250 a month + $25 a job, never more than $750. Prefer to pay per job? AI Front Desk is also $250 a month + $25 for each job we save from a call you missed. Never more than $750.
 - **Add-on: Social Media**: + $1,250 a month + $500 setup ($2,500 a month in all; $1,750 setup in all). Social and marketing, on top of Get Found + AI Front Desk: posts for Facebook, Instagram, LinkedIn, TikTok, YouTube Shorts and your Google Business Profile, made from your own photos, news and offers, written in your voice, on a regular schedule you approve; postcards to the neighbors, door hangers around every job, postcards and emails to past customers, and New Owner Week: offers to people who just bought a house near you.
 - **New website**: $2,500 once. A page for everything you sell, up to 10 pages, built for you. You own it and your domain. Start Get Found or Get Found + AI Front Desk with it and it covers that plan's setup.
@@ -39,7 +39,7 @@ The prices above are for our first 3 shops on each. After that: AI Front Desk is
 
 - **Try one**: One assistant, set up on your phone: the missed-call text-back (most shops start here), answers to your website form, booking with reminders, the review ask, service-due reminders, invoice reminders, or the "book now" box (the next opening and a Book button on your site as it shows on a phone). Texts run on your own Twilio account.
 - **Get Found**: Your Google profile, listings and map work; a Google profile post every week, made from your real job photos and sent to you by text to approve; 2 new service-and-town or AI-answer pages a month and a monthly check of what AI answers say about you; review replies drafted for you every week; website hosting and upkeep (if we already built you a preview site, the setup puts it live on your own domain; a full rebuild is the New website, priced on its own); in the setup, business email on your own domain set up so quotes don't land in spam.
-- **AI Front Desk**: Every assistant: missed calls texted back, website-form, Facebook and Instagram messages answered, appointments booked with quote follow-up and reminders, the review ask after every job, service-due reminders (pre-season tune-ups for HVAC), invoice reminders, call tracking matched to jobs, and the "book now" box. Email cleanup is included in the setup.
+- **AI Front Desk**: Every assistant: missed calls texted back, website-form, Facebook and Instagram messages answered, appointments lined up for you to confirm, with quote follow-up and reminders, the review ask after every job, service-due reminders (pre-season tune-ups for HVAC), invoice reminders, call tracking matched to jobs, and the "book now" box. Email cleanup is included in the setup.
 - **Get Found + AI Front Desk**: Both of the above, plus a 30-minute call each month, replies by the next business day, and the monthly market pack: a report on your share of the permits pulled for your trade in your area, your past jobs coming due for service (and a campaign to reach those customers), pages for your site about the neighborhoods you've worked in, from your own permits, and a watch on nearby competitors.
 - **Social Media (add-on)**: Posts for Facebook, Instagram, LinkedIn, TikTok, YouTube Shorts and your Google Business Profile, made from your own photos, news and offers, on a regular schedule you approve; the citywide permit-timed postcard for your trade (cards $1.30 each); door hangers around each finished job; postcards to past customers on their job's anniversary, and emails to past customers when they're due for service again, written in your voice and approved by you before any go out; and New Owner Week: offers to people who just bought a house in your area, in their first weeks.
 - **New website**: Up to 10 pages on your own domain, yours to keep. We start from a free preview made from what's public about your business, then use your own photos and words. After launch, Site Care keeps it hosted and up to date for $100 a month, or we hand you the files to take anywhere.
@@ -50,6 +50,14 @@ The prices above are for our first 3 shops on each. After that: AI Front Desk is
 We recommend what your own numbers can carry: if the assessment shows less than about three times the monthly fee in time and jobs recovered, we recommend the smaller option.
 
 Same on every monthly plan: you own every account, page, listing and list, and we don't promise results. Three-month minimum, then month to month, cancel by email; no 12-month contract. Try one counts toward setup if you upgrade within 30 days, and setup is free if you pay for a year up front. Phone numbers and texts run on your own Twilio account.
+
+## Offices, clinics and larger companies
+
+Law firms, accounting and tax offices, medical and dental offices, and companies with more than one location start the same way: the AI Opportunity Assessment, $500 for an owner-run office, or scoped and quoted in writing first for a larger one. The report ends with up to three options, each with one flat price, never hourly.
+
+- **Law firms:** everything runs in the firm's own accounts, and we keep no copy of client information. autoants provides consulting and technology, not legal services.
+- **Medical and dental offices:** we work on the business side only, such as getting found, your website and social media. Nothing we set up touches patient information.
+- **Larger and multi-location companies:** [priced by the size of the operation](https://autoants.com/larger-companies/), in writing, before any work starts.
 
 ## The free 15-minute call
 

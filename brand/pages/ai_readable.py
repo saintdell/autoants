@@ -420,7 +420,7 @@ def page_shell(path, title, desc, body, current=None, schema=None, beacon=False)
       <li><a href="/facts/"{' aria-current="page"' if current == "facts" else ''}>Facts</a></li>
     </ul>
   </nav>
-  <footer class="foot">autoants, short for automated assistants · New Orleans · <a href="/privacy.html">Privacy</a> · <a href="mailto:{F['email']}">{F['email']}</a> · <a href="tel:{F['phone_e164']}">{F['phone']}</a> · <a href="/{md}">Plain text</a></footer>
+  <footer class="foot">autoants · AI consulting &amp; implementation · New Orleans · <a href="tel:{F['phone_e164']}">{F['phone']}</a> · <a href="mailto:{F['email']}">{F['email']}</a> · <a href="/privacy.html">Privacy</a> · <a href="/{md}">Plain text</a></footer>
 </div>{v}
 </body>
 </html>
@@ -457,7 +457,7 @@ def facts_schema():
         "@type": "ProfessionalService",
         "@id": BASE + "#business",
         "name": F["name"],
-        "alternateName": [F["name_long"], "automated assistants"],
+        "alternateName": F["name_long"],
         "legalName": F["legal_name"],
         "url": BASE,
         "logo": F["logo"],
@@ -478,14 +478,15 @@ def facts_schema():
 def build_facts():
     li = lambda items: "\n".join(f"      <li>{E(x)}</li>" for x in items)
     ch = "\n".join(f'      <li><b>{E(c["name"])}:</b> {E(c["price"])}. {E(c["what"])}</li>' for c in F["choices"])
-    oth = "\n".join(f'      <li><b>{E(c["name"])}:</b> {E(c["price"])}.</li>' for c in F["other_options"])
+    # ai_price: what AI readers are told when it differs from the /prices/ line (Ops Math: MESSAGE.md §3, 2026-12-01)
+    oth = "\n".join(f'      <li><b>{E(c["name"])}:</b> {E(c.get("ai_price", c["price"]))}.</li>' for c in F["other_options"])
     a = F["assessment"]
     body = f"""    <p class="eyebrow">Facts</p>
     <h1>autoants, the facts</h1>
     <p class="lede">The short version, kept in one place. Checked {E(F['checked'])}.</p>
 
     <h2>Name</h2>
-    <p>{E(F['name'])}, {E(F['name_meaning'])}. Legal name: {E(F['legal_name'])}.</p>
+    <p>{E(F['name'])}: {E(F['descriptor'])}. Legal name: {E(F['legal_name'])}.</p>
 
     <h2>Founder</h2>
     <p><a href="/about-lane/">{E(F['founder'])}</a>. He runs autoants himself, and owners deal with him directly.</p>
@@ -589,7 +590,7 @@ def build_book():
 
 def build_llms():
     a = F["assessment"]
-    L = [f"# {F['name_long']}", "", "> " + F["summary"], "", "## What autoants does",
+    L = [f"# {F['name']}", "", "> " + F["summary"], "", "## What autoants does",
          f"- In one breath: \"{F['one_breath']}\"",
          f"- Start here: {a['name']}, {a['price']}. {a['what']} {a['url']}",
          f"- Free first step: {F['free_first']}",
@@ -601,7 +602,8 @@ def build_llms():
     L.append("- Other options, offered when the owner asks or the assessment points to one:")
     for c in F["other_options"]:
         extra = f" ({c['url']})" if c.get("url") else ""
-        L.append(f"  - {c['name']}{extra}: {c['price']}. {c['what']}")
+        price = c.get("ai_price", c["price"])
+        L.append(f"  - {c['name']}{extra}: {price[0].upper() + price[1:]}. {c['what']}")
     L.append(f"- The offer, simply: \"{F['owner_sentence']}\"")
     # after-founding price pairs are said on /prices/ only (tle-main docs/brand/MESSAGE.md §4, 2026-12-01)
     L += [f"- {F['both_saving']}", f"- {F['first_3_note']}",

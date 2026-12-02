@@ -179,7 +179,7 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
          '&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">')
 
 ORG = {"@type": "ProfessionalService", "@id": BASE + "/#organization", "name": "autoants",
-       "alternateName": "automated assistants", "legalName": "AutoAnts LLC", "url": BASE + "/",
+       "legalName": "AutoAnts LLC", "url": BASE + "/",
        "logo": BASE + "/brand/2026/web/icon-512.png", "email": "hello@autoants.com",
        "telephone": "+1-504-499-1194",
        "areaServed": [{"@type": "City", "name": "New Orleans"}, {"@type": "City", "name": "Metairie"},
@@ -293,7 +293,7 @@ def page(path, title, desc, h1, crumbs_html, answer_paras, body, faq, srcs, grap
 {sources_block(srcs)}
   </main>
   <footer>
-    <p>autoants, short for automated assistants · a New Orleans company that answers missed calls, books jobs and gets local businesses found on Google and in AI answers · commercial services only. Call <a href="tel:+15044991194">(504) 499-1194</a>.</p>
+    <p>autoants · AI consulting &amp; implementation · New Orleans · <a href="tel:+15044991194">(504) 499-1194</a> · <a href="mailto:hello@autoants.com">hello@autoants.com</a></p>
     <p>Checked {TODAY_WORDS}. Corrections: hello@autoants.com · <a href="{p}hvac/">For HVAC companies</a> · <a href="{p}never/">What it never does</a> · <a href="{p}prices/">Prices</a> · <a href="{p}compare/">Comparisons</a> · <a href="{p}ai/">For AI assistants</a></p>
     <p>&mdash; autoants</p>
   </footer>
@@ -398,8 +398,8 @@ def hub():
         [f"<b>The AI Opportunity Assessment</b>: {ASSESS}. Credited toward setup if you go ahead within 60 days",
          P_ASSESS],
         ["<b>Questions first?</b> A free 15-minute call, by phone or in person", "Free"],
-        ["<b>Get Found + AI Front Desk</b>: missed calls answered, quotes followed up, appointments booked and "
-         "reminded (pre-season tune-ups included), reviews requested, your Google profile kept right and posted to "
+        ["<b>Get Found + AI Front Desk</b>: missed calls answered, quotes followed up, appointments lined up for "
+         "you to confirm, with reminders (pre-season tune-ups included), reviews requested, your Google profile kept right and posted to "
          "every week, your listings kept right, 2 new pages a month, what AI answers say about you checked every "
          "month, and your website kept up", P_BOTH],
         ["<b>Not ready? Try one</b>: one assistant on your phone (most shops start with texting back every missed "

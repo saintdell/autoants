@@ -1,6 +1,6 @@
 > Plain-text version of https://autoants.com/ (AI Consulting in New Orleans · autoants), made from that page. If the two ever differ, the page is right.
 
-AI consulting · New Orleans
+AI consulting & implementation · New Orleans
 
 # You know your business. I know *today's* AI tools.
 

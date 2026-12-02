@@ -8,7 +8,7 @@ The short version, kept in one place. Checked 2026-12-01.
 
 ## Name
 
-autoants, short for "automated assistants". Legal name: AutoAnts LLC.
+autoants: AI consulting & implementation, New Orleans. Legal name: AutoAnts LLC.
 
 ## Founder
 
@@ -54,7 +54,7 @@ Free first step: a free 15-minute call, by phone or in person, before paying any
 
 What the assessment can lead to:
 
-- **Get Found + AI Front Desk:** $1,250 a month + $1,250 setup. Missed calls answered, quotes followed up, appointments booked and reminded, reviews requested, the Google profile kept right and posted to every week, the listings kept right, 2 new pages a month, what AI answers say about the business checked every month, and the website kept up. Plus a monthly market pack: permit share, jobs coming due, neighborhood pages, competitor watch.
+- **Get Found + AI Front Desk:** $1,250 a month + $1,250 setup. Missed calls answered, quotes followed up, appointments lined up for you to confirm, with reminders, reviews requested, the Google profile kept right and posted to every week, the listings kept right, 2 new pages a month, what AI answers say about the business checked every month, and the website kept up. Plus a monthly market pack: permit share, jobs coming due, neighborhood pages, competitor watch.
 - **Not ready? Try one:** $500 once. One assistant on the owner's phone. Most shops start with texting back every missed call; others pick web-form answers, booking and reminders, the review ask, service-due or invoice reminders, or a "book now" box on the website. If the owner upgrades within 30 days, the $500 counts toward setup.
 
 Other options, when the owner asks or the assessment points to one:
@@ -64,8 +64,7 @@ Other options, when the owner asks or the assessment points to one:
 - **Pay per job:** $250 a month + $25 a job, never more than $750.
 - **Add-on: Social Media:** + $1,250 a month + $500 setup ($2,500 a month in all; $1,750 setup in all).
 - **New website:** $2,500 once.
-- **AI phone answering:** Priced with you, once you're on Get Found + AI Front Desk.
-- **Operations Math by autoants:** $1,500 30-day pilot, credited to month one.
+- **Operations Math by autoants:** scoped to the operation and quoted in writing first, after the assessment.
 
 Published prices are for owner-run shops (up to 15 trucks), and the prices shown are for our first 3 shops on each. Larger and multi-location companies are quoted after the assessment. Every price, with what each includes: [autoants.com/prices](https://autoants.com/prices/).
 

@@ -18,7 +18,7 @@ ICON = lambda n: open(os.path.join(SITE, "brand", "icons", n + ".svg")).read().s
 
 CREW = [("callback", "Text-Back Ant", "Miss a call and it texts them back in seconds."),
         ("responder", "Responder Ant", "Every new inquiry gets an answer right away, from your site or social."),
-        ("scheduler", "Scheduler Ant", "Requests become booked appointments, confirmed and reminded."),
+        ("scheduler", "Scheduler Ant", "Requests become appointments lined up for you to confirm, with reminders."),
         ("reviewer", "Reviewer Ant", "Every customer gets the same review ask, one tap from your phone."),
         ("receptionist", "Receptionist Ant", "An AI that answers when you can't, says it's an AI, and texts you the details."),
         ("reminder", "Reminder Ant", "Brings past customers back, only the ones who said yes to hearing from you."),
@@ -142,7 +142,7 @@ def page():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Who We Help · autoants</title>
-<meta name="description" content="What autoants' automated assistants do for local businesses: trades, auto repair shops, salons and nail spas, gyms and studios. Missed-call text-back, fast replies, booking, reviews.">
+<meta name="description" content="What autoants, a New Orleans AI consulting firm, does for local businesses: trades, auto repair shops, salons and nail spas, gyms and studios. Missed-call text-back, fast replies, booking, reviews.">
 <meta name="theme-color" content="#f7f5f0">
 <link rel="icon" href="/brand/2026/web/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/brand/2026/web/apple-touch-icon.png">
@@ -262,7 +262,7 @@ def page():
     <img class="printonly" src="brand/2026/autoants-logo.svg" alt="autoants" style="height:34px;width:auto;margin-bottom:14px">
     <div class="eyebrow">Who we help</div>
     <h1>If your phone rings and your calendar matters, <em>the crew fits.</em></h1>
-    <p class="sub">autoants builds automated assistants for local businesses that run on calls, messages and appointments. Here are the businesses we help.</p>
+    <p class="sub">autoants is a New Orleans AI consulting firm for businesses that run on calls, messages and appointments. Here are the businesses we help.</p>
     <p class="printonly" style="font-size:14px;margin:12px 0 0"><b>Get your free preview:</b> autoants.com · lane@autoants.com</p>
   </header>
   <section id="all">
@@ -307,7 +307,7 @@ def page():
     </ol>
     <a class="cta noprint" href="index.html#contact" style="display:inline-block;margin-top:24px">Get your free preview →</a>
   </section>
-  <footer>autoants, short for automated assistants · Louisiana · autoants.com · <a href="tel:+15044991194" style="color:inherit">(504) 499-1194</a> · Commercial services only.</footer>
+  <footer>autoants · AI consulting &amp; implementation · New Orleans · <a href="tel:+15044991194" style="color:inherit">(504) 499-1194</a> · <a href="mailto:hello@autoants.com" style="color:inherit">hello@autoants.com</a>.</footer>
 </div>
 <script src="assets/newsletter-signup.js" defer></script>
 </body>
