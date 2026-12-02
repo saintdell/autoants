@@ -8,7 +8,7 @@ Founder, autoants. New Orleans.
 
 autoants is my company. The name is short for "automated assistants." It's an AI consulting company: I keep up with AI so local business owners don't have to, figure out where it belongs in each business, then put it to work. It starts with the [AI Opportunity Assessment](https://autoants.com/assessment/): a one-on-one interview, in person or over Zoom, and a bound, printed report on where your business loses calls, jobs and hours, and what to fix first. Then I set up what the report recommends. That can mean getting you found on Google and in AI answers, an AI Front Desk for the calls and quotes you can't get to, and regular social media posts made from your own photos, news and offers. I fix the small things that cost local businesses jobs: the missed call nobody texts back, the quote request that sits, the Google profile that loses the map.
 
-I build every site and the AI behind it myself, here in Louisiana, and you deal with me directly, not a call center.
+I build every site and the AI behind it myself, here in Louisiana, and you deal with me directly.
 
 I also build AI-led businesses with people who've spent years doing the work: they bring the know-how and the license, I build the systems and go find the customers. [Build with me](https://autoants.com/build/).
 

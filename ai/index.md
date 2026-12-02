@@ -56,7 +56,7 @@ Each automated assistant ("Ant") does one job. The owner approves anything that 
 
 ## What makes it different
 
-- **Owner-run:** founded and operated by Lane Davis II in Louisiana; owners deal with him directly, not a call center
+- **Owner-run:** founded and operated by Lane Davis II in Louisiana; owners deal with him directly
 - **AI consulting first:** the AI Opportunity Assessment finds what's worth fixing before anything is built, and it may conclude that a build isn't worth it
 - **Free first step:** a 15-minute call before any payment, to ask what you want about AI and the business
 - **Flat pricing:** quoted up front; the price quoted is the price charged
