@@ -98,7 +98,8 @@
   .strip a{color:var(--ink);font-weight:600;text-decoration:none}
 
   .statement{padding:112px 0 0}
-  .statement blockquote{font:400 44px/1.18 var(--serif);letter-spacing:-.015em;max-width:24em}
+  .statement blockquote{font:400 44px/1.18 var(--serif);letter-spacing:-.015em;max-width:none;text-wrap:pretty}
+  @media (min-width:1280px){.statement blockquote{font-size:clamp(48px,3.3vw,60px)}}
   .statement blockquote em{font-style:italic;color:var(--forest)}
   .statement .by{margin-top:22px;font:500 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
   .peek{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
