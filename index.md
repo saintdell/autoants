@@ -164,7 +164,7 @@ Who's behind autoants
 
 ## A New Orleans company, and the person who answers for it.
 
-**I'm Lane Davis II.** I founded autoants in New Orleans. I sign off on every setup, and you deal with me directly, not a call center.
+**I'm Lane Davis II.** I founded autoants in New Orleans. I sign off on every setup, and you deal with me directly.
 
 **The name:** autoants is short for **auto**mated assist**ants**, AI that handles the small jobs while you're on the big ones.
 
