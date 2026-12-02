@@ -291,6 +291,10 @@
   footer a:hover{color:#fff}
   footer .base{border-top-color:rgba(255,255,255,.15)}
   footer .base a,footer p a{color:#fff!important}
+  /* 2026-12-02 (Lane): first and second sections combined: the assessment line sits in the hero */
+  .hoffer{margin:26px 0 4px;padding:18px 0 2px 22px;border-left:3px solid var(--forest);max-width:40em}
+  .hoffer .hoffer-h{font:400 24px/1.25 var(--serif);color:var(--ink);margin:0 0 8px}
+  .hoffer p{margin:0;color:var(--muted);font-size:18px}
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rise{opacity:1;transform:none;transition:none}.tab.on .bar{animation:none;width:100%}}
 
   @media (max-width:980px){
@@ -333,6 +337,7 @@
       <h1><span class="ln">You know your business.</span> <span class="ln">I know <em>today's</em> AI tools.</span></h1>
       <p class="lead hook">Most owners don't have time to keep up with AI. That's my job.</p>
       <p class="lead">I'm Lane Davis II. I help New Orleans businesses of every kind and size use AI to grow: getting found by more customers, answering calls you'd otherwise miss, and cutting busywork. I set it all up for you.</p>
+      <div class="hoffer"><p class="hoffer-h">It starts with our <a class="tlink" href="#assessment">AI Opportunity Assessment</a>.</p><p>We meet one-on-one, in person or over Zoom. You walk me through your business: how it runs day to day, how you market it, and where you want to grow or cut overhead. You get a report on where AI belongs, as a PDF and a bound copy.</p></div>
       <div class="ctas"><a class="btn" href="#contact" data-interest="Free 15-minute call">Book a free 15-minute call</a><a class="tlink" href="prices/">See prices</a></div>
       <p class="sample"><a class="tlink" href="assessment/">See a sample assessment report</a></p>
     </div>
@@ -340,24 +345,7 @@
       <img class="portrait" src="assets/lane-davis.jpg" alt="Lane Davis II, founder of autoants" width="800" height="1000">
     </div>
   </header>
-  <section class="starts"><div class="starts-in">
-    <div class="offer">
-        <p class="offer-h"><b>It starts with our <a class="tlink" href="#assessment">AI Opportunity Assessment</a>.</b></p>
-        <p>We meet one-on-one, in person or over Zoom. You walk me through your business: how it runs day to day, how you market it, and where you want to grow or cut overhead. You get a report on where AI belongs, as a PDF and a bound copy.</p>
-      </div>
-      <div class="hcard" aria-live="polite">
-        <div class="k">Where AI can help a business today</div>
-        <p class="big" id="hq">Someone asks Google or ChatGPT who to call, and another shop's name comes up.</p>
-        <a class="tlink" id="hl" href="#services">How Get Found fixes it</a>
-        <div class="tabs" role="tablist" aria-label="Three fixes">
-          <button class="tab on" type="button" role="tab" aria-selected="true" data-i="0"><span class="bar"></span>Get Found</button>
-          <button class="tab" type="button" role="tab" aria-selected="false" data-i="1"><span class="bar"></span>Front Desk</button>
-          <button class="tab" type="button" role="tab" aria-selected="false" data-i="2"><span class="bar"></span>Social</button>
-          <button class="tab" type="button" role="tab" aria-selected="false" data-i="3"><span class="bar"></span>Office</button>
-        </div>
-      </div>
-  </div></section>
-</div>
+  </div>
 
 <div class="strip"><div class="wrap"><ul>
   <li>One person, start to finish</li><li>Based in New Orleans</li><li>Prices on the page</li><li>Hear the AI Front Desk: <a href="tel:+15044991194">(504) 499-1194</a></li>
@@ -500,6 +488,7 @@
            ["Past customers forget you between jobs, and the neighbors never saw your work.","How Social Media fixes it"],
            ["Quotes, invoices, scheduling and follow-ups still run on paper and memory.","What I'd automate first"]];
     var tabs=[].slice.call(document.querySelectorAll('.tab')),q=document.getElementById('hq'),l=document.getElementById('hl'),card=document.querySelector('.hcard');
+    if(!card||!q||!l)return;
     var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches,i=0,timer,paused=false;
     function show(n){i=n;tabs.forEach(function(t,k){t.classList.toggle('on',k===n);t.setAttribute('aria-selected',k===n?'true':'false');var b=t.querySelector('.bar');b.style.animation='none';void b.offsetWidth;b.style.animation='';});q.textContent=T[n][0];l.textContent=T[n][1];}
     function loop(){clearTimeout(timer);if(!reduce&&!paused)timer=setTimeout(function(){show((i+1)%T.length);loop()},6000)}
