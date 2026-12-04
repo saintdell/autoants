@@ -18,7 +18,7 @@ Not sure yet? [Take the 2-minute readiness check.](https://autoants.com/readines
 - **Our own checks, before we talk:** I contact your business the way a customer would, ask AI assistants who to call in your area, and count your recent Google reviews against the busiest competitor near you. Every result is dated, and nothing is estimated.
 - **A money table built only from the numbers you give me:** hours back, jobs recovered, monthly costs subtracted, and when each fix pays for itself. No industry averages.
 - **How your market looks from public records:** city permits, the businesses around you, and what AI assistants say when your customers ask who to call.
-- **A plan:** what to do first, a short plan you can start this week without me, and 3–7 ready-made AI tools you could set up yourself in under 30 minutes.
+- **A plan:** what to fix first, what each fix is worth in your own hours and dollars, and the small fixes and ready-made AI tools I set up for you.
 - **Quick wins prepared with your report,** picked for your business: your Google profile wording, drafted replies to your reviews, and your customer emails redone, where they apply.
 - **A bound, printed copy** with its own report number, a PDF, and a 30-minute call where I walk you through it.
 - **A 90-day re-check:** the same checks again, the same way, and a before-and-after page added to your report. Included in the $500.

@@ -28,7 +28,7 @@ I look at how your week actually runs: how calls come in, how jobs get quoted, b
 - **Where calls, jobs and hours slip,** from the first call to the review, and what's working that you should leave alone.
 - **What AI can and can't take over** in your business, in plain words.
 - **A money table built only from the numbers you give me.** No industry averages.
-- **A short plan you can start without me,** and 3–7 ready-made AI tools you could set up yourself.
+- **Quick wins I set up for you,** including ready-made AI tools that fit how you work.
 - **A four-week rollout** on the last page, so the report is the start of the work, not a file for a drawer.
 
 Pages from a sample report for a made-up HVAC company are on the page. Every name and number in it is fictional; your report is built from your own. [See everything in the assessment](https://autoants.com/assessment/?ref=ai-consultant-page)
@@ -60,7 +60,7 @@ About 90 days after the report, I run the same checks again, the same way, and a
 
 **What does it cost?** The AI Opportunity Assessment is $500 flat. If you go ahead with setup within 60 days, the $500 is credited toward it. After the report, anything I set up is quoted as a flat price first, never hourly. Every price is on [one page](https://autoants.com/prices/).
 
-**Is my business too small for this?** Not if your phone rings with work and someone keeps the office moving. If your numbers are small, the report says so and points you to the smaller option, or to doing it yourself. Every report includes a short plan you can start without me.
+**Is my business too small for this?** Not if your phone rings with work and someone keeps the office moving. If your numbers are small, the report says so and points you to the smaller option. It never sells you a fix you don't need.
 
 **Will AI replace my staff?** I don't promise to cut anyone. The report names tasks: which repeat work AI can take on, and who checks and approves it. Roles may change as that work moves; who you employ stays your call.
 
