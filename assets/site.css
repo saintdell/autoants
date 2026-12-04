@@ -156,8 +156,10 @@ main.about.bio > *{grid-column:auto}
 
 /* 2026-12-02 (Lane): the About story as a letter */
 .letter{background:#fbfaf6;border:1px solid var(--rule);border-radius:6px;padding:clamp(24px,4vw,48px);margin:8px 0 36px;box-shadow:0 1px 0 var(--rule),0 24px 48px -32px rgba(15,42,29,.25)}
-.letter p{font:400 clamp(18px,1.35vw,20px)/1.65 var(--serif);color:var(--ink);max-width:62ch;margin:0 0 16px}
-.letter .greet{font-size:clamp(24px,2vw,30px);margin-bottom:20px}
+/* 2026-12-04 (Lane: "weird font sizing and spacing"): one body size per screen, paragraph gaps wider than line gaps, greeting the same size as the letter */
+.letter p{font:400 18px/1.6 var(--serif);color:var(--ink);max-width:62ch;margin:0 0 1.1em}
+@media (min-width:1000px){.letter p{font-size:19px}}
+.letter .greet{margin-bottom:1.1em}
 .letter .signoff{margin:28px 0 4px}
 .letter .sig{font:400 italic 44px/1 var(--serif);color:var(--forest);margin:0 0 6px}
 .letter .sigline{font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0}
