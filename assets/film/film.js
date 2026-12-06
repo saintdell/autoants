@@ -22,6 +22,8 @@
     this.smooth = clamp(num(ds.filmSmooth, .22), .05, 1);
     this.scene = ds.filmMode === 'scene';
     this.phoneQ = ds.filmPhoneQuery || PHONE_Q;
+    // optional vertical anchor for the cover-fit frame (0 top, .5 centre, 1 bottom) on screens matching a query
+    this.anchorQ = ds.filmAnchorQuery || ''; this.anchorY = clamp(num(ds.filmAnchorY, .5), 0, 1);
     this.sticky = q('.film__sticky') || el;
     this.canvas = q('canvas.film__canvas');
     this.play = q('.film__play');
@@ -43,6 +45,7 @@
   Film.prototype.init = function () {
     var self = this;
     return fetch(this.src).then(function (r) { return r.json(); }).then(function (m) {
+      if (self.el.hasAttribute('data-film-off')) return;   // the page already fell back to its static layout
       self.m = m; self.base = new URL(self.src, location.href); self.count = m.count;
       if (RM || !self.canvas) return self.stills();
       self.live();
@@ -156,10 +159,12 @@
     if (i < 0 || i === this.drawn) return;
     var im = this.img[i], c = this.canvas, s = Math.max(c.width / im.naturalWidth, c.height / im.naturalHeight);
     var w = im.naturalWidth * s, h = im.naturalHeight * s;
-    this.ctx.drawImage(im, (c.width - w) / 2, (c.height - h) / 2, w, h);
+    this.ctx.drawImage(im, (c.width - w) / 2, (c.height - h) * this.ay(), w, h);
     this.drawn = i;
     if (!this.shown) { this.shown = true; this.el.classList.add('film--drawn'); }
   };
+
+  Film.prototype.ay = function () { return this.anchorQ && W.matchMedia(this.anchorQ).matches ? this.anchorY : .5; };
 
   // ---- scroll -> frame
   Film.prototype.geom = function () {

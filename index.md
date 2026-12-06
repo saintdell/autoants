@@ -1,182 +1,80 @@
 > Plain-text version of https://autoants.com/ (AI Consulting in New Orleans · autoants), made from that page. If the two ever differ, the page is right.
 
-AI consulting & implementation · New Orleans
+NEW ORLEANS
 
-# You know your business. I know *today's* AI tools.
+# Find out exactly where AI can help your business.
 
-Most owners don't have time to keep up with AI. That's my job. I'm Lane Davis II. I help New Orleans businesses of every kind and size use AI to grow. That can mean getting found by more customers, answering calls you'd otherwise miss, or cutting busywork. I set it all up for you.
+A one-on-one interview, in person or over Zoom, then a bound report written about your business.
 
-**It starts with our AI Opportunity Assessment.** We meet one-on-one, in person or over Zoom, and you walk me through your business: how it runs day to day, how you market it, and where you want to grow or cut overhead. You get a report on where AI belongs, as a PDF and a bound copy. Not sure yet? Book a free 15-minute call first.
+$500 flat, my founding rate, when one interview covers your business. It's credited toward setup if you go ahead within 60 days.
 
-[See prices](https://autoants.com/prices/)
+[Book the AI Opportunity Assessment](https://buy.stripe.com/aFa5kD7xa6U80IxaORaIM01) · [Questions first? Free 15-minute call](https://autoants.com/book/)
 
-[See a sample assessment report](https://autoants.com/assessment/)
+The page opens with a short film: the spiral-bound report opens on a desk, and four pages from a sample report (a made-up business, details blurred) lift out of it.
 
-Where AI can help a business today
+## A bound report, written about your business.
 
-Someone asks Google or ChatGPT who to call, and another shop's name comes up.
+Four pages from a sample made for a made-up business, details blurred. Yours shows what to fix first and what each fix is worth in your own numbers. [See what's in the report](https://autoants.com/assessment/)
 
-How Get Found fixes it
+## 01 · What it looks at: four parts of your business, looked at closely.
 
-- One person, start to finish
-- Based in New Orleans
-- Prices on the page
-- Hear the AI Front Desk: [(504) 499-1194](tel:+15044991194)
+You walk me through how the business runs. The report's findings cover the same four parts every time, then point to where AI belongs and where it doesn't.
 
-> Think of me as an employee with an eye on the future. How are you staying ahead of the competition in the age of *superintelligence?* You're busy running your business. You need a young guy monitoring AI advancements and advising you accordingly.
+1. **How customers find you.** Your Google profile, your website, your listings, and what ChatGPT says when someone asks who to call.
+2. **How calls and messages get answered.** The calls and texts you can't get to, the web-form leads, and how quickly each one hears back.
+3. **How you market.** How you market the business in public and online, and the two or three places more business could come from.
+4. **How the office runs.** The software you already pay for, how quoting, scheduling and invoicing run day to day, and where you could cut overhead.
 
-Lane Davis II, founder of autoants
+Before we meet, I read what's public about your business; the interview fills in the rest.
 
-What you get
+## 02 · How it works: from one interview to a plan you can act on.
 
-## The assessment report, page by page.
+1. **Book it.** Book online, or start with the free 15-minute call if you have questions first.
+2. **The interview.** A one-on-one interview, in person or over Zoom. You walk me through how the business runs day to day, how you market it in public and online, and where you could grow or cut overhead.
+3. **The bound report.** You get the report as a bound copy and a PDF: what we found, the one fix to start with, and what each fix is worth in your own numbers, with the assumptions shown. Quick wins come prepared with it: your Google profile wording and drafted review replies.
+4. **The walkthrough.** A 30-minute walkthrough of the report with me, to go over what it found and answer your questions.
+5. **The re-check.** A re-check at 90 days, included in the price.
 
-A one-on-one interview, in person or over Zoom, then a bound, printed report. The report is yours to keep. Then I set it all up for you.
+**What every report covers:** the short answer; what we found; the tools you use now; where AI could help (including where it isn't the answer); where your growth can come from; what each fix costs and is worth, after costs, with the assumptions shown; who checks the work; next steps; sources for every figure. Added when they apply: how you compare, your market, your brand, social media, rule changes in your field, government work, hiring versus AI.
 
-[More about the assessment](https://autoants.com/assessment/)
+**$500 flat, in writing.** $500 flat, my founding rate, when one interview covers your business. If yours needs more (several locations or departments), I quote it in writing first. It's credited toward setup if you go ahead within 60 days, and if your numbers say a build isn't worth it, the report says so.
 
-[**The cover**Your business, bound and printed.](https://autoants.com/assessment/) [**Where it slips**Where calls, jobs and hours get lost.](https://autoants.com/assessment/) [**What it's worth**Each fix in your own numbers, after costs.](https://autoants.com/assessment/)
+The report is only as thorough as what you share. I can only deliver an assessment when there's enough information to assess. The free 15-minute call is where we check there's enough to go on.
 
-Sample report for a made-up business.
+## 03 · What it may recommend, and what each costs.
 
-Where I usually start
+The assessment decides what's worth doing for you. These are the fixes I set up most, each with its price. I set them up inside the tools you already use, and every Monday you get a short update on what ran and what it did.
 
-## Every business is different. These three come up often.
+- **Get Found: Google and AI search.** Your Google profile fixed, kept current and posted to every week; listings matched on Apple, Bing, Yelp and the rest; your website kept up, with 2 new pages a month; checked against what AI answers say about you. $750 a month alone, $500 setup.
+- **AI Front Desk.** A voice agent answers the calls and texts you can't get to, says it's an AI, takes the job and texts it to you to confirm. Missed calls texted back, AI phone answering on your line (minutes priced with you), web-form leads answered, a review ask after every job. $750 a month alone, $750 setup. Hear it: [(504) 499-1194](tel:+15044991194)
+- **Social Media.** Regular posts for Facebook, Instagram, TikTok, YouTube Shorts and your Google profile, made from your own photos, news and offers; door hangers around every job; postcards and reminders to past customers. Add-on, +$1,250 a month, $500 setup.
+- **Anything else you want automated.** Quoting, scheduling, invoicing, follow-ups, reports, or the AI tools your team uses every day. Quoted after the assessment.
 
-The assessment decides what's worth doing for you. These are the fixes I set up most, each with its price.
+Get Found + AI Front Desk together: $1,250 a month + $1,250 setup. Three months, then month to month. [All prices](https://autoants.com/prices/)
 
-01
+Websites up to 10 pages are $2,500 once and yours to keep. The report is yours to keep; if you want help carrying it out, I quote the implementation at a flat price before any work starts.
 
-### Get Found
+## 04 · About Lane
 
-Your Google profile, your website, and what ChatGPT says when someone asks who to call.
+Lane Davis II, founder of autoants, New Orleans. I started autoants because AI capabilities have exploded in recent months, but most owners and their teams haven't had time to figure out what AI can now do for them. I'm on the AI tools every day looking for edges a New Orleans business can use. Taking my first clients now; flat prices, in writing before any work starts. [More about Lane](https://autoants.com/about-lane/)
 
-- Your Google profile fixed, kept current and posted to every week
-- Listings matched on Apple, Bing, Yelp and the rest
-- A rebuilt site if yours is costing you calls
-- Checked against what AI answers say about you
+## 05 · Questions
 
-**$750**a month alone · $500 setup
+**What happens in the assessment?**
 
-02
+A one-on-one interview, in person or over Zoom, where you walk me through every facet of your business: how it runs day to day, how you market it in public and online, and where you could grow or cut overhead. You get the report as a bound copy and a PDF, a 30-minute walkthrough of it with me, quick wins prepared for you (your Google profile wording, drafted review replies), and a re-check at 90 days.
 
-### AI Front Desk
+**What if AI isn't worth it for my business?**
 
-Answers the calls and texts you can't get to, says it's an AI, takes the job and texts it to you to confirm.
+If your numbers say a build isn't worth it, the report says so. It also says where AI isn't the answer.
 
-- Missed calls texted back
-- AI phone answering on your line (minutes priced with you)
-- Web-form leads answered and sent to you to confirm
-- A review ask after every job
+**Do I have to buy anything after the report?**
 
-**$750**a month alone · $750 setup
+No. The report is yours to keep. If you want help carrying it out, I quote the implementation at a flat price before any work starts. The $500 is credited toward setup if you go ahead within 60 days.
 
-03
+**My business is larger. Is it still $500?**
 
-### Social Media
-
-Regular posts for Facebook, Instagram, TikTok, YouTube Shorts and your Google profile, made from your own photos, news and offers, so customers see you more often.
-
-- Your Facebook and Instagram run for you, approved by text
-- Door hangers around every job you finish
-- Postcards and reminders to past customers when it's time again
-
-**+$1,250**a month · add-on · $500 setup
-
-04
-
-### Anything else you want automated
-
-Quoting, scheduling, invoicing, follow-ups, reports, or the AI tools your team uses every day. If it repeats every week, it can probably be automated, or I'll tell you it shouldn't be. Larger or multi-location company? [How I work with larger companies](https://autoants.com/larger-companies/).
-
-**Quoted**after the assessment
-
-**Get Found + AI Front Desk together:** $1,250 a month + $1,250 setup, $250 a month less than the two alone. Three months, then month to month. [All prices](https://autoants.com/prices/)
-
-Just need a website or design work? Websites up to 10 pages are $2,500 once and yours to keep (they cover the plan's setup if you start one). Logo options, cards, flyers, signs and truck lettering are quoted by the job. Ask me
-
-Paid · $500 flat
-
-## The AI Opportunity *Assessment*
-
-For a bigger operation, or when you want the whole picture before you spend more. It looks inside your business, at how your week actually runs.
-
-- A one-on-one interview, in person or over Zoom: how calls come in, how jobs get quoted, booked, followed up and paid, and where your own hours go
-- A map of where jobs slip, and what's working that you should leave alone
-- What each fix is worth in your own hours and dollars, from your numbers, not industry averages
-- A bound, printed report and a PDF copy, a 30-minute walkthrough, and a 90-day re-check
-
-**$500**credited toward setup if you go ahead within 60 days. If your numbers say a build isn't worth it, the report says so.
-
-[See what's in it](https://autoants.com/assessment/)
-
-Sample report page, made-up business.
-
-Things I've built
-
-## See the work before you decide.
-
-Every one of these runs today. Call it, read it, or try it on your own business.
-
-[Live The AI Front Desk line Call it. It answers, says it's an AI, and takes a message the way it would for your business. (504) 499-1194](tel:+15044991194) [Sample An assessment report The bound report, done for a made-up business. See the sample →](https://autoants.com/assessment/) [Live The New Orleans AI Index Who ChatGPT names when a homeowner asks who to call, by trade, every month. See this month →](https://autoants.com/ai-index/) [Live The first-screen check See your homepage the way a customer sees it on a phone, with the one fix that would help most. Check yours, free →](https://autoants.com/tools/first-screen/) [Live The New Orleans guides Plain lists of local trades with the facts you can check yourself. Nobody pays to be listed. Open the guides →](https://autoants.com/nola/) Sample A website rebuild Drag the line below: a dated site on the left, what I build on the right. Ask about a website →
-
-Their site today Built by autoants
-
-Example business, made up for this page.
-
-How it works
-
-## Start small. You decide at every step.
-
-1
-
-### A free 15-minute call
-
-By phone or in person. Ask what you want about AI and your business, and I'll tell you plainly whether the assessment is worth it.
-
-Free
-
-2
-
-### The AI Opportunity Assessment
-
-A one-on-one interview, in person or over Zoom, and a bound report: what to fix first and what it's worth. If nothing is worth doing, I'll say so.
-
-$500
-
-3
-
-### Setup
-
-I set up what the report recommends, on the tools you already use. The $500 counts toward setup.
-
-One-time setup
-
-4
-
-### Every Monday
-
-A short update on what ran and what it did, and a receipt at 30 days. You can reach me any time.
-
-Monthly
-
-Who's behind autoants
-
-## A New Orleans company, and the person who answers for it.
-
-**I'm Lane Davis II.** I founded autoants in New Orleans. I sign off on every setup, and you deal with me directly.
-
-**The name:** autoants is short for **auto**mated assist**ants**, AI that handles the small jobs while you're on the big ones.
-
-**What I won't do:** put claims on your site I can't back up, or sell you a tool that won't earn its keep. Sometimes the answer is "don't automate that."
-
-[More about Lane](https://autoants.com/about-lane/)
-
-Questions
-
-## What owners ask first.
-
-[All the questions](https://autoants.com/faq/)
+$500 flat is the price when one interview covers your business. If yours needs more (several locations or departments), I quote it in writing first. [How I work with larger companies](https://autoants.com/larger-companies/)
 
 **Is it really AI answering my customers?**
 

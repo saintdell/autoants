@@ -48,7 +48,7 @@
   :root{
     --night:#0b1712;--forest:#0f5132;--forest-deep:#0b3d26;--mint:#3ddcae;--stone:#ebe8e2;--paper:#fff;
     --ink:#0f2a1d;--muted:#4b5a52;--rule:rgba(15,42,29,.14);
-    --on-dark:#ebe8e2;--on-dark-2:#b4c2ba;--rule-dark:rgba(235,232,226,.16);
+    --on-dark:#ebe8e2;--on-dark-2:rgba(235,232,226,.72);--rule-dark:rgba(235,232,226,.16);
     --display:"Unbounded",system-ui,sans-serif;--sans:"Onest",system-ui,-apple-system,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;
     --ease:cubic-bezier(.2,.7,.2,1);--g:64px;--gx:calc(max(0px,(100vw - 1680px) / 2) + var(--g));--nav:96px;--nav-c:64px
   }
@@ -70,7 +70,7 @@
   /* buttons */
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:10px;font:600 16px/1.2 var(--sans);text-decoration:none;text-align:center;border:1px solid transparent;cursor:pointer;transition:background-color .2s var(--ease),border-color .2s var(--ease),color .2s var(--ease)}
   .btn.mint{background:var(--mint);color:var(--night)}
-  .btn.mint:hover{background:#6fe6c4}
+  .btn.mint:hover{background:var(--mint);filter:brightness(1.08)}
   .btn.line{border-color:rgba(235,232,226,.42);color:var(--on-dark)}
   .btn.line:hover{border-color:var(--on-dark)}
   .btn.stone{background:var(--stone);color:var(--night)}
@@ -294,7 +294,7 @@
   @media (max-width:760px){.cform{grid-template-columns:1fr;padding:22px}.moregrid{grid-template-columns:1fr}}
 
   /* footer (carried over) */
-  footer{background:#07100c;color:var(--on-dark-2);padding:56px 0 64px;font-size:14px}
+  footer{background:var(--night);color:var(--on-dark-2);padding:56px 0 64px;font-size:14px}
   footer .cols{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:32px}
   footer h4{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#fff;margin-bottom:12px}
   footer a{display:block;text-decoration:none;padding:3px 0}
@@ -332,7 +332,7 @@
 </header>
 
 <main id="main">
-<section class="film hero" id="top" data-film="assets/film/home/manifest.json" data-film-height="420" aria-labelledby="h1">
+<section class="film hero" id="top" data-film="assets/film/home/manifest.json" data-film-height="420" data-film-anchor-query="(orientation: portrait) and (min-width: 700px) and (max-width: 900px)" data-film-anchor-y="1" aria-labelledby="h1">
   <div class="film__sticky">
     <picture class="film__poster">
       <source media="(orientation: portrait) and (max-width: 900px)" srcset="assets/film/home/phone/f0001.webp" width="720" height="1280">
@@ -341,16 +341,16 @@
     <canvas class="film__canvas" role="img" aria-label="A short film: the bound AI Opportunity Assessment report opens on a desk, and pages from a sample report lift out of it."></canvas>
 
     <div class="hero-copy">
-      <p class="label">AI CONSULTING · NEW ORLEANS</p>
+      <p class="label">NEW ORLEANS</p>
       <h1 id="h1">Find out exactly where AI can help your business.</h1>
-      <p class="sub">A 45-minute interview, a bound report, and a plan you can act on.</p>
+      <p class="sub">A one-on-one interview, in person or over Zoom, then a bound report written about your business.</p>
       <p class="terms-line">$500 flat, my founding rate, when one interview covers your business. It's credited toward setup if you go ahead within 60 days.</p>
       <div class="ctas"><a class="btn mint" href="https://buy.stripe.com/aFa5kD7xa6U80IxaORaIM01">Book the AI Opportunity Assessment</a><a class="btn line" href="#contact" data-interest="Free 15-minute call">Questions first? Free 15-minute call</a></div>
     </div>
 
     <picture class="hero-open">
-      <source media="(orientation: portrait) and (max-width: 900px)" srcset="assets/film/home/phone/f0120.webp" width="720" height="1280">
-      <img src="assets/film/home/desktop/f0120.webp" width="1600" height="900" alt="The report open on the desk at its first page." loading="lazy" decoding="async">
+      <source media="(orientation: portrait) and (max-width: 900px)" srcset="assets/film/home/phone/f0001.webp" width="720" height="1280">
+      <img src="assets/film/home/desktop/f0001.webp" width="1600" height="900" alt="The spiral-bound AI Opportunity Assessment report, closed, on a desk." loading="lazy" decoding="async">
     </picture>
 
     <div class="fan" role="group" aria-label="Four pages from a sample report">
@@ -364,7 +364,7 @@
       <p class="label">Sample · made-up business</p>
       <h2>A bound report, written about your business.</h2>
       <p>Four pages from a sample made for a made-up business, details blurred. Yours shows what to fix first and what each fix is worth in your own numbers.</p>
-      <div class="ctas"><a class="btn mint" href="https://buy.stripe.com/aFa5kD7xa6U80IxaORaIM01">Book the AI Opportunity Assessment</a><a class="tlink" href="assessment/">See the whole sample</a></div>
+      <div class="ctas"><a class="btn mint" href="https://buy.stripe.com/aFa5kD7xa6U80IxaORaIM01">Book the AI Opportunity Assessment</a><a class="tlink" href="assessment/">See what's in the report</a></div>
     </div>
 
     <button class="playbtn" type="button" aria-pressed="false" hidden><svg class="i-play" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg><svg class="i-pause" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5h3v11H3zM8 1.5h3v11H8z" fill="currentColor"/></svg><span>Play the film</span></button>
@@ -374,7 +374,7 @@
 <section class="sec" id="looks" aria-labelledby="looks-h"><div class="wrap">
   <div class="sec-head"><span class="label">01 · What it looks at</span><span class="pg">AI Opportunity Assessment</span></div>
   <h2 class="h" id="looks-h">Four parts of your business, looked at closely.</h2>
-  <p class="intro">You walk me through every facet of your business. The report's findings cover the same four parts every time, then point to where AI belongs and where it doesn't.</p>
+  <p class="intro">You walk me through how the business runs. The report's findings cover the same four parts every time, then point to where AI belongs and where it doesn't.</p>
   <ol class="areas">
     <li><span class="n">01</span><h3>How customers find you</h3><p>Your Google profile, your website, your listings, and what ChatGPT says when someone asks who to call.</p></li>
     <li><span class="n">02</span><h3>How calls and messages get answered</h3><p>The calls and texts you can't get to, the web-form leads, and how quickly each one hears back.</p></li>
@@ -386,13 +386,13 @@
 
 <section class="sec stone" id="how" aria-labelledby="how-h"><div class="wrap">
   <div class="sec-head"><span class="label">02 · How it works</span><span class="pg">From booking to the re-check</span></div>
-  <h2 class="h" id="how-h">One interview. One bound report. A plan you can act on.</h2>
+  <h2 class="h" id="how-h">From one interview to a plan you can act on.</h2>
   <div class="how">
     <ol class="steps">
       <li><span class="n">01</span><div><h3>Book it</h3><p>Book online, or start with the free 15-minute call if you have questions first.</p></div></li>
       <li><span class="n">02</span><div><h3>The interview</h3><p>A one-on-one interview, in person or over Zoom. You walk me through how the business runs day to day, how you market it in public and online, and where you could grow or cut overhead.</p></div></li>
       <li><span class="n">03</span><div><h3>The bound report</h3><p>You get the report as a bound copy and a PDF: what we found, the one fix to start with, and what each fix is worth in your own numbers, with the assumptions shown. Quick wins come prepared with it: your Google profile wording and drafted review replies.</p></div></li>
-      <li><span class="n">04</span><div><h3>The walkthrough</h3><p>A 30-minute walkthrough of the report with me. If your numbers say a build isn't worth it, the report says so.</p></div></li>
+      <li><span class="n">04</span><div><h3>The walkthrough</h3><p>A 30-minute walkthrough of the report with me, to go over what it found and answer your questions.</p></div></li>
       <li><span class="n">05</span><div><h3>The re-check</h3><p>A re-check at 90 days, included in the price.</p></div></li>
     </ol>
     <aside class="contents" aria-labelledby="contents-h">
@@ -428,10 +428,10 @@
   <h2 class="h" id="services-h">What the report may point to, and what each costs.</h2>
   <p class="intro">The assessment decides what's worth doing for you. These are the fixes I set up most, each with its price. I set them up inside the tools you already use, alongside your IT person, accountant or web developer, and every Monday you get a short update on what ran and what it did.</p>
   <div class="offers">
-    <div class="offer"><span class="n">01</span><div><h3>Get Found: SEO and AEO</h3><p>Work that helps your business show up in Google and in answers from ChatGPT, Claude, Gemini, or Grok: your Google profile, your website, and what ChatGPT says when someone asks who to call.</p>
+    <div class="offer"><span class="n">01</span><div><h3>Get Found: Google and AI search</h3><p>Work that helps your business show up in Google and in answers from ChatGPT, Claude, Gemini, or Grok: your Google profile, your website, and what ChatGPT says when someone asks who to call.</p>
       <ul><li>Your Google profile fixed, kept current and posted to every week</li><li>Listings matched on Apple, Bing, Yelp and the rest</li><li>Your website kept up, with 2 new pages a month</li><li>Checked against what AI answers say about you</li></ul></div>
       <p class="cost"><b>$750</b>a month alone · $500 setup</p></div>
-    <div class="offer"><span class="n">02</span><div><h3>AI Front Desk</h3><p>Voice agents that answer calls, qualify leads, and line up appointments for you to confirm. It answers the calls and texts you can't get to, says it's an AI, takes the job and texts it to you to confirm.</p>
+    <div class="offer"><span class="n">02</span><div><h3>AI Front Desk</h3><p>A voice agent answers the calls and texts you can't get to, says it's an AI, takes the job and texts it to you to confirm.</p>
       <ul><li>Missed calls texted back</li><li>AI phone answering on your line (minutes priced with you)</li><li>Web-form leads answered and sent to you to confirm</li><li>A review ask after every job</li></ul>
       <p class="hear">Hear the AI Front Desk: <a href="tel:+15044991194">(504) 499-1194</a></p></div>
       <p class="cost"><b>$750</b>a month alone · $750 setup</p></div>
@@ -529,7 +529,7 @@
   var sticky = film.querySelector('.film__sticky'), copy = film.querySelector('.hero-copy'), end = film.querySelector('.endcap'),
       pages = [].slice.call(film.querySelectorAll('.fpage')), play = film.querySelector('.playbtn'), nav = document.getElementById('nav');
   // beats, as shares of the track: copy fades, the clip plays, the pages fan out, the closing card shows, then the page scrolls on
-  var COPY = [.03, .13], CLIP = [.05, .50], FAN = [.50, .86], END = [.80, .88], A = 927 / 1200, ROT = [-2.4, -.8, .8, 2.4];
+  var COPY = [.03, .13], CLIP = [.05, .42], FAN = [.40, .84], END = [.78, .88], A = 927 / 1200, ROT = [-2.4, -.8, .8, 2.4];
   var clamp = function(v, a, b){ return v < a ? a : v > b ? b : v; };
   var seg = function(p, r){ return clamp((p - r[0]) / (r[1] - r[0]), 0, 1); };
   var ease = function(t){ return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; };
@@ -537,7 +537,7 @@
   var BOOK_DEFAULT = { desktop: { x0: .38, y0: .20, x1: .95, y1: .82 }, phone: { x0: .40, y0: .71, x1: .89, y1: .87 } };
 
   // if the film can't start (no manifest, an old browser), fall back to the static layout
-  var fail = setTimeout(function(){ if (!ready){ root.classList.remove('js'); root.classList.add('static'); } }, 8000);
+  var fail = setTimeout(function(){ if (!ready){ film.setAttribute('data-film-off', ''); root.classList.remove('js'); root.classList.add('static'); } }, 8000);
 
   function track(){ var r = film.getBoundingClientRect(), len = Math.max(1, film.offsetHeight - sticky.offsetHeight); return { top: r.top + scrollY, len: len, p: clamp(-r.top / len, 0, 1), r: r }; }
 
@@ -571,7 +571,7 @@
     var W = sticky.clientWidth, H = sticky.clientHeight, set = F.set || 'desktop', s0 = F.m.sets[set], b = book[set] || BOOK_DEFAULT.desktop;
     findPage(set);
     // the frame is cover-fit to the band: map the open page from frame space to the screen
-    var s = Math.max(W / s0.w, H / s0.h), ox = (W - s0.w * s) / 2, oy = (H - s0.h * s) / 2;
+    var s = Math.max(W / s0.w, H / s0.h), ox = (W - s0.w * s) / 2, oy = (H - s0.h * s) * F.ay();
     var R = { x: ox + b.x0 * s0.w * s, y: oy + b.y0 * s0.h * s, w: (b.x1 - b.x0) * s0.w * s, h: (b.y1 - b.y0) * s0.h * s };
     var ws = Math.min(R.w, R.h / A) * .9, sx = R.x + (R.w - ws) / 2, sy = R.y + (R.h - ws * A) / 2;
     // where the pages land: a cascade, each page's headline band left showing above the next
@@ -638,6 +638,7 @@
   }
 
   film.addEventListener('film:ready', function(ev){
+    if (film.hasAttribute('data-film-off')) return;   // too late: the static layout is showing, keep it
     ready = true; clearTimeout(fail); F = ev.detail.film;
     // the engine maps its own progress to frames; give it the clip's share of the track instead of the whole of it
     var g0 = F.geom;
