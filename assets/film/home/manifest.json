@@ -1,0 +1,32 @@
+{
+  "engine": "film-sites/1",
+  "made": "2026-12-06T19:36:14Z",
+  "mode": "video",
+  "source": [
+    "clip-spiral.mp4",
+    "clip-spiral-phone.mp4"
+  ],
+  "fps": 19.862,
+  "count": 120,
+  "file": "f%04d.webp",
+  "start": 1,
+  "poster": 0,
+  "posters": {
+    "desktop": "desktop/f0001.webp",
+    "phone": "phone/f0001.webp"
+  },
+  "sets": {
+    "desktop": {
+      "path": "desktop/",
+      "w": 1600,
+      "h": 900,
+      "bytes": 3730964
+    },
+    "phone": {
+      "path": "phone/",
+      "w": 720,
+      "h": 1280,
+      "bytes": 1051608
+    }
+  }
+}

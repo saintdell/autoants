@@ -1,0 +1,121 @@
+/* film.css · autoants film-sites engine · MIT
+   Base layout only. No brand colors: each site sets the custom properties below.
+   Without .film--live (no JS, reduced motion, manifest failed) a film is a plain stack:
+   poster, then each chapter's still and caption. JS adds .film--live to pin and scrub. */
+
+.film {
+  --film-ground: #000;          /* behind the canvas while frames load */
+  --film-fg: #fff;              /* caption text over the film */
+  --film-scrim: linear-gradient(180deg, rgba(0,0,0,.35) 0, rgba(0,0,0,0) 20%, rgba(0,0,0,0) 45%, rgba(0,0,0,.6) 100%);
+  --film-gutter: clamp(20px, 5vw, 72px);
+  --film-caption-w: 34rem;
+  --film-meter: currentColor;   /* meter fill */
+  --film-focus: currentColor;   /* focus ring */
+  position: relative;
+}
+
+/* ---------- stacked (no JS / reduced motion) ---------- */
+.film__poster, .film__poster img { display: block; width: 100%; height: auto; }
+.film__poster img, img.film__poster { aspect-ratio: 16 / 9; object-fit: cover; }
+.film__canvas { display: none; }
+.film__chapter { margin: 0; padding: 0 0 clamp(32px, 6vw, 72px); }
+.film__still { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin-bottom: 1rem; }
+.film__play[hidden], .film__meter[hidden], .ba__handle[hidden] { display: none; }
+
+/* ---------- live film ---------- */
+.film--live { height: calc(var(--film-h, 400) * 1vh); }
+.film--live .film__sticky {
+  position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden;
+  background: var(--film-ground); color: var(--film-fg);
+}
+.film--live .film__poster,
+.film--live .film__poster img,
+.film--live .film__canvas {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; aspect-ratio: auto;
+}
+.film--live .film__canvas { display: block; opacity: 0; }
+.film--drawn .film__canvas { opacity: 1; }
+.film--drawn .film__poster { visibility: hidden; }
+.film--live .film__sticky::after {
+  content: ""; position: absolute; inset: 0; background: var(--film-scrim); pointer-events: none; z-index: 1;
+}
+.film--live .film__still { display: none; }
+.film--live .film__chapter {
+  position: absolute; left: var(--film-gutter); right: var(--film-gutter); bottom: var(--film-gutter);
+  max-width: var(--film-caption-w); padding: 0; z-index: 2;
+  opacity: 0; transform: translateY(16px); pointer-events: none;
+  transition: opacity 200ms ease-in, transform 200ms ease-in;
+}
+.film--live .film__chapter.is-on {
+  opacity: 1; transform: none; pointer-events: auto;
+  transition: opacity 380ms cubic-bezier(.2,.7,.2,1), transform 380ms cubic-bezier(.2,.7,.2,1);
+}
+
+/* play button: a real <button>; sites restyle it */
+.film__play {
+  position: absolute; z-index: 3; right: var(--film-gutter); bottom: var(--film-gutter);
+  font: inherit; font-size: .9375rem; line-height: 1; color: inherit; cursor: pointer;
+  padding: .75em 1.1em; border-radius: 999px; border: 1px solid currentColor;
+  background: rgba(0,0,0,.35); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+}
+.film__play[aria-pressed="true"] { background: rgba(0,0,0,.55); }
+
+/* progress meter: a bar along the top by default; .film__meter--rail = vertical on the right edge */
+.film__meter {
+  position: absolute; z-index: 3; left: var(--film-gutter); right: var(--film-gutter); top: calc(var(--film-gutter) * .6);
+  display: flex; align-items: center; gap: .75rem; font-size: .8125rem; letter-spacing: .04em; pointer-events: none;
+  text-shadow: 0 1px 3px rgba(0,0,0,.6);
+}
+.film__meter-bar { position: relative; flex: 1; height: 2px; background: rgba(255,255,255,.25); overflow: hidden; }
+.film__meter-fill {
+  position: absolute; inset: 0; background: var(--film-meter);
+  transform-origin: 0 50%; transform: scaleX(var(--film-p, 0));
+}
+.film__meter--rail {
+  left: auto; right: calc(var(--film-gutter) * .5); top: 20vh; bottom: 20vh; flex-direction: column; width: auto;
+}
+.film__meter--rail .film__meter-bar { width: 2px; height: auto; }
+.film__meter--rail .film__meter-fill { transform-origin: 50% 0; transform: scaleY(var(--film-p, 0)); }
+.film__meter--rail .film__meter-label { writing-mode: vertical-rl; }
+
+.film :focus-visible, .ba :focus-visible { outline: 2px solid var(--film-focus, currentColor); outline-offset: 3px; }
+
+/* ---------- before / after ---------- */
+.ba {
+  --ba-pos: 50%;
+  --ba-line: #fff;
+  position: relative; margin: 0; overflow: hidden; user-select: none; -webkit-user-select: none;
+  touch-action: pan-y;          /* a vertical swipe that starts here still scrolls the page */
+  cursor: ew-resize;
+}
+.ba img { display: block; width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+.ba__before { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--ba-pos)) 0 0); }
+.ba::after {
+  content: ""; position: absolute; top: 0; bottom: 0; left: var(--ba-pos); width: 2px; margin-left: -1px;
+  background: var(--ba-line); pointer-events: none;
+}
+.ba__handle {
+  position: absolute; z-index: 2; top: 50%; left: var(--ba-pos); width: 44px; height: 44px; margin: -22px 0 0 -22px;
+  border-radius: 50%; background: var(--ba-line); box-shadow: 0 1px 6px rgba(0,0,0,.35); cursor: ew-resize;
+}
+.ba__handle::before, .ba__handle::after {
+  content: ""; position: absolute; top: 50%; width: 0; height: 0; margin-top: -6px;
+  border: 6px solid transparent;
+}
+.ba__handle::before { left: 7px; border-right-color: #222; }
+.ba__handle::after { right: 7px; border-left-color: #222; }
+.ba__label {
+  position: absolute; z-index: 1; top: .75rem; padding: .3em .6em; font-size: .75rem; letter-spacing: .06em;
+  background: rgba(0,0,0,.55); color: #fff; border-radius: 4px; pointer-events: none;
+}
+.ba__label--before { left: .75rem; }
+.ba__label--after { right: .75rem; }
+
+/* small screens: keep the caption clear of the play button */
+@media (max-width: 640px) {
+  .film--live .film__chapter { bottom: calc(var(--film-gutter) + 3.5rem); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .film--live .film__chapter, .film--live .film__chapter.is-on { transition: none; transform: none; }
+}
