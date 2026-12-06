@@ -52,6 +52,8 @@ The assessment decides what's worth doing for you. These are the fixes I set up 
 
 Get Found + AI Front Desk together: $1,250 a month + $1,250 setup. Three months, then month to month. [All prices](https://autoants.com/prices/)
 
+Already know you want the AI Front Desk or Get Found? You can start without an assessment: [see prices](https://autoants.com/prices/).
+
 Websites up to 10 pages are $2,500 once and yours to keep. The report is yours to keep; if you want help carrying it out, I quote the implementation at a flat price before any work starts.
 
 ## 04 · About Lane
