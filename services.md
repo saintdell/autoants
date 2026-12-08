@@ -100,7 +100,7 @@ One assistant on your phone. $500 once.
 
 [Try one](https://autoants.com/index.html?interest=Try%20one%20(%24500)#contact)
 
-You own everything: your accounts, pages and customer list. Three months, then month to month, cancel by email. We don't promise results; we count your calls and jobs before and after and show you every month. Published prices are for owner-run shops (up to 15 trucks), and the prices shown are for our first 3 shops on each. [Larger and multi-location companies](https://autoants.com/larger-companies/) are quoted after the assessment.
+You own everything: your accounts, pages and customer list. Three months, then month to month, cancel by email. We don't promise results; we count your calls and jobs before and after and show you every month. Published prices are for owner-run businesses, and the prices shown are for our first 3 shops on each. [Larger and multi-location companies](https://autoants.com/larger-companies/) are quoted after the assessment.
 
 **Other options**
 

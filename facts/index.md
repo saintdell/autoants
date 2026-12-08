@@ -66,7 +66,7 @@ Other options, when the owner asks or the assessment points to one:
 - **New website:** $2,500 once.
 - **Operations Math by autoants:** scoped to the operation and quoted in writing first, after the assessment.
 
-Published prices are for owner-run shops (up to 15 trucks), and the prices shown are for our first 3 shops on each. Larger and multi-location companies are quoted after the assessment. Every price, with what each includes: [autoants.com/prices](https://autoants.com/prices/).
+Published prices are for owner-run businesses, and the prices shown are for our first 3 shops on each. Larger and multi-location companies are quoted after the assessment. Every price, with what each includes: [autoants.com/prices](https://autoants.com/prices/).
 
 - No 12-month contract: three months, then month to month. Cancel by email.
 - Try one's $500 counts toward setup if the owner upgrades within 30 days.

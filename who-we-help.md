@@ -155,7 +155,7 @@ Probably. Here's the honest version.
 - Anyone who wants strangers cold-called or cold-texted.
 - IT support: networks, laptops, a help desk. That's a different job.
 
-**Not sure what you need?** Start with [the AI Opportunity Assessment](https://autoants.com/assessment/) ($500, credited toward setup, any remainder to the first month): a one-on-one interview, in person or over Zoom, and a bound, printed report on what to automate first, and what each fix is worth. Questions first? [Book a free 15-minute call](https://autoants.com/index.html?interest=Free%2015-minute%20call#contact). For owner-run shops (up to 15 trucks), the published prices come down to two choices: we get you found on Google and answer the calls you miss, $1,250 a month; or, not ready, try one assistant for $500. [Larger and multi-location companies](https://autoants.com/larger-companies/) are quoted after the assessment. [Every price](https://autoants.com/prices/).
+**Not sure what you need?** Start with [the AI Opportunity Assessment](https://autoants.com/assessment/) ($500, credited toward setup, any remainder to the first month): a one-on-one interview, in person or over Zoom, and a bound, printed report on what to automate first, and what each fix is worth. Questions first? [Book a free 15-minute call](https://autoants.com/index.html?interest=Free%2015-minute%20call#contact). For owner-run businesses, the published prices come down to two choices: we get you found on Google and answer the calls you miss, $1,250 a month; or, not ready, try one assistant for $500. [Larger and multi-location companies](https://autoants.com/larger-companies/) are quoted after the assessment. [Every price](https://autoants.com/prices/).
 
 ## How it works
 

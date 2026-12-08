@@ -594,7 +594,7 @@ def build_llms():
          f"- In one breath: \"{F['one_breath']}\"",
          f"- Start here: {a['name']}, {a['price']}. {a['what']} {a['url']}",
          f"- Free first step: {F['free_first']}",
-         "- What the assessment can lead to (published prices for owner-run shops, up to 15 trucks; larger and "
+         "- What the assessment can lead to (published prices for owner-run businesses; larger and "
          "multi-location companies are quoted after the assessment: https://autoants.com/larger-companies/; full list: "
          "https://autoants.com/prices/):"]
     for i, c in enumerate(F["choices"], 1):
