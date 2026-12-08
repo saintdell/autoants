@@ -50,7 +50,7 @@ SRC_COMMON = {
     "cbp": ("U.S. Census Bureau, County Business Patterns 2023, establishments with paid employees in Orleans and "
             "Jefferson parishes under the trade's NAICS code. Owner-only shops are not counted",
             "https://www.census.gov/programs-surveys/cbp.html", "Read October 16, 2026"),
-    "prices": ("autoants prices page. Prices are for our first 3 shops with up to 15 trucks; the page lists what they "
+    "prices": ("autoants prices page. Prices are for our first 3 shops on each, for owner-run businesses; the page lists what they "
                "become after, and bigger or multi-location operations are quoted by size", BASE + "/prices/",
                "Checked November 17, 2026"),
 }
@@ -233,7 +233,7 @@ def faq(t):
          "included, and we show you the same numbers every month after."),
         ("What does it cost, and for how long?",
          f"Get Found + AI Front Desk is {P_BOTH}; to try one assistant first, it's {P_TRY}. Those are the "
-         "prices for our first 3 shops with up to 15 trucks. Monthly plans have no 12-month contract: three months, then "
+         "prices for our first 3 shops on each. Monthly plans have no 12-month contract: three months, then "
          "month to month, and you cancel by email. Try one counts toward setup if you upgrade within 30 days, and setup "
          "is free if you pay for a year up front. You own your accounts, pages and customer list."),
     ]
@@ -371,7 +371,7 @@ def page(slug):
     <li>You own everything: your accounts, pages and customer list.</li>
     <li>No 12-month contract: three months, then month to month. Cancel by email.</li><li>Try one counts toward setup if you upgrade within 30 days. Pay for a year up front and setup is free.</li>
     <li>We don't promise results. We count your calls and jobs before and after, and show you every month.</li>
-    <li>Prices shown are for our first 3 shops with up to 15 trucks; bigger or multi-location operations are quoted by size. Texts and phone minutes run on your own account, billed to you directly.</li>
+    <li>Prices shown are for our first 3 shops on each, for owner-run businesses; bigger or multi-location operations are quoted by size. Texts and phone minutes run on your own account, billed to you directly.</li>
   </ul>
 
   <h2>What we never do</h2>
