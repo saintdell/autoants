@@ -59,7 +59,7 @@ Not sure yet? Book the free call. If the assessment isn't worth it for your busi
 
 ## Who it's for
 
-Established local businesses with a phone that rings with jobs and an office that keeps them moving. Trades first (heating and air, plumbing, electrical, roofing, foundation and restoration), and any local business that runs on calls, quotes and follow-ups.
+Established local businesses with a phone that rings with jobs and an office that keeps them moving. Any local business that runs on calls, quotes, appointments and follow-ups: law and accounting offices, trades (heating and air, plumbing, electrical, roofing), and more.
 
 ## What it costs
 
@@ -74,6 +74,17 @@ If the report shows less than about three times the monthly fee in time and jobs
 3. **The interview,** in person or over Zoom, recorded with your OK so nothing gets missed: usually about 45 minutes for an owner-run business; as long as a larger operation needs.
 4. **I confirm the numbers with you** before anything goes in the report.
 5. **A 30-minute review call** where I walk you through the report, and you get your bound copy and the PDF.
+
+## After the report, I set it up
+
+The report is yours to keep, and you can stop there. If you want the fixes done, I do them for you. These come up most:
+
+- **Get Found:** your Google profile, your website, and what ChatGPT and other AI assistants say when someone asks who to call.
+- **AI Front Desk:** answers the calls and texts you can't get to, says it's an AI, takes the job and texts it to you to confirm.
+- **Quote follow-up:** every quote gets its follow-ups on schedule, in words you approve, so a yes doesn't slip away because nobody called back.
+- **Anything else the report turns up:** scheduling, invoicing, reminders, or the AI tools your team uses every day.
+
+Get Found and the AI Front Desk have set prices, all on [one page](https://autoants.com/prices/). Anything else gets a flat price, in writing, before any work starts. Never hourly, and nothing starts without your OK. Your $500 counts toward setup if you go ahead within 60 days.
 
 ## Straight answers
 

@@ -78,7 +78,7 @@ We get you found on Google and answer the calls you miss.
 
 - Missed calls answered
 - Quotes followed up
-- Appointments booked and reminded
+- Appointments lined up for you to confirm, with reminders
 - Reviews requested
 - Your Google profile kept right and posted to every week
 - Your listings kept right
@@ -142,8 +142,6 @@ Not ready? One assistant on your phone. $500 once. Or start with both for $1,250
 #### Add more when it pays
 
 We report the numbers from your own records. You decide whether to keep it, or add more.
-
-**Results, coming soon.** We're onboarding our first clients now — real numbers and their words will live here. Want to be one of them? [Let's talk.](https://autoants.com/index.html#contact)
 
 ## Questions first?
 

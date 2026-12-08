@@ -20,7 +20,7 @@ The [AI Opportunity Assessment](https://autoants.com/assessment/) looks at where
 - **Data cleanup and a single source of truth:** quoted after the assessment.
 - **Buying a company?** [An AI upside review before you close](https://autoants.com/buyers/), and a 100-day plan after.
 
-The [published prices](https://autoants.com/prices/) are for owner-run shops (up to 15 trucks). Larger and multi-location companies are quoted after the assessment.
+The [published prices](https://autoants.com/prices/) are for owner-run businesses. Larger and multi-location companies are quoted after the assessment.
 
 ## 3. Back office, for companies with an accounting or office staff
 

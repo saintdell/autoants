@@ -4,10 +4,16 @@
 
 The first step is our AI Opportunity Assessment. After it, any work it points to is quoted as a flat price, in writing, before anything starts.
 
-**It starts with our [AI Opportunity Assessment](https://autoants.com/assessment/):** a one-on-one interview, in person or over Zoom, and a report on where AI belongs in your business, as a PDF and a bound copy. $500 flat, credited toward setup. **Questions first?** Book a free 15-minute call and I'll tell you plainly whether the assessment is worth it for you.
+**It starts with our [AI Opportunity Assessment](https://autoants.com/assessment/):** a one-on-one interview, in person or over Zoom, and a report on where AI belongs in your business, as a PDF and a bound copy. $500 flat when one interview covers your business, credited toward setup. Larger or multi-location? Scoped and quoted in writing first. **Questions first?** Book a free 15-minute call and I'll tell you plainly whether the assessment is worth it for you.
 
 - **Get Found + AI Front Desk**: $1,250 a month + $1,250 setup. We get you found on Google and answer the calls you miss. Missed calls answered, quotes followed up, appointments lined up for you to confirm, with reminders, reviews requested, your Google profile kept right and posted to every week, your listings kept right, 2 new pages a month, what AI answers say about you checked every month, and your website kept up. Plus a monthly market pack: permit share, jobs coming due, neighborhood pages, competitor watch.
 - **Not ready? Try one**: $500 once. One assistant on your phone. If you upgrade within 30 days, the $500 counts toward setup.
+
+## Why it's monthly
+
+The work doesn't stop. Google and AI answers change every month, your listings can change without you touching them (anyone can suggest an edit to your Google profile), and the front desk answers calls every day. Each month you get one page: your calls, quotes and booked jobs next to last month's; what changed about you online and what we fixed; what's coming in your trade, like new homeowners nearby, public bids and busy seasons; and the one thing worth doing next, with its price. If nothing's worth your time, it says so.
+
+You're also paying for what I learn. AI tools change every day, and keeping up is a job in itself. What I know today is the least I'll ever know. Anything outside your plan is quoted as a flat price first. Think of it as adding someone to your team whose job is keeping up, and who gets more valuable to you every month.
 
 ## Fine print
 
@@ -17,7 +23,9 @@ The first step is our AI Opportunity Assessment. After it, any work it points to
 - We don't promise results. We count your calls and jobs before and after, and every month you get a report in booked jobs and dollars.
 - A person steps in for emergencies and for callers who want one.
 - We work with the software you already use, like Jobber, Housecall Pro or ServiceTitan. You don't switch.
-- Published prices are for owner-run shops (up to 15 trucks), and the prices shown are for our first 3 shops on each. [Larger and multi-location companies](https://autoants.com/larger-companies/) are quoted after the assessment.
+- Published prices are for owner-run businesses, and the prices shown are for our first 3 shops on each. [Larger and multi-location companies](https://autoants.com/larger-companies/) are quoted after the assessment.
+- A written quote is good for 30 days from its date.
+- Once you sign, your monthly price stays the same for your first 12 months. After that, we give you at least 30 days' written notice before any change.
 
 **Other options**
 
@@ -29,7 +37,7 @@ Most shops need both. When your assessment shows you only need one, or you're re
 - **Add-on: Social Media**: + $1,250 a month + $500 setup ($2,500 a month in all; $1,750 setup in all). Social and marketing, on top of Get Found + AI Front Desk: posts for Facebook, Instagram, LinkedIn, TikTok, YouTube Shorts and your Google Business Profile, made from your own photos, news and offers, written in your voice, on a regular schedule you approve; postcards to the neighbors, door hangers around every job, postcards and emails to past customers, and New Owner Week: offers to people who just bought a house near you.
 - **New website**: $2,500 once. A page for everything you sell, up to 10 pages, built for you. You own it and your domain. Start Get Found or Get Found + AI Front Desk with it and it covers that plan's setup.
 - **Operations Math by autoants**: $1,500 30-day pilot, credited to month one. For big operations: routes, schedules, cutting and loads, planned from your own weeks. Then priced by the size of the operation, written into the agreement.
-- **The AI Opportunity Assessment**: $500 flat. A one-on-one interview, in person or over Zoom, recorded with your OK so nothing gets missed (usually about 45 minutes for an owner-run business; as long as a larger operation needs, scoped and quoted in writing before we start), then a bound, printed report with its own report number: what to fix first, in your own numbers, and how your market looks from public records. Quick wins prepared with your report, picked for your business: your Google profile wording, drafted replies to your reviews, and your customer emails redone, where they apply. Yours to keep. Credited toward setup if you continue within 60 days, up to the whole setup; any remainder comes off your first month. It becomes $750 after two reference clients with measured before-and-after numbers, then $1,000 after five. The assessment may conclude that a build isn't worth it.
+- **The AI Opportunity Assessment**: $500 flat when one interview covers your business; more than that is quoted in writing first. A one-on-one interview, in person or over Zoom, recorded with your OK so nothing gets missed (usually about 45 minutes for an owner-run business; as long as a larger operation needs, scoped and quoted in writing before we start), then a bound, printed report with its own report number: what to fix first, in your own numbers, and how your market looks from public records. Quick wins prepared with your report, picked for your business: your Google profile wording, drafted replies to your reviews, and your customer emails redone, where they apply. Yours to keep. Credited toward setup if you continue within 60 days, up to the whole setup; any remainder comes off your first month. It becomes $750 after two reference clients with measured before-and-after numbers, then $1,000 after five. The assessment may conclude that a build isn't worth it.
 
 ## After our first 3 shops
 

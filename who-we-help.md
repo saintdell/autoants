@@ -68,7 +68,7 @@ Auto repair, Tire & brake, Oil change & lube, Body & collision, Auto detailing, 
 
 ### Beauty & personal care
 
-Appointments booked and confirmed, a reminder the day before, rebooking for clients who said yes.
+Appointments lined up for you to confirm, a reminder the day before, rebooking for clients who said yes.
 
 Nail spas, Hair salons, Barbershops, Lash & brow studios, Day spas & massage, Tattoo studios
 
@@ -80,7 +80,7 @@ Gyms, Yoga & pilates, CrossFit & boxing, Martial arts, Personal trainers, Dance 
 
 ### Pets
 
-Grooming and boarding booked and confirmed, reminders, reviews.
+Grooming and boarding lined up for you to confirm, reminders, reviews.
 
 Pet grooming, Boarding & daycare, Dog training, Veterinary clinics
 
