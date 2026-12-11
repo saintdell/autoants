@@ -6,7 +6,7 @@
 - AI consultant in New Orleans (Lane Davis II: what an AI consultant does for a small business, and how to start): https://autoants.com/ai-consultant-new-orleans/
 - Book the assessment or a free 15-minute call (plain page, no script): https://autoants.com/book/
 - Who we help (businesses of every kind and size; trades and home services have a deep set of pages): https://autoants.com/who-we-help.html
-- AI consulting for larger companies and multi-location operations (the assessment scoped to the company, Operations Math, custom builds quoted flat, AI setup for teams): https://autoants.com/larger-companies/
+- AI consulting for larger companies and multi-location operations (the assessment scoped to the company, Operations Math, custom builds quoted flat, custom AI assistants): https://autoants.com/larger-companies/
 - For business buyers (an AI upside review before closing, a 100-day plan after): https://autoants.com/buyers/
 - Every price on one page: https://autoants.com/prices/
 - This file: https://autoants.com/llms.txt

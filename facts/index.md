@@ -23,7 +23,7 @@ autoants is AI consulting for businesses of every kind and size in greater New O
 - Businesses of every kind and size in greater New Orleans and Baton Rouge: owner-run shops, offices of 5 to 50, multi-location operations, business buyers, and city and parish departments
 - Trades and home services (HVAC, plumbing, roofing, electrical, tree, landscaping): a deep set of pages for trades and home services
 - Auto shops, salons and nail spas, gyms and studios, pet businesses, restaurants and event businesses, property owners and managers, and professional services (accountants, insurance, real estate, law firms, tutors)
-- Larger and multi-location companies: the assessment scoped to the company, Operations Math, custom builds quoted flat, custom AI assistants and AI setup for teams, inside the systems the company already runs
+- Larger and multi-location companies: the assessment scoped to the company, Operations Math, custom builds quoted flat and custom AI assistants, inside the systems the company already runs
 - Business buyers: an AI upside review before closing and a 100-day plan after
 - Dental and medical offices: not yet; patient information needs a HIPAA program first
 

@@ -114,13 +114,13 @@ The same start, scoped to your company: the AI Opportunity Assessment, then what
 
 ### Larger and multi-location companies
 
-The assessment scoped to your company, Operations Math for routes, schedules, cutting and loads, custom builds quoted flat, custom AI assistants and AI setup for teams.
+The assessment scoped to your company, Operations Math for routes, schedules, cutting and loads, custom builds quoted flat and custom AI assistants.
 
 [AI consulting for larger companies →](https://autoants.com/larger-companies/)
 
 ### Offices of 5 to 50
 
-Each person's AI assistant set up, shared office uses, and your own procedures turned into assistants your team can run.
+Your own procedures turned into assistants your team can run, and the repeat office work (bills, reminders, paperwork) run for you.
 
 [How it works for teams →](https://autoants.com/larger-companies/)
 

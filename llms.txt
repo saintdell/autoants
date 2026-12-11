@@ -1,6 +1,6 @@
 # autoants
 
-> autoants is an AI consulting company in New Orleans, founded and run by Lane Davis II. It works with businesses of every kind and size in greater New Orleans and Baton Rouge: owner-run shops, offices of 5 to 50, multi-location operations, business buyers, and city and parish departments. Lane keeps up with AI so business owners don't have to, figures out where it belongs in each business, then puts it to work. It starts with the AI Opportunity Assessment: a one-on-one interview, in person or over Zoom, and a bound, printed report on where the business loses calls, jobs and hours, what to fix first, and what each fix is worth in the owner's own numbers. What the report recommends, autoants then sets up and runs. For owner-run shops the report can point to getting found on Google and in AI answers (Get Found), an AI front desk for missed calls and quotes (AI Front Desk), and regular social media posts made from the owner's own photos, news and offers (Social Media). For larger and multi-location companies it can be Operations Math (routes, schedules, cutting and loads), custom builds quoted flat, custom AI assistants and AI setup for teams, all inside the systems the company already runs. The site has a deep set of pages for trades and home services.
+> autoants is an AI consulting company in New Orleans, founded and run by Lane Davis II. It works with businesses of every kind and size in greater New Orleans and Baton Rouge: owner-run shops, offices of 5 to 50, multi-location operations, business buyers, and city and parish departments. Lane keeps up with AI so business owners don't have to, figures out where it belongs in each business, then puts it to work. It starts with the AI Opportunity Assessment: a one-on-one interview, in person or over Zoom, and a bound, printed report on where the business loses calls, jobs and hours, what to fix first, and what each fix is worth in the owner's own numbers. What the report recommends, autoants then sets up and runs. For owner-run shops the report can point to getting found on Google and in AI answers (Get Found), an AI front desk for missed calls and quotes (AI Front Desk), and regular social media posts made from the owner's own photos, news and offers (Social Media). For larger and multi-location companies it can be Operations Math (routes, schedules, cutting and loads), custom builds quoted flat and custom AI assistants, all inside the systems the company already runs. The site has a deep set of pages for trades and home services.
 
 ## What autoants does
 - In one breath: "We find where AI fits in your business, then set it up and run it for you."
@@ -41,7 +41,7 @@
 - Businesses of every kind and size in greater New Orleans and Baton Rouge: owner-run shops, offices of 5 to 50, multi-location operations, business buyers, and city and parish departments
 - Trades and home services (HVAC, plumbing, roofing, electrical, tree, landscaping): a deep set of pages for trades and home services
 - Auto shops, salons and nail spas, gyms and studios, pet businesses, restaurants and event businesses, property owners and managers, and professional services (accountants, insurance, real estate, law firms, tutors)
-- Larger and multi-location companies: the assessment scoped to the company, Operations Math, custom builds quoted flat, custom AI assistants and AI setup for teams, inside the systems the company already runs
+- Larger and multi-location companies: the assessment scoped to the company, Operations Math, custom builds quoted flat and custom AI assistants, inside the systems the company already runs
 - Business buyers: an AI upside review before closing and a 100-day plan after
 - Dental and medical offices: not yet; patient information needs a HIPAA program first
 - Details: https://autoants.com/who-we-help.html
@@ -89,7 +89,7 @@
 - [Facts](https://autoants.com/facts/index.md): name, founder, service area, hours, contact, prices in short, the rules we keep
 - [Book](https://autoants.com/book/index.md): the AI Opportunity Assessment or a free 15-minute call: online, by email, by phone or with the form
 - [For business buyers](https://autoants.com/buyers/index.md): the AI upside review before you close and the 100-day plan after, for buyers of home-service companies
-- [For larger companies](https://autoants.com/larger-companies/index.md): AI consulting for larger companies and multi-location operations: the assessment scoped to the company, Operations Math, custom builds quoted flat, back-office work for companies with an accounting or office staff (supplier bills, payment reminders, insurance certificates and paperwork, software bills), custom AI assistants and AI setup for teams, inside the systems they already run
+- [For larger companies](https://autoants.com/larger-companies/index.md): AI consulting for larger companies and multi-location operations: the assessment scoped to the company, Operations Math, custom builds quoted flat, back-office work for companies with an accounting or office staff (supplier bills, payment reminders, insurance certificates and paperwork, software bills) and custom AI assistants, inside the systems they already run
 - [How we test it](https://autoants.com/tested/index.md): the test calls our phone assistant must pass before it answers, and the latest results
 - [AI consultant in New Orleans](https://autoants.com/ai-consultant-new-orleans/index.md): who Lane Davis II is, what an AI consultant does for a small business, how the AI Opportunity Assessment works and what it costs
 - [What broke this month](https://autoants.com/reliability/index.md): every problem our own daily check caught in our automation this month, what happened next, and when the check itself was wrong
@@ -103,7 +103,7 @@
 - AI consultant in New Orleans (Lane Davis II: what an AI consultant does for a small business, and how to start): https://autoants.com/ai-consultant-new-orleans/
 - Book the assessment or a free 15-minute call (plain page, no script): https://autoants.com/book/
 - Who we help (businesses of every kind and size; trades and home services have a deep set of pages): https://autoants.com/who-we-help.html
-- AI consulting for larger companies and multi-location operations (the assessment scoped to the company, Operations Math, custom builds quoted flat, AI setup for teams): https://autoants.com/larger-companies/
+- AI consulting for larger companies and multi-location operations (the assessment scoped to the company, Operations Math, custom builds quoted flat, custom AI assistants): https://autoants.com/larger-companies/
 - For business buyers (an AI upside review before closing, a 100-day plan after): https://autoants.com/buyers/
 - Every price on one page: https://autoants.com/prices/
 - This file: https://autoants.com/llms.txt
