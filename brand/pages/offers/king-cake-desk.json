@@ -1,0 +1,113 @@
+{
+  "slug": "king-cake-desk",
+  "listed": false,
+  "name": "King Cake Desk",
+  "title": "King Cake Desk: An AI Phone Line for King Cake Season",
+  "service_type": "Seasonal AI phone line for bakeries",
+  "audience": "Bakeries in the New Orleans area that sell king cakes",
+  "description": "An AI phone line for king cake season, January 6 to February 9, 2027. It answers from your bakery's posted facts, says it's an AI, and texts your staff the rest. We run it.",
+  "og_description": "Answers the king cake calls when your counter can't. One flat price for the season.",
+  "eyebrow": "King Cake Desk · Jan 6 – Feb 9, 2027",
+  "h1": "Answers the King Cake Calls When Your Counter Can't",
+  "lede": "King Cake Desk is an AI phone line for king cake season. It answers from what your bakery has already posted, says plainly that it's an AI, and texts your staff anything it can't answer. We set it up and run it for the whole season.",
+  "one_line": "When the line is out the door and the phone won't stop ringing, it picks up, answers what you've posted, and sends your staff the rest.",
+  "contact": {
+    "email_label": "Email Us About the Season",
+    "email_subject": "King Cake Desk",
+    "email_body": "Bakery name:\nBest number to call back:\nYour website:\n",
+    "callback_label": "Ask for a Call Back",
+    "interest": "King Cake Desk"
+  },
+  "sections": [
+    {
+      "type": "audio",
+      "heading": "Hear a Sample Call",
+      "heading_no_audio": "What a Call Sounds Like",
+      "file": "sample-call.mp3",
+      "import_from": "~/tle-main/products/king-cake-desk/audio",
+      "caption": "A sample call to a demo line. Your line answers in your bakery's name, with your bakery's facts.",
+      "transcript_label": "An example call, written out",
+      "transcript": [
+        {"who": "Line", "says": "Thanks for calling. This is the bakery's AI line. What can I help with?"},
+        {"who": "Caller", "says": "How much is a large cream cheese king cake?"},
+        {"who": "Line", "says": "That price isn't posted, so I won't guess. I'll text the staff and they'll confirm. What's a good number for you?"},
+        {"who": "Caller", "says": "Is the pecan one safe for my son? He has a nut allergy."},
+        {"who": "Line", "says": "I can't answer allergy questions. I'll send that to the staff right now so a person can tell you."}
+      ],
+      "after": "The two \"no\" answers are the point. It didn't guess a price, and it didn't touch the allergy question. Your staff gets both by text, with the caller's number."
+    },
+    {
+      "type": "always_never",
+      "heading": "What It Always Does, and What It Never Does",
+      "always": [
+        "**Says it's an AI** in its first sentence, every call.",
+        "**Answers from your own posted facts:** flavors, sizes, hours, pickup, shipping, and the prices you choose.",
+        "**Takes custom and corporate order requests:** name, number, how many, which flavors and which day. Then texts them to the person you pick.",
+        "**Texts your staff everything else,** with the caller's name and number, so they can call back when there's a minute."
+      ],
+      "never": [
+        "**Guesses a price.** If you haven't given it a price, it tells the caller your staff will confirm.",
+        "**Answers allergy or ingredient questions.** Those go straight to your staff.",
+        "**Confirms an order, a pickup time or what's left on the shelf.** Your staff does that.",
+        "**Takes a card number.** Payment stays with you.",
+        "**Pretends to be a person.**"
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "How the Season Works",
+      "items": [
+        "**You send us four things:** your menu, the prices you want it to say, your hours and closed days, and whose phone gets the texts.",
+        "**We build the line** from your website and that list, then send you a one-page facts sheet. Nothing goes on until you say yes to it in writing.",
+        "**You call it yourself first,** from your own phone, and ask it whatever you like.",
+        "**Your number stays yours.** You choose when calls go to the line: only when nobody picks up, or every call.",
+        "**It runs from Twelfth Night (January 6) through Mardi Gras (February 9, 2027).** Sold out of a flavor or changed a price? Text or email us, and we change what it says.",
+        "**After Mardi Gras, the line turns off.** Or keep it, and it becomes your AI Front Desk for the rest of the year: birthday cakes, catering and holiday orders, with the same rules. Nothing renews on its own."
+      ],
+      "after": "We run it all season: the changes, the texts to your staff, and a count at the end of calls answered, questions sent to staff and custom requests taken. Counted, never promised."
+    },
+    {
+      "type": "list",
+      "heading": "What We Need From You",
+      "items": [
+        "**Your menu:** the king cakes, and anything else you want the line to answer.",
+        "**The prices you want it to say.** Only those. A price you leave off, it won't say.",
+        "**Your hours and closed days** from January through Mardi Gras, including Mardi Gras day if you close.",
+        "**Pickup and shipping rules,** and your pre-order cutoffs.",
+        "**Who gets the texts:** each person agrees once, on their own phone.",
+        "**A yes in writing** on the facts sheet, and one test call from your phone."
+      ]
+    },
+    {
+      "type": "price",
+      "heading": "One Flat Price for the Season",
+      "text": [
+        "One flat price covers the whole season, in writing with exactly what's in it before anything starts.",
+        "If you keep the line as your AI Front Desk after Mardi Gras, what you paid for the season counts toward it."
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Questions Bakeries Ask",
+      "items": [
+        {"q": "We already have someone on the phone. Why would we need this?", "a": "Keep them. This is for when they're boxing cakes and two more lines ring. You can set it to pick up only when nobody else does, and your person still handles the orders."},
+        {"q": "Will callers know it isn't a person?", "a": "Yes. The first thing it says is that it's an AI line for your bakery. A person on your staff still handles orders, any price it wasn't given, and every allergy question."},
+        {"q": "What if it says something wrong?", "a": "It only says what you've posted or told us to say. You read the facts sheet and call it yourself before it goes on. If you sell out of a flavor or change a price, text or email us and we change what it says."},
+        {"q": "Can it take orders or payments?", "a": "No. It takes custom and corporate order requests and texts them to the person you pick, and your staff confirms every order. It never takes a card number."},
+        {"q": "Do we have to change our phone number?", "a": "No. Your number stays yours, and we never move it. You choose when calls go to the line: only when nobody picks up, or every call."},
+        {"q": "Are calls recorded?", "a": "Yes, so the line can write the note to your staff, and it tells callers so."},
+        {"q": "When would it go on?", "a": "The season starts on Twelfth Night. Once we have your menu, prices, hours and who gets the texts, we give you the date your line goes on, in writing."},
+        {"q": "How much is it?", "a": "One flat price for the season, in writing with exactly what's in it before anything starts. If you keep the line after Mardi Gras as your AI Front Desk, what you paid for the season counts toward it."},
+        {"q": "What happens after Mardi Gras?", "a": "The line turns off unless you tell us to keep it. Nothing renews on its own."},
+        {"q": "We're a small shop. Is this for us?", "a": "Small shops are who it's for. Most don't have anyone free to stand by the phone in January. This covers the phone for king cake season, and then it turns off unless you want to keep it."}
+      ]
+    },
+    {
+      "type": "contact",
+      "heading": "Want It for King Cake Season?",
+      "text": [
+        "Email **hello@autoants.com** with your bakery's name and a number to call back, or leave your number and Lane calls you. We'll ask for your menu, your prices, your hours and whose phone gets the texts, and put the price in writing."
+      ]
+    }
+  ]
+}
