@@ -40,6 +40,8 @@ Lane Davis II · Founder, autoants
 
 [hello@autoants.com](mailto:hello@autoants.com) or [(504) 499-1194](tel:+15044991194). Happy to talk by phone, over Zoom, or in person at your office or shop.
 
+Public records: AutoAnts LLC, a Louisiana company · [BBB business profile](https://www.bbb.org/us/la/arabi/profile/marketing-consultant/autoants-0985-90047674) · [every record on one page](https://autoants.com/facts/#public-records).
+
 Know a business that could use this? [Here's how to send them my way](https://autoants.com/refer/). Have years in a trade and an idea for an AI-led business? [Build with me](https://autoants.com/build/). Follow autoants on [Instagram](https://www.instagram.com/autoants/).
 
 ---

@@ -1,4 +1,4 @@
-> Plain-text version of https://autoants.com/ai-consultant-new-orleans/ (AI consultant in New Orleans for small businesses · autoants), made from that page. If the two ever differ, the page is right.
+> Plain-text version of https://autoants.com/ai-consultant-new-orleans/ (AI consultant in New Orleans: what it costs and how it works · autoants), made from that page. If the two ever differ, the page is right.
 
 AI consultant · New Orleans
 
@@ -6,22 +6,29 @@ AI consultant · New Orleans
 
 I'm Lane Davis II, an AI consultant in New Orleans and the founder of autoants. I help small businesses in Orleans and Jefferson parishes, and you deal with me directly.
 
-**Lane Davis II** Founder, autoants [(504) 499-1194](tel:+15044991194)
-
-[Start with the AI Opportunity Assessment](https://autoants.com/assessment/?ref=ai-consultant-page)
+**[Lane Davis II](https://autoants.com/about-lane/)** Founder, autoants [(504) 499-1194](tel:+15044991194)
 
 $500 flat, credited toward setup if you go ahead within 60 days. Not sure yet? [Take the 2-minute readiness check.](https://autoants.com/readiness/)
+
+## What it costs
+
+- **First call**: Free. Fifteen minutes by phone or in person, before you pay anything.
+- **Assessment**: $500 flat for the AI Opportunity Assessment, credited toward setup if you go ahead within 60 days.
+- **Setup**: Quoted as a flat price before anything starts. Never hourly.
+- **Monthly**: If you want me to run it: Get Found or AI Front Desk is $750 a month plus setup, and both together are $1,250 a month. Published prices are for owner-run businesses, for our first 3 shops on each.
+
+[Every price on one page](https://autoants.com/prices/)
 
 ## What an AI consultant does for a small business
 
 I look at how your week actually runs: how calls come in, how jobs get quoted, booked, followed up and paid, and where your own hours go. Then I tell you where AI tools save time or win work, and where they don't. You decide what to do. If you want help, I set it up.
 
-- **Who:** Lane Davis II, founder of autoants (AutoAnts LLC). One person, start to finish.
-- **Where:** New Orleans, Metairie, Kenner and the rest of Orleans and Jefferson parishes. In person or by phone.
-- **Starts with:** The [AI Opportunity Assessment](https://autoants.com/assessment/?ref=ai-consultant-page), $500 flat.
-- **You get:** A one-on-one interview (in person or over Zoom), a bound, printed report, a 30-minute walkthrough and a 90-day re-check.
-- **After that:** Anything I set up is quoted as a flat price first. Nothing starts without your OK. Never hourly.
-- **Contact:** [(504) 499-1194](tel:+15044991194) · [hello@autoants.com](mailto:hello@autoants.com)
+- **Who**: Lane Davis II, founder of autoants (AutoAnts LLC). One person, start to finish.
+- **Where**: New Orleans, Metairie, Kenner and the rest of Orleans and Jefferson parishes. In person or by phone.
+- **Starts with**: The [AI Opportunity Assessment](https://autoants.com/assessment/?ref=ai-consultant-page), $500 flat.
+- **You get**: A one-on-one interview (in person or over Zoom), a bound, printed report, a 30-minute walkthrough and a 90-day re-check.
+- **After that**: Anything I set up is quoted as a flat price first. Nothing starts without your OK. Never hourly.
+- **Contact**: [(504) 499-1194](tel:+15044991194) · [hello@autoants.com](mailto:hello@autoants.com)
 
 ## What the report gives you
 
@@ -31,7 +38,13 @@ I look at how your week actually runs: how calls come in, how jobs get quoted, b
 - **Quick wins I set up for you,** including ready-made AI tools that fit how you work.
 - **A four-week rollout** on the last page, so the report is the start of the work, not a file for a drawer.
 
-Pages from a sample report for a made-up HVAC company are on the page. Every name and number in it is fictional; your report is built from your own. [See everything in the assessment](https://autoants.com/assessment/?ref=ai-consultant-page)
+Pages from a sample report for a made-up HVAC company. Every name and number in it is fictional; your report is built from your own.
+
+**Sample report, fictional business**The summary: the one fix to start with, and why.
+
+**Sample report, fictional business**Where jobs slip, from the first call to the review.
+
+[See everything in the assessment](https://autoants.com/assessment/?ref=ai-consultant-page)
 
 ## The four-week rollout
 
@@ -56,22 +69,44 @@ About 90 days after the report, I run the same checks again, the same way, and a
 - **Dental offices,** on the business side only. I don't take patient information.
 - **New businesses.** Just starting out? See the free [Louisiana start-up checklist](https://autoants.com/start-a-business/).
 
+In Metairie, Kenner or elsewhere in Jefferson Parish? [AI consultant in Metairie](https://autoants.com/ai-consultant-metairie/).
+
 ## Straight answers
 
-**What does it cost?** The AI Opportunity Assessment is $500 flat. If you go ahead with setup within 60 days, the $500 is credited toward it. After the report, anything I set up is quoted as a flat price first, never hourly. Every price is on [one page](https://autoants.com/prices/).
+**What does it cost?**
 
-**Is my business too small for this?** Not if your phone rings with work and someone keeps the office moving. If your numbers are small, the report says so and points you to the smaller option. It never sells you a fix you don't need.
+The AI Opportunity Assessment is $500 flat. If you go ahead with setup within 60 days, the $500 is credited toward it. After the report, anything I set up is quoted as a flat price first, never hourly. Every price is on [one page](https://autoants.com/prices/).
 
-**Will AI replace my staff?** I don't promise to cut anyone. The report names tasks: which repeat work AI can take on, and who checks and approves it. Roles may change as that work moves; who you employ stays your call.
+**Is my business too small for this?**
 
-**What happens to my data?** For the assessment I only need the conversation and the numbers you choose to share. No passwords. If you go ahead, your accounts, your domain, your Google profile and your customer list stay in your business's name. You add me as a user and can remove me anytime. Dental and medical offices: no patient information. More on [your data](https://autoants.com/your-data/).
+Not if your phone rings with work and someone keeps the office moving. If your numbers are small, the report says so and points you to the smaller option. It never sells you a fix you don't need.
 
-**What AI tools do you use?** Claude, ChatGPT and Gemini, plus the software you already pay for. Before I suggest anything new, I check what your current software can already do. More on [how I use AI](https://autoants.com/how-i-use-ai/).
+**Will AI replace my staff?**
 
-**Do you promise results?** No. The report shows what I found and what each fix is worth in your own numbers. What happens after that depends on your business, and I won't promise an outcome I can't control.
+I don't promise to cut anyone. The report names tasks: which repeat work AI can take on, and who checks and approves it. Roles may change as that work moves; who you employ stays your call.
+
+**What happens to my data?**
+
+For the assessment I only need the conversation and the numbers you choose to share. No passwords. If you go ahead, your accounts, your domain, your Google profile and your customer list stay in your business's name. You add me as a user and can remove me anytime. Dental and medical offices: no patient information. More on [your data](https://autoants.com/your-data/).
+
+**What AI tools do you use?**
+
+Claude, ChatGPT and Gemini, plus the software you already pay for. Before I suggest anything new, I check what your current software can already do. More on [how I use AI](https://autoants.com/how-i-use-ai/).
+
+**Do you promise results?**
+
+No. The report shows what I found and what each fix is worth in your own numbers. What happens after that depends on your business, and I won't promise an outcome I can't control.
+
+**Is autoants legit?**
+
+Yes. autoants is AutoAnts LLC, a Louisiana company, and I run it myself. Our [BBB business profile](https://www.bbb.org/us/la/arabi/profile/marketing-consultant/autoants-0985-90047674), mailing address (PO Box 172, Arabi, LA 70032), phone and every other public record are on [the Facts page](https://autoants.com/facts/#public-records). The domain is new because the company is new.
 
 [Start with the AI Opportunity Assessment](https://autoants.com/assessment/?ref=ai-consultant-page)
 
 Questions first? [Book a free 15-minute call.](https://autoants.com/?interest=Free%2015-minute%20call&ref=ai-consultant-page#contact)
 
-Lane Davis II, founder, autoants · New Orleans
+Lane Davis II Founder, autoants · New Orleans
+
+---
+
+autoants is AI consulting for businesses of every kind and size in greater New Orleans and Baton Rouge. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or a free 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/

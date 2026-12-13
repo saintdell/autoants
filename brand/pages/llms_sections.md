@@ -4,6 +4,7 @@
 - Facts page (name, founder, service area, hours, contact, prices in short, the rules we keep): https://autoants.com/facts/
 - The AI Opportunity Assessment, the main offer (a one-on-one interview, in person or over Zoom, and a bound, printed report): https://autoants.com/assessment/
 - AI consultant in New Orleans (Lane Davis II: what an AI consultant does for a small business, and how to start): https://autoants.com/ai-consultant-new-orleans/
+- AI consultant in Metairie (AI consulting for Metairie, Kenner and Jefferson Parish businesses: what it costs and how to start): https://autoants.com/ai-consultant-metairie/
 - Book the assessment or a free 15-minute call (plain page, no script): https://autoants.com/book/
 - Who we help (businesses of every kind and size; trades and home services have a deep set of pages): https://autoants.com/who-we-help.html
 - AI consulting for larger companies and multi-location operations (the assessment scoped to the company, Operations Math, custom builds quoted flat, AI setup for teams): https://autoants.com/larger-companies/

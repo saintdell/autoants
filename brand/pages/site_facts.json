@@ -1,6 +1,6 @@
 {
   "_about": "The facts and prices behind llms.txt and /facts/. Edit here, then run: python3 brand/pages/ai_readable.py. Prices use the offer map's 'Say it this way' wording; every 'price' must appear word for word on /prices/ (the build checks it).",
-  "checked": "2026-12-01",
+  "checked": "2026-12-13",
   "name": "autoants",
   "name_long": "AutoAnts",
   "descriptor": "AI consulting & implementation, New Orleans",
@@ -12,7 +12,9 @@
   "phone": "(504) 499-1194",
   "phone_e164": "+15044991194",
   "phone_schema": "+1-504-499-1194",
-  "same_as": ["https://www.instagram.com/autoants/"],
+  "same_as": ["https://www.instagram.com/autoants/", "https://x.com/autoants", "https://www.youtube.com/@autoants", "https://www.linkedin.com/company/autoants", "https://www.facebook.com/autoantshq", "https://www.bbb.org/us/la/arabi/profile/marketing-consultant/autoants-0985-90047674", "https://www.alignable.com/new-orleans-la/autoants"],
+  "public_records": {"llc": "AutoAnts LLC, a Louisiana limited liability company, on file with the Louisiana Secretary of State", "domain": "autoants.com, registered 2026-08-26", "mail": "PO Box 172, Arabi, LA 70032",
+    "links": [["BBB business profile", "https://www.bbb.org/us/la/arabi/profile/marketing-consultant/autoants-0985-90047674"], ["Alignable", "https://www.alignable.com/new-orleans-la/autoants"], ["LinkedIn", "https://www.linkedin.com/company/autoants"], ["Facebook", "https://www.facebook.com/autoantshq"], ["Instagram", "https://www.instagram.com/autoants/"], ["X", "https://x.com/autoants"], ["YouTube", "https://www.youtube.com/@autoants"]]},
   "logo": "https://autoants.com/brand/2026/web/icon-512.png",
   "hours": "Monday to Friday, 8:30 am to 6:00 pm Central",
   "hours_schema": {"days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:30", "closes": "18:00"},

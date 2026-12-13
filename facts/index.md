@@ -4,7 +4,7 @@ Facts
 
 # autoants, the facts
 
-The short version, kept in one place. Checked 2026-12-01.
+The short version, kept in one place. Checked 2026-12-13.
 
 ## Name
 
@@ -13,6 +13,12 @@ autoants: AI consulting & implementation, New Orleans. Legal name: AutoAnts LLC.
 ## Founder
 
 [Lane Davis II](https://autoants.com/about-lane/). He runs autoants himself, and owners deal with him directly.
+
+## Public records
+
+Anyone can check these. Legal entity: AutoAnts LLC, a Louisiana limited liability company, on file with the Louisiana Secretary of State. Domain: autoants.com, registered 2026-08-26. Mailing address: PO Box 172, Arabi, LA 70032.
+
+[BBB business profile](https://www.bbb.org/us/la/arabi/profile/marketing-consultant/autoants-0985-90047674) · [Alignable](https://www.alignable.com/new-orleans-la/autoants) · [LinkedIn](https://www.linkedin.com/company/autoants) · [Facebook](https://www.facebook.com/autoantshq) · [Instagram](https://www.instagram.com/autoants/) · [X](https://x.com/autoants) · [YouTube](https://www.youtube.com/@autoants)
 
 ## What we do
 

@@ -55,6 +55,12 @@ TWINS = [
       "Operations Math, custom builds quoted flat, back-office work for companies with an accounting or office staff "
       "(supplier bills, payment reminders, insurance certificates and paperwork, software bills), custom AI assistants and "
       "AI setup for teams, inside the systems they already run")),
+    ("ai-consultant-new-orleans/index.html", "ai-consultant-new-orleans/index.md", "main", set(), set(),
+     ("AI consultant in New Orleans", "who Lane Davis II is, what an AI consultant does for a small business, how the "
+      "AI Opportunity Assessment works and what it costs")),
+    ("ai-consultant-metairie/index.html", "ai-consultant-metairie/index.md", "main", set(), set(),
+     ("AI consultant in Metairie", "AI consulting for Metairie and Jefferson Parish businesses: what it costs, how it "
+      "works and how to start")),
     ("tested/index.html", "tested/index.md", "main", set(), set(),
      ("How we test it", "the test calls our phone assistant must pass before it answers, and the latest results")),
     ("ai-index/2026-11/index.html", "ai-index/2026-11/index.md", "body", set(), set(),
@@ -63,8 +69,6 @@ TWINS = [
 
 # Markdown pages made by another generator (not converted here), listed in llms.txt after the twins, before the last one.
 OTHER_MD = [
-    ("ai-consultant-new-orleans/index.md", ("AI consultant in New Orleans", "who Lane Davis II is, what an AI consultant does "
-                                            "for a small business, how the AI Opportunity Assessment works and what it costs")),
     ("reliability/index.md", ("What broke this month", "every problem our own daily check caught in our automation this "
                               "month, what happened next, and when the check itself was wrong")),
 ]
@@ -306,7 +310,14 @@ class Md:
                 out.append("\n".join(md))
         elif tag == "dl":
             lines, term = [], None
+            # dt/dd may sit inside <div> wrappers (valid HTML, used for styled rows); flatten one level
+            items = []
             for c in n.children:
+                if isinstance(c, Node) and c.tag == "div":
+                    items.extend(c.children)
+                else:
+                    items.append(c)
+            for c in items:
                 if isinstance(c, Node) and c.tag == "dt":
                     term = self.text(c)
                 elif isinstance(c, Node) and c.tag == "dd":
@@ -490,6 +501,10 @@ def build_facts():
 
     <h2>Founder</h2>
     <p><a href="/about-lane/">{E(F['founder'])}</a>. He runs autoants himself, and owners deal with him directly.</p>
+
+    <h2 id="public-records">Public records</h2>
+    <p>Anyone can check these. Legal entity: {E(F['public_records']['llc'])}. Domain: {E(F['public_records']['domain'])}. Mailing address: {E(F['public_records']['mail'])}.</p>
+    <p>{' · '.join(f'<a href="{E(u)}" rel="me noopener">{E(t)}</a>' for t, u in F['public_records']['links'])}</p>
 
     <h2>What we do</h2>
     <p>{E(F['what_we_do'][0])} {E(F['what_we_do'][1])}</p>
