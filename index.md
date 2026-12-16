@@ -10,9 +10,9 @@ Skip to the details
 
 AI Consultant · New Orleans
 
-# Where do calls, quotes and hours slip away in your business?
+# I'll help you put AI to work in your business.
 
-I find where AI can help, set it up with you, and run it each month. It starts with an interview and a bound report.
+I'm Lane Davis II. I find where AI fits, set it up with you, and run it each month. It starts with an interview and a bound report.
 
 The AI Opportunity Assessment is $500 flat when one interview covers your business, credited toward setup if you go ahead within 60 days.
 
