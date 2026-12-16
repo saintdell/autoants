@@ -86,7 +86,7 @@ Questions first? Coffee or lunch, on me
 
 ## What the report may point to, and what each costs.
 
-The assessment decides what's worth doing for you. These are the fixes I set up most, each with its price. I set them up inside the tools you already use, alongside your IT person, accountant or web developer, and every Monday you get a short update on what ran and what it did.
+The assessment decides what's worth doing for you. These are the main things I set up, each with its price. I set them up inside the tools you already use, alongside your IT person, accountant or web developer, and every Monday you get a short update on what ran and what it did.
 
 01
 
