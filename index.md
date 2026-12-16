@@ -6,7 +6,7 @@ Skip to the details
 
 **Menu**
 
-[About Lane](https://autoants.com/about-lane/) Services [Pricing](https://autoants.com/prices/) [FAQ](https://autoants.com/faq/) Book the assessment Book a free call [Call (504) 499-1194](tel:+15044991194)
+[About Lane](https://autoants.com/about-lane/) Services [Pricing](https://autoants.com/prices/) [FAQ](https://autoants.com/faq/) Book the assessment Coffee or lunch, on me [Call (504) 499-1194](tel:+15044991194)
 
 AI Consultant · New Orleans
 
@@ -51,7 +51,7 @@ Before we meet, I read what's public about your business; the interview fills in
 
 1. 01
    ### Book it
-   Book online, or start with the free 15-minute call if you have questions first.
+   Book online, or start free with coffee or lunch, on me (or a 15-minute call), if you have questions first.
 2. 02
    ### The interview
    A one-on-one interview, in person or over Zoom. You walk me through how the business runs day to day, how you market it in public and online, and where you could grow or cut overhead.
@@ -85,9 +85,9 @@ $500 Flat · in writing
 
 $500 flat, my founding rate, when one interview covers your business. If yours needs more (several locations or departments), I quote it in writing first. It's credited toward setup if you go ahead within 60 days, and if your numbers say a build isn't worth it, the report says so.
 
-Questions first? Free 15-minute call [See what's in it](https://autoants.com/assessment/)
+Questions first? Coffee or lunch, on me [See what's in it](https://autoants.com/assessment/)
 
-**The report is only as thorough as what you share.** I can only deliver an assessment when there's enough information to assess. The more you share about your numbers, your software, and how work moves through your office, the more thorough the report. The free 15-minute call is where we check there's enough to go on.
+**The report is only as thorough as what you share.** I can only deliver an assessment when there's enough information to assess. The more you share about your numbers, your software, and how work moves through your office, the more thorough the report. The free first talk, over coffee or lunch or a 15-minute call, is where we check there's enough to go on.
 
 03 · What it may recommend Flat prices, in writing
 
@@ -219,4 +219,4 @@ Your Google Business Profile, about 20 minutes on the phone, and a few photos of
 
 ---
 
-autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans and the Baton Rouge area. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or a free 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/
+autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans and the Baton Rouge area. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or the free first step, coffee or lunch or a 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/

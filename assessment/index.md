@@ -37,13 +37,13 @@ Pages from a sample report for a made-up HVAC company. Every name and number in 
 
 **Sample report, fictional business**What the fixes are worth, after costs.
 
-## A free call first, or straight to the assessment?
+## Coffee or lunch first, or straight to the assessment?
 
-### A free 15-minute call
+### Coffee or lunch, on me
 
 Free
 
-- **What happens**: 15 minutes on the phone or in person. Ask what you want about AI and your business.
+- **What happens**: Coffee or lunch near your business (or over Zoom), or a 15-minute call if that's easier. Ask what you want about AI and your business, and get a plain first read.
 - **Answers**: "Is the assessment worth it for my business?"
 
 ### The AI Opportunity Assessment
@@ -55,7 +55,7 @@ $500 flat, credited toward setup
 - **You get**: A bound, printed report: what to fix first, what each fix is worth, what AI can and can't do, and a plan in order
 - **Answers**: "What should I change, and what first?"
 
-Not sure yet? Book the free call. If the assessment isn't worth it for your business, I'll say so.
+Not sure yet? Start with coffee or lunch, on me. If the assessment isn't worth it for your business, I'll say so.
 
 ## Who it's for
 
@@ -120,4 +120,4 @@ Lane Davis II Founder, autoants · New Orleans
 
 ---
 
-autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans and the Baton Rouge area. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or a free 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/
+autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans and the Baton Rouge area. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or the free first step, coffee or lunch or a 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/

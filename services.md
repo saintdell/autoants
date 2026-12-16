@@ -62,7 +62,7 @@ First step
 
 The AI Opportunity Assessment
 
-A one-on-one interview, in person or over Zoom, about how your business runs, then a report on where AI belongs, as a PDF and a bound copy. Credited toward setup if you go ahead within 60 days. Questions first? [Book a free 15-minute call](https://autoants.com/index.html?interest=Free%2015-minute%20call#contact).
+A one-on-one interview, in person or over Zoom, about how your business runs, then a report on where AI belongs, as a PDF and a bound copy. Credited toward setup if you go ahead within 60 days. Questions first? [Coffee or lunch, on me](https://autoants.com/index.html?interest=Coffee%20or%20lunch#contact).
 
 $500 flat
 
@@ -129,7 +129,7 @@ Prices for our first 3 shops on each. [Everything that's included, and the price
 
 #### The AI Opportunity Assessment
 
-A one-on-one interview and a report on where AI belongs. Questions first? A free 15-minute call.
+A one-on-one interview and a report on where AI belongs. Questions first? Coffee or lunch, on me, or a 15-minute call.
 
 02
 
@@ -147,8 +147,8 @@ We report the numbers from your own records. You decide whether to keep it, or a
 
 Fifteen minutes on the phone or in person, before you pay anything. I'll tell you plainly whether the AI Opportunity Assessment is worth it for your business, or whether one fix is enough.
 
-[Book a free 15-minute call](https://autoants.com/index.html?interest=Free%2015-minute%20call#contact)
+[Coffee or lunch, on me](https://autoants.com/index.html?interest=Coffee%20or%20lunch#contact)
 
 ---
 
-autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans and the Baton Rouge area. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or a free 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/
+autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans and the Baton Rouge area. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or the free first step, coffee or lunch or a 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/

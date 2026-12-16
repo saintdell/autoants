@@ -93,7 +93,7 @@ P_ASSESS = "$500 flat"
 # the first step, in the words of /prices/ and the home page (MESSAGE.md §3)
 ASSESS = ("a one-on-one interview, in person or over Zoom, and a report on where AI belongs in your business, as a PDF "
           "and a bound copy")
-CALL = "index.html?interest=Free%2015-minute%20call&amp;ref=hvac#contact"
+CALL = "index.html?interest=Coffee%20or%20lunch&amp;ref=hvac#contact"
 
 PAGES = [
     ("missed-calls-summer", "How does an HVAC company stop missing calls in the July rush?"),
@@ -243,8 +243,8 @@ def faq_block(faq):
 def cta(p):
     return (f'<div class="more"><p><b>Want to know where AI fits your shop?</b> It starts with the '
             f'<a class="in" href="{p}assessment/">AI Opportunity Assessment</a>: {ASSESS}, {P_ASSESS}. Questions '
-            f'first? Book a free 15-minute call. Every price is written down before anything starts.</p>'
-            f'<a class="btn" href="{p}{CALL}">Book a free 15-minute call</a></div>')
+            f'first? Start with coffee or lunch, on autoants, or a 15-minute call. Every price is written down before anything starts.</p>'
+            f'<a class="btn" href="{p}{CALL}">Coffee or lunch, on autoants</a></div>')
 
 
 def page(path, title, desc, h1, crumbs_html, answer_paras, body, faq, srcs, graph, p, top_cta=False, counter=False):
@@ -287,7 +287,7 @@ def page(path, title, desc, h1, crumbs_html, answer_paras, body, faq, srcs, grap
   <h1>{E(h1)}</h1>
   <div class="answer">{ans}</div>
   <p class="stamp">By autoants · checked {TODAY_WORDS} · prices for our first 3 shops</p>
-{f'  <p><a class="btn" href="{p}{CALL}">Book a free 15-minute call</a></p>' if top_cta else ""}
+{f'  <p><a class="btn" href="{p}{CALL}">Coffee or lunch, on autoants</a></p>' if top_cta else ""}
 {body}
 {faq_block(faq) if faq else ""}
 {cta(p)}
@@ -346,7 +346,7 @@ def hub():
         "the first phone screen and asks every customer for a review. We also keep your Google profile right and "
         "check what AI assistants say about you.",
         "We work with HVAC owners in New Orleans, Metairie, Kenner and the Northshore. It starts with the AI "
-        f"Opportunity Assessment, {P_ASSESS}: {ASSESS}. Questions first? Book a free 15-minute call. Then it's "
+        f"Opportunity Assessment, {P_ASSESS}: {ASSESS}. Questions first? Start with coffee or lunch, on autoants, or a 15-minute call. Then it's "
         f"{P_BOTH} for both, or {P_TRY} to try one assistant.",
     ]
     cards = [
@@ -398,7 +398,7 @@ def hub():
     prices = table(["What", "Price"], [
         [f"<b>The AI Opportunity Assessment</b>: {ASSESS}. Credited toward setup if you go ahead within 60 days",
          P_ASSESS],
-        ["<b>Questions first?</b> A free 15-minute call, by phone or in person", "Free"],
+        ["<b>Questions first?</b> Coffee or lunch, on autoants, or a 15-minute call by phone", "Free"],
         ["<b>Get Found + AI Front Desk</b>: missed calls answered, quotes followed up, appointments lined up for "
          "you to confirm, with reminders (pre-season tune-ups included), reviews requested, your Google profile kept right and posted to "
          "every week, your listings kept right, 2 new pages a month, what AI answers say about you checked every "

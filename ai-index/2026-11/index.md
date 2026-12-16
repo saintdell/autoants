@@ -550,7 +550,7 @@ Nobody can promise a spot in an AI answer, us included. But the answers above le
 3. **Real reviews, asked for steadily.** Ask every real customer, the same way every time, and reply to what they write. Never buy or filter reviews.
 4. **Answer what customers ask.** The questions people bring to an assistant (what does a repair cost, do you come tonight, what should I do before you arrive) deserve plain answers on your site.
 
-Want to know where AI fits your own business? Book a free 15-minute call: ask what you want about AI and your business, before you pay anything. The full look is the [AI Opportunity Assessment](https://autoants.com/assessment/).
+Want to know where AI fits your own business? Start with coffee or lunch, on autoants: ask what you want about AI and your business, before you pay anything. The full look is the [AI Opportunity Assessment](https://autoants.com/assessment/).
 
 ## Claim or correct a listing
 
@@ -558,4 +558,4 @@ Own one of these companies, or spotted a name we got wrong or merged? Tell us. W
 
 ---
 
-autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans and the Baton Rouge area. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or a free 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/
+autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans and the Baton Rouge area. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or the free first step, coffee or lunch or a 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/
