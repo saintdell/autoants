@@ -10,11 +10,11 @@ Skip to the details
 
 AI Consultant · New Orleans
 
-# Find out exactly where AI can help your business.
+# Where do calls, quotes and hours slip away in your business?
 
-A one-on-one interview, in person or over Zoom, then a bound report written about your business.
+I find where AI can help, set it up with you, and run it each month. It starts with an interview and a bound report.
 
-$500 flat, my founding rate, when one interview covers your business. It's credited toward setup if you go ahead within 60 days.
+The AI Opportunity Assessment is $500 flat when one interview covers your business, credited toward setup if you go ahead within 60 days.
 
 Sample · made-up business
 
