@@ -8,7 +8,7 @@ Skip to the details
 
 [About Lane](https://autoants.com/about-lane/) Services [Pricing](https://autoants.com/prices/) [FAQ](https://autoants.com/faq/) Book the assessment Book a free call [Call (504) 499-1194](tel:+15044991194)
 
-NEW ORLEANS
+AI Consultant · New Orleans
 
 # Find out exactly where AI can help your business.
 
@@ -115,7 +115,7 @@ Work that helps your business show up in Google and in answers from ChatGPT, Cla
 A voice agent answers the calls and texts you can't get to, says it's an AI, takes the job and texts it to you to confirm.
 
 - Missed calls texted back
-- AI phone answering on your line (minutes priced with you)
+- AI phone answering on your line (its minutes written into the agreement)
 - Web-form leads answered and sent to you to confirm
 - A review ask after every job
 
@@ -177,6 +177,10 @@ I'm on the AI tools every day looking for edges a New Orleans business can use. 
 
 [All the questions](https://autoants.com/faq/)
 
+**Who are you, and where do you work?**
+
+I'm Lane Davis II, the founder of autoants (AutoAnts LLC), an AI consulting company in New Orleans. I find where AI fits in a business, then set it up and run it. I work in Orleans, Jefferson, St. Bernard, St. Tammany and St. John the Baptist parishes and the Baton Rouge area, at your office or shop, or by phone or Zoom. [AI consultant in New Orleans](https://autoants.com/ai-consultant-new-orleans/)
+
 **What happens in the assessment?**
 
 A one-on-one interview, in person or over Zoom, where you walk me through every facet of your business: how it runs day to day, how you market it in public and online, and where you could grow or cut overhead. You get the report as a bound copy and a PDF, a 30-minute walkthrough of it with me, quick wins prepared for you (your Google profile wording, drafted review replies), and a re-check at 90 days.
@@ -207,7 +211,7 @@ Yes. Your number stays the same. Calls you don't pick up forward to your assista
 
 **What does it cost?**
 
-Get Found + AI Front Desk is $1,250 a month, plus $1,250 to set up. Either one alone is $750 a month, and you can add Social Media later. AI phone minutes are priced with you before you sign. Three months, then month to month, cancel by email. Every price is on [one page](https://autoants.com/prices/).
+Get Found + AI Front Desk is $1,250 a month, plus $1,250 to set up. Either one alone is $750 a month, and you can add Social Media later. AI phone answering is part of AI Front Desk, with its minutes written into the agreement. Three months, then month to month, cancel by email. Every price is on [one page](https://autoants.com/prices/).
 
 **What do you need from me?**
 
@@ -215,4 +219,4 @@ Your Google Business Profile, about 20 minutes on the phone, and a few photos of
 
 ---
 
-autoants is AI consulting for businesses of every kind and size in greater New Orleans and Baton Rouge. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or a free 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/
+autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans and the Baton Rouge area. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or the free first step, coffee or lunch or a 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/

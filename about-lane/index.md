@@ -4,6 +4,8 @@ Who you'd be working with
 
 # Lane Davis II
 
+Lane Davis II is an AI consultant in New Orleans and the founder of autoants (AutoAnts LLC). He finds where AI fits in a business, from an owner-run shop to a larger operation, then sets it up and runs it, across greater New Orleans and the Baton Rouge area. [AI consulting in New Orleans](https://autoants.com/ai-consultant-new-orleans/) · [How I use AI](https://autoants.com/how-i-use-ai/)
+
 Lane Davis II · Founder · New Orleans
 
 - **Education**: Metairie Park Country Day School
@@ -46,4 +48,4 @@ Know a business that could use this? [Here's how to send them my way](https://au
 
 ---
 
-autoants is AI consulting for businesses of every kind and size in greater New Orleans and Baton Rouge. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or a free 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/
+autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans and the Baton Rouge area. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or the free first step, coffee or lunch or a 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/

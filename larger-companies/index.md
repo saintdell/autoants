@@ -15,7 +15,6 @@ The [AI Opportunity Assessment](https://autoants.com/assessment/) looks at where
 - **Operations Math:** routes, schedules, cutting and loads, planned from one of your own past weeks and shown side by side with what your crews actually did. Your dispatcher decides what to keep. A 30-day pilot is $1,500, credited to month one. After that, it is priced by the size of the operation. [See a side-by-side](https://autoants.com/demo/ops-math/).
 - **Custom builds, quoted flat:** a warranty registration assistant for equipment you install, an insurance certificate tracker, a permit watch for your open permits, a supplier invoice reader that flags price changes and duplicate bills, and a client checklist chaser that follows up on missing documents. Each one gets a flat price, setup and monthly, before any work starts.
 - **Custom AI assistants for your team:** one of your office's procedures written down and loaded into the AI tool your team already uses (Claude, ChatGPT, Gemini or Grok), on your own account. It is tested on your own past examples before hand-over. Quoted flat after the assessment.
-- **Office AI Setup for teams:** each person's AI assistant set up on their own work device, five shared office uses, and a take-home kit, for teams of up to 10. Larger teams are quoted.
 - **Get Found and the AI Front Desk at every location:** the same work as for one shop, quoted by size after the assessment.
 - **Data cleanup and a single source of truth:** quoted after the assessment.
 - **Buying a company?** [An AI upside review before you close](https://autoants.com/buyers/), and a 100-day plan after.
@@ -43,7 +42,7 @@ autoants works inside the systems you already run. It doesn't replace them, and 
 ## How we work with larger teams
 
 - Your company owns its accounts and its data, and the data leaves with you. [Your data](https://autoants.com/your-data/).
-- A flat price in writing, and your OK, before any build starts. Never hourly.
+- A flat price in writing and your OK first; work begins once the first payment is in. Never hourly.
 - Nothing new goes to your customers until a person on your side has approved the wording.
 - An NDA on request.
 - We don't promise results. We measure where you are now and show you the same numbers later.
@@ -63,4 +62,4 @@ Who else we help: [every kind of business](https://autoants.com/who-we-help.html
 
 ---
 
-autoants is AI consulting for businesses of every kind and size in greater New Orleans and Baton Rouge. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or a free 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/
+autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans and the Baton Rouge area. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or the free first step, coffee or lunch or a 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/
