@@ -1,0 +1,70 @@
+{
+  "slug": "fractional-ai-officer",
+  "listed": true,
+  "name": "Fractional AI Officer",
+  "title": "Fractional AI Officer in New Orleans: Someone Responsible for AI at Your Company",
+  "service_type": "Fractional AI officer for growing companies",
+  "audience": "Owners and leaders of companies of about 25 to 150 people in greater New Orleans",
+  "description": "Lane Davis II, the founder of autoants, works as a fractional AI officer for New Orleans companies: the person responsible for AI, who finds where it fits, builds it, runs it and reports to the owner each month.",
+  "og_description": "The person responsible for AI at your company, part time: finds where it fits, builds it, runs it and reports to you each month.",
+  "eyebrow": "For Growing Companies · Fractional AI Officer",
+  "h1": "A Fractional AI Officer for Your Company",
+  "lede": "Companies are starting to need someone responsible for AI: finding where it fits, building it, keeping it running when the tools change, and telling the owner what it's doing. A full-time hire is hard to justify yet. As your fractional AI officer, Lane Davis II, the founder of autoants, does that job part time, inside the systems you already run.",
+  "one_line": "Not just a plan: the person who builds it, runs it and reports to you on it each month.",
+  "contact": {
+    "email_label": "Email to Set a Time",
+    "email_subject": "Fractional AI officer",
+    "email_body": "Your name:\nCompany:\nAbout how many people work there:\nWho passed our page along (if anyone):\nBest number to call back:\nA few times that work:\n",
+    "callback_label": "Ask for a Call Back",
+    "interest": "Fractional AI officer"
+  },
+  "sections": [
+    {
+      "type": "list",
+      "heading": "What the Job Covers",
+      "items": [
+        "**Finds where AI fits.** It starts with the AI Opportunity Assessment, then keeps a ranked list of what's worth doing next, with the evidence for each.",
+        "**Builds it** inside the software you already use, after counting how the work runs today, so there's a before to compare against.",
+        "**Runs it.** Test calls and checks after every change, including when an AI model updates.",
+        "**Reports to you each month** on one page: what ran, what it was worth from your own records, what broke and what was done about it, and the decisions that need your yes or no.",
+        "**Keeps the rules:** which AI tools your staff may use, what data stays out of them, a monthly cap on AI tool spend, and who has access."
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "How It Starts",
+      "items": [
+        "**Coffee or lunch, on me.** Bring one problem your team keeps running into, and Lane gives you a plain first read.",
+        "**The AI Opportunity Assessment,** if it's worth it for you: where AI fits, what each fix is worth, and what to do first.",
+        "**A measure first.** Before anything is built, we count how the work runs today, so every report compares against it.",
+        "**Then monthly, one change at a time,** with a named point person on your side."
+      ]
+    },
+    {
+      "type": "price",
+      "heading": "How It's Priced",
+      "text": [
+        "A flat monthly price, set with you, by the size of your operation and what we take on. Not by the hour.",
+        "It's in writing, with exactly what's in it, before anything starts."
+      ]
+    },
+    {
+      "type": "faq",
+      "heading": "Questions Owners Ask",
+      "items": [
+        {"q": "What is a fractional AI officer?", "a": "The person responsible for AI at your company, part time. Instead of hiring a full-time head of AI, you get someone who finds the work worth doing, builds it, keeps it running and reports to you."},
+        {"q": "Is Lane an officer of our company?", "a": "No. A fractional AI officer is an outside contractor. Lane holds no corporate office and no board seat, and he can't sign contracts or spend money for your company. You make the decisions; he prepares them."},
+        {"q": "We already pay for ChatGPT or Claude for our team. Do we need this?", "a": "Keep the seats; they're a good step. Seats don't write down how your quoting or collections actually run, build the system around it, or fix it when a model update breaks it. That's the officer's job."},
+        {"q": "Does this replace our accountant or our IT?", "a": "No. autoants is the AI piece only. Accounting, payroll, HR, tax and legal stay with your own pros, and your IT stays in the loop."},
+        {"q": "Who will we work with?", "a": "Lane Davis II, the founder of autoants, directly. He builds mostly with Claude and does the work himself."}
+      ]
+    },
+    {
+      "type": "contact",
+      "heading": "Start With Coffee or Lunch",
+      "text": [
+        "Email **hello@autoants.com** with your name, your company and a few times that work, or call **(504) 499-1194**. Coffee or lunch is on autoants. If someone passed our page along, tell us who, so we can thank them."
+      ]
+    }
+  ]
+}
