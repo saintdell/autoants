@@ -272,7 +272,7 @@ def page(slug):
         ["<b>Get Found</b> alone: just Google and AI answers", P_GF],
         ["<b>Pay per job</b>: AI Front Desk, paid by the job", P_PPJ],
         ["<b>AI phone answering</b>: an AI that answers when nobody can, always says it's an AI, and texts you the "
-         "job", "Priced with you once you're on Get Found + AI Front Desk; minutes written into the agreement"],
+         "job", "Part of AI Front Desk ($750 a month + $750 setup), not a separate offer; minutes written into the agreement"],
     ])
     more = [f'<li><a class="in" href="{p}{t["question"][0]}">{E(t["question"][1])}</a></li>',
             f'<li><a class="in" href="{p}questions/show-up-in-chatgpt-contractor-new-orleans/">How does a New Orleans '

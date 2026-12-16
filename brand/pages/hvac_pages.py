@@ -408,7 +408,7 @@ def hub():
         ["<b>Get Found</b> alone: just Google and AI answers", P_GF],
         ["<b>Pay per job</b>: AI Front Desk, paid by the job", P_PPJ],
         ["<b>AI phone answering</b>: an AI that answers when nobody can, always says it's an AI, and texts you the "
-         "job", "Priced with you once you're on Get Found + AI Front Desk; minutes written into the agreement"],
+         "job", "Part of AI Front Desk ($750 a month + $750 setup), not a separate offer; minutes written into the agreement"],
     ])
     body = f"""
   <h2>What we do for HVAC shops</h2>
@@ -550,7 +550,7 @@ def p_receptionist():
          "seconds", f"Try one, {P_TRY}; or inside AI Front Desk, {P_NMJ}", "Calls ring out while techs are on "
          "jobs"],
         ["<b>AI receptionist</b> (autoants)", "An AI that says it's an AI in its first sentence, then texts you the "
-         "job", "Priced with you once you're on Get Found + AI Front Desk; minutes written into the agreement",
+         "job", "Part of AI Front Desk ($750 a month + $750 setup), not a separate offer; minutes written into the agreement",
          "Nights, weekends, lunch, and techs on a roof"],
         ["<b>Answering service</b>", "Live people, often 24/7", "Published plans are priced by the minute; see our "
          f'{link(p, "compare/answering-service/", "dated comparison")}', "Callers expect a person every time"],

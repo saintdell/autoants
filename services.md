@@ -114,8 +114,8 @@ Most shops need both. When your assessment shows you only need one, or you're re
   $250 a month + $25 a job
 - **Add-on: Social Media** Social and marketing, on top of Get Found + AI Front Desk: posts for Facebook, Instagram, LinkedIn, TikTok, YouTube Shorts and your Google Business Profile, made from your own photos, news and offers, written in your voice, on a regular schedule you approve; postcards to the neighbors, door hangers around every job, postcards to past customers, and New Owner Week: offers to people who just bought a house near you.
   + $1,250 a month + $500 setup; $2,500 a month in all; $1,750 setup in all
-- **AI phone answering** An AI that answers when nobody can, always says it's an AI, and texts you the job. Scoped with you once you're on Get Found + AI Front Desk; its minutes are written into the agreement.
-  Priced with you
+- **AI phone answering** An AI that answers when nobody can, always says it's an AI, and texts you the job. Part of AI Front Desk, not a separate offer; its minutes are written into the agreement.
+  In AI Front Desk
 - **Operations Math by autoants** For big operations: routes, schedules, cutting and loads, planned from your own weeks. A 30-day pilot, credited to month one; then priced by the size of the operation.
   $1,500 30-day pilot
 - **The AI Opportunity Assessment** A one-on-one interview, in person or over Zoom, about how your week runs, then a bound, printed report with its own report number: what to fix first and what each fix is worth in your own numbers. Credited toward your setup if you continue within 60 days; whatever the setup doesn't use comes off your first month. The assessment may conclude that a build isn't worth it.
