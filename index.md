@@ -60,7 +60,7 @@ Before we meet, I read what's public about your business; the interview fills in
 
 Flat price Based on your size · in writing
 
-If one interview covers your business, the assessment is $500, credited toward setup if you go ahead within 60 days. If yours needs more (several locations or departments), I quote it in writing first. Either way, if your numbers say a build isn't worth it, the report says so.
+The price depends on the size of your business. Tell me how many people you have and how many locations, and I'll give you one flat price in writing before anything starts. It's credited toward setup if you go ahead within 60 days, and if your numbers say a build isn't worth it, the report says so.
 
 Questions first? Coffee or lunch, on me
 
@@ -177,11 +177,11 @@ If your numbers say a build isn't worth it, the report says so. It also says whe
 
 **Do I have to buy anything after the report?**
 
-No. The report is yours to keep. If you want help carrying it out, I quote the implementation at a flat price before any work starts. The $500 is credited toward setup if you go ahead within 60 days.
+No. The report is yours to keep. If you want help carrying it out, I quote the implementation at a flat price before any work starts. The assessment fee is credited toward setup if you go ahead within 60 days.
 
-**My business is larger. Is it still $500?**
+**What does the assessment cost?**
 
-$500 flat is the price when one interview covers your business. If yours needs more (several locations or departments), I quote it in writing first. [How I work with larger companies](https://autoants.com/larger-companies/)
+It depends on the size of your business. You get one flat price in writing before anything starts, and it's credited toward setup if you go ahead within 60 days. [How I work with larger companies](https://autoants.com/larger-companies/)
 
 **Is it really AI answering my customers?**
 
