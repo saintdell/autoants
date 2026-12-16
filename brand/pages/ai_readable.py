@@ -33,7 +33,7 @@ TWINS = [
      ("Home", "what autoants does, the assistants, how it works, the two ways to start, and owners' first questions")),
     ("assessment/index.html", "assessment/index.md", "main", set(), set(),
      ("The AI Opportunity Assessment", "the main offer: a one-on-one interview, in person or over Zoom, and a bound, printed report, what's in it, "
-      "what it costs and the free first step before it")),
+      "what it costs and the free 15-minute call before it")),
     ("prices/index.html", "prices/index.md", "main", set(), set(),
      ("Prices", "every price, the fine print and the other options")),
     ("services.html", "services.md", "body", set(), {"noprint"},
@@ -47,8 +47,7 @@ TWINS = [
     ("facts/index.html", "facts/index.md", "main", set(), set(),
      ("Facts", "name, founder, service area, hours, contact, prices in short, the rules we keep")),
     ("book/index.html", "book/index.md", "main", set(), set(),
-     ("Book", "the AI Opportunity Assessment, or the free first step (coffee or lunch, or a 15-minute call): online, by email, "
-              "by phone or with the form")),
+     ("Book", "the AI Opportunity Assessment or a free 15-minute call: online, by email, by phone or with the form")),
     ("buyers/index.html", "buyers/index.md", "main", set(), set(),
      ("For business buyers", "the AI upside review before you close and the 100-day plan after, for buyers of home-service companies")),
     ("larger-companies/index.html", "larger-companies/index.md", "main", set(), set(),
@@ -359,7 +358,7 @@ def twin(rel_html, rel_md, root, skip_ids, skip_classes):
     head = (f"> Plain-text version of {page_url(rel_html)} ({title}), made from that page. "
             "If the two ever differ, the page is right.\n\n")
     foot = (f"\n\n---\n\n{F['what_we_do'][0]} Start with the AI Opportunity Assessment: "
-            f"{F['assessment']['url']} · or the free first step, coffee or lunch or a 15-minute call: {BASE}book/ · {F['email']} · {F['phone']} "
+            f"{F['assessment']['url']} · or a free 15-minute call: {BASE}book/ · {F['email']} · {F['phone']} "
             f"({F['hours']}). All the facts: {BASE}facts/ · Every price: {BASE}prices/\n")
     return head + body + foot
 
@@ -471,7 +470,7 @@ def facts_schema():
     a = F["assessment"]
     offers = [{"@type": "Offer", "name": a["name"], "price": amount(a["price"]), "priceCurrency": "USD",
                "description": a["what"], "url": a["url"]},
-              {"@type": "Offer", "name": "Free first step: coffee or lunch, or a 15-minute call", "price": "0",
+              {"@type": "Offer", "name": "Free 15-minute call", "price": "0",
                "priceCurrency": "USD", "description": F["free_first"], "url": BASE + "book/"}]
     for c in F["choices"]:
         name = c["name"].replace("Not ready? ", "")
@@ -545,7 +544,7 @@ def build_facts():
     <h2>How to reach us or book</h2>
     <ul>
       <li>Book the AI Opportunity Assessment: <a href="/assessment/">autoants.com/assessment</a></li>
-      <li>Or start free: coffee or lunch, on autoants, or a 15-minute call: <a href="/book/">autoants.com/book</a></li>
+      <li>Or start with a free 15-minute call: <a href="/book/">autoants.com/book</a></li>
       <li>Email: <a href="mailto:{F['email']}">{F['email']}</a></li>
       <li>Phone: <a href="tel:{F['phone_e164']}">{F['phone']}</a></li>
     </ul>
@@ -586,10 +585,9 @@ def build_book():
     a = F["assessment"]
     ask_assessment = mailto("AI Opportunity Assessment")
     call15 = mailto("15-minute call")
-    coffee = mailto("Coffee or lunch")
     body = f"""    <p class="eyebrow">Book</p>
     <h1>Book the AI Opportunity Assessment, or a free 15-minute call</h1>
-    <p class="lede">autoants is AI consulting for local businesses. It starts with the AI Opportunity Assessment: a one-on-one interview, in person or over Zoom, then a bound, printed report on where your business loses calls, jobs and hours, what to fix first, and what each fix is worth in your own numbers. {E(a['price'])}, credited toward setup. Not sure yet? Start free: coffee or lunch, on autoants, or a 15-minute call.</p>
+    <p class="lede">autoants is AI consulting for local businesses. It starts with the AI Opportunity Assessment: a one-on-one interview, in person or over Zoom, then a bound, printed report on where your business loses calls, jobs and hours, what to fix first, and what each fix is worth in your own numbers. {E(a['price'])}, credited toward setup. Not sure yet? Start with a free 15-minute call.</p>
 
     <h2>Book the assessment</h2>
     <ul>
@@ -598,14 +596,7 @@ def build_book():
       <li><b>What's in it:</b> <a href="/assessment/">autoants.com/assessment</a></li>
     </ul>
 
-    <h2>Or start with coffee or lunch, on autoants</h2>
-    <p>Free, before you book anything, and nothing is for sale at the table. Bring what you want to ask about AI and your business; Lane meets you near your business, or over Zoom if that's easier. <a href="/coffee/">How it works</a>.</p>
-    <ul>
-      <li><b>Email:</b> <a href="{E(coffee)}">{F['email']}</a>, subject &ldquo;Coffee or lunch&rdquo;, with your business name, your town and a few times that work.</li>
-      <li><b>Call:</b> <a href="tel:{F['phone_e164']}">{F['phone']}</a>, {E(F['hours'])}.</li>
-    </ul>
-
-    <h2>Or a free 15-minute call</h2>
+    <h2>Or start with a free 15-minute call</h2>
     <p>15 minutes on the phone or in person, before you pay anything. Ask what you want about AI and your business, and Lane tells you plainly whether the assessment is worth it for you, or whether one fix is enough.</p>
     <ul>
       <li><b>Email:</b> <a href="{E(call15)}">{F['email']}</a>, subject &ldquo;15-minute call&rdquo;. Include your business name, your town and a number to call you back.</li>
@@ -615,17 +606,17 @@ def build_book():
 
     <h2>What happens next</h2>
     <ol>
-      <li>The free first step, if you want one (coffee or lunch, or the 15-minute call): is the assessment worth it for your business? You talk with Lane Davis II, the founder, a person.</li>
+      <li>The free call, if you want one: is the assessment worth it for your business? You talk with Lane Davis II, the founder, a person.</li>
       <li>The assessment: a one-on-one interview, in person or over Zoom, then a bound, printed report and a walkthrough. Yours to keep, either way.</li>
       <li>autoants sets up what the report recommends. The report can point to {E(F['choices'][0]['name'])}, {E(F['choices'][0]['price'])}. The $500 counts toward setup within 60 days. <a href="/prices/">Every price</a>.</li>
     </ol>
     <p>Nothing is charged until you see the price in writing. We don't promise calls, rankings or jobs.</p>
 
     <h2>Booking for someone else?</h2>
-    <p>AI assistants and helpers: send the coffee-or-lunch or 15-minute call email above with the owner's OK, and include the business name, town and a callback number. No account, script or sign-up is needed. The owner books the assessment.</p>
+    <p>AI assistants and helpers: send the 15-minute call email above with the owner's OK, and include the business name, town and a callback number. No account, script or sign-up is needed. The owner books the assessment.</p>
     <p class="small">Where we work: {E(F['service_area'])}. A plain-text copy of this page is at <a href="/book/index.md">/book/index.md</a>.</p>"""
-    desc = ("Book the AI Opportunity Assessment from autoants, or start free with coffee or lunch or a 15-minute call: "
-            "online, by email, by phone or with the form. No script needed.")
+    desc = ("Book the AI Opportunity Assessment from autoants, or start with a free 15-minute call: online, by email, "
+            "by phone or with the form. No script needed.")
     return page_shell("book/", "Book the assessment or a free call", desc, body, "book", beacon=True)
 
 
@@ -674,8 +665,7 @@ def build_llms():
           f"- The rules we keep: {F['rules_url']}"]
     L += ["", "## Contact",
           f"- The AI Opportunity Assessment (start here): {a['url']}",
-          "- Book the assessment, or start free with coffee or lunch or a 15-minute call (plain page, no script): https://autoants.com/book/",
-          "- Coffee or lunch, on autoants (the free first step): https://autoants.com/coffee/",
+          "- Book the assessment or a free 15-minute call (plain page, no script): https://autoants.com/book/",
           f"- Email: {F['email']}", f"- Phone: {F['phone']}", f"- Hours: {F['hours']}",
           f"- Service area: {F['service_area']}",
           "- The contact form (needs JavaScript): https://autoants.com/#contact"]
