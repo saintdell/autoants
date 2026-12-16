@@ -192,7 +192,7 @@
   @media (max-width:1100px){.areas{grid-template-columns:1fr 1fr}.areas li:nth-child(3){padding-left:0;border-left:0}.areas li:nth-child(n+3){border-top:1px solid var(--rule)}}
   @media (max-width:600px){.areas{grid-template-columns:1fr}.areas li,.areas li+li{padding:22px 0 18px;border-left:0}.areas li+li{border-top:1px solid var(--rule)}}
 
-  /* 01 the three steps (Lane approved 2026-12-16): forest, black, mint; titles, rules and sentences share the same lines */
+  /* 01 the three steps (Lane approved 2026-12-16): forest, black, mint; one text color per panel (white, mint, black) */
   .three{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:48px;border-radius:6px;overflow:hidden}
   .three li{display:flex;flex-direction:column;padding:44px 36px 36px;color:#fff}
   .three .num{font:600 168px/.76 var(--sans);letter-spacing:-.05em;color:var(--mint)}
@@ -200,7 +200,7 @@
   .three .t-end{margin-top:22px;padding-top:22px;border-top:2px solid var(--mint)}
   .three p{font-size:20px;line-height:1.45;min-height:2.9em;text-wrap:balance}
   .three a{display:inline-block;margin-top:14px;padding:6px 0;font-weight:600;font-size:16px;text-underline-offset:4px}
-  .three .t1{background:var(--forest)}.three .t2{background:var(--night)}.three .t3{background:var(--mint);color:var(--night)}
+  .three .t1{background:var(--forest)}.three .t2{background:var(--night);color:var(--mint)}.three .t1 .num{color:#fff}.three .t1 .t-end{border-top-color:#fff}.three .t3{background:var(--mint);color:var(--night)}
   .three .t3 .num{color:var(--night)}.three .t3 .t-end{border-top-color:var(--night)}
   .three .t1 :focus-visible,.three .t2 :focus-visible{outline-color:var(--mint)}
   .three .t3 :focus-visible{outline-color:var(--night)}
