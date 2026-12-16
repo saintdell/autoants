@@ -381,6 +381,28 @@ def set_alternate(rel_html, rel_md):
 
 # ---------------------------------------------------------------- /facts/ and /book/
 
+# The site's shared top bar and forest footer: the same markup as NAV and FOOT in brand/pages/offer_pages.py
+# (the live /facts/ and /book/ were given this chrome by hand on 2026-12; kept here so a rebuild doesn't undo it).
+SITE_NAV = """<div class="sn"><div class="sn-in">
+  <nav aria-label="Main">
+    <a class="logo" href="/"><img class="wm" src="/brand/2026/autoants-logo.svg" alt="autoants home" width="193" height="30"></a>
+    <div class="links"><a href="/about-lane/">About Lane</a><a href="/#services">Services</a><a href="/prices/">Pricing</a><a href="/faq/">FAQ</a></div>
+    <a class="navphone" href="tel:+15044991194">(504) 499-1194</a>
+    <details class="mmenu"><summary>Menu</summary><div class="mpanel"><a href="/about-lane/">About Lane</a><a href="/#services">Services</a><a href="/prices/">Pricing</a><a href="/faq/">FAQ</a><a href="/#contact" data-interest="Free 15-minute call">Book a free call</a></div></details>
+  </nav>
+</div></div>"""
+
+SITE_FOOT = """<footer class="sf"><div class="sf-in">
+  <div class="cols">
+    <div><img src="/brand/2026/autoants-logo-reverse.svg" alt="autoants" width="154" height="24" style="height:24px;width:auto;display:block;margin-bottom:14px"><p>autoants · AI consulting &amp; implementation · New Orleans.</p></div>
+    <div><h4>Work with me</h4><a href="/services.html">Services</a><a href="/prices/">Prices</a><a href="/assessment/">AI Opportunity Assessment</a><a href="/who-we-help.html">Who I help</a><a href="/larger-companies/">Larger companies</a><a href="/buyers/">Business buyers</a><a href="/refer/">Refer a business</a></div>
+    <div><h4>Straight answers</h4><a href="/how-it-works/">How it works</a><a href="/faq/">Questions</a><a href="/never/">What it never does</a><a href="/your-data/">Your data</a><a href="/works-with/">What it connects to</a><a href="/plain-terms/">Terms</a></div>
+    <div><h4>Built here</h4><a href="/ai-index/">AI Recommendation Index</a><a href="/nola/">New Orleans guides</a><a href="/hvac/">For HVAC companies</a><a href="/plumbing/">For plumbers</a><a href="/roofing/">For roofers</a><a href="/electrical/">For electricians</a></div>
+  </div>
+  <div class="base"><span>Call <a href="tel:+15044991194">(504) 499-1194</a> · <a href="mailto:hello@autoants.com">hello@autoants.com</a></span><span><a href="/about-lane/">About Lane</a> · <a href="/privacy.html">Privacy</a> · <a href="/facts/">Facts</a> · <a href="/follow/">Follow</a> · <a href="https://www.instagram.com/autoants/" rel="me noopener" target="_blank">Instagram</a></span></div>
+</div></footer>"""
+
+
 def page_shell(path, title, desc, body, current=None, schema=None, beacon=False):
     ld = f'\n<script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>' if schema else ""
     v = '\n<script src="/assets/v.js" defer></script>' if beacon else ""
@@ -400,19 +422,14 @@ def page_shell(path, title, desc, body, current=None, schema=None, beacon=False)
 <link rel="icon" href="/brand/2026/web/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;700;800&family=JetBrains+Mono:wght@700&display=swap">
-<link rel="stylesheet" href="/assets/trust.css">{ld}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&family=Onest:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="/assets/trust.css">
+<link rel="stylesheet" href="/assets/site.css">{ld}
 <!-- Built by brand/pages/ai_readable.py from brand/pages/site_facts.json; edit those, not this file. -->
 </head>
 <body>
+{SITE_NAV}
 <div class="wrap">
-  <nav class="top" aria-label="Site">
-    <a class="logo" href="/" aria-label="autoants home"><img class="on-light" src="/brand/2026/autoants-logo.svg" alt="autoants"><img class="on-dark" src="/brand/2026/autoants-logo.svg" alt="autoants"></a>
-    <span class="sp"></span>
-    <a class="ghost" href="/demo/">See it work</a>
-    <a class="ghost" href="/about-lane/">About</a>
-    <a class="ghost" href="/book/"{' aria-current="page"' if current == "book" else ''}>Contact</a>
-  </nav>
   <main id="main">
 {body}
   </main>
@@ -431,8 +448,8 @@ def page_shell(path, title, desc, body, current=None, schema=None, beacon=False)
       <li><a href="/facts/"{' aria-current="page"' if current == "facts" else ''}>Facts</a></li>
     </ul>
   </nav>
-  <footer class="foot">autoants · AI consulting &amp; implementation · New Orleans · <a href="tel:{F['phone_e164']}">{F['phone']}</a> · <a href="mailto:{F['email']}">{F['email']}</a> · <a href="/privacy.html">Privacy</a> · <a href="/{md}">Plain text</a></footer>
 </div>{v}
+{SITE_FOOT}
 </body>
 </html>
 """
