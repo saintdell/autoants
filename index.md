@@ -14,7 +14,7 @@ AI Consultant · New Orleans
 
 I'm Lane Davis II. I find where AI fits, set it up with you, and run it each month. It starts with an interview and a bound report.
 
-The AI Opportunity Assessment is $500 flat when one interview covers your business, credited toward setup if you go ahead within 60 days.
+One flat price, based on the size of your business, in writing before anything starts.
 
 Sample · made-up business
 
@@ -58,11 +58,11 @@ You walk me through how the business runs. The report's findings cover the same 
 
 Before we meet, I read what's public about your business; the interview fills in the rest.
 
-$500 Flat · in writing
+Flat price Based on your size · in writing
 
-$500 flat, my founding rate, when one interview covers your business. If yours needs more (several locations or departments), I quote it in writing first. It's credited toward setup if you go ahead within 60 days, and if your numbers say a build isn't worth it, the report says so.
+If one interview covers your business, the assessment is $500, credited toward setup if you go ahead within 60 days. If yours needs more (several locations or departments), I quote it in writing first. Either way, if your numbers say a build isn't worth it, the report says so.
 
-Questions first? Coffee or lunch, on me [See what's in it](https://autoants.com/assessment/)
+Questions first? Coffee or lunch, on me
 
 **The report is only as thorough as what you share.** I can only deliver an assessment when there's enough information to assess. The more you share about your numbers, your software, and how work moves through your office, the more thorough the report. The free first talk, over coffee or lunch or a 15-minute call, is where we check there's enough to go on.
 
