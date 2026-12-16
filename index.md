@@ -10,7 +10,7 @@ Skip to the details
 
 AI Consultant · New Orleans
 
-# I'll help you put AI to work in your business.
+# Let's put AI to work in your business.
 
 I'm Lane Davis II. I find where AI fits, set it up with you, and run it each month. It starts with an interview and a bound report.
 
