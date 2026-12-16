@@ -469,7 +469,8 @@ def amount(price):
 
 def facts_schema():
     a = F["assessment"]
-    offers = [{"@type": "Offer", "name": a["name"], "price": amount(a["price"]), "priceCurrency": "USD",
+    offers = [{"@type": "Offer", "name": a["name"],
+               "priceSpecification": {"@type": "PriceSpecification", "minPrice": amount(a["price"]), "priceCurrency": "USD"},
                "description": a["what"], "url": a["url"]},
               {"@type": "Offer", "name": "Free first step: coffee or lunch, or a 15-minute call", "price": "0",
                "priceCurrency": "USD", "description": F["free_first"], "url": BASE + "book/"}]
@@ -551,7 +552,7 @@ def build_facts():
     </ul>
 
     <h2>Prices, in short</h2>
-    <p>Start here: <b>{E(a['name'])}</b>, {E(a['price'])}. {E(a['what'])} <a href="/assessment/">autoants.com/assessment</a></p>
+    <p>Start here: <b>{E(a['name'])}</b>, {E(lower1(a['price']))}. {E(a['what'])} <a href="/assessment/">autoants.com/assessment</a></p>
     <p>Free first step: {E(lower1(F['free_first']))}</p>
     <p>What the assessment can lead to:</p>
     <ul>
@@ -593,7 +594,7 @@ def build_book():
 
     <h2>Book the assessment</h2>
     <ul>
-      <li><b>Online:</b> <a href="{E(a['book_url'])}">book and pay for the AI Opportunity Assessment</a>, {E(a['price'])}. Then we set a time.</li>
+      <li><b>Online:</b> <a href="{E(a['book_url'])}">ask for your flat price</a>, {E(lower1(a['price']))}. Then we set a time.</li>
       <li><b>Email first:</b> <a href="{E(ask_assessment)}">{F['email']}</a>, subject &ldquo;AI Opportunity Assessment&rdquo;. Tell us about your business, your town and a number to call you back, and we'll set a time.</li>
       <li><b>What's in it:</b> <a href="/assessment/">autoants.com/assessment</a></li>
     </ul>
@@ -618,7 +619,7 @@ def build_book():
     <ol>
       <li>The free first step, if you want one (coffee or lunch, or the 15-minute call): is the assessment worth it for your business? You talk with Lane Davis II, the founder, a person.</li>
       <li>The assessment: a one-on-one interview, in person or over Zoom, then a bound, printed report and a walkthrough. Yours to keep, either way.</li>
-      <li>autoants sets up what the report recommends. The report can point to {E(F['choices'][0]['name'])}, {E(F['choices'][0]['price'])}. The $500 counts toward setup within 60 days. <a href="/prices/">Every price</a>.</li>
+      <li>autoants sets up what the report recommends. The report can point to {E(F['choices'][0]['name'])}, {E(F['choices'][0]['price'])}. What you pay for the assessment counts toward setup within 60 days. <a href="/prices/">Every price</a>.</li>
     </ol>
     <p>Nothing is charged until you see the price in writing. We don't promise calls, rankings or jobs.</p>
 
@@ -640,7 +641,7 @@ def build_llms():
         L += [f"- {q} {ans}"]
     L += ["", "## What autoants does",
          f"- In one breath: \"{F['one_breath']}\"",
-         f"- Start here: {a['name']}, {a['price']}. {a['what']} {a['url']}",
+         f"- Start here: {a['name']}, {lower1(a['price'])}. {a['what']} {a['url']}",
          f"- Free first step: {F['free_first']}",
          "- What the assessment can lead to (published prices for owner-run businesses; larger and "
          "multi-location companies are quoted after the assessment: https://autoants.com/larger-companies/; full list: "
@@ -658,7 +659,7 @@ def build_llms():
           "- On every monthly plan: " + " ".join(F["terms"]), "",
           "## The assistants (\"Ants\")", f"- {F['ants_note']}"]
     L += [f"- {a}: {b}" for a, b in F["ants"]]
-    L += ["", "## How it works"] + [f"{i}. {s}" for i, s in enumerate(F["how_it_works"], 1)]
+    L += ["", "## How it works", F["how_it_works"][0]] + [f"{i}. {s}" for i, s in enumerate(F["how_it_works"][1:], 1)]   # the free talk, then the three steps
     L += ["", "## Who it's for"] + [f"- {s}" for s in F["who_for"]] + [f"- Details: {F['who_for_url']}",
                                                                      f"- Larger and multi-location companies: {F['larger_url']}",
                                                                      f"- Business buyers: {F['buyers_url']}"]

@@ -10,7 +10,7 @@ Each FAQ answer is printed on the page and in the FAQPage JSON-LD from the same 
 Copy rules (Lane's, for every autoants page): plain words; "autoants" lowercase; no "#1", "best", "guarantee",
 "never miss", no rank or result promises and no timing promises (the go-live promise was removed 2026-11-12); no
 prices ending in 9; the receptionist is always "an AI" and says so; no attorney credential. The first step is the AI Opportunity
-Assessment ($500 flat: a one-on-one interview, then a report as a PDF and a bound copy); "Questions first?" is the free
+Assessment (from $500, by company size: a one-on-one interview, then a report as a PDF and a bound copy); "Questions first?" is the free
 15-minute call, which promises no free report (tle-main docs/brand/MESSAGE.md §3 and §6, 2026-12-01: "mini assessment"
 is retired). Prices exactly as on /prices/ (checked TODAY), founding prices only: the after-founding pairs live on
 /prices/ alone (MESSAGE.md §4). Every number carries its source and date. Trade traps (from the trade-assessment-engine playbook): plumbing "callback" means a failed-fix return trip, so
@@ -41,7 +41,7 @@ P_TRY = "$500 once"
 P_NMJ = "$750 a month + $750 setup"
 P_GF = "$750 a month + $500 setup"
 P_PPJ = "$250 a month + $25 for each job we save from a call you missed, never more than $750 a month"
-P_ASSESS = "$500 flat"
+P_ASSESS = "from $500, based on the size of your business"
 # the first step, in the words of /prices/ and the home page (MESSAGE.md §3)
 ASSESS = ("a one-on-one interview, in person or over Zoom, and a report on where AI belongs in your business, as a PDF "
           "and a bound copy")
@@ -260,7 +260,7 @@ def page(slug):
              hp.stat(cbp_n, cbp_l, "Census County Business Patterns 2023") + "</div>")
     prices = hp.table(["What", "Price"], [
         [f"<b>The AI Opportunity Assessment</b>: {ASSESS}. Credited toward setup if you go ahead within 60 days",
-         P_ASSESS],
+         P_ASSESS[0].upper() + P_ASSESS[1:]],
         ["<b>Questions first?</b> Coffee or lunch, on autoants, or a 15-minute call by phone", "Free"],
         ["<b>Get Found + AI Front Desk</b>: missed calls answered, quotes followed up, appointments lined up for "
          "you to confirm, with reminders, reviews requested, your Google profile kept right and posted to every week, your listings kept "
@@ -305,8 +305,8 @@ def page(slug):
               "description": P_BOTH + ", for our first 3 shops", "url": BASE + "/prices/"},
              {"@type": "Offer", "name": "Try one", "price": "500", "priceCurrency": "USD",
               "description": "One assistant, $500 once, for our first 3 shops", "url": BASE + "/prices/"},
-             {"@type": "Offer", "name": "AI Opportunity Assessment", "price": "500", "priceCurrency": "USD",
-              "description": ASSESS[0].upper() + ASSESS[1:] + ", $500 flat", "url": BASE + "/assessment/"}]},
+             {"@type": "Offer", "name": "AI Opportunity Assessment", "priceSpecification": {"@type": "PriceSpecification", "minPrice": "500", "priceCurrency": "USD"},
+              "description": ASSESS[0].upper() + ASSESS[1:] + f", {P_ASSESS}", "url": BASE + "/assessment/"}]},
         {"@type": "BreadcrumbList", "@id": url + "#breadcrumb", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "autoants", "item": BASE + "/"},
             {"@type": "ListItem", "position": 2, "name": t["crumb"], "item": url}]},

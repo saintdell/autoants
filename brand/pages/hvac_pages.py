@@ -9,7 +9,7 @@ two can't drift (the seo skill's character-for-character rule), and a price chan
 Copy rules (Lane's, for every autoants page): plain words; no "#1", no rank or result promises; no prices ending
 in 9; the receptionist is always "an AI" and says so; no Google ratings or reviews of named businesses and no
 competitor named in a negative way (these pages name none); no attorney credential; signed autoants. The first step is
-the AI Opportunity Assessment ($500 flat); "Questions first?" is the free 15-minute call, with no free report promised
+the AI Opportunity Assessment (from $500, by company size); "Questions first?" is the free 15-minute call, with no free report promised
 (tle-main docs/brand/MESSAGE.md §3 and §6, 2026-12-01: "mini assessment" is retired). Every number
 carries its source and the date it was pulled. The numbers come from tle-main's stats ledger
 (products/assessment/stats/stats.jsonl), the language-targeting run (data/language-targeting/stats-2026-10-20.json),
@@ -89,7 +89,7 @@ P_TRY = "$500 once"
 P_NMJ = "$750 a month + $750 setup"
 P_GF = "$750 a month + $500 setup"
 P_PPJ = "$250 a month + $25 for each job we save from a call you missed, never more than $750 a month"
-P_ASSESS = "$500 flat"
+P_ASSESS = "from $500, based on the size of your business"
 # the first step, in the words of /prices/ and the home page (MESSAGE.md §3)
 ASSESS = ("a one-on-one interview, in person or over Zoom, and a report on where AI belongs in your business, as a PDF "
           "and a bound copy")
@@ -397,7 +397,7 @@ def hub():
     ])
     prices = table(["What", "Price"], [
         [f"<b>The AI Opportunity Assessment</b>: {ASSESS}. Credited toward setup if you go ahead within 60 days",
-         P_ASSESS],
+         P_ASSESS[0].upper() + P_ASSESS[1:]],
         ["<b>Questions first?</b> Coffee or lunch, on autoants, or a 15-minute call by phone", "Free"],
         ["<b>Get Found + AI Front Desk</b>: missed calls answered, quotes followed up, appointments lined up for "
          "you to confirm, with reminders (pre-season tune-ups included), reviews requested, your Google profile kept right and posted to "
@@ -463,8 +463,8 @@ def hub():
               "description": P_BOTH + ", for our first 3 shops", "url": BASE + "/prices/"},
              {"@type": "Offer", "name": "Try one", "price": "500", "priceCurrency": "USD",
               "description": "One assistant, $500 once, for our first 3 shops", "url": BASE + "/prices/"},
-             {"@type": "Offer", "name": "AI Opportunity Assessment", "price": "500", "priceCurrency": "USD",
-              "description": ASSESS[0].upper() + ASSESS[1:] + ", $500 flat", "url": BASE + "/assessment/"}]},
+             {"@type": "Offer", "name": "AI Opportunity Assessment", "priceSpecification": {"@type": "PriceSpecification", "minPrice": "500", "priceCurrency": "USD"},
+              "description": ASSESS[0].upper() + ASSESS[1:] + f", {P_ASSESS}", "url": BASE + "/assessment/"}]},
         breadcrumb(None, None),
     ]
     srcs = ["noaa", "firstscreen", "spanishsites", "aien", "permits", "acs", "prices"]

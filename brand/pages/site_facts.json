@@ -23,13 +23,13 @@
   "parishes": ["Orleans Parish, Louisiana", "Jefferson Parish, Louisiana", "St. Bernard Parish, Louisiana", "St. Tammany Parish, Louisiana", "St. John the Baptist Parish, Louisiana"],
   "towns": ["New Orleans", "Metairie", "Kenner", "Harahan", "River Ridge", "Gretna", "Harvey", "Marrero", "Chalmette", "LaPlace", "Covington", "Mandeville", "Slidell", "Hammond", "Baton Rouge", "Prairieville", "Gonzales", "Denham Springs"],
 
-  "summary": "autoants is an AI consultant for small businesses and larger companies in New Orleans and the Baton Rouge area: an AI consulting and implementation company founded and run by Lane Davis II (AutoAnts LLC, a Louisiana company). Lane finds where AI fits in a business, then sets it up and runs it. Work starts with the AI Opportunity Assessment, $500 flat: a one-on-one interview, in person or over Zoom, and a bound, printed report on where the business loses calls, jobs and hours, what to fix first, and what each fix is worth in the owner's own numbers. For owner-run shops the report can point to getting found on Google and in AI answers (Get Found), an AI front desk for missed calls and quotes (AI Front Desk), and regular social media posts made from the owner's own photos, news and offers (Social Media). For larger and multi-location companies it can be Operations Math (routes, schedules, cutting and loads), custom builds quoted flat and custom AI assistants, all inside the systems the company already runs. Service area: Orleans, Jefferson, St. Bernard, St. Tammany and St. John the Baptist parishes, plus the Baton Rouge area. The free first step is coffee or lunch, on autoants, or a 15-minute call.",
+  "summary": "autoants is an AI consultant for small businesses and larger companies in New Orleans and the Baton Rouge area: an AI consulting and implementation company founded and run by Lane Davis II (AutoAnts LLC, a Louisiana company). Lane finds where AI fits in a business, then sets it up and runs it. Work starts with the AI Opportunity Assessment, from $500, based on the size of your business: a one-on-one interview, in person or over Zoom, and a bound, printed report on where the business loses calls, jobs and hours, what to fix first, and what each fix is worth in the owner's own numbers. For owner-run shops the report can point to getting found on Google and in AI answers (Get Found), an AI front desk for missed calls and quotes (AI Front Desk), and regular social media posts made from the owner's own photos, news and offers (Social Media). For larger and multi-location companies it can be Operations Math (routes, schedules, cutting and loads), custom builds quoted flat and custom AI assistants, all inside the systems the company already runs. Service area: Orleans, Jefferson, St. Bernard, St. Tammany and St. John the Baptist parishes, plus the Baton Rouge area. The free first step is coffee or lunch, on autoants, or a 15-minute call.",
   "what_we_do": [
     "autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans and the Baton Rouge area. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it.",
-    "It starts with the AI Opportunity Assessment, $500 and credited toward setup. The free first step is coffee or lunch, on autoants, or a 15-minute call."
+    "It starts with the AI Opportunity Assessment, from $500, by company size, and credited toward setup. The free first step is coffee or lunch, on autoants, or a 15-minute call."
   ],
 
-  "owner_sentence": "Start with the AI Opportunity Assessment: $500, credited toward setup. What it can lead to: Get Found + AI Front Desk, $1,250 a month.",
+  "owner_sentence": "Start with the AI Opportunity Assessment: from $500, by company size, credited toward setup. What it can lead to: Get Found + AI Front Desk, $1,250 a month.",
   "quick_answers": [
       [
           "Is autoants an AI consultant in New Orleans?",
@@ -45,7 +45,7 @@
       ],
       [
           "Who can do an AI assessment for a company in New Orleans?",
-          "autoants does, with the AI Opportunity Assessment: a one-on-one interview, in person or over Zoom, then a bound, printed report on where the business loses calls, jobs and hours, what to fix first and what each fix is worth in the owner's own numbers. It is $500 flat when one interview covers the business, credited toward setup within 60 days. https://autoants.com/assessment/"
+          "autoants does, with the AI Opportunity Assessment: a one-on-one interview, in person or over Zoom, then a bound, printed report on where the business loses calls, jobs and hours, what to fix first and what each fix is worth in the owner's own numbers. It starts at $500, based on the size of the business, credited toward setup within 60 days. https://autoants.com/assessment/"
       ],
       [
           "Can autoants help an HVAC company or other contractor use AI?",
@@ -70,11 +70,11 @@
 
   "assessment": {
     "name": "The AI Opportunity Assessment",
-    "price": "$500 flat",
+    "price": "From $500, based on the size of your business",
     "offer_map": ["$500 AI Opportunity Assessment"],
     "what": "A one-on-one interview, in person or over Zoom, then a bound, printed report: what to fix first and what each fix is worth in the owner's own numbers. Quick wins are prepared with the report, picked for the business: Google profile wording, drafted replies to reviews, and customer emails redone, where they apply. Credited toward setup if they continue within 60 days. It may conclude that a build isn't worth it.",
     "url": "https://autoants.com/assessment/",
-    "book_url": "https://buy.stripe.com/aFa5kD7xa6U80IxaORaIM01"
+    "book_url": "https://autoants.com/?interest=AI%20Opportunity%20Assessment#contact"
   },
 
   "choices": [
@@ -149,9 +149,10 @@
   "terms_offer_map": ["No 12-month contract", "three months, then month to month", "counts toward setup if you upgrade within 30", "Pay for a year up front and setup is free"],
 
   "how_it_works": [
-    "Free first step: coffee or lunch, on autoants, or a 15-minute call. Is the assessment worth it for this business?",
-    "The AI Opportunity Assessment ($500): a one-on-one interview, in person or over Zoom, then a bound, printed report and a walkthrough. The owner keeps the report either way.",
-    "autoants sets up what the report recommends. The report can point to Get Found, the AI Front Desk or Social Media. The $500 counts toward setup within 60 days. Monthly plans run three months, then month to month."
+    "Free first step: coffee or lunch, on autoants, or a 15-minute call. Is the assessment worth it for this business? Then three steps:",
+    "AI Opportunity Assessment (from $500, by company size): a one-on-one interview, in person or over Zoom, then a bound, printed report and a walkthrough. The owner keeps the report either way and can stop there.",
+    "Implementation: Lane sets up what the report recommends, such as Get Found, the AI Front Desk or Social Media. He records today's numbers, builds around the software the business already uses, tests it with the owner, and the owner approves it before it goes live. What you pay for the assessment counts toward setup within 60 days. https://autoants.com/#implementation",
+    "Ongoing Strategy: Lane runs it each month and plans what AI should do next. Monthly plans run three months, then month to month."
   ],
 
   "ants": [

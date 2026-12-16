@@ -8,20 +8,20 @@ I'm Lane Davis II, an AI consultant and the founder of autoants. I grew up in Me
 
 **[Lane Davis II](https://autoants.com/about-lane/)** Founder, autoants [(504) 499-1194](tel:+15044991194)
 
-$500 flat, credited toward setup if you go ahead within 60 days. Not sure yet? [Take the 2-minute readiness check.](https://autoants.com/readiness/)
+From $500, based on the size of your business, credited toward setup if you go ahead within 60 days. Not sure yet? [Take the 2-minute readiness check.](https://autoants.com/readiness/)
 
 ## How we work together
 
-- **Step 1: AI Opportunity Assessment.** I interview you, then write up where AI belongs in your work.
-- **Step 2: Implementation.** I set it up with you. You approve it before it goes live. [See how setup works](https://autoants.com/#implementation).
-- **Step 3: Ongoing Strategy.** I run it each month and plan what AI should do next.
+- **Step 1**: **AI Opportunity Assessment.** I interview you, then write up where AI belongs in your work.
+- **Step 2**: **Implementation.** I set it up with you. You approve it before it goes live. [See how setup works](https://autoants.com/#implementation).
+- **Step 3**: **Ongoing Strategy.** I run it each month and plan what AI should do next.
 
 You can stop after the report; it's yours to keep.
 
 ## What it costs
 
 - **First call**: Free. Fifteen minutes by phone or in person, before you pay anything.
-- **Assessment**: $500 flat for the AI Opportunity Assessment, credited toward setup if you go ahead within 60 days.
+- **Assessment**: The AI Opportunity Assessment, from $500, based on the size of your business, credited toward setup if you go ahead within 60 days.
 - **Setup**: Quoted as a flat price before anything starts. Never hourly.
 - **Monthly**: If you want me to run it: Get Found or AI Front Desk is $750 a month plus setup, and both together are $1,250 a month. Published prices are for owner-run businesses, for our first 3 shops on each.
 
@@ -33,7 +33,7 @@ I look at how your week actually runs: how calls come in, how jobs get quoted, b
 
 - **Who**: Lane Davis II, founder of autoants (AutoAnts LLC). One person, start to finish.
 - **Where**: Metairie, Kenner, Harahan, River Ridge and the rest of Jefferson Parish, plus New Orleans. At your office or shop, or by phone or Zoom.
-- **Starts with**: The [AI Opportunity Assessment](https://autoants.com/assessment/?ref=ai-consultant-metairie), $500 flat.
+- **Starts with**: The [AI Opportunity Assessment](https://autoants.com/assessment/?ref=ai-consultant-metairie), from $500, based on the size of your business.
 - **You get**: A one-on-one interview (in person or over Zoom), a bound, printed report, a 30-minute walkthrough and a 90-day re-check.
 - **After that**: Anything I set up is quoted as a flat price first. Nothing starts without your OK. Never hourly.
 - **Contact**: [(504) 499-1194](tel:+15044991194) · [hello@autoants.com](mailto:hello@autoants.com)
@@ -67,7 +67,7 @@ The weeks are an order of work, not deadlines. A week starts once the week befor
 
 ## The 90-day re-check
 
-About 90 days after the report, I run the same checks again, the same way, and add a before-and-after page to your report. It's included in the $500.
+About 90 days after the report, I run the same checks again, the same way, and add a before-and-after page to your report. It's included in the price.
 
 ## Who it's for
 
@@ -83,7 +83,7 @@ In New Orleans? [AI consultant in New Orleans](https://autoants.com/ai-consultan
 
 **What does it cost?**
 
-The AI Opportunity Assessment is $500 flat. If you go ahead with setup within 60 days, the $500 is credited toward it. After the report, anything I set up is quoted as a flat price first, never hourly. Every price is on [one page](https://autoants.com/prices/).
+The AI Opportunity Assessment starts at $500, based on the size of your business, and you get one flat price in writing first. If you go ahead with setup within 60 days, what you paid for it is credited toward that. After the report, anything I set up is quoted as a flat price first, never hourly. Every price is on [one page](https://autoants.com/prices/).
 
 **Do you come to Metairie?**
 

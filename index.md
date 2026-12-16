@@ -29,11 +29,14 @@ Four pages from a sample made for a made-up business, details blurred. Yours sho
 ## I find where AI fits, set it up, then keep it running.
 
 1. ### AI Opportunity Assessment
-   I interview you, then write up where AI belongs in your work. [See what's in the report](https://autoants.com/assessment/)
+   I interview you, then write up where AI belongs in your work.
+   [See what's in the report](https://autoants.com/assessment/)
 2. ### Implementation
-   I set it up with you. You approve it before it goes live. [See how setup works](https://autoants.com/#implementation)
+   I set it up with you. You approve it before it goes live.
+   See how setup works
 3. ### Ongoing Strategy
-   I run it each month and plan what AI should do next. [See monthly prices](https://autoants.com/prices/)
+   I run it each month and plan what AI should do next.
+   [See monthly prices](https://autoants.com/prices/)
 
 You can stop after the report; it's yours to keep. Setup and monthly work each get a flat price, in writing, before anything starts.
 
@@ -70,10 +73,14 @@ Questions first? Coffee or lunch, on me
 
 ## What happens when I set it up.
 
-- **Count what happens now.** We write down today's numbers first, such as missed calls or quotes nobody followed up on, so you can see what changes.
-- **Build around the software you already use.** I check what your current tools can do before I suggest anything new.
-- **Test it, then you approve it.** You see how it handles real examples from your business before a customer does. Nothing goes live until you say yes.
-- **Watch it closely at first.** I check how it's doing, fix what's off, and then it moves into the monthly work.
+- ### Count what happens now.
+  We write down today's numbers first, such as missed calls or quotes nobody followed up on, so you can see what changes.
+- ### Build around the software you already use.
+  I check what your current tools can do before I suggest anything new.
+- ### Test it, then you approve it.
+  You see how it handles real examples from your business before a customer does. Nothing goes live until you say yes.
+- ### Watch it closely at first.
+  I check how it's doing, fix what's off, and then it moves into the monthly work.
 
 04 · What it may recommend Flat prices, in writing
 

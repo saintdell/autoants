@@ -296,7 +296,7 @@ def page():
   </section>
   <section>
     <div class="assess-note"><b>Not sure what you need?</b> Start with a free 15-minute call, or <a href="index.html#assessment">the assessment</a>
-      ($500, credited toward setup, any remainder to the first month): a written report on what to automate first, and what each fix is worth.</div>
+      (from $500, by company size, credited toward setup, any remainder to the first month): a written report on what to automate first, and what each fix is worth.</div>
   </section>
   <section>
     <h2>How it works</h2>

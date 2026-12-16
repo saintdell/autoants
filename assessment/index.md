@@ -21,7 +21,7 @@ Not sure yet? [Take the 2-minute readiness check.](https://autoants.com/readines
 - **A plan:** what to fix first, what each fix is worth in your own hours and dollars, and the small fixes and ready-made AI tools I set up for you.
 - **Quick wins prepared with your report,** picked for your business: your Google profile wording, drafted replies to your reviews, and your customer emails redone, where they apply.
 - **A bound, printed copy** with its own report number, a PDF, and a 30-minute call where I walk you through it.
-- **A 90-day re-check:** the same checks again, the same way, and a before-and-after page added to your report. Included in the $500.
+- **A 90-day re-check:** the same checks again, the same way, and a before-and-after page added to your report. Included in the price.
 
 ## What every report covers
 
@@ -41,7 +41,7 @@ Not sure yet? [Take the 2-minute readiness check.](https://autoants.com/readines
 
 Pages from a sample report for a made-up HVAC company. Every name and number in it is fictional; your report is built from your own.
 
-**Sample report, fictional business**The cover, with your company’s name on it.
+**Sample report, fictional business**The cover, with your company's name on it.
 
 **Sample report, fictional business**The summary: the one fix to start with, why, and what it can lead to.
 
@@ -62,7 +62,7 @@ Free
 
 ### The AI Opportunity Assessment
 
-$500 flat, credited toward setup
+From $500, by company size
 
 - **Looks at**: How your week actually runs: calls, quotes, follow-up, your software
 - **Made from**: A one-on-one interview (usually about 45 minutes for an owner-run business; as long as a larger operation needs), with the numbers you choose to share
@@ -77,13 +77,13 @@ Established local businesses with a phone that rings with jobs and an office tha
 
 ## What it costs
 
-- **The AI Opportunity Assessment**: $500 flat. The interview and the bound report. Credited toward setup if you continue within 60 days, up to the whole setup; any remainder comes off your first month. The assessment may conclude that a build isn't worth it.
+- **The AI Opportunity Assessment**: From $500, based on the size of your business. The interview and the bound report. Credited toward setup if you continue within 60 days, up to the whole setup; any remainder comes off your first month. The assessment may conclude that a build isn't worth it.
 
 If the report shows less than about three times the monthly fee in time and jobs recovered, I'll recommend the smaller option. Every price is on [one page](https://autoants.com/prices/).
 
 ## How it works
 
-1. **Book it.** Pay online, or tell me about your business first and we'll set a time.
+1. **Book it.** Tell me how many people you have and how many locations. I'll give you one flat price in writing, then we set a time.
 2. **A short prep text** with the few numbers worth having handy: roughly how many calls, quotes and jobs in a normal week.
 3. **The interview,** in person or over Zoom, recorded with your OK so nothing gets missed: usually about 45 minutes for an owner-run business; as long as a larger operation needs.
 4. **I confirm the numbers with you** before anything goes in the report.

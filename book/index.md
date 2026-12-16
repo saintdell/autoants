@@ -4,11 +4,11 @@ Book
 
 # Book the AI Opportunity Assessment, or start with coffee or lunch
 
-autoants is AI consulting for local businesses. It starts with the AI Opportunity Assessment: a one-on-one interview, in person or over Zoom, then a bound, printed report on where your business loses calls, jobs and hours, what to fix first, and what each fix is worth in your own numbers. $500 flat, credited toward setup. Not sure yet? Start free: coffee or lunch, on autoants, or a 15-minute call.
+autoants is AI consulting for local businesses. It starts with the AI Opportunity Assessment: a one-on-one interview, in person or over Zoom, then a bound, printed report on where your business loses calls, jobs and hours, what to fix first, and what each fix is worth in your own numbers. From $500, based on the size of your business, credited toward setup. Not sure yet? Start free: coffee or lunch, on autoants, or a 15-minute call.
 
 ## Book the assessment
 
-- **Online:** [book and pay for the AI Opportunity Assessment](https://buy.stripe.com/aFa5kD7xa6U80IxaORaIM01), $500 flat. Then we set a time.
+- **Online:** [ask for your flat price](https://autoants.com/?interest=AI%20Opportunity%20Assessment#contact), from $500, based on the size of your business. Then we set a time.
 - **Email first:** [hello@autoants.com](mailto:hello@autoants.com?subject=AI%20Opportunity%20Assessment&body=Business%20name%3A%0ATown%3A%0ABest%20number%20to%20call%20back%3A%0A), subject "AI Opportunity Assessment". Tell us about your business, your town and a number to call you back, and we'll set a time.
 - **What's in it:** [autoants.com/assessment](https://autoants.com/assessment/)
 
@@ -32,7 +32,7 @@ If coffee or lunch doesn't fit your week: 15 minutes on the phone, before you pa
 
 1. The free first step, if you want one (coffee or lunch, or the 15-minute call): is the assessment worth it for your business? You talk with Lane Davis II, the founder, a person.
 2. The assessment: a one-on-one interview, in person or over Zoom, then a bound, printed report and a walkthrough. Yours to keep, either way.
-3. autoants sets up what the report recommends. The report can point to Get Found + AI Front Desk, $1,250 a month + $1,250 setup. The $500 counts toward setup within 60 days. [Every price](https://autoants.com/prices/).
+3. autoants sets up what the report recommends. The report can point to Get Found + AI Front Desk, $1,250 a month + $1,250 setup. What you pay for the assessment counts toward setup within 60 days. [Every price](https://autoants.com/prices/).
 
 Nothing is charged until you see the price in writing. We don't promise calls, rankings or jobs.
 
