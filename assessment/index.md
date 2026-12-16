@@ -41,7 +41,7 @@ Not sure yet? [Take the 2-minute readiness check.](https://autoants.com/readines
 
 Pages from a sample report for a made-up HVAC company. Every name and number in it is fictional; your report is built from your own.
 
-**Sample report, fictional business**The cover: the three numbers that matter most.
+**Sample report, fictional business**The cover, with your company’s name on it.
 
 **Sample report, fictional business**The summary: the one fix to start with, why, and what it can lead to.
 
