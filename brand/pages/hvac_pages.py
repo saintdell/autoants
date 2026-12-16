@@ -178,13 +178,14 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
          '<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;600'
          '&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">')
 
-ORG = {"@type": "ProfessionalService", "@id": BASE + "/#organization", "name": "autoants",
+ORG = {"@type": "ProfessionalService", "@id": BASE + "/#business", "name": "autoants",
        "legalName": "AutoAnts LLC", "url": BASE + "/",
        "logo": BASE + "/brand/2026/web/icon-512.png", "email": "hello@autoants.com",
        "telephone": "+1-504-499-1194",
        "areaServed": [{"@type": "City", "name": "New Orleans"}, {"@type": "City", "name": "Metairie"},
                       {"@type": "City", "name": "Kenner"},
-                      {"@type": "AdministrativeArea", "name": "St. Tammany Parish (the Northshore)"}]}
+                      {"@type": "AdministrativeArea", "name": "St. Tammany Parish (the Northshore)"}],
+       "founder": {"@type": "Person", "@id": BASE + "/about-lane/#lane", "name": "Lane Davis II"}}
 
 
 def link(p, href, text):
@@ -319,7 +320,7 @@ def breadcrumb(slug, name):
 
 def faq_ld(url, faq):
     return {"@type": "FAQPage", "@id": url + "#questions", "url": url, "dateModified": TODAY, "inLanguage": "en-US",
-            "isPartOf": {"@id": BASE + "/hvac/#webpage"}, "publisher": {"@id": BASE + "/#organization"},
+            "isPartOf": {"@id": BASE + "/hvac/#webpage"}, "publisher": {"@id": BASE + "/#business"},
             "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
                            for q, a in faq]}
 
@@ -451,11 +452,11 @@ def hub():
         ORG,
         {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "description": desc,
          "inLanguage": "en-US", "datePublished": TODAY, "dateModified": TODAY,
-         "publisher": {"@id": BASE + "/#organization"}, "about": {"@id": url + "#service"}},
+         "publisher": {"@id": BASE + "/#business"}, "about": {"@id": url + "#service"}},
         {"@type": "Service", "@id": url + "#service",
          "name": "autoants for HVAC companies",
          "serviceType": "Missed-call answering, booking, quote follow-up, review requests and local search for HVAC companies",
-         "provider": {"@id": BASE + "/#organization"}, "areaServed": ORG["areaServed"],
+         "provider": {"@id": BASE + "/#business"}, "areaServed": ORG["areaServed"],
          "audience": {"@type": "BusinessAudience", "audienceType": "HVAC and air conditioning companies"},
          "offers": [
              {"@type": "Offer", "name": "Get Found + AI Front Desk", "price": "1250", "priceCurrency": "USD",

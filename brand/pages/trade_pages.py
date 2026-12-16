@@ -292,11 +292,11 @@ def page(slug):
         hp.ORG,
         {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": h1, "description": desc,
          "inLanguage": "en-US", "datePublished": TODAY, "dateModified": TODAY,
-         "publisher": {"@id": BASE + "/#organization"}, "about": {"@id": url + "#service"},
+         "publisher": {"@id": BASE + "/#business"}, "about": {"@id": url + "#service"},
          "breadcrumb": {"@id": url + "#breadcrumb"}},
         {"@type": "Service", "@id": url + "#service", "name": f"autoants for {t['who']}",
          "serviceType": "Missed-call text-back, AI phone answering, quote follow-up, review requests and local search",
-         "provider": {"@id": BASE + "/#organization"},
+         "provider": {"@id": BASE + "/#business"},
          "areaServed": [{"@type": "City", "name": "New Orleans"},
                         {"@type": "AdministrativeArea", "name": "Jefferson Parish"}],
          "audience": {"@type": "BusinessAudience", "audienceType": t["audience"]},
@@ -311,7 +311,7 @@ def page(slug):
             {"@type": "ListItem", "position": 1, "name": "autoants", "item": BASE + "/"},
             {"@type": "ListItem", "position": 2, "name": t["crumb"], "item": url}]},
         {"@type": "FAQPage", "@id": url + "#questions", "url": url, "dateModified": TODAY, "inLanguage": "en-US",
-         "isPartOf": {"@id": url + "#webpage"}, "publisher": {"@id": BASE + "/#organization"},
+         "isPartOf": {"@id": url + "#webpage"}, "publisher": {"@id": BASE + "/#business"},
          "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
                         for q, a in qa]},
     ]

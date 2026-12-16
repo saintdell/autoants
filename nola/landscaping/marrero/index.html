@@ -177,12 +177,17 @@
  "@context": "https://schema.org",
  "@graph": [
   {
-   "@type": "Organization",
-   "@id": "https://autoants.com/#org",
+   "@type": "ProfessionalService",
+   "@id": "https://autoants.com/#business",
    "name": "autoants",
    "url": "https://autoants.com/",
    "email": "hello@autoants.com",
-   "telephone": "+1-504-499-1194"
+   "telephone": "+1-504-499-1194",
+   "founder": {
+    "@type": "Person",
+    "@id": "https://autoants.com/about-lane/#lane",
+    "name": "Lane Davis II"
+   }
   },
   {
    "@type": "CollectionPage",
@@ -192,7 +197,7 @@
    "description": "12 landscapers based in Marrero that appear on the LDAF Horticulture Commission's list of licensed landscape horticulturists, with license links, published phone numbers and the questions to ask. Free; nobody pays for a spot.",
    "dateModified": "2026-10-07",
    "publisher": {
-    "@id": "https://autoants.com/#org"
+    "@id": "https://autoants.com/#business"
    },
    "mainEntity": {
     "@type": "ItemList",

@@ -252,8 +252,9 @@ def schema(o):
     graph = [{
         "@type": "Service", "name": o["name"], "serviceType": o["service_type"], "url": BASE + o["slug"] + "/",
         "description": o["description"],
-        "provider": {"@type": "Organization", "name": "autoants", "legalName": "AutoAnts LLC", "url": BASE,
-                     "email": EMAIL, "telephone": PHONE_E164, "founder": {"@type": "Person", "name": "Lane Davis II"}},
+        "provider": {"@type": "Organization", "@id": BASE + "#business", "name": "autoants", "legalName": "AutoAnts LLC",
+                     "url": BASE, "email": EMAIL, "telephone": PHONE_E164,
+                     "founder": {"@type": "Person", "@id": BASE + "about-lane/#lane", "name": "Lane Davis II"}},
         "areaServed": [{"@type": "City", "name": "New Orleans"}, {"@type": "State", "name": "Louisiana"}],
         "audience": {"@type": "BusinessAudience", "audienceType": o["audience"]},
     }]
