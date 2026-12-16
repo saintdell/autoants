@@ -4,7 +4,7 @@ For larger companies
 
 # AI consulting for larger companies and multi-location operations in New Orleans
 
-autoants works with businesses of every kind and size in greater New Orleans and Baton Rouge: owner-run shops, offices of 5 to 50, multi-location operations, business buyers, and city and parish departments. For a company with several crews, offices or locations, the work starts the same way. Find where AI fits. Then put it to work inside the systems you already run. You deal with Lane Davis II, the founder, directly.
+autoants is for businesses of every kind and size in greater New Orleans and Baton Rouge: owner-run shops, offices of 5 to 50, multi-location operations, business buyers, and city and parish departments. For a company with several crews, offices or locations, the work starts the same way. Find where AI fits. Then put it to work inside the systems you already run. You deal with Lane Davis II, the founder, directly.
 
 ## 1. Start with the assessment, scoped to your company
 

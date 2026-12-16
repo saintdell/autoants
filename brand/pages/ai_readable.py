@@ -39,7 +39,7 @@ TWINS = [
     ("services.html", "services.md", "body", set(), {"noprint"},
      ("What we do", "Get Found, AI Front Desk and Social Media, and what each includes")),
     ("who-we-help.html", "who-we-help.md", "body", {"permits-pulled"}, {"printonly", "cta", "noprint"},
-     ("Who we help", "every kind of local business we work with, and what we automate for each")),
+     ("Who we help", "every kind of local business we help, and what we automate for each")),
     ("about-lane/index.html", "about-lane/index.md", "main", set(), set(),
      ("About Lane", "Lane Davis II, the founder, and how to reach him")),
     ("ai/index.html", "ai/index.md", "main", set(), set(),

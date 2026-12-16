@@ -4,11 +4,11 @@ Who we help
 
 # Businesses of *every kind and size.*
 
-autoants works with businesses of every kind and size in greater New Orleans and Baton Rouge: owner-run shops, offices of 5 to 50, multi-location operations, business buyers, and city and parish departments. Trades and home services have a deep set of pages of their own. Here is who we help, and how.
+autoants is for businesses of every kind and size in greater New Orleans and Baton Rouge: owner-run shops, offices of 5 to 50, multi-location operations, business buyers, and city and parish departments. Trades and home services have a deep set of pages of their own. Here is who we help, and how.
 
 ## The usual setup, by business
 
-What I'd usually set up for these five. Your AI Opportunity Assessment decides what comes first.
+What I'd likely set up for these five. Your AI Opportunity Assessment decides what comes first.
 
 ### Home services
 
@@ -120,9 +120,9 @@ The assessment scoped to your company, Operations Math for routes, schedules, cu
 
 ### Offices of 5 to 50
 
-Each person's AI assistant set up, shared office uses, and your own procedures turned into assistants your team can run.
+The AI Opportunity Assessment, with the people who run the office: where calls, paperwork and hand-offs eat the week, and what's worth fixing first.
 
-[How it works for teams →](https://autoants.com/larger-companies/)
+[How the assessment works →](https://autoants.com/assessment/)
 
 ### Business buyers
 
@@ -132,7 +132,7 @@ An AI upside review of the company you're buying, before you close, and a 100-da
 
 ### City and parish departments
 
-AI setup for a department's staff, on the tools the office already approves, with no personal data in consumer AI tools.
+An AI assessment scoped to the department, on the tools the office already approves, with no personal data in consumer AI tools.
 
 [Ask about your department →](https://autoants.com/book/)
 
