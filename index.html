@@ -192,25 +192,19 @@
   @media (max-width:1100px){.areas{grid-template-columns:1fr 1fr}.areas li:nth-child(3){padding-left:0;border-left:0}.areas li:nth-child(n+3){border-top:1px solid var(--rule)}}
   @media (max-width:600px){.areas{grid-template-columns:1fr}.areas li,.areas li+li{padding:22px 0 18px;border-left:0}.areas li+li{border-top:1px solid var(--rule)}}
 
-  /* 02 how it works */
-  .how{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:72px;align-items:start;margin-top:48px}
-  .steps{list-style:none;border-top:1px solid var(--ink)}
-  .steps li{display:grid;grid-template-columns:56px 1fr;gap:16px;padding:24px 0;border-bottom:1px solid var(--rule)}
-  .steps .n{font:500 12px/2.1 var(--mono);letter-spacing:.14em;color:var(--forest)}
-  .steps h3{font:500 19px/1.35 var(--display);color:var(--ink);margin-bottom:6px}
-  .steps p{font-size:16.5px;color:var(--muted)}
-  .contents{background:var(--paper);border-radius:6px;padding:36px 40px 32px;box-shadow:0 1px 0 rgba(15,42,29,.06),0 30px 60px -30px rgba(15,42,29,.35)}
-  .contents .label{color:var(--forest);display:block;border-bottom:1px solid var(--rule);padding-bottom:12px}
-  .contents h3{font:500 22px/1.25 var(--display);margin:18px 0 6px;color:var(--ink)}
-  .contents ol{list-style:none;counter-reset:c;margin-top:12px}
-  .contents li{counter-increment:c;display:grid;grid-template-columns:36px 1fr;gap:8px;padding:11px 0;border-bottom:1px solid var(--rule);font-size:15px;color:var(--muted);line-height:1.5}
-  .contents li::before{content:counter(c,decimal-leading-zero);font:500 12px/1.9 var(--mono);color:var(--muted)}
-  .contents li b{display:block;color:var(--ink);font-weight:600;font-size:16px}
-  .contents .also{font-size:14px;color:var(--muted);margin-top:16px}
-  .contents .also b{color:var(--ink)}
-  @media (min-width:1101px){.contents{position:sticky;top:96px}}
-  @media (max-width:1100px){.how{grid-template-columns:1fr;gap:48px}}
-  @media (max-width:600px){.contents{padding:24px 20px 22px}.steps li{grid-template-columns:40px 1fr}}
+  /* 01 the three steps (Lane, 2026-12-16): every title starts on the same line, every sentence ends on the same line */
+  .three{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:48px;border-radius:6px;overflow:hidden}
+  .three li{display:flex;flex-direction:column;min-height:520px;padding:40px 36px 36px;color:#fff}
+  .three .num{font:600 104px/.8 var(--sans);letter-spacing:-.05em;color:var(--mint)}
+  .three h3{font:600 clamp(26px,2.5vw,34px)/1.1 var(--sans);letter-spacing:-.025em;margin-top:36px}
+  .three .t-end{margin-top:auto;padding-top:40px}
+  .three p{font-size:18px;line-height:1.5;min-height:3em}
+  .three a{display:inline-block;margin-top:14px;padding:6px 0;font-weight:600;font-size:16px;text-underline-offset:4px}
+  .three .t1{background:var(--night)}.three .t2{background:var(--forest)}.three .t3{background:var(--mint);color:var(--night)}
+  .three .t3 .num{color:var(--night)}
+  .three .t1 :focus-visible,.three .t2 :focus-visible{outline-color:var(--mint)}
+  .three .t3 :focus-visible{outline-color:var(--night)}
+  @media (max-width:900px){.three{grid-template-columns:1fr}.three li{min-height:0;padding:28px 24px 24px}.three .num{font-size:72px}.three h3{font-size:27px;margin-top:22px}.three .t-end{padding-top:12px}.three p{font-size:17px;min-height:0}}
   .terms{display:grid;grid-template-columns:auto 1fr;gap:12px 48px;align-items:start;margin-top:72px;background:var(--paper);border-top:3px solid var(--forest);border-radius:6px;padding:40px 44px}
   .terms .price{font:500 64px/1 var(--display);color:var(--forest);letter-spacing:-.02em}
   .terms .price small{display:block;font:500 12px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:12px}
@@ -372,8 +366,19 @@
   </div>
 </section>
 
-<section class="sec" id="looks" aria-labelledby="looks-h"><div class="wrap">
-  <div class="sec-head"><span class="label">01 · What it looks at</span><span class="pg">AI Opportunity Assessment</span></div>
+<section class="sec" id="how" aria-labelledby="how-h"><div class="wrap">
+  <div class="sec-head"><span class="label">01 · How we work together</span><span class="pg">Three steps</span></div>
+  <h2 class="h" id="how-h">I find where AI fits, set it up, then keep it running.</h2>
+  <ol class="three">
+    <li class="t1"><span class="num" aria-hidden="true">1</span><h3>AI Opportunity Assessment</h3><div class="t-end"><p>I interview you, then write up where AI belongs in your work.</p><a href="assessment/">See what's in the report</a></div></li>
+    <li class="t2"><span class="num" aria-hidden="true">2</span><h3>Implementation</h3><div class="t-end"><p>I set it up with you. You approve it before it goes live.</p><a href="#services">See what I set up</a></div></li>
+    <li class="t3"><span class="num" aria-hidden="true">3</span><h3>Ongoing Strategy</h3><div class="t-end"><p>I run it each month and plan what AI should do next.</p><a href="prices/">See monthly prices</a></div></li>
+  </ol>
+  <p class="note">You can stop after the report; it's yours to keep. Setup and monthly work each get a flat price, in writing, before anything starts.</p>
+</div></section>
+
+<section class="sec stone" id="looks" aria-labelledby="looks-h"><div class="wrap">
+  <div class="sec-head"><span class="label">02 · Step 1, up close</span><span class="pg">AI Opportunity Assessment</span></div>
   <h2 class="h" id="looks-h">Four parts of your business, looked at closely.</h2>
   <p class="intro">You walk me through how the business runs. The report's findings cover the same four parts every time, then point to where AI belongs and where it doesn't.</p>
   <ol class="areas">
@@ -383,36 +388,6 @@
     <li><span class="n">04</span><h3>How the office runs</h3><p>The software you already pay for, how quoting, scheduling and invoicing run day to day, and where you could cut overhead.</p></li>
   </ol>
   <p class="note">Before we meet, I read what's public about your business; the interview fills in the rest.</p>
-</div></section>
-
-<section class="sec stone" id="how" aria-labelledby="how-h"><div class="wrap">
-  <div class="sec-head"><span class="label">02 · How it works</span><span class="pg">From booking to the re-check</span></div>
-  <h2 class="h" id="how-h">From one interview to a plan you can act on.</h2>
-  <div class="how">
-    <ol class="steps">
-      <li><span class="n">01</span><div><h3>Book it</h3><p>Book online, or start free with coffee or lunch, on me (or a 15-minute call), if you have questions first.</p></div></li>
-      <li><span class="n">02</span><div><h3>The interview</h3><p>A one-on-one interview, in person or over Zoom. You walk me through how the business runs day to day, how you market it in public and online, and where you could grow or cut overhead.</p></div></li>
-      <li><span class="n">03</span><div><h3>The bound report</h3><p>You get the report as a bound copy and a PDF: what we found, the one fix to start with, and what each fix is worth in your own numbers, with the assumptions shown. Quick wins come prepared with it: your Google profile wording and drafted review replies.</p></div></li>
-      <li><span class="n">04</span><div><h3>The walkthrough</h3><p>A 30-minute walkthrough of the report with me, to go over what it found and answer your questions.</p></div></li>
-      <li><span class="n">05</span><div><h3>The re-check</h3><p>A re-check at 90 days, included in the price.</p></div></li>
-    </ol>
-    <aside class="contents" aria-labelledby="contents-h">
-      <span class="label">Contents</span>
-      <h3 id="contents-h">What every report covers</h3>
-      <ol>
-        <li><span><b>The short answer</b>What we found, the one fix to start with, and what it's worth.</span></li>
-        <li><span><b>What we found</b>How customers find you, how calls and messages get answered, how you market, and how the office runs.</span></li>
-        <li><span><b>The tools you use now</b>The software you already pay for, and whether a setting you have fixes it first.</span></li>
-        <li><span><b>Where AI could help</b>The fixes your findings support, first fix first, including where AI isn't the answer.</span></li>
-        <li><span><b>Where your growth can come from</b>Two or three places more business could come from, picked from your own findings.</span></li>
-        <li><span><b>What it costs and what it's worth</b>Each fix in your own numbers, after costs, with the assumptions shown.</span></li>
-        <li><span><b>Who checks the work</b>Nothing goes out in your name without your OK, and your data stays in your accounts.</span></li>
-        <li><span><b>Next steps</b>Your options, what starting looks like, your first four weeks, and the 90-day re-check.</span></li>
-        <li><span><b>Sources</b>Every figure with its source and date.</span></li>
-      </ol>
-      <p class="also"><b>Added when they apply:</b> How you compare · Your market · Your brand · Social media · Rule changes in your field · Government work · Hiring versus AI.</p>
-    </aside>
-  </div>
 
   <div class="terms" id="terms">
     <div class="price">$500<small>Flat · in writing</small></div>

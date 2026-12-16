@@ -23,6 +23,20 @@ Not sure yet? [Take the 2-minute readiness check.](https://autoants.com/readines
 - **A bound, printed copy** with its own report number, a PDF, and a 30-minute call where I walk you through it.
 - **A 90-day re-check:** the same checks again, the same way, and a before-and-after page added to your report. Included in the $500.
 
+## What every report covers
+
+- **The short answer:** what we found, the one fix to start with, and what it's worth.
+- **What we found:** how customers find you, how calls and messages get answered, how you market, and how the office runs.
+- **The tools you use now:** the software you already pay for, and whether a setting you have fixes it first.
+- **Where AI could help:** the fixes your findings support, first fix first, including where AI isn't the answer.
+- **Where your growth can come from:** two or three places more business could come from, picked from your own findings.
+- **What it costs and what it's worth:** each fix in your own numbers, after costs, with the assumptions shown.
+- **Who checks the work:** nothing goes out in your name without your OK, and your data stays in your accounts.
+- **Next steps:** your options, what starting looks like, your first four weeks, and the 90-day re-check.
+- **Sources:** every figure with its source and date.
+
+**Added when they apply:** How you compare · Your market · Your brand · Social media · Rule changes in your field · Government work · Hiring versus AI.
+
 ## What a report looks like
 
 Pages from a sample report for a made-up HVAC company. Every name and number in it is fictional; your report is built from your own.

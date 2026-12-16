@@ -24,7 +24,20 @@ Four pages from a sample made for a made-up business, details blurred. Yours sho
 
 [See what's in the report](https://autoants.com/assessment/)
 
-01 · What it looks at AI Opportunity Assessment
+01 · How we work together Three steps
+
+## I find where AI fits, set it up, then keep it running.
+
+1. ### AI Opportunity Assessment
+   I interview you, then write up where AI belongs in your work. [See what's in the report](https://autoants.com/assessment/)
+2. ### Implementation
+   I set it up with you. You approve it before it goes live. [See what I set up](https://autoants.com/#services)
+3. ### Ongoing Strategy
+   I run it each month and plan what AI should do next. [See monthly prices](https://autoants.com/prices/)
+
+You can stop after the report; it's yours to keep. Setup and monthly work each get a flat price, in writing, before anything starts.
+
+02 · Step 1, up close AI Opportunity Assessment
 
 ## Four parts of your business, looked at closely.
 
@@ -44,42 +57,6 @@ You walk me through how the business runs. The report's findings cover the same 
    The software you already pay for, how quoting, scheduling and invoicing run day to day, and where you could cut overhead.
 
 Before we meet, I read what's public about your business; the interview fills in the rest.
-
-02 · How it works From booking to the re-check
-
-## From one interview to a plan you can act on.
-
-1. 01
-   ### Book it
-   Book online, or start free with coffee or lunch, on me (or a 15-minute call), if you have questions first.
-2. 02
-   ### The interview
-   A one-on-one interview, in person or over Zoom. You walk me through how the business runs day to day, how you market it in public and online, and where you could grow or cut overhead.
-3. 03
-   ### The bound report
-   You get the report as a bound copy and a PDF: what we found, the one fix to start with, and what each fix is worth in your own numbers, with the assumptions shown. Quick wins come prepared with it: your Google profile wording and drafted review replies.
-4. 04
-   ### The walkthrough
-   A 30-minute walkthrough of the report with me, to go over what it found and answer your questions.
-5. 05
-   ### The re-check
-   A re-check at 90 days, included in the price.
-
-Contents
-
-### What every report covers
-
-1. **The short answer**What we found, the one fix to start with, and what it's worth.
-2. **What we found**How customers find you, how calls and messages get answered, how you market, and how the office runs.
-3. **The tools you use now**The software you already pay for, and whether a setting you have fixes it first.
-4. **Where AI could help**The fixes your findings support, first fix first, including where AI isn't the answer.
-5. **Where your growth can come from**Two or three places more business could come from, picked from your own findings.
-6. **What it costs and what it's worth**Each fix in your own numbers, after costs, with the assumptions shown.
-7. **Who checks the work**Nothing goes out in your name without your OK, and your data stays in your accounts.
-8. **Next steps**Your options, what starting looks like, your first four weeks, and the 90-day re-check.
-9. **Sources**Every figure with its source and date.
-
-**Added when they apply:** How you compare · Your market · Your brand · Social media · Rule changes in your field · Government work · Hiring versus AI.
 
 $500 Flat · in writing
 
