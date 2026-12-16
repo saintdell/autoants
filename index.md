@@ -31,7 +31,7 @@ Four pages from a sample made for a made-up business, details blurred. Yours sho
 1. ### AI Opportunity Assessment
    I interview you, then write up where AI belongs in your work. [See what's in the report](https://autoants.com/assessment/)
 2. ### Implementation
-   I set it up with you. You approve it before it goes live. [See what I set up](https://autoants.com/#services)
+   I set it up with you. You approve it before it goes live. [See how setup works](https://autoants.com/#implementation)
 3. ### Ongoing Strategy
    I run it each month and plan what AI should do next. [See monthly prices](https://autoants.com/prices/)
 
@@ -66,7 +66,16 @@ Questions first? Coffee or lunch, on me [See what's in it](https://autoants.com/
 
 **The report is only as thorough as what you share.** I can only deliver an assessment when there's enough information to assess. The more you share about your numbers, your software, and how work moves through your office, the more thorough the report. The free first talk, over coffee or lunch or a 15-minute call, is where we check there's enough to go on.
 
-03 · What it may recommend Flat prices, in writing
+03 · Step 2, up close Implementation
+
+## What happens when I set it up.
+
+- **Count what happens now.** We write down today's numbers first, such as missed calls or quotes nobody followed up on, so you can see what changes.
+- **Build around the software you already use.** I check what your current tools can do before I suggest anything new.
+- **Test it, then you approve it.** You see how it handles real examples from your business before a customer does. Nothing goes live until you say yes.
+- **Watch it closely at first.** I check how it's doing, fix what's off, and then it moves into the monthly work.
+
+04 · What it may recommend Flat prices, in writing
 
 ## What the report may point to, and what each costs.
 
@@ -128,7 +137,7 @@ Just need a website or design work? Websites up to 10 pages are $2,500 once and 
 
 The report is yours to keep. If you want help carrying it out, I quote the implementation at a flat price before any work starts.
 
-04 · About Lane Founder, autoants
+05 · About Lane Founder, autoants
 
 ## You know your business. I know today's AI tools.
 
@@ -148,7 +157,7 @@ I'm on the AI tools every day looking for edges a New Orleans business can use. 
 
 [More about Lane](https://autoants.com/about-lane/)
 
-05 · Questions Straight answers
+06 · Questions Straight answers
 
 ## What owners ask first.
 

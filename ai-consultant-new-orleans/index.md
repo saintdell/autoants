@@ -10,6 +10,14 @@ I'm Lane Davis II, an AI consultant in New Orleans and the founder of autoants. 
 
 $500 flat, credited toward setup if you go ahead within 60 days. Not sure yet? [Take the 2-minute readiness check.](https://autoants.com/readiness/)
 
+## How we work together
+
+- **Step 1: AI Opportunity Assessment.** I interview you, then write up where AI belongs in your work.
+- **Step 2: Implementation.** I set it up with you. You approve it before it goes live. [See how setup works](https://autoants.com/#implementation).
+- **Step 3: Ongoing Strategy.** I run it each month and plan what AI should do next.
+
+You can stop after the report; it's yours to keep.
+
 ## What it costs
 
 - **First call**: Free. Fifteen minutes by phone or in person, before you pay anything.

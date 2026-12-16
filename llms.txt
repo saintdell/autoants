@@ -43,9 +43,10 @@
 - Promoter Ant: short job videos and local ads
 
 ## How it works
-1. Free first step: coffee or lunch, on autoants, or a 15-minute call. Is the assessment worth it for this business?
-2. The AI Opportunity Assessment ($500): a one-on-one interview, in person or over Zoom, then a bound, printed report and a walkthrough. The owner keeps the report either way.
-3. autoants sets up what the report recommends. The report can point to Get Found, the AI Front Desk or Social Media. The $500 counts toward setup within 60 days. Monthly plans run three months, then month to month.
+Free first step: coffee or lunch, on autoants, or a 15-minute call. Is the assessment worth it for this business? Then three steps:
+1. AI Opportunity Assessment ($500): a one-on-one interview, in person or over Zoom, then a bound, printed report and a walkthrough. The owner keeps the report either way and can stop there.
+2. Implementation: Lane sets up what the report recommends, such as Get Found, the AI Front Desk or Social Media. He records today's numbers, builds around the software the business already uses, tests it with the owner, and the owner approves it before it goes live. The $500 counts toward setup within 60 days. https://autoants.com/#implementation
+3. Ongoing Strategy: Lane runs it each month and plans what AI should do next. Monthly plans run three months, then month to month.
 
 ## Who it's for
 - Businesses of every kind and size in greater New Orleans and Baton Rouge: owner-run shops, offices of 5 to 50, multi-location operations, business buyers, and city and parish departments
