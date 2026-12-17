@@ -174,7 +174,7 @@ For a growing company, I can also be your [fractional AI officer](https://autoan
 
 **Who are you, and where do you work?**
 
-I'm Lane Davis II, the founder of autoants (AutoAnts LLC), an AI consulting company in New Orleans. I find where AI fits in a business, then set it up and run it. I work in Orleans, Jefferson, St. Bernard, St. Tammany and St. John the Baptist parishes and the Baton Rouge area, at your office or shop, or by phone or Zoom. [AI consultant in New Orleans](https://autoants.com/ai-consultant-new-orleans/)
+I'm Lane Davis II, the founder of autoants (AutoAnts LLC), an AI consulting company in New Orleans. I find where AI fits in a business, then set it up and run it. It's for businesses of every kind and size. I work in Orleans, Jefferson, St. Bernard, St. Tammany and St. John the Baptist parishes and the Baton Rouge area, at your office or shop, or by phone or Zoom. [AI consultant in New Orleans](https://autoants.com/ai-consultant-new-orleans/)
 
 **What happens in the assessment?**
 
