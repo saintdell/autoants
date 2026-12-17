@@ -7,7 +7,7 @@
   "audience": "Owners and leaders of companies of about 25 to 150 people in greater New Orleans",
   "description": "Lane Davis II, the founder of autoants, offers New Orleans companies a fractional AI officer: the person responsible for AI, who finds where it fits, builds it, runs it and reports to the owner each month.",
   "og_description": "The person responsible for AI at your company, part time: finds where it fits, builds it, runs it and reports to you each month.",
-  "eyebrow": "Fractional AI Officer · New Orleans",
+  "eyebrow": "Fractional AI Officer · For Companies of 25 or More",
   "h1": "Who's in Charge of AI at Your Company?",
   "lede": "Your team is probably already using it. As your fractional AI officer, I find where AI fits, set it up inside the software you already use, keep it running and report to you each month. You get one person responsible for AI without a full-time hire.",
   "contact": {
@@ -87,6 +87,10 @@
         {
           "q": "Does a fractional AI officer cost more than an AI consultant?",
           "a": "Over a year, yes, because the work doesn't stop. Consulting is a one-time price for the assessment, then another for anything I build. The officer role is a flat monthly price, because I keep running it, fixing it and reporting to you. Both depend on the size of your company. You can start with the assessment and decide on the monthly role after you've read the report."
+        },
+        {
+          "q": "We have fewer than 25 people. Is this for us?",
+          "a": "Probably not yet, and you can still work with me every month. Smaller companies usually start with the AI Opportunity Assessment, then pick a monthly plan for one or two jobs, such as answering missed calls or getting found on Google. Those prices are on the Pricing page. If you outgrow the plan, we can talk about the officer role then."
         },
         {
           "q": "How is a fractional AI officer different from a full-time hire?",
