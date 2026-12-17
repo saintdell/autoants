@@ -174,7 +174,25 @@ def sec_contact(b, o):
             f'<a href="tel:{PHONE_E164}">{PHONE}</a></span></p>')
 
 
-RENDER = {"always_never": sec_always_never, "sample": sec_sample, "steps": sec_steps, "list": sec_list,
+def sec_examples(b, o):
+    cards = "".join(f'<div class="ex"><h3>{E(x["who"])}</h3><p>{rich(x["text"])}</p></div>' for x in b["items"])
+    after = f'\n    <p class="small">{rich(b["after"])}</p>' if b.get("after") else ""
+    return f'    <h2>{E(b["heading"])}</h2>\n    <p>{rich(b["intro"])}</p>\n    <div class="exs">{cards}</div>{after}'
+
+
+def sec_two_step(b, o):
+    """The closing section as two cards (the free talk, then the paid assessment), so nobody mistakes one for the other."""
+    cards = ""
+    for c in b["cards"]:
+        ask = f'<ul>{"".join(f"<li>{rich(x)}</li>" for x in c["ask"])}</ul>' if c.get("ask") else ""
+        after = f'<p>{rich(c["after"])}</p>' if c.get("after") else ""
+        cards += f'<div class="ts{" free" if c.get("free") else ""}"><span class="tag">{E(c["tag"])}</span><h3>{E(c["title"])}</h3><p>{rich(c["text"])}</p>{ask}{after}</div>'
+    return (f'    <h2 id="start">{E(b["heading"])}</h2>\n    <p>{rich(b["intro"])}</p>\n    <div class="tss">{cards}</div>\n{ctas(o, "end")}\n'
+            f'    <p class="sign">Lane Davis II<br><span class="small">Founder, autoants · New Orleans · '
+            f'<a href="tel:{PHONE_E164}">{PHONE}</a></span></p>')
+
+
+RENDER = {"examples": sec_examples, "two_step": sec_two_step, "always_never": sec_always_never, "sample": sec_sample, "steps": sec_steps, "list": sec_list,
           "price": sec_price, "faq": sec_faq, "contact": sec_contact}
 
 
@@ -214,6 +232,35 @@ CSS = """<style>
   .faq summary{cursor:pointer;font-weight:800;min-height:44px;display:flex;align-items:center}
   .faq details p{margin:4px 0 12px}
   .sign{margin-top:24px;font-weight:700}
+</style>"""
+
+# A page whose JSON has "photo" opens on a dark band with Lane's portrait and sets its heads in the home page's display
+# face (Lane, 2026-12-17). Pages without it render exactly as before.
+PHOTO_CSS = """<style>
+  h1,h2,.ts h3,.ex h3{font-family:"Unbounded",system-ui,sans-serif;font-weight:700;letter-spacing:-.02em}
+  main h2{font-size:clamp(21px,5.4vw,28px);line-height:1.2;margin-top:56px}
+  .hero{background:#0b1712;color:#ebe8e2}
+  .hero-in{max-width:1680px;margin:0 auto;padding:36px 20px 40px;display:grid;gap:28px}
+  .hero .eyebrow{color:#3ddcae;margin:0}
+  .hero h1{font-size:clamp(30px,8.4vw,54px);line-height:1.1;margin:14px 0 16px;max-width:13em;color:#fff}
+  .hero .lede{color:rgba(235,232,226,.86);max-width:54ch;margin:0}
+  .hero .btn{background:#3ddcae;color:#0b1712}
+  .hero .btn.ghost2{background:transparent;color:#ebe8e2;border-color:rgba(235,232,226,.4)}
+  .hero figure{margin:0;max-width:260px}
+  .hero figure img{display:block;width:100%;height:auto;border-radius:14px}
+  .hero figcaption{margin-top:10px;font:500 11px/1.5 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:rgba(235,232,226,.72)}
+  @media(min-width:860px){.hero-in{padding:64px 64px 68px;grid-template-columns:minmax(0,1fr) minmax(240px,360px);align-items:center;gap:64px}.hero figure{max-width:none}}
+  .exs,.tss{display:grid;gap:14px;margin:16px 0 10px}
+  .ex,.ts{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+  .ex h3,.ts h3{font-size:16px;line-height:1.3;margin:0 0 8px}.ex p,.ts p{margin:0 0 8px}
+  @media(min-width:700px){.exs,.tss{grid-template-columns:1fr 1fr}}
+  @media(min-width:1180px){.exs{grid-template-columns:repeat(4,1fr)}}
+  .ts.free{border:2px solid var(--forest);background:var(--soft)}
+  .ts .tag{display:inline-block;font:700 12px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;border:1px solid currentColor;border-radius:99px;padding:6px 10px;margin:0 0 12px;color:var(--muted)}
+  .ts.free .tag{background:var(--forest);border-color:var(--forest);color:#fff}
+  .ts ul{margin:4px 0 10px;padding-left:20px}.ts li{margin:.25em 0}
+  .card.price h2{margin-top:0}
+  #main{padding-top:0}
 </style>"""
 
 NAV = """<div class="sn"><div class="sn-in">
@@ -275,6 +322,17 @@ def build(o, write):
         parts.append(sec_audio(b, o, write) if b["type"] == "audio" else RENDER[b["type"]](b, o))
     oneline = f'\n    <p class="oneline">{rich(o["one_line"])}</p>' if o.get("one_line") else ""
     body = "\n\n".join(parts)
+    top = (f'<div class="wrap">\n  <main id="main">\n    <p class="eyebrow">{E(o["eyebrow"])}</p>\n    <h1>{E(o["h1"])}</h1>\n'
+           f'    <p class="lede">{rich(o["lede"])}</p>{oneline}\n{ctas(o, "top")}\n\n')
+    css, fonts, ph = CSS, "", o.get("photo")
+    if ph:
+        css, fonts = CSS + "\n" + PHOTO_CSS, "&family=Unbounded:wght@700"
+        top = (f'<main id="main">\n<section class="hero"><div class="hero-in">\n  <div>\n    <p class="eyebrow">{E(o["eyebrow"])}</p>\n'
+               f'    <h1>{E(o["h1"])}</h1>\n    <p class="lede">{rich(o["lede"])}</p>\n{ctas(o, "top")}\n  </div>\n'
+               f'  <figure><img src="{E(ph["src"])}" alt="{E(ph["alt"])}" width="{ph["width"]}" height="{ph["height"]}"><figcaption>{E(ph["caption"])}</figcaption></figure>\n'
+               f'</div></section>\n<div class="wrap">\n')
+    end = "</main>" if not ph else ""
+    close = "</div>" if not ph else "</div></main>"
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -294,26 +352,19 @@ def build(o, write):
 <link rel="icon" href="/brand/2026/web/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&family=Onest:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&family=Onest:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700{fonts}&display=swap">
 <link rel="stylesheet" href="/assets/trust.css">
 <link rel="stylesheet" href="/assets/site.css">
 <script type="application/ld+json">{json.dumps(schema(o), ensure_ascii=False)}</script>
-{CSS}
+{css}
 <!-- Built by brand/pages/offer_pages.py from brand/pages/offers/{s}.json; edit that, not this file. -->
 </head>
 <body>
 {NAV}
-<div class="wrap">
-  <main id="main">
-    <p class="eyebrow">{E(o["eyebrow"])}</p>
-    <h1>{E(o["h1"])}</h1>
-    <p class="lede">{rich(o["lede"])}</p>{oneline}
-{ctas(o, "top")}
-
-{body}
-  </main>
+{top}{body}
+{"  " + end if end else ""}
 {MORE}
-</div>
+{close}
 <script src="/assets/v.js" defer></script>
 {FOOT}
 </body>
