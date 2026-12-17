@@ -4,7 +4,7 @@
 
 The first step is our AI Opportunity Assessment. After it, any work it points to is quoted as a flat price, in writing, before anything starts.
 
-**It starts with our [AI Opportunity Assessment](https://autoants.com/assessment/):** a one-on-one interview, in person or over Zoom, and a report on where AI belongs in your business, as a PDF and a bound copy. From $500, based on the size of your business, quoted in writing first and credited toward setup. **Questions first?** Start with coffee or lunch, on me, or a 15-minute call, and I'll tell you plainly whether the assessment is worth it for you.
+**It starts with our [AI Opportunity Assessment](https://autoants.com/assessment/):** a one-on-one interview, in person or over Zoom, and a report on where AI belongs in your business, as a PDF and a bound copy. From $500, based on the size of your business, quoted in writing first and credited toward setup.
 
 - **Get Found + AI Front Desk**: $1,250 a month + $1,250 setup. We get you found on Google and answer the calls you miss. Missed calls answered, quotes followed up, appointments lined up for you to confirm, with reminders, reviews requested, your Google profile kept right and posted to every week, your listings kept right, 2 new pages a month, what AI answers say about you checked every month, and your website kept up. Plus a monthly market pack: permit share, jobs coming due, neighborhood pages, competitor watch.
 - **Not ready? Try one**: $500 once. One assistant on your phone. If you upgrade within 30 days, the $500 counts toward setup.
@@ -67,17 +67,13 @@ Law firms, accounting and tax offices, medical and dental offices, and companies
 - **Medical and dental offices:** we work on the business side only, such as getting found, your website and social media. Nothing we set up touches patient information.
 - **Larger and multi-location companies:** [priced by the size of the operation](https://autoants.com/larger-companies/), in writing, before any work starts.
 
-## Coffee or lunch, on me
+## A free first talk, or the assessment?
 
-Free, before you pay anything: coffee or lunch near your business (or over Zoom), or a 15-minute call if that's easier. You get a plain first read on where AI might help and where it shouldn't, and I'll tell you plainly whether the AI Opportunity Assessment is worth it for your business, or whether one fix is enough. [How it works](https://autoants.com/coffee/).
-
-## Coffee or lunch, or the assessment?
-
-### Coffee or lunch, on me
+### A free first talk
 
 Free
 
-- **What happens**: Coffee or lunch near your business (or over Zoom), or a 15-minute call if that's easier. Ask what you want about AI and your business, and get a plain first read.
+- **What happens**: Coffee or lunch near your business (or over Zoom), or a 15-minute call if that's easier. Ask what you want about AI and your business, and get a plain first read. [How it works](https://autoants.com/coffee/).
 - **Answers**: "Is the assessment worth it for my business?"
 
 ### The AI Opportunity Assessment
@@ -88,8 +84,6 @@ From $500, based on the size of your business, credited toward setup
 - **Made from**: A one-on-one interview (usually about 45 minutes for an owner-run business; as long as a larger operation needs), with the numbers you choose to share
 - **You get**: A bound, printed report: what to fix first, what each fix is worth, what AI can and can't do, and a plan in order
 - **Answers**: "What should I change, and what first?"
-
-Questions first? [Start with coffee or lunch, on me](https://autoants.com/?interest=Coffee%20or%20lunch#contact), or a 15-minute call. It gives you a plain first read, and whether the assessment is worth it or one fix is enough.
 
 ## What these prices don't cover
 

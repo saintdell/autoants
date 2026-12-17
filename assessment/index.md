@@ -51,9 +51,9 @@ Pages from a sample report for a made-up HVAC company. Every name and number in 
 
 **Sample report, fictional business**What the fixes are worth, after costs.
 
-## Coffee or lunch first, or straight to the assessment?
+## A free first talk, or straight to the assessment?
 
-### Coffee or lunch, on me
+### A free first talk
 
 Free
 
@@ -69,7 +69,7 @@ From $500, by company size
 - **You get**: A bound, printed report: what to fix first, what each fix is worth, what AI can and can't do, and a plan in order
 - **Answers**: "What should I change, and what first?"
 
-Not sure yet? Start with coffee or lunch, on me. If the assessment isn't worth it for your business, I'll say so.
+Not sure yet? If the assessment isn't worth it for your business, I'll say so.
 
 ## Who it's for
 

@@ -20,16 +20,16 @@ You can stop after the report; it's yours to keep.
 
 ## What it costs
 
-- **First call**: Free. Fifteen minutes by phone or in person, before you pay anything.
+- **First talk**: Free. Near your business, or 15 minutes by phone, before you pay anything.
 - **Assessment**: The AI Opportunity Assessment, from $500, based on the size of your business, credited toward setup if you go ahead within 60 days.
 - **Setup**: Quoted as a flat price before anything starts. Never hourly.
 - **Monthly**: If you want me to run it: Get Found or AI Front Desk is $750 a month plus setup, and both together are $1,250 a month. Published prices are for owner-run businesses, for our first 3 shops on each.
 
 [Every price on one page](https://autoants.com/prices/)
 
-## What an AI consultant does for a small business
+## What does an AI consultant do?
 
-I look at how your week actually runs: how calls come in, how jobs get quoted, booked, followed up and paid, and where your own hours go. Then I tell you where AI tools save time or win work, and where they don't. You decide what to do. If you want help, I set it up.
+An AI consultant works out where AI belongs in a business, sets it up and keeps it working. Here's how I do it. I look at how your week actually runs: how calls come in, how jobs get quoted, booked, followed up and paid, and where your own hours go. Then I tell you where AI tools save time or win work, and where they don't. You decide what to do. If you want help, I set it up.
 
 - **Who**: Lane Davis II, founder of autoants (AutoAnts LLC). One person, start to finish.
 - **Where**: New Orleans, Metairie, Kenner and the rest of Orleans and Jefferson parishes. In person or by phone.
@@ -81,9 +81,13 @@ In Metairie, Kenner or elsewhere in Jefferson Parish? [AI consultant in Metairie
 
 ## Straight answers
 
-**What does it cost?**
+**How much do AI consultants charge?**
 
-The AI Opportunity Assessment starts at $500, based on the size of your business, and you get one flat price in writing first. If you go ahead with setup within 60 days, what you paid for it is credited toward that. After the report, anything I set up is quoted as a flat price first, never hourly. Every price is on [one page](https://autoants.com/prices/).
+Every consultant prices differently. Mine starts with the AI Opportunity Assessment: it starts at $500, based on the size of your business, quoted as one flat price in writing first and credited toward setup if you go ahead within 60 days. If you want me to run what the report points to, Get Found or AI Front Desk is $750 a month plus setup, and both together are $1,250 a month. Anything else is quoted as a flat price, never hourly. Every price is on [one page](https://autoants.com/prices/).
+
+**What can AI do for my business?**
+
+Take on work that repeats. AI can answer the calls and texts you can't get to, follow up quotes, send reminders, draft review replies, check supplier bills against what you agreed to pay, and put your weekly numbers on one page. It shouldn't make promises to customers or send money without a person's OK. Which of these is worth doing first depends on how your business runs, and that's what the assessment works out.
 
 **Is my business too small for this?**
 
@@ -111,7 +115,7 @@ Yes. autoants is AutoAnts LLC, a Louisiana company, and I run it myself. Our [BB
 
 [Start with the AI Opportunity Assessment](https://autoants.com/assessment/?ref=ai-consultant-page)
 
-Questions first? [Start with coffee or lunch, on me.](https://autoants.com/?interest=Coffee%20or%20lunch&ref=ai-consultant-page#contact)
+Questions first? [Start with coffee or lunch.](https://autoants.com/?interest=Coffee%20or%20lunch&ref=ai-consultant-page#contact)
 
 Lane Davis II Founder, autoants · New Orleans
 

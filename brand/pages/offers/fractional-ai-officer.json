@@ -32,19 +32,19 @@
     },
     {
       "type": "steps",
-      "heading": "How It Starts",
+      "heading": "How It Works",
       "items": [
-        "**Coffee or lunch, on me.** Bring one problem your team keeps running into, and Lane gives you a plain first read.",
-        "**The AI Opportunity Assessment,** if it's worth it for you: where AI fits, what each fix is worth, and what to do first.",
-        "**A measure first.** Before anything is built, we count how the work runs today, so every report compares against it.",
-        "**Then monthly, one change at a time,** with a named point person on your side."
-      ]
+        "**AI Opportunity Assessment.** Lane interviews you, then writes up where AI belongs in your work: where it fits, what each fix is worth, and what to do first.",
+        "**Implementation.** We count how the work runs today, build the first fix inside the software you already use, and test it with a named point person on your side. You approve it before it goes live.",
+        "**Ongoing Strategy.** Lane runs it each month, one change at a time, and plans what AI should do next."
+      ],
+      "after": "Not sure yet? Bring one problem your team keeps running into, and you'll get a plain first read."
     },
     {
       "type": "price",
       "heading": "How It's Priced",
       "text": [
-        "A flat monthly price, set with you, by the size of your operation and what we take on. Not by the hour.",
+        "A flat monthly price, based on the size of your operation and what we take on. Not by the hour.",
         "It's in writing, with exactly what's in it, before anything starts."
       ]
     },
@@ -52,7 +52,8 @@
       "type": "faq",
       "heading": "Questions Owners Ask",
       "items": [
-        {"q": "What is a fractional AI officer?", "a": "The person responsible for AI at your company, part time. Instead of hiring a full-time head of AI, you get someone who finds the work worth doing, builds it, keeps it running and reports to you."},
+        {"q": "What is a fractional AI officer?", "a": "The person responsible for AI at your company, part time. Instead of hiring a full-time head of AI, you get someone who finds the work worth doing, builds it, keeps it running and reports to you. Some companies call the role a fractional chief AI officer, or CAIO."},
+        {"q": "How is a fractional AI officer different from a full-time hire?", "a": "A full-time head of AI is an employee who works only for you. A fractional AI officer does the same kind of work part time, as an outside contractor, for a flat monthly price. If you need someone in the building every day, or managing a team of AI engineers, hire full time. If you need the right work found, built, run and reported on, part time can be enough."},
         {"q": "Is Lane an officer of our company?", "a": "No. A fractional AI officer is an outside contractor. Lane holds no corporate office and no board seat, and he can't sign contracts or spend money for your company. You make the decisions; he prepares them."},
         {"q": "We already pay for ChatGPT or Claude for our team. Do we need this?", "a": "Keep the seats; they're a good step. Seats don't write down how your quoting or collections actually run, build the system around it, or fix it when a model update breaks it. That's the officer's job."},
         {"q": "Does this replace our accountant or our IT?", "a": "No. autoants is the AI piece only. Accounting, payroll, HR, tax and legal stay with your own pros, and your IT stays in the loop."},
@@ -61,9 +62,9 @@
     },
     {
       "type": "contact",
-      "heading": "Start With Coffee or Lunch",
+      "heading": "Let's Sit Down",
       "text": [
-        "Email **hello@autoants.com** with your name, your company and a few times that work, or call **(504) 499-1194**. Coffee or lunch is on autoants. If someone passed our page along, tell us who, so we can thank them."
+        "We'll talk through how your company runs. Email **hello@autoants.com** with your name, your company and a few times that work, or call **(504) 499-1194**. If someone passed our page along, tell us who, so we can thank them."
       ]
     }
   ]

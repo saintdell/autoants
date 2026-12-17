@@ -328,7 +328,7 @@
     <nav class="links" aria-label="Main"><a href="about-lane/">About Lane</a><a href="#services">Services</a><a href="prices/">Pricing</a><a href="faq/">FAQ</a></nav>
     <a class="navphone" href="tel:+15044991194">(504) 499-1194</a>
     <a class="btn line navbtn" href="#terms">Book the assessment</a>
-    <details class="mmenu"><summary>Menu</summary><div class="mpanel"><a href="about-lane/">About Lane</a><a href="#services">Services</a><a href="prices/">Pricing</a><a href="faq/">FAQ</a><a href="#terms">Book the assessment</a><a href="#contact" data-interest="Coffee or lunch">Coffee or lunch, on me</a><a href="tel:+15044991194">Call (504) 499-1194</a></div></details>
+    <details class="mmenu"><summary>Menu</summary><div class="mpanel"><a href="about-lane/">About Lane</a><a href="#services">Services</a><a href="prices/">Pricing</a><a href="faq/">FAQ</a><a href="#terms">Book the assessment</a><a href="#contact" data-interest="Coffee or lunch">Get in touch</a><a href="tel:+15044991194">Call (504) 499-1194</a></div></details>
   </div>
 </header>
 
@@ -346,7 +346,7 @@
       <h1 id="h1">Let's put AI to work in your business.</h1>
       <p class="sub">I'm Lane Davis II. I find where AI fits, set it up with you, and run it each month. It starts with an interview and a bound report.</p>
       <p class="terms-line">One flat price, based on the size of your business, in writing before anything starts.</p>
-      <div class="ctas"><a class="btn mint" href="#terms">Book the AI Opportunity Assessment</a><a class="btn line" href="#contact" data-interest="Coffee or lunch">Questions first? Coffee or lunch, on me</a></div>
+      <div class="ctas"><a class="btn mint" href="#terms">Book the AI Opportunity Assessment</a><a class="btn line" href="#contact" data-interest="Coffee or lunch">Questions first? Let&rsquo;s get coffee or lunch</a></div>
     </div>
 
     <picture class="hero-open">
@@ -399,9 +399,9 @@
     <div class="price">Flat price<small>Based on your size · in writing</small></div>
     <div>
       <p>The price depends on the size of your business. Tell me how many people you have and how many locations, and I'll give you one flat price in writing before anything starts. It's credited toward setup if you go ahead within 60 days, and if your numbers say a build isn't worth it, the report says so.</p>
-      <div class="ctas"><a class="btn forest" href="#contact" data-interest="AI Opportunity Assessment">Get my flat price</a><a class="tlink" href="#contact" data-interest="Coffee or lunch">Questions first? Coffee or lunch, on me</a></div>
+      <div class="ctas"><a class="btn forest" href="#contact" data-interest="AI Opportunity Assessment">Get my flat price</a></div>
     </div>
-    <p class="thorough"><b>The report is only as thorough as what you share.</b> I can only deliver an assessment when there's enough information to assess. The more you share about your numbers, your software, and how work moves through your office, the more thorough the report. The free first talk, over coffee or lunch or a 15-minute call, is where we check there's enough to go on.</p>
+    <p class="thorough"><b>The report is only as thorough as what you share.</b> I can only deliver an assessment when there's enough information to assess. The more you share about your numbers, your software, and how work moves through your office, the more thorough the report. The free first talk is where we check there's enough to go on.</p>
   </div>
 </div></section>
 
@@ -480,8 +480,8 @@
   <div class="sec-head"><span class="label">07 · Get started</span><span class="pg">(504) 499-1194</span></div>
   <div class="contact">
     <div>
-      <h2 class="h" id="contact-h">Coffee or lunch, on me.</h2>
-      <p class="intro" id="contactIntro">Three fields. I'll set up coffee or lunch near your business (or a 15-minute call, if that's easier), or book your assessment if you're ready. You hear back from me, a person, within one business day.</p>
+      <h2 class="h" id="contact-h">Let's get coffee or lunch.</h2>
+      <p class="intro" id="contactIntro">Tell me how your business runs, and I'll tell you where I'd look first. We can meet near you, or talk for 15 minutes by phone. You hear back from me, a person, within one business day.</p>
       <p class="callnow">Rather talk now? Call <a href="tel:+15044991194">(504) 499-1194</a>.</p>
       <noscript><p class="callnow">This form needs JavaScript. Email <a href="mailto:hello@autoants.com?subject=Coffee%20or%20lunch%20request">hello@autoants.com</a> or call <a href="tel:+15044991194">(504) 499-1194</a>, or see <a href="book/">how to book</a>.</p></noscript>
       <div class="ready"><p>Ready now? Ask for the AI Opportunity Assessment, one flat price based on the size of your business.</p><a class="btn stone" href="#contact" data-interest="AI Opportunity Assessment">Get my flat price</a></div>
@@ -512,7 +512,7 @@
   <div class="base"><span>Call <a href="tel:+15044991194">(504) 499-1194</a> · <a href="mailto:hello@autoants.com">hello@autoants.com</a></span><span><a href="about-lane/">About Lane</a> · <a href="privacy.html">Privacy</a> · <a href="ai/">For AI assistants</a> · <a href="facts/">Facts</a> · <a href="https://www.instagram.com/autoants/" rel="me noopener" target="_blank">Instagram</a></span></div>
 </div></footer>
 
-<div class="mbar"><a class="b" href="#terms">Book the assessment</a><a class="c" href="#contact" data-interest="Coffee or lunch">Coffee or lunch</a></div>
+<div class="mbar"><a class="b" href="#terms">Book the assessment</a><a class="c" href="#contact" data-interest="Coffee or lunch">Get in touch</a></div>
 
 <script src="assets/film/film.js" defer></script>
 <script>
@@ -673,7 +673,7 @@ function pickInterest(want){
   var pricing = el.value === 'AI Opportunity Assessment', h = document.getElementById('contact-h'), p = document.getElementById('contactIntro');
   if (h && p) {
     if (!introText) introText = p.textContent;
-    h.textContent = pricing ? 'Get your flat price.' : 'Coffee or lunch, on me.';
+    h.textContent = pricing ? 'Get your flat price.' : 'Let\'s get coffee or lunch.';
     p.textContent = pricing ? "Choose how many people work there, and I'll give you one flat price in writing for the AI Opportunity Assessment. You hear back from me, a person, within one business day." : introText;
     document.querySelector('#contact .ready').hidden = pricing;
     if (pricing) document.querySelector('#contactForm .more').open = true;

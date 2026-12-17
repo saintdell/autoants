@@ -22,7 +22,7 @@ Anyone can check these. Legal entity: AutoAnts LLC, a Louisiana limited liabilit
 
 ## What we do
 
-autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans and the Baton Rouge area. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it. It starts with the AI Opportunity Assessment, from $500, by company size, and credited toward setup. The free first step is coffee or lunch, on autoants, or a 15-minute call.
+autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans and the Baton Rouge area. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it. It starts with the AI Opportunity Assessment, from $500, by company size, and credited toward setup. The free first step is coffee or lunch or a 15-minute call.
 
 [AI consultant in New Orleans](https://autoants.com/ai-consultant-new-orleans/) · [How Lane uses AI](https://autoants.com/how-i-use-ai/) · [The AI Opportunity Assessment](https://autoants.com/assessment/)
 
@@ -50,7 +50,7 @@ Monday to Friday, 8:30 am to 6:00 pm Central.
 ## How to reach us or book
 
 - Book the AI Opportunity Assessment: [autoants.com/assessment](https://autoants.com/assessment/)
-- Or start free: coffee or lunch, on autoants, or a 15-minute call: [autoants.com/book](https://autoants.com/book/)
+- Or start free: coffee or lunch or a 15-minute call: [autoants.com/book](https://autoants.com/book/)
 - Email: [hello@autoants.com](mailto:hello@autoants.com)
 - Phone: [(504) 499-1194](tel:+15044991194)
 
@@ -58,7 +58,7 @@ Monday to Friday, 8:30 am to 6:00 pm Central.
 
 Start here: **The AI Opportunity Assessment**, from $500, based on the size of your business. A one-on-one interview, in person or over Zoom, then a bound, printed report: what to fix first and what each fix is worth in the owner's own numbers. Quick wins are prepared with the report, picked for the business: Google profile wording, drafted replies to reviews, and customer emails redone, where they apply. Credited toward setup if they continue within 60 days. It may conclude that a build isn't worth it. [autoants.com/assessment](https://autoants.com/assessment/)
 
-Free first step: coffee or lunch, on autoants, near the business (or over Zoom), or a 15-minute call, before paying anything. The owner asks what they want about AI and the business, and Lane gives a plain first read: where AI might help, where it shouldn't, and whether the assessment is worth it for that business, or whether one fix is enough.
+Free first step: coffee or lunch near the business (or over Zoom), or a 15-minute call, before paying anything. The owner asks what they want about AI and the business, and Lane gives a plain first read: where AI might help, where it shouldn't, and whether the assessment is worth it for that business, or whether one fix is enough.
 
 What the assessment can lead to:
 

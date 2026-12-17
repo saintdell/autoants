@@ -550,7 +550,7 @@ Nobody can promise a spot in an AI answer, us included. But the answers above le
 3. **Real reviews, asked for steadily.** Ask every real customer, the same way every time, and reply to what they write. Never buy or filter reviews.
 4. **Answer what customers ask.** The questions people bring to an assistant (what does a repair cost, do you come tonight, what should I do before you arrive) deserve plain answers on your site.
 
-Want to know where AI fits your own business? Start with coffee or lunch, on autoants: ask what you want about AI and your business, before you pay anything. The full look is the [AI Opportunity Assessment](https://autoants.com/assessment/).
+Want to know where AI fits your own business? Start with coffee or lunch: ask what you want about AI and your business, before you pay anything. The full look is the [AI Opportunity Assessment](https://autoants.com/assessment/).
 
 ## Claim or correct a listing
 

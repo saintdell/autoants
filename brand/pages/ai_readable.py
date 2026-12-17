@@ -389,7 +389,7 @@ SITE_NAV = """<div class="sn"><div class="sn-in">
     <a class="logo" href="/"><img class="wm" src="/brand/2026/autoants-logo.svg" alt="autoants home" width="193" height="30"></a>
     <div class="links"><a href="/about-lane/">About Lane</a><a href="/#services">Services</a><a href="/prices/">Pricing</a><a href="/faq/">FAQ</a></div>
     <a class="navphone" href="tel:+15044991194">(504) 499-1194</a>
-    <details class="mmenu"><summary>Menu</summary><div class="mpanel"><a href="/about-lane/">About Lane</a><a href="/#services">Services</a><a href="/prices/">Pricing</a><a href="/faq/">FAQ</a><a href="/#contact" data-interest="Coffee or lunch">Coffee or lunch, on me</a></div></details>
+    <details class="mmenu"><summary>Menu</summary><div class="mpanel"><a href="/about-lane/">About Lane</a><a href="/#services">Services</a><a href="/prices/">Pricing</a><a href="/faq/">FAQ</a><a href="/#contact" data-interest="Coffee or lunch">Get in touch</a></div></details>
   </nav>
 </div></div>"""
 
@@ -546,7 +546,7 @@ def build_facts():
     <h2>How to reach us or book</h2>
     <ul>
       <li>Book the AI Opportunity Assessment: <a href="/assessment/">autoants.com/assessment</a></li>
-      <li>Or start free: coffee or lunch, on autoants, or a 15-minute call: <a href="/book/">autoants.com/book</a></li>
+      <li>Or start free: coffee or lunch or a 15-minute call: <a href="/book/">autoants.com/book</a></li>
       <li>Email: <a href="mailto:{F['email']}">{F['email']}</a></li>
       <li>Phone: <a href="tel:{F['phone_e164']}">{F['phone']}</a></li>
     </ul>
@@ -590,7 +590,7 @@ def build_book():
     coffee = mailto("Coffee or lunch")
     body = f"""    <p class="eyebrow">Book</p>
     <h1>Book the AI Opportunity Assessment, or start with coffee or lunch</h1>
-    <p class="lede">autoants is AI consulting for local businesses. It starts with the AI Opportunity Assessment: a one-on-one interview, in person or over Zoom, then a bound, printed report on where your business loses calls, jobs and hours, what to fix first, and what each fix is worth in your own numbers. {E(a['price'])}, credited toward setup. Not sure yet? Start free: coffee or lunch, on autoants, or a 15-minute call.</p>
+    <p class="lede">autoants is AI consulting for local businesses. It starts with the AI Opportunity Assessment: a one-on-one interview, in person or over Zoom, then a bound, printed report on where your business loses calls, jobs and hours, what to fix first, and what each fix is worth in your own numbers. {E(a['price'])}, credited toward setup. Not sure yet? Start free: coffee or lunch or a 15-minute call.</p>
 
     <h2>Book the assessment</h2>
     <ul>
@@ -599,7 +599,7 @@ def build_book():
       <li><b>What's in it:</b> <a href="/assessment/">autoants.com/assessment</a></li>
     </ul>
 
-    <h2>Or start with coffee or lunch, on autoants</h2>
+    <h2>Or start with coffee or lunch</h2>
     <p>Free, before you book anything, and nothing is for sale at the table. Bring what you want to ask about AI and your business; Lane meets you near your business, or over Zoom if that's easier. <a href="/coffee/">How it works</a>.</p>
     <ul>
       <li><b>Email:</b> <a href="{E(coffee)}">{F['email']}</a>, subject &ldquo;Coffee or lunch&rdquo;, with your business name, your town and a few times that work.</li>
@@ -677,7 +677,7 @@ def build_llms():
     L += ["", "## Contact",
           f"- The AI Opportunity Assessment (start here): {a['url']}",
           "- Book the assessment, or start free with coffee or lunch or a 15-minute call (plain page, no script): https://autoants.com/book/",
-          "- Coffee or lunch, on autoants (the free first step): https://autoants.com/coffee/",
+          "- Coffee or lunch (the free first step): https://autoants.com/coffee/",
           f"- Email: {F['email']}", f"- Phone: {F['phone']}", f"- Hours: {F['hours']}",
           f"- Service area: {F['service_area']}",
           "- The contact form (needs JavaScript): https://autoants.com/#contact"]

@@ -6,7 +6,7 @@ Skip to the details
 
 **Menu**
 
-[About Lane](https://autoants.com/about-lane/) Services [Pricing](https://autoants.com/prices/) [FAQ](https://autoants.com/faq/) Book the assessment Coffee or lunch, on me [Call (504) 499-1194](tel:+15044991194)
+[About Lane](https://autoants.com/about-lane/) Services [Pricing](https://autoants.com/prices/) [FAQ](https://autoants.com/faq/) Book the assessment Get in touch [Call (504) 499-1194](tel:+15044991194)
 
 AI Consultant · New Orleans
 
@@ -65,9 +65,7 @@ Flat price Based on your size · in writing
 
 The price depends on the size of your business. Tell me how many people you have and how many locations, and I'll give you one flat price in writing before anything starts. It's credited toward setup if you go ahead within 60 days, and if your numbers say a build isn't worth it, the report says so.
 
-Questions first? Coffee or lunch, on me
-
-**The report is only as thorough as what you share.** I can only deliver an assessment when there's enough information to assess. The more you share about your numbers, your software, and how work moves through your office, the more thorough the report. The free first talk, over coffee or lunch or a 15-minute call, is where we check there's enough to go on.
+**The report is only as thorough as what you share.** I can only deliver an assessment when there's enough information to assess. The more you share about your numbers, your software, and how work moves through your office, the more thorough the report. The free first talk is where we check there's enough to go on.
 
 03 · Step 2, up close Implementation
 

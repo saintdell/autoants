@@ -223,8 +223,8 @@ def faq(t):
     return [
         ("How do we start?",
          f"With the AI Opportunity Assessment: {ASSESS}, about how your {t['shop']} runs and where it could grow. "
-         f"It's {P_ASSESS}, credited toward setup if you go ahead within 60 days. Questions first? Start with coffee "
-         "or lunch, on autoants, or a 15-minute call, and we'll tell you plainly whether the assessment is worth it for you."),
+         f"It's {P_ASSESS}, credited toward setup if you go ahead within 60 days. Questions first? Start with a free "
+         "first talk, near you or by phone, and we'll tell you plainly whether the assessment is worth it for you."),
         ("Does the AI pretend to be a person?", t["faq_ai"]),
         t["faq_extra"],
         ("Do I have to change my software?", t["software"]),
@@ -248,8 +248,8 @@ def page(slug):
     desc = (f"For {t['owners']} in New Orleans and Jefferson Parish: get found on Google and ChatGPT, an AI that "
             f"answers when you can't, and reviews from finished jobs. It starts with the AI Opportunity Assessment.")
     answer = t["answer"] + [
-        f"It starts with the AI Opportunity Assessment, {P_ASSESS}: {ASSESS}. Questions first? Start with coffee or lunch, "
-        f"on autoants, or a 15-minute call. Then it's {P_BOTH} for both, or {P_TRY} to try one assistant."]
+        f"It starts with the AI Opportunity Assessment, {P_ASSESS}: {ASSESS}. Questions first? Start with a free first talk, "
+        f"near you or by phone. Then it's {P_BOTH} for both, or {P_TRY} to try one assistant."]
     qa = faq(t)
     cards = '<div class="cards">' + "".join(
         f'<div class="card"><h3>{E(h)}</h3><p>{E(b)}</p></div>' for h, b in t["cards"]) + "</div>"
@@ -261,7 +261,7 @@ def page(slug):
     prices = hp.table(["What", "Price"], [
         [f"<b>The AI Opportunity Assessment</b>: {ASSESS}. Credited toward setup if you go ahead within 60 days",
          P_ASSESS[0].upper() + P_ASSESS[1:]],
-        ["<b>Questions first?</b> Coffee or lunch, on autoants, or a 15-minute call by phone", "Free"],
+        ["<b>Questions first?</b> A free first talk, near you or by phone", "Free"],
         ["<b>Get Found + AI Front Desk</b>: missed calls answered, quotes followed up, appointments lined up for "
          "you to confirm, with reminders, reviews requested, your Google profile kept right and posted to every week, your listings kept "
          "right, 2 new pages a month, what AI answers say about you checked every month, and your website kept up",
@@ -287,7 +287,7 @@ def page(slug):
         for _, (w, u, when) in srcs) + "</ol>"
     faq_html = '<h2 id="questions">Questions ' + E(t["owners"]) + ' ask</h2>\n<div class="faq">' + "".join(
         f"<h3>{E(q)}</h3><p>{E(a)}</p>" for q, a in qa) + "</div>"
-    btn = f'<a class="btn" href="{cta_href(p, slug)}">Coffee or lunch, on autoants</a>'
+    btn = f'<a class="btn" href="{cta_href(p, slug)}">Let&rsquo;s get coffee or lunch</a>'
     graph = [
         hp.ORG,
         {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": h1, "description": desc,
@@ -389,7 +389,7 @@ def page(slug):
   <h2>More for {E(t['owners'])}</h2>
   <ul>{"".join(more)}</ul>
 
-<div class="more"><p><b>Want to know where AI fits your {E(t['shop'])}?</b> It starts with the <a class="in" href="{p}assessment/">AI Opportunity Assessment</a>: {ASSESS}, {P_ASSESS}. Questions first? Start with coffee or lunch, on autoants, or a 15-minute call. Every price is written down before anything starts.</p>{btn}</div>
+<div class="more"><p><b>Want to know where AI fits your {E(t['shop'])}?</b> It starts with the <a class="in" href="{p}assessment/">AI Opportunity Assessment</a>: {ASSESS}, {P_ASSESS}. Every price is written down before anything starts.</p>{btn}</div>
 {sources}
   </main>
   <footer>

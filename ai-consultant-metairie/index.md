@@ -20,7 +20,7 @@ You can stop after the report; it's yours to keep.
 
 ## What it costs
 
-- **First call**: Free. Fifteen minutes by phone or in person, before you pay anything.
+- **First talk**: Free. Near your business, or 15 minutes by phone, before you pay anything.
 - **Assessment**: The AI Opportunity Assessment, from $500, based on the size of your business, credited toward setup if you go ahead within 60 days.
 - **Setup**: Quoted as a flat price before anything starts. Never hourly.
 - **Monthly**: If you want me to run it: Get Found or AI Front Desk is $750 a month plus setup, and both together are $1,250 a month. Published prices are for owner-run businesses, for our first 3 shops on each.
@@ -115,7 +115,7 @@ Yes. autoants is AutoAnts LLC, a Louisiana company, and I run it myself. Our [BB
 
 [Start with the AI Opportunity Assessment](https://autoants.com/assessment/?ref=ai-consultant-metairie)
 
-Questions first? [Start with coffee or lunch, on me.](https://autoants.com/?interest=Coffee%20or%20lunch&ref=ai-consultant-metairie#contact)
+Questions first? [Start with coffee or lunch.](https://autoants.com/?interest=Coffee%20or%20lunch&ref=ai-consultant-metairie#contact)
 
 Lane Davis II Founder, autoants · Metairie and New Orleans
 

@@ -4,7 +4,7 @@ Book
 
 # Book the AI Opportunity Assessment, or start with coffee or lunch
 
-autoants is AI consulting for local businesses. It starts with the AI Opportunity Assessment: a one-on-one interview, in person or over Zoom, then a bound, printed report on where your business loses calls, jobs and hours, what to fix first, and what each fix is worth in your own numbers. From $500, based on the size of your business, credited toward setup. Not sure yet? Start free: coffee or lunch, on autoants, or a 15-minute call.
+autoants is AI consulting for local businesses. It starts with the AI Opportunity Assessment: a one-on-one interview, in person or over Zoom, then a bound, printed report on where your business loses calls, jobs and hours, what to fix first, and what each fix is worth in your own numbers. From $500, based on the size of your business, credited toward setup. Not sure yet? Start free: coffee or lunch or a 15-minute call.
 
 ## Book the assessment
 
@@ -12,7 +12,7 @@ autoants is AI consulting for local businesses. It starts with the AI Opportunit
 - **Email first:** [hello@autoants.com](mailto:hello@autoants.com?subject=AI%20Opportunity%20Assessment&body=Business%20name%3A%0ATown%3A%0ABest%20number%20to%20call%20back%3A%0A), subject "AI Opportunity Assessment". Tell us about your business, your town and a number to call you back, and we'll set a time.
 - **What's in it:** [autoants.com/assessment](https://autoants.com/assessment/)
 
-## Or start with coffee or lunch, on autoants
+## Or start with coffee or lunch
 
 Free, before you book anything, and nothing is for sale at the table. Bring what you want to ask about AI and your business; Lane meets you near your business, or over Zoom if that's easier. [How it works](https://autoants.com/coffee/).
 

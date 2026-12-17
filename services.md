@@ -62,7 +62,7 @@ First step
 
 The AI Opportunity Assessment
 
-A one-on-one interview, in person or over Zoom, about how your business runs, then a report on where AI belongs, as a PDF and a bound copy. Credited toward setup if you go ahead within 60 days. Questions first? [Coffee or lunch, on me](https://autoants.com/index.html?interest=Coffee%20or%20lunch#contact).
+A one-on-one interview, in person or over Zoom, about how your business runs, then a report on where AI belongs, as a PDF and a bound copy. Credited toward setup if you go ahead within 60 days. Questions first? [Get in touch](https://autoants.com/index.html?interest=Coffee%20or%20lunch#contact).
 
 From $500 by company size
 
@@ -129,7 +129,7 @@ Prices for our first 3 shops on each. [Everything that's included, and the price
 
 #### The AI Opportunity Assessment
 
-A one-on-one interview and a report on where AI belongs. Questions first? Coffee or lunch, on me, or a 15-minute call.
+A one-on-one interview and a report on where AI belongs.
 
 02
 
@@ -147,7 +147,7 @@ We report the numbers from your own records. You decide whether to keep it, or a
 
 Fifteen minutes on the phone or in person, before you pay anything. I'll tell you plainly whether the AI Opportunity Assessment is worth it for your business, or whether one fix is enough.
 
-[Coffee or lunch, on me](https://autoants.com/index.html?interest=Coffee%20or%20lunch#contact)
+[Get in touch](https://autoants.com/index.html?interest=Coffee%20or%20lunch#contact)
 
 ---
 

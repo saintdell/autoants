@@ -155,12 +155,12 @@ Probably. Here's the honest version.
 - Anyone who wants strangers cold-called or cold-texted.
 - IT support: networks, laptops, a help desk. That's a different job.
 
-**Not sure what you need?** Start with [the AI Opportunity Assessment](https://autoants.com/assessment/) (from $500, by company size, credited toward setup, any remainder to the first month): a one-on-one interview, in person or over Zoom, and a bound, printed report on what to automate first, and what each fix is worth. Questions first? [Coffee or lunch, on me](https://autoants.com/index.html?interest=Coffee%20or%20lunch#contact). For owner-run businesses, the published prices come down to two choices: we get you found on Google and answer the calls you miss, $1,250 a month; or, not ready, try one assistant for $500. [Larger and multi-location companies](https://autoants.com/larger-companies/) are quoted after the assessment. [Every price](https://autoants.com/prices/).
+**Not sure what you need?** Start with [the AI Opportunity Assessment](https://autoants.com/assessment/) (from $500, by company size, credited toward setup, any remainder to the first month): a one-on-one interview, in person or over Zoom, and a bound, printed report on what to automate first, and what each fix is worth. Questions first? [Get in touch](https://autoants.com/index.html?interest=Coffee%20or%20lunch#contact). For owner-run businesses, the published prices come down to two choices: we get you found on Google and answer the calls you miss, $1,250 a month; or, not ready, try one assistant for $500. [Larger and multi-location companies](https://autoants.com/larger-companies/) are quoted after the assessment. [Every price](https://autoants.com/prices/).
 
 ## How it works
 
 1. **Reach out** Fill out the form, or call or text.
-2. **Talk it through** Coffee or lunch, on me, near your business (or a 15-minute call). You get a plain first read, and I'll tell you plainly whether the AI Opportunity Assessment is worth it for your business.
+2. **Talk it through** Near your business, or 15 minutes by phone. You get a plain first read, and I'll tell you plainly whether the AI Opportunity Assessment is worth it for your business.
 3. **Pick what fits** The AI Opportunity Assessment (from $500, by company size), Get Found + AI Front Desk at $1,250 a month, or try one assistant for $500.
 
 ---
