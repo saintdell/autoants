@@ -4,7 +4,7 @@ Who you'd be working with
 
 # Lane Davis II
 
-Lane Davis II is an AI consultant in New Orleans and the founder of autoants (AutoAnts LLC). He finds where AI fits in a business, from an owner-run shop to a larger operation, then sets it up and runs it, across greater New Orleans and the Baton Rouge area. [AI consulting in New Orleans](https://autoants.com/ai-consultant-new-orleans/) · [How I use AI](https://autoants.com/how-i-use-ai/)
+Lane Davis II is an AI consultant in New Orleans and the founder of autoants (AutoAnts LLC). He finds where AI fits in a business, from an owner-run shop to a larger operation, then sets it up and runs it, across greater New Orleans and the Baton Rouge area. For growing companies, he also offers to be their [fractional AI officer](https://autoants.com/fractional-ai-officer/): the person responsible for AI, part time, as an outside contractor. [AI consulting in New Orleans](https://autoants.com/ai-consultant-new-orleans/) · [How I use AI](https://autoants.com/how-i-use-ai/)
 
 Lane Davis II · Founder · New Orleans
 

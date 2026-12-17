@@ -158,6 +158,8 @@ I'm on the AI tools every day looking for edges a New Orleans business can use. 
 
 > Think of me as an employee with an eye on the future. How are you staying ahead of the competition in the age of superintelligence? You're busy running your business. You need someone monitoring AI advancements and advising you accordingly.
 
+For a growing company, I can also be your [fractional AI officer](https://autoants.com/fractional-ai-officer/): the person responsible for AI, part time.
+
 - Taking my first clients now
 - Based in New Orleans
 - Flat prices, in writing before any work starts
