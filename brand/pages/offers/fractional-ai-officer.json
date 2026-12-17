@@ -61,7 +61,8 @@
         "**AI Opportunity Assessment.** I interview you and your team, then write up where AI fits and what to do first.",
         "**Implementation.** I build the first fix and test it with one person on your side. You approve it before it goes live.",
         "**Ongoing Strategy.** I run it each month, one change at a time, and plan what AI should do next."
-      ]
+      ],
+      "after": "**I do both jobs.** Steps 1 and 2 are AI consulting. Step 3 is where I become your fractional AI officer. You can stop after the assessment, and the report is yours to keep."
     },
     {
       "type": "price",
@@ -77,6 +78,10 @@
         {
           "q": "What is a fractional AI officer?",
           "a": "The person responsible for AI at your company, part time. Instead of hiring a full-time head of AI, you get someone who finds the work worth doing, builds it, keeps it running and reports to you. Some companies call the role a fractional chief AI officer, or CAIO."
+        },
+        {
+          "q": "What's the difference between an AI consultant and a fractional AI officer?",
+          "a": "A consultant is hired for a project: find where AI fits, recommend what to do, and often build it. When the project is done, so is the job. A fractional AI officer stays. I keep it running, fix it when the tools change, set the rules for your staff and report to you each month. I do both, and most companies would start with the consulting."
         },
         {
           "q": "How is a fractional AI officer different from a full-time hire?",
