@@ -68,9 +68,8 @@
       "type": "price",
       "heading": "How It's Priced",
       "text": [
-        "**AI consulting** is a one-time flat price for the assessment, then another for each build. The assessment fee is credited toward setup for 60 days.",
-        "**Fractional AI officer** is one flat monthly price, based on the size of your operation and what I take on.",
-        "Never by the hour. You see each price and exactly what's in it, in writing, before that work begins."
+        "**AI consulting** is a one-time price. **Fractional AI officer** is a monthly price. Both are flat, based on the size of your operation, and never by the hour.",
+        "You see each price and exactly what's in it, in writing, before that work begins. The assessment fee is credited toward setup for 60 days."
       ]
     },
     {
@@ -84,6 +83,10 @@
         {
           "q": "What's the difference between an AI consultant and a fractional AI officer?",
           "a": "A consultant is hired for a project: find where AI fits, recommend what to do, and often build it. When the project is done, so is the job. A fractional AI officer stays. I keep it running, fix it when the tools change, set the rules for your staff and report to you each month. I do both, and most companies would start with the consulting."
+        },
+        {
+          "q": "Does a fractional AI officer cost more than an AI consultant?",
+          "a": "Over a year, yes, because the work doesn't stop. Consulting is a one-time price for the assessment, then another for anything I build. The officer role is a flat monthly price, because I keep running it, fixing it and reporting to you. Both depend on the size of your company. You can start with the assessment and decide on the monthly role after you've read the report."
         },
         {
           "q": "How is a fractional AI officer different from a full-time hire?",
