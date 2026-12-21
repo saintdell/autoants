@@ -2,7 +2,7 @@
 
 Skip to the details
 
-[(504) 499-1194](tel:+15044991194)
+[(504) 499-1194](tel:+15044991194) Book the assessment
 
 **Menu**
 
@@ -15,6 +15,8 @@ AI Consultant · New Orleans
 I'm Lane Davis II. I find where AI fits, set it up with you, and run it each month. It starts with an interview and a bound report.
 
 One flat price, based on the size of your business, in writing before anything starts.
+
+Questions first? Let's get coffee or lunch
 
 Sample · made-up business
 
@@ -80,65 +82,67 @@ The price depends on the size of your business. Tell me how many people you have
 - ### Watch it closely at first.
   I check how it's doing, fix what's off, and then it moves into the monthly work.
 
-04 · What it may recommend Flat prices, in writing
+04 · What I handle Flat prices, in writing
 
-## What the report may point to, and what each costs.
+## Four things I handle for you every month.
 
-The assessment decides what's worth doing for you. These are the main things I set up, each with its price. I set them up inside the tools you already use, alongside your IT person, accountant or web developer, and every Monday you get a short update on what ran and what it did.
+The assessment decides what's worth doing for you. The prices are for companies under 20 people. I set them up inside the tools you already use, alongside your IT person, accountant or web developer, and every month you get one page of numbers and a 30-minute call.
 
 01
 
-### Get Found: Google and AI search
+### Get Found
 
-Work that helps your business show up in Google and in answers from ChatGPT, Claude, Gemini, or Grok: your Google profile, your website, and what ChatGPT says when someone asks who to call.
+Work that helps your business show up in Google and in answers from ChatGPT, Claude, Gemini, or Grok.
 
-- Your Google profile fixed, kept current and posted to every week
-- Listings matched on Apple, Bing, Yelp and the rest
-- Your website kept up, with 2 new pages a month
+- Your Google profile and listings kept right
+- A post to it every week
+- 2 new pages on your website each month
 - Checked against what AI answers say about you
 
-**$750**a month alone · $500 setup
+**$750**a month
 
 02
 
-### AI Front Desk
+### Social Media
 
-A voice agent answers the calls and texts you can't get to, says it's an AI, takes the job and texts it to you to confirm.
+You send job photos and record one 10-minute video a month. I turn them into posts and short videos.
 
-- Missed calls texted back
-- AI phone answering on your line (its minutes written into the agreement)
-- Web-form leads answered and sent to you to confirm
-- A review ask after every job
+- 3 posts a week
+- 8 short videos a month
+- You approve them first
 
-Hear the AI Front Desk: [(504) 499-1194](tel:+15044991194)
-
-**$750**a month alone · $750 setup
+**$750**a month
 
 03
 
-### Social Media
+### AI Front Desk
 
-Regular posts for Facebook, Instagram, TikTok, YouTube Shorts and your Google profile, made from your own photos, news and offers, so customers see you more often.
+Your phone rings first. If nobody picks up, an AI answers, takes the details and texts you. When a quote goes quiet, your customer gets a check-in.
 
-- Your Facebook and Instagram run for you, approved by text
-- Door hangers around every job you finish
-- Postcards and reminders to past customers when it's time again
+- An AI answers when nobody picks up
+- Missed callers texted back
+- Quotes followed up
+- Appointments lined up for you to confirm
+- Reviews requested
 
-**+$1,250**a month · add-on · $500 setup
+**$500**a month
 
 04
 
-### Anything else you want automated
+### AI Back Office
 
-Quoting, scheduling, invoicing, follow-ups, reports, or the AI tools your team uses every day. If it repeats every week, it can probably be automated, or I'll tell you it shouldn't be. Larger or multi-location company? [How I work with larger companies](https://autoants.com/larger-companies/).
+The office work that piles up. Your office approves.
 
-**Quoted**after the assessment
+- Supplier bills read and price increases flagged
+- Or your email sorted and replies drafted
 
-**Get Found + AI Front Desk together:** $1,250 a month + $1,250 setup, $250 a month less than the two alone. Three months, then month to month. [All prices](https://autoants.com/prices/)
+**$750**a month
 
-Already know you want the AI Front Desk or Get Found? You can start without an assessment. [See prices](https://autoants.com/prices/)
+**Start with one. Add another when you're ready.** The prices just add up. Setup is one month's price. Three months, then month to month. [See prices](https://autoants.com/prices/)
 
-Just need a website or design work? Websites up to 10 pages are $2,500 once and yours to keep (they cover the plan's setup if you start one). Logo options, cards, flyers, signs and truck lettering are quoted by the job. Ask me
+**20 people or more?** I run all four and I'm in charge of AI for the whole company, for one flat monthly price in writing, based on your size. Request a quote
+
+Need a new website? Add it to Get Found for $1,500, once: up to 10 pages, and you own it. Most sites only need fixing, and that's already included.
 
 The report is yours to keep. If you want help carrying it out, I quote the implementation at a flat price before any work starts.
 
@@ -190,21 +194,21 @@ No. The report is yours to keep. If you want help carrying it out, I quote the i
 
 It depends on the size of your business. You get one flat price in writing before anything starts, and it's credited toward setup if you go ahead within 60 days. [How I work with larger companies](https://autoants.com/larger-companies/)
 
-**Is it really AI answering my customers?**
+**Does the AI Front Desk answer my phone?**
 
-Yes. It says it's an AI assistant at the start of every call, and that the call is recorded. It takes the job, the address and how urgent it is, and texts the request to you. It doesn't make promises on your behalf.
+Yes, when nobody picks up. Your phone rings first. If nobody answers, an AI does. It says it's an AI in its first sentence, takes the details and texts you. It can ask for an appointment where your calendar allows, and you confirm it. You choose whether it covers every missed call or only after hours.
 
 **What if it gets something wrong?**
 
-Nothing gets confirmed to your customer without your OK: you reply yes with a time, or no. The first weeks run supervised. When it gets something wrong, I fix its instructions and tell you what changed.
+Nothing gets confirmed to your customer without your OK. The first weeks run supervised. When it gets something wrong, I fix its instructions and tell you what changed.
 
 **Do I keep my phone number?**
 
-Yes. Your number stays the same. Calls you don't pick up forward to your assistant.
+Yes. Your number stays the same.
 
 **What does it cost?**
 
-Get Found + AI Front Desk is $1,250 a month, plus $1,250 to set up. Either one alone is $750 a month, and you can add Social Media later. AI phone answering is part of AI Front Desk, with its minutes written into the agreement. Three months, then month to month, cancel by email. Every price is on [one page](https://autoants.com/prices/).
+It starts with the assessment. After that, for a company under 20 people, Get Found, Social Media and AI Back Office are $750 a month each, and AI Front Desk is $500. If you pick more than one, the prices add up. Setup is one month's price of whatever you pick. With 20 people or more, ask for a quote: one flat monthly price in writing, based on your size. Three months, then month to month, cancel by email. [See prices](https://autoants.com/prices/).
 
 **What do you need from me?**
 

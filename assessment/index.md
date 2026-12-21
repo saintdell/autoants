@@ -32,7 +32,7 @@ Not sure yet? [Take the 2-minute readiness check.](https://autoants.com/readines
 - **Where your growth can come from:** two or three places more business could come from, picked from your own findings.
 - **What it costs and what it's worth:** each fix in your own numbers, after costs, with the assumptions shown.
 - **Who checks the work:** nothing goes out in your name without your OK, and your data stays in your accounts.
-- **Next steps:** your options, what starting looks like, your first four weeks, and the 90-day re-check.
+- **Next steps:** what I'd do, what starting looks like, your first four weeks, and the 90-day re-check.
 - **Sources:** every figure with its source and date.
 
 **Added when they apply:** How you compare · Your market · Your brand · Social media · Rule changes in your field · Government work · Hiring versus AI.
@@ -62,7 +62,7 @@ Free
 
 ### The AI Opportunity Assessment
 
-From $500, by company size
+$500 for companies under 20 people
 
 - **Looks at**: How your week actually runs: calls, quotes, follow-up, your software
 - **Made from**: A one-on-one interview (usually about 45 minutes for an owner-run business; as long as a larger operation needs), with the numbers you choose to share
@@ -77,28 +77,28 @@ Established local businesses with a phone that rings with jobs and an office tha
 
 ## What it costs
 
-- **The AI Opportunity Assessment**: From $500, based on the size of your business. The interview and the bound report. Credited toward setup if you continue within 60 days, up to the whole setup; any remainder comes off your first month. The assessment may conclude that a build isn't worth it.
+- **The AI Opportunity Assessment**: $500, for companies under 20 people. The interview and the bound report. It comes off your setup if you go ahead within 60 days. If nothing is worth doing, the report says so. 20 people or more? [Request a quote](https://autoants.com/?interest=A%20quote#contact).
 
-If the report shows less than about three times the monthly fee in time and jobs recovered, I'll recommend the smaller option. Every price is on [one page](https://autoants.com/prices/).
+If the report shows less than about three times the monthly fee in time and jobs recovered, I'll say so, and I won't recommend it. [See prices](https://autoants.com/prices/).
 
 ## How it works
 
-1. **Book it.** Tell me how many people you have and how many locations. I'll give you one flat price in writing, then we set a time.
+1. **Book it.** Tell me how many people you have, and we set a time. With 20 people or more, you get one flat price in writing first.
 2. **A short prep text** with the few numbers worth having handy: roughly how many calls, quotes and jobs in a normal week.
 3. **The interview,** in person or over Zoom, recorded with your OK so nothing gets missed: usually about 45 minutes for an owner-run business; as long as a larger operation needs.
 4. **I confirm the numbers with you** before anything goes in the report.
 5. **A 30-minute review call** where I walk you through the report, and you get your bound copy and the PDF.
 
-## After the report, I set it up
+## After the report, I handle it for you
 
-The report is yours to keep, and you can stop there. If you want the fixes done, I do them for you. These come up most:
+The report is yours to keep, and you can stop there. If you want it done, I run any of these for you every month:
 
-- **Get Found:** your Google profile, your website, and what ChatGPT and other AI assistants say when someone asks who to call.
-- **AI Front Desk:** answers the calls and texts you can't get to, says it's an AI, takes the job and texts it to you to confirm.
-- **Quote follow-up:** every quote gets its follow-ups on schedule, in words you approve, so a yes doesn't slip away because nobody called back.
-- **Anything else the report turns up:** scheduling, invoicing, reminders, or the AI tools your team uses every day.
+- **Get Found:** your Google profile, your listings, your website, and what ChatGPT and other AI assistants say when someone asks who to call.
+- **Social Media:** posts and short videos from your job photos and one 10-minute recording a month. You approve them first.
+- **AI Front Desk:** your phone rings first. If nobody picks up, an AI answers, says it's an AI, takes the details and texts you. It also texts back missed callers, checks in on quiet quotes, sends reminders and asks for reviews.
+- **AI Back Office:** one of supplier bills, email sorting, certificates, permits, or bids and plans.
 
-Get Found and the AI Front Desk have set prices, all on [one page](https://autoants.com/prices/). Anything else gets a flat price, in writing, before any work starts. Never hourly, and nothing starts without your OK. Your $500 counts toward setup if you go ahead within 60 days.
+For companies under 20 people, AI Front Desk is $500 a month and the other three are $750 each. Setup is one month's price of whatever you pick, and your $500 comes off it if you go ahead within 60 days. Nothing starts without your OK. [See prices](https://autoants.com/prices/).
 
 ## Straight answers
 
@@ -112,7 +112,7 @@ No one can honestly promise that; the answers change from one search to the next
 
 **Is this a sales pitch?**
 
-It's a paid report, and it's yours to keep whether or not you go ahead. If your numbers are small, it says so and recommends the smaller option, or doing it yourself.
+It's a paid report, and it's yours to keep whether or not you go ahead. If nothing is worth doing, the report says so.
 
 **Is the interview recorded?**
 

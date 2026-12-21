@@ -56,7 +56,7 @@ Find yours. Don't see it? If customers call or book with you, ask us.
 
 ### Home services
 
-Missed calls texted back, quote requests booked, every customer asked for a review.
+Missed calls answered, quote requests booked, every customer asked for a review.
 
 Tree service, HVAC, Roofing, Plumbing, Electrical, Landscaping & lawn care, Pressure washing, Pest control, Pool service, House cleaning, Garage doors, Handyman, Movers
 
@@ -74,7 +74,7 @@ Nail spas, Hair salons, Barbershops, Lash & brow studios, Day spas & massage, Ta
 
 ### Fitness
 
-Trial and class questions answered in seconds, tours booked, lapsed members invited back if they agreed to hear from you.
+Trial and class questions answered, tours booked, lapsed members invited back if they agreed to hear from you.
 
 Gyms, Yoga & pilates, CrossFit & boxing, Martial arts, Personal trainers, Dance studios
 
@@ -92,7 +92,7 @@ Restaurants, Catering, Food trucks, Event rentals, Photographers, DJs & entertai
 
 ### Professional & local services
 
-New-client inquiries answered fast, consultations booked, reviews.
+New-client inquiries answered, consultations booked, reviews.
 
 Accountants & bookkeepers, Insurance agencies, Law firms, Tutors & learning centers
 
@@ -114,7 +114,7 @@ The same start, scoped to your company: the AI Opportunity Assessment, then what
 
 ### Larger and multi-location companies
 
-The assessment scoped to your company, Operations Math for routes, schedules, cutting and loads, custom builds quoted flat and custom AI assistants.
+The assessment scoped to your company, then I run all four and I'm in charge of AI for the whole company. One flat monthly price in writing, based on your size.
 
 [AI consulting for larger companies →](https://autoants.com/larger-companies/)
 
@@ -153,15 +153,15 @@ Probably. Here's the honest version.
 - Medical and dental offices that need patient texts or reminders. That waits until the right health-privacy agreements are in place.
 - Anyone who wants guaranteed rankings or a promised number of calls. I count results; I don't promise them.
 - Anyone who wants strangers cold-called or cold-texted.
-- IT support: networks, laptops, a help desk. That's a different job.
+- IT support: networks, laptops, a help desk. That's different work.
 
-**Not sure what you need?** Start with [the AI Opportunity Assessment](https://autoants.com/assessment/) (from $500, by company size, credited toward setup, any remainder to the first month): a one-on-one interview, in person or over Zoom, and a bound, printed report on what to automate first, and what each fix is worth. Questions first? [Get in touch](https://autoants.com/index.html?interest=Coffee%20or%20lunch#contact). For owner-run businesses, the published prices come down to two choices: we get you found on Google and answer the calls you miss, $1,250 a month; or, not ready, try one assistant for $500. [Larger and multi-location companies](https://autoants.com/larger-companies/) are quoted after the assessment. [Every price](https://autoants.com/prices/).
+**Not sure what you need?** Start with [the AI Opportunity Assessment](https://autoants.com/assessment/) ($500 for companies under 20 people; larger companies get a quote): a one-on-one interview, in person or over Zoom, and a bound, printed report on what to automate first, and what each fix is worth. Questions first? [Get in touch](https://autoants.com/index.html?interest=Coffee%20or%20lunch#contact). After that, for a company under 20 people, Get Found, Social Media and AI Back Office are $750 a month each, and AI Front Desk is $500. With 20 people or more, [request a quote](https://autoants.com/index.html?interest=A%20quote#contact). [See prices](https://autoants.com/prices/).
 
 ## How it works
 
 1. **Reach out** Fill out the form, or call or text.
 2. **Talk it through** Near your business, or 15 minutes by phone. You get a plain first read, and I'll tell you plainly whether the AI Opportunity Assessment is worth it for your business.
-3. **Pick what fits** The AI Opportunity Assessment (from $500, by company size), Get Found + AI Front Desk at $1,250 a month, or try one assistant for $500.
+3. **Start with the assessment** The AI Opportunity Assessment finds what's worth fixing. Then I handle it for you every month.
 
 ---
 

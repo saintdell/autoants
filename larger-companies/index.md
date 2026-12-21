@@ -10,27 +10,31 @@ autoants is for businesses of every kind and size in greater New Orleans and Bat
 
 The [AI Opportunity Assessment](https://autoants.com/assessment/) looks at where your company loses calls, jobs and hours, what to fix first, and what each fix is worth in your own numbers. For a larger or multi-location company, the interview runs as long as your operation needs (more people, a site walk-through, more than one session), scoped and quoted in writing before we start. It can include short interviews with several people on your team, not just the owner, and show which roles would work differently. It may conclude that a build isn't worth it.
 
-## 2. What it can lead to
+## 2. Then I run it, for one monthly price
 
-- **Operations Math:** routes, schedules, cutting and loads, planned from one of your own past weeks and shown side by side with what your crews actually did. Your dispatcher decides what to keep. A 30-day pilot is $1,500, credited to month one. After that, it is priced by the size of the operation. [See a side-by-side](https://autoants.com/demo/ops-math/).
-- **Custom builds, quoted flat:** a warranty registration assistant for equipment you install, an insurance certificate tracker, a permit watch for your open permits, a supplier invoice reader that flags price changes and duplicate bills, and a client checklist chaser that follows up on missing documents. Each one gets a flat price, setup and monthly, before any work starts.
-- **Custom AI assistants for your team:** one of your office's procedures written down and loaded into the AI tool your team already uses (Claude, ChatGPT, Gemini or Grok), on your own account. It is tested on your own past examples before hand-over. Quoted flat after the assessment.
-- **Get Found and the AI Front Desk at every location:** the same work as for one shop, quoted by size after the assessment.
-- **Data cleanup and a single source of truth:** quoted after the assessment.
-- **Buying a company?** [An AI upside review before you close](https://autoants.com/buyers/), and a 100-day plan after.
+For a company of 20 people or more, I run all four, and I'm in charge of AI for the whole company. [More on that role](https://autoants.com/fractional-ai-officer/).
 
-The [published prices](https://autoants.com/prices/) are for owner-run businesses. Larger and multi-location companies are quoted after the assessment.
+- **Get Found:** your Google profiles, listings and website, at every location.
+- **Social Media:** posts and short videos from your own job photos, approved by you first.
+- **AI Front Desk:** an AI answers when nobody picks up, missed callers get a text back, quotes get followed up, reviews get requested.
+- **AI Back Office:** supplier bills, certificates, permits, email sorting, or bids and plans. More below.
+
+**Request a quote.** One flat monthly price in writing, based on the size of your company. The assessment is quoted the same way, and it comes off your setup if you go ahead within 60 days. [Request a quote](https://autoants.com/?interest=A%20quote#contact).
+
+**Quoted on their own, one flat price in writing first:** Operations Math, which plans routes, schedules, cutting and loads from one of your own past weeks and shows them next to what your crews did ([see a side-by-side](https://autoants.com/demo/ops-math/)), and large custom builds.
+
+**Buying a company?** [An AI upside review before you close](https://autoants.com/buyers/), and a 100-day plan after.
 
 ## 3. Back office, for companies with an accounting or office staff
 
-If people in your office key in bills, chase paperwork and answer the same questions every week, these are jobs the assessment can look at. Each one is quoted flat after the assessment. Nothing is paid or posted to your books, and nothing goes to your customers or suppliers in wording a person on your side hasn't approved.
+If people in your office key in bills, chase paperwork and answer the same questions every week, here is what the assessment can look at. Nothing is paid or posted to your books, and nothing goes to your customers or suppliers in wording a person on your side hasn't approved.
 
 - **Supplier bills that don't match:** a price above the quote or the purchase order, a price change since the last order, the same bill sent twice, and a bill whose payment details changed. That last one is held so someone calls the supplier at the number you already have. Done by the supplier invoice reader, which turns emailed bills into one sheet and a QuickBooks bill file, and the supplier invoice check, which compares each line with your quotes and purchase orders.
 - **Getting paid:** polite reminders on your unpaid invoices, in your company's name, with your own pay link, on a schedule and in wording you approve. They stop when the invoice shows paid or the customer replies. Done by the invoice reminders. [See the reminders](https://autoants.com/demo/invoice-follow-up/).
 - **Supplier and subcontractor paperwork:** insurance certificates read from the emails they arrive in, every expiration date in one list and on your calendar, and a reminder email drafted for your staff to send before one lapses. Missing paperwork, such as a W-9, followed up with a checklist that lists only what's still open. Done by the certificate tracker and the checklist chaser. They report the dates; they don't judge coverage.
-- **Contract and renewal dates:** software renewals coming up soon are listed in the bill review below. Keeping track of your other contract dates is a custom build, quoted after the assessment. It tracks dates only. We don't review what a contract says.
-- **Staff questions answered from your own policies:** your written procedures and policies loaded into the AI tool your team already uses, on your own account, and tested on real past questions before hand-over. A custom AI assistant, quoted flat after the assessment.
-- **Supplier and customer records in one place you own:** what lives in inboxes and spreadsheets brought into one sheet in your own account, each row linked to the email or file it came from, with anything unsure set aside for a person to check. Quoted after the assessment.
+- **Contract and renewal dates:** software renewals coming up soon are listed in the bill review below. It can also keep track of your other contract dates. It tracks dates only. We don't review what a contract says.
+- **Staff questions answered from your own policies:** your written procedures and policies loaded into the AI tool your team already uses, on your own account, and tested on real past questions before hand-over.
+- **Supplier and customer records in one place you own:** what lives in inboxes and spreadsheets brought into one sheet in your own account, each row linked to the email or file it came from, with anything unsure set aside for a person to check.
 - **Software and service bills you may be overpaying:** who you pay for what, from your statements and invoices, with duplicates, overlapping tools and unused seats flagged and a keep, reduce or cancel suggestion on each. You make every change from your own accounts; we never log in to them. Done by the bill review.
 
 Not part of it: paying bills, payroll or HR records, and reviewing contracts.
@@ -50,7 +54,7 @@ autoants works inside the systems you already run. It doesn't replace them, and 
 
 ## What it isn't
 
-- IT support: networks, laptops, a help desk. That's a different job.
+- IT support: networks, laptops, a help desk. That's different work.
 - An ERP replacement or a move to new core software.
 - Work with dental or medical patient information. That waits until there's a HIPAA program.
 

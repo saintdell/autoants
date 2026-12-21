@@ -2,30 +2,29 @@
 
 Internal notes. Written 2026-11-13. The page is `noindex`, has no analytics or tracking pixel, and isn't in the sitemap.
 
-The flow: the client signs the agreement (DocuSeal) → pays through a Stripe Payment Link → Stripe's
-"after payment" setting redirects them here. The page says "You're in.", shows Signed ✓ · Paid ✓ · Next: your setup call,
+The flow: the client says yes to the written quote and signs the agreement (DocuSeal) → pays the first Stripe invoice → Lane sends
+this page's link for what they picked. (Monthly plans have no Payment Link since 2026-12-21.) The page says "You're in.", shows Signed ✓ · Paid ✓ · Next: your setup call,
 lets them ask for a setup call, and lists what the first two weeks look like and what we need from them.
 
-## Stripe redirect URLs
+## The link for each pick
 
-In Stripe: Payment Links → the link → **After payment** → "Don't show confirmation page" → **Redirect customers to your
-website** → paste the URL for that link's plan:
-
-| Payment link for | Redirect URL |
+| They picked | Link |
 |---|---|
 | Get Found | `https://autoants.com/welcome/?plan=get-found` |
+| Get Found with a new website | `https://autoants.com/welcome/?plan=website` |
+| Social Media | `https://autoants.com/welcome/?plan=social` |
 | AI Front Desk | `https://autoants.com/welcome/?plan=calls` |
-| Get Found + AI Front Desk | `https://autoants.com/welcome/?plan=both` |
-| New website | `https://autoants.com/welcome/?plan=website` |
-| Anything else (Try one, the assessment, custom links) | `https://autoants.com/welcome/` |
+| AI Back Office | `https://autoants.com/welcome/?plan=office` |
+| More than one, or the assessment | `https://autoants.com/welcome/` |
 
 No `?plan=` (or a value the page doesn't know) shows the general version: every step, each tagged with the plan it's for.
 
 What each plan shows:
 - **get-found:** Google profile manager, verification codes, facts, photos, work you want more of, where leads go.
 - **calls:** facts, how calls should go, phone setup and call forwarding together, texting registration details, where leads go. No Google profile or photos.
-- **both:** everything in get-found and calls.
-- **website:** facts, photos, work you want more of, the domain, where leads go. No Google profile manager step or verification codes.
+- **social:** facts, photos, the monthly recording, where leads go.
+- **office:** facts, past examples to test on, where leads go.
+- **website:** everything in get-found, plus the domain.
 - Every plan: the setup call, the go-live date in writing, replies within two business days, "never send passwords".
 
 To change what a plan shows, edit the `data-plans="..."` attribute on that list item in `index.html` (space-separated

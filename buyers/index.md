@@ -8,7 +8,7 @@ The fastest profit gains in an HVAC, plumbing, pest, garage door or fire and lif
 
 ## 1. The AI upside review, before you close
 
-It's our AI Opportunity Assessment, done on the company you're buying. One week, flat fee, paid whether or not you buy.
+It's our AI Opportunity Assessment, done on the company you're buying. One flat fee, paid whether or not you buy.
 
 - After-hours and overflow calls, tested on the business line
 - How fast quotes get followed up, and the booking path on the website
@@ -16,13 +16,13 @@ It's our AI Opportunity Assessment, done on the company you're buying. One week,
 - Room for maintenance plans and a price review, in the company's own numbers
 - The owner's hours an assistant could take over
 
-You get a dated report with each upside sized as an estimate, its arithmetic shown so you or your lender can change any assumption. **$2,500** for a company up to about 40 trucks; **$5,000** for larger or multi-location companies.
+You get a dated report with each upside sized as an estimate, its arithmetic shown so you or your lender can change any assumption. **Request a quote:** one flat price in writing, based on the size of the company you're buying.
 
 [See a sample review](https://autoants.com/buyers/sample-upside-review.pdf) (a made-up HVAC company; every figure in it is invented to show the format).
 
 ## 2. The 100-day plan, after you close
 
-I run it on tools I built and use: Get Found (Google profile, location pages, reviews, AI answers), the AI Front Desk (every call and text answered, quotes followed up, jobs booked; call [(504) 499-1194](tel:+15044991194) to hear it), maintenance plans, a price review, and one dashboard showing calls, bookings and revenue before and after. Priced by the size of the company, month to month after the first 90 days. Just want the visibility piece? [Get Found](https://autoants.com/services.html) on its own, $750 a month plus $500 setup. [Every price](https://autoants.com/prices/).
+I run it on tools I built and use: Get Found (Google profile, location pages, reviews, AI answers), the AI Front Desk (an AI answers when nobody picks up, quotes followed up, appointments lined up to confirm; call [(504) 499-1194](tel:+15044991194) to hear ours), maintenance plans, a price review, and one dashboard showing calls, bookings and revenue before and after. Three months, then month to month. For a company under 20 people, the prices are [on the prices page](https://autoants.com/prices/). For 20 people or more, you get one flat monthly price in writing, based on size.
 
 ## How I work
 

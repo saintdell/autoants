@@ -9,11 +9,11 @@ Each FAQ answer is printed on the page and in the FAQPage JSON-LD from the same 
 
 Copy rules (Lane's, for every autoants page): plain words; "autoants" lowercase; no "#1", "best", "guarantee",
 "never miss", no rank or result promises and no timing promises (the go-live promise was removed 2026-11-12); no
-prices ending in 9; the receptionist is always "an AI" and says so; no attorney credential. The first step is the AI Opportunity
-Assessment (from $500, by company size: a one-on-one interview, then a report as a PDF and a bound copy); "Questions first?" is the free
+prices ending in 9; the AI Front Desk answers when nobody picks up, is always "an AI" and says so; no attorney credential. The first step is the AI Opportunity
+Assessment ($500 for companies under 20 people: a one-on-one interview, then a report as a PDF and a bound copy); "Questions first?" is the free
 15-minute call, which promises no free report (tle-main docs/brand/MESSAGE.md §3 and §6, 2026-12-01: "mini assessment"
-is retired). Prices exactly as on /prices/ (checked TODAY), founding prices only: the after-founding pairs live on
-/prices/ alone (MESSAGE.md §4). Every number carries its source and date. Trade traps (from the trade-assessment-engine playbook): plumbing "callback" means a failed-fix return trip, so
+is retired). The price table, terms and offer JSON-LD come from
+hvac_pages.py, so a price change is one edit there. Every number carries its source and date. Trade traps (from the trade-assessment-engine playbook): plumbing "callback" means a failed-fix return trip, so
 the page never offers to "handle callbacks"; electrical "the service" means the utility connection, so the page says
 "trouble call" for a repair visit; roofing stays clear of storm and insurance-claim work entirely (no claims,
 deductibles, adjusters or storm deadlines) and says "a look at the roof", not "inspection".
@@ -33,26 +33,16 @@ SITE = hp.SITE
 BASE = hp.BASE
 TODAY = "2026-11-17"          # the day these pages were written and their facts checked (from `date`)
 TODAY_WORDS = "November 17, 2026"
+UPDATED, UPDATED_WORDS = hp.UPDATED, hp.UPDATED_WORDS     # the day the prices were last checked
 E = html.escape
 
-# ---------------------------------------------------------------- prices (as on /prices, checked TODAY)
-P_BOTH = "$1,250 a month + $1,250 setup"
-P_TRY = "$500 once"
-P_NMJ = "$750 a month + $750 setup"
-P_GF = "$750 a month + $500 setup"
-P_PPJ = "$250 a month + $25 for each job we save from a call you missed, never more than $750 a month"
-P_ASSESS = "from $500, based on the size of your business"
-# the first step, in the words of /prices/ and the home page (MESSAGE.md §3)
-ASSESS = ("a one-on-one interview, in person or over Zoom, and a report on where AI belongs in your business, as a PDF "
-          "and a bound copy")
+P_ASSESS, ASSESS = hp.P_ASSESS, hp.ASSESS
 
 SRC_COMMON = {
     "cbp": ("U.S. Census Bureau, County Business Patterns 2023, establishments with paid employees in Orleans and "
             "Jefferson parishes under the trade's NAICS code. Owner-only shops are not counted",
             "https://www.census.gov/programs-surveys/cbp.html", "Read October 16, 2026"),
-    "prices": ("autoants prices page. Prices are for our first 3 shops on each, for owner-run businesses; the page lists what they "
-               "become after, and bigger or multi-location operations are quoted by size", BASE + "/prices/",
-               "Checked November 17, 2026"),
+    "prices": hp.SRC["prices"],
 }
 
 TRADES = {
@@ -61,15 +51,14 @@ TRADES = {
         "crumb": "autoants for plumbers",
         "answer": [
             "<b>autoants</b> helps plumbing shops in New Orleans and Jefferson Parish get found on Google and in AI "
-            "answers like ChatGPT, answers the calls you can't get to (an AI that says it's an AI, day or night), "
-            "follows up your quotes and asks every finished job for a review.",
+            "answers like ChatGPT, answers the calls you can't get to (an AI that says it's an AI), follows up your quotes and "
+            "asks every finished job for a review.",
         ],
         "cards": [
             ("The call you can't get to",
              "A backup or a no-hot-water call doesn't wait for you to call back. Every missed call gets a text back from "
-             "your shop by name. If you want the phone answered too, an AI answers when nobody can, day or night: it "
-             "says it's an AI, takes the address and what's going on, hands a real emergency to a person and texts "
-             "you the job."),
+             "your shop by name. If nobody picks up, an AI can answer first: it says it's an AI, takes the address "
+             "and what's going on, hands a real emergency to a person and texts you."),
             ("Big quotes followed up",
              "Repipes, slab leaks, sewer lines and water heater replacements are the quotes that go quiet. A quote "
              "with no answer gets a polite nudge. A reply stops it, and nothing goes out without your OK."),
@@ -97,9 +86,6 @@ TRADES = {
                 "(the Census counts plumbers and HVAC under one code, NAICS 238220)"),
         "never_ai": "Let an AI quote a price, diagnose a leak or a backup, or promise an arrival time. Those stay "
                     "with you.",
-        "faq_ai": "No. It says it's an AI in its first sentence, takes the address and what's going on, hands a real "
-                  "emergency to a person and texts you the job. It never quotes a price, diagnoses a leak or a "
-                  "backup, or promises an arrival time; you approve a job before the customer hears yes.",
         "faq_extra": ("We give away a lot of quotes for repipes and water heaters. What happens to the ones that go "
                       "quiet?",
                       "Each one gets a polite nudge on the schedule you pick, written in your words. It stops as soon "
@@ -115,14 +101,14 @@ TRADES = {
         "crumb": "autoants for roofers",
         "answer": [
             "<b>autoants</b> helps roofing companies in New Orleans and Jefferson Parish get found on Google and in "
-            "AI answers like ChatGPT, answers the leak calls you can't take from a roof (an AI that says it's an AI, "
-            "day or night), follows up your estimates and asks every finished roof for a review.",
+            "AI answers like ChatGPT, answers the leak calls you can't take from a roof (an AI that says it's an AI), follows up your "
+            "estimates and asks every finished roof for a review.",
         ],
         "cards": [
             ("Leak calls while you're on a roof",
              "A leak call wants someone today, and your crew's hands are full on a tear-off. Every missed call gets a "
-             "text back from your company by name. If you want the phone answered too, an AI answers when nobody "
-             "can, day or night: it says it's an AI, takes the address and what's going on, and texts you the job."),
+             "text back from your company by name. If nobody picks up, an AI can answer first: it says it's an AI, takes "
+             "the address and what's going on, and texts you."),
             ("Estimates followed up",
              "Repair or re-roof, the written estimate is where jobs go quiet. An estimate with no answer gets a "
              "polite nudge. A reply stops it, and nothing goes out without your OK."),
@@ -145,9 +131,6 @@ TRADES = {
                    "sites; we don't name them", None, "Checked October 14, 2026"),
         "cbp": ("43", "roofing contractors with paid staff in Orleans and Jefferson (NAICS 238160)"),
         "never_ai": "Let an AI quote a price, say what a roof needs, or promise an arrival time. Those stay with you.",
-        "faq_ai": "No. It says it's an AI in its first sentence, takes the address and what's going on, and texts "
-                  "you the job. It never quotes a price, says what a roof needs, or promises an arrival time; you "
-                  "approve a job before the customer hears yes.",
         "faq_extra": ("Repair or re-roof, our estimates take time to write. What happens to the ones nobody answers?",
                       "Each one gets a polite nudge on the schedule you pick, written in your words. It stops as soon "
                       "as the homeowner replies, and nothing goes out without your OK."),
@@ -162,15 +145,14 @@ TRADES = {
         "audience": "Electrical contractors", "crumb": "autoants for electricians",
         "answer": [
             "<b>autoants</b> helps electrical contractors in New Orleans and Jefferson Parish get found on Google "
-            "and in AI answers like ChatGPT, answers the trouble calls you can't get to (an AI that says it's an AI, "
-            "day or night), follows up your estimates and asks every finished job for a review.",
+            "and in AI answers like ChatGPT, answers the trouble calls you can't get to (an AI that says it's an AI), follows up your "
+            "estimates and asks every finished job for a review.",
         ],
         "cards": [
             ("Trouble calls while you're on a job",
              "Dead outlets and tripping breakers come in while you're in someone's attic. Every missed call gets a "
-             "text back from your company by name. If you want the phone answered too, an AI answers when nobody "
-             "can, day or night: it says it's an AI, takes the address and what's going on, hands a real emergency "
-             "to a person and texts you the job."),
+             "text back from your company by name. If nobody picks up, an AI can answer first: it says it's an AI, takes "
+             "the address and what's going on, and texts you."),
             ("Estimates followed up",
              "Panel changes, service upgrades, rewires and EV chargers: the estimates you spend hours on are the ones "
              "that go quiet. An estimate with no answer gets a polite nudge. A reply stops it, and nothing goes out "
@@ -198,9 +180,6 @@ TRADES = {
         "cbp": ("178", "electrical contractors with paid staff in Orleans and Jefferson (NAICS 238210)"),
         "never_ai": "Let an AI quote a price, say whether wiring is safe, or promise an arrival time. Those stay with "
                     "you.",
-        "faq_ai": "No. It says it's an AI in its first sentence, takes the address and what's going on, hands a real "
-                  "emergency to a person and texts you the job. It never quotes a price, says whether wiring is "
-                  "safe, or promises an arrival time; you approve a job before the customer hears yes.",
         "faq_extra": ("We price a lot of panel changes and service upgrades. What happens to the estimates nobody "
                       "answers?",
                       "Each one gets a polite nudge on the schedule you pick, written in your words. It stops as soon "
@@ -215,6 +194,15 @@ TRADES = {
 }
 
 
+SHARED_CARDS = [
+    ("Posts and short videos",
+     "You send job photos and record one 10-minute video a month. We turn them into 3 posts a week and 8 short videos, "
+     "and you approve them first."),
+    ("Supplier bills read",
+     "Each bill gets checked and price increases get flagged, so your office sees them before it pays."),
+]
+
+
 def cta_href(p, slug):
     return f"{p}index.html?interest=Coffee%20or%20lunch&amp;ref={slug}#contact"
 
@@ -225,17 +213,18 @@ def faq(t):
          f"With the AI Opportunity Assessment: {ASSESS}, about how your {t['shop']} runs and where it could grow. "
          f"It's {P_ASSESS}, credited toward setup if you go ahead within 60 days. Questions first? Start with a free "
          "first talk, near you or by phone, and we'll tell you plainly whether the assessment is worth it for you."),
-        ("Does the AI pretend to be a person?", t["faq_ai"]),
+        ("Does the AI Front Desk answer my phone?",
+         hp.FRONT_DESK + " It never quotes a price, promises an arrival time or tells a caller what's wrong. "
+         "It can ask for an appointment where your calendar allows, and you confirm it."),
         t["faq_extra"],
         ("Do I have to change my software?", t["software"]),
         ("Can you promise more calls or a spot on Google?",
          "No. Nobody honest can. Before we start we count one real week of your calls, nights and weekends "
          "included, and we show you the same numbers every month after."),
         ("What does it cost, and for how long?",
-         f"Get Found + AI Front Desk is {P_BOTH}; to try one assistant first, it's {P_TRY}. Those are the "
-         "prices for our first 3 shops on each. Monthly plans have no 12-month contract: three months, then "
-         "month to month, and you cancel by email. Try one counts toward setup if you upgrade within 30 days, and setup "
-         "is free if you pay for a year up front. You own your accounts, pages and customer list."),
+         f"{hp.P_COST} {hp.P_BIG} It's three months, then month to month, and you cancel by email. Your price stays the "
+         "same for 12 months, and setup is free if you pay for a year up front. You own your accounts, pages and "
+         "customer list."),
     ]
 
 
@@ -243,37 +232,22 @@ def page(slug):
     t = TRADES[slug]
     p = "../"
     url = f"{BASE}/{slug}/"
-    h1 = f"Missed-call text-back and AI answering for {t['who']} in New Orleans"
+    h1 = f"AI answering, text-back and quote follow-up for {t['who']} in New Orleans"
     title = h1 + " · autoants"
-    desc = (f"For {t['owners']} in New Orleans and Jefferson Parish: get found on Google and ChatGPT, an AI that "
-            f"answers when you can't, and reviews from finished jobs. It starts with the AI Opportunity Assessment.")
+    desc = (f"For {t['owners']} in New Orleans and Jefferson Parish: get found on Google and ChatGPT, missed "
+            f"calls answered, and reviews from finished jobs. It starts with the AI Opportunity Assessment.")
     answer = t["answer"] + [
         f"It starts with the AI Opportunity Assessment, {P_ASSESS}: {ASSESS}. Questions first? Start with a free first talk, "
-        f"near you or by phone. Then it's {P_BOTH} for both, or {P_TRY} to try one assistant."]
+        f"near you or by phone. {hp.P_COST} {hp.P_BIG}"]
     qa = faq(t)
     cards = '<div class="cards">' + "".join(
-        f'<div class="card"><h3>{E(h)}</h3><p>{E(b)}</p></div>' for h, b in t["cards"]) + "</div>"
+        f'<div class="card"><h3>{E(h)}</h3><p>{E(b)}</p></div>' for h, b in t["cards"] + SHARED_CARDS) + "</div>"
     fs_n, fs_l = t["firstscreen"]
     cbp_n, cbp_l = t["cbp"]
     stats = ('<div class="stats">' +
              hp.stat(fs_n, fs_l, "autoants check, Oct 14, 2026") +
              hp.stat(cbp_n, cbp_l, "Census County Business Patterns 2023") + "</div>")
-    prices = hp.table(["What", "Price"], [
-        [f"<b>The AI Opportunity Assessment</b>: {ASSESS}. Credited toward setup if you go ahead within 60 days",
-         P_ASSESS[0].upper() + P_ASSESS[1:]],
-        ["<b>Questions first?</b> A free first talk, near you or by phone", "Free"],
-        ["<b>Get Found + AI Front Desk</b>: missed calls answered, quotes followed up, appointments lined up for "
-         "you to confirm, with reminders, reviews requested, your Google profile kept right and posted to every week, your listings kept "
-         "right, 2 new pages a month, what AI answers say about you checked every month, and your website kept up",
-         P_BOTH],
-        ["<b>Not ready? Try one</b>: one assistant on your phone (most shops start with texting back every missed "
-         "call)", P_TRY],
-        ["<b>AI Front Desk</b> alone: just the calls", P_NMJ],
-        ["<b>Get Found</b> alone: just Google and AI answers", P_GF],
-        ["<b>Pay per job</b>: AI Front Desk, paid by the job", P_PPJ],
-        ["<b>AI phone answering</b>: an AI that answers when nobody can, always says it's an AI, and texts you the "
-         "job", "Part of AI Front Desk ($750 a month + $750 setup), not a separate offer; minutes written into the agreement"],
-    ])
+    prices = hp.price_table()
     more = [f'<li><a class="in" href="{p}{t["question"][0]}">{E(t["question"][1])}</a></li>',
             f'<li><a class="in" href="{p}questions/show-up-in-chatgpt-contractor-new-orleans/">How does a New Orleans '
             'contractor get named when people ask ChatGPT for a contractor?</a></li>',
@@ -291,26 +265,20 @@ def page(slug):
     graph = [
         hp.ORG,
         {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": h1, "description": desc,
-         "inLanguage": "en-US", "datePublished": TODAY, "dateModified": TODAY,
+         "inLanguage": "en-US", "datePublished": TODAY, "dateModified": UPDATED,
          "publisher": {"@id": BASE + "/#business"}, "about": {"@id": url + "#service"},
          "breadcrumb": {"@id": url + "#breadcrumb"}},
         {"@type": "Service", "@id": url + "#service", "name": f"autoants for {t['who']}",
-         "serviceType": "Missed-call text-back, AI phone answering, quote follow-up, review requests and local search",
+         "serviceType": "Missed-call answering and text-back, quote follow-up, review requests, social media, office paperwork and local search",
          "provider": {"@id": BASE + "/#business"},
          "areaServed": [{"@type": "City", "name": "New Orleans"},
                         {"@type": "AdministrativeArea", "name": "Jefferson Parish"}],
          "audience": {"@type": "BusinessAudience", "audienceType": t["audience"]},
-         "offers": [
-             {"@type": "Offer", "name": "Get Found + AI Front Desk", "price": "1250", "priceCurrency": "USD",
-              "description": P_BOTH + ", for our first 3 shops", "url": BASE + "/prices/"},
-             {"@type": "Offer", "name": "Try one", "price": "500", "priceCurrency": "USD",
-              "description": "One assistant, $500 once, for our first 3 shops", "url": BASE + "/prices/"},
-             {"@type": "Offer", "name": "AI Opportunity Assessment", "priceSpecification": {"@type": "PriceSpecification", "minPrice": "500", "priceCurrency": "USD"},
-              "description": ASSESS[0].upper() + ASSESS[1:] + f", {P_ASSESS}", "url": BASE + "/assessment/"}]},
+         "offers": hp.price_offers()},
         {"@type": "BreadcrumbList", "@id": url + "#breadcrumb", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "autoants", "item": BASE + "/"},
             {"@type": "ListItem", "position": 2, "name": t["crumb"], "item": url}]},
-        {"@type": "FAQPage", "@id": url + "#questions", "url": url, "dateModified": TODAY, "inLanguage": "en-US",
+        {"@type": "FAQPage", "@id": url + "#questions", "url": url, "dateModified": UPDATED, "inLanguage": "en-US",
          "isPartOf": {"@id": url + "#webpage"}, "publisher": {"@id": BASE + "/#business"},
          "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
                         for q, a in qa]},
@@ -352,7 +320,7 @@ def page(slug):
   <p class="crumbs">{E(t['crumb'])} · New Orleans and Jefferson Parish</p>
   <h1>{E(h1)}</h1>
   <div class="answer">{ans}</div>
-  <p class="stamp">By autoants · checked {TODAY_WORDS} · prices for our first 3 shops</p>
+  <p class="stamp">By autoants · checked {TODAY_WORDS} · prices checked {UPDATED_WORDS}</p>
   <p>{btn}</p>
 
   <h2>What we do for {E(t['who'])}</h2>
@@ -365,13 +333,10 @@ def page(slug):
   <p>What the records can't tell you is how many calls <i>your</i> shop misses, and when. So before we start, we count one real week of your own calls, nights and weekends included, and show you the same numbers every month after.</p>
 
   <h2>What it costs</h2>
-  <p>Most shops need both, so that's where we start. Prices as on {hp.link(p, "prices/", "autoants.com/prices")}, checked {TODAY_WORDS}.</p>
+  <p>The assessment picks which one comes first: the one costing you the most. Prices as on {hp.link(p, "prices/", "autoants.com/prices")}, checked {UPDATED_WORDS}.</p>
   {prices}
   <ul>
-    <li>You own everything: your accounts, pages and customer list.</li>
-    <li>No 12-month contract: three months, then month to month. Cancel by email.</li><li>Try one counts toward setup if you upgrade within 30 days. Pay for a year up front and setup is free.</li>
-    <li>We don't promise results. We count your calls and jobs before and after, and show you every month.</li>
-    <li>Prices shown are for our first 3 shops on each, for owner-run businesses; bigger or multi-location operations are quoted by size. Texts and phone minutes run on your own account, billed to you directly.</li>
+    {hp.PRICE_TERMS}
   </ul>
 
   <h2>What we never do</h2>

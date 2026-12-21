@@ -8,7 +8,7 @@ I'm Lane Davis II, an AI consultant in New Orleans and the founder of autoants. 
 
 **[Lane Davis II](https://autoants.com/about-lane/)** Founder, autoants [(504) 499-1194](tel:+15044991194)
 
-From $500, based on the size of your business, credited toward setup if you go ahead within 60 days. Not sure yet? [Take the 2-minute readiness check.](https://autoants.com/readiness/)
+$500 for companies under 20 people, and it comes off your setup if you go ahead within 60 days. Larger companies get a quote. Not sure yet? [Take the 2-minute readiness check.](https://autoants.com/readiness/)
 
 ## How we work together
 
@@ -21,11 +21,11 @@ You can stop after the report; it's yours to keep.
 ## What it costs
 
 - **First talk**: Free. Near your business, or 15 minutes by phone, before you pay anything.
-- **Assessment**: The AI Opportunity Assessment, from $500, based on the size of your business, credited toward setup if you go ahead within 60 days.
-- **Setup**: Quoted as a flat price before anything starts. Never hourly.
-- **Monthly**: If you want me to run it: Get Found or AI Front Desk is $750 a month plus setup, and both together are $1,250 a month. Published prices are for owner-run businesses, for our first 3 shops on each.
+- **Assessment**: The AI Opportunity Assessment, $500 for companies under 20 people. It comes off your setup if you go ahead within 60 days. Larger companies get a quote.
+- **Setup**: One month's price of whatever you pick. Free if you pay for a year up front.
+- **Monthly**: For companies under 20 people: Get Found, Social Media or AI Back Office is $750 a month, and AI Front Desk is $500. If you pick more than one, the prices add up. With 20 people or more, [request a quote](https://autoants.com/?interest=A%20quote#contact).
 
-[Every price on one page](https://autoants.com/prices/)
+[See prices](https://autoants.com/prices/)
 
 ## What does an AI consultant do?
 
@@ -33,9 +33,9 @@ An AI consultant works out where AI belongs in a business, sets it up and keeps 
 
 - **Who**: Lane Davis II, founder of autoants (AutoAnts LLC). One person, start to finish.
 - **Where**: New Orleans, Metairie, Kenner and the rest of Orleans and Jefferson parishes. In person or by phone.
-- **Starts with**: The [AI Opportunity Assessment](https://autoants.com/assessment/?ref=ai-consultant-page), from $500, based on the size of your business.
+- **Starts with**: The [AI Opportunity Assessment](https://autoants.com/assessment/?ref=ai-consultant-page), $500 for companies under 20 people. Larger companies get a quote.
 - **You get**: A one-on-one interview (in person or over Zoom), a bound, printed report, a 30-minute walkthrough and a 90-day re-check.
-- **After that**: Anything I set up is quoted as a flat price first. Nothing starts without your OK. Never hourly.
+- **After that**: I handle what you pick, every month: getting found, social media, the front desk or the back office. Nothing starts without your OK.
 - **Contact**: [(504) 499-1194](tel:+15044991194) · [hello@autoants.com](mailto:hello@autoants.com)
 
 ## What the report gives you
@@ -56,12 +56,11 @@ Pages from a sample report for a made-up HVAC company. Every name and number in 
 
 ## The four-week rollout
 
-The report ends with a plan for your first four weeks: one job a week. Week 1 is the fix the report names first. If that fix is the riskiest one (it touches money or customer records), week 1 is the safest job worth doing instead, and the report says why. Each week names four things:
+The report ends with a plan for your first four weeks: one change a week. Week 1 is the fix the report names first. If that fix is the riskiest one (it touches money or customer records), week 1 is the safest change worth doing instead, and the report says why. Each week names three things:
 
-- **The one job.**
+- **The one change.**
 - **Who approves it:** you, or your office manager for back-office work.
 - **What gets measured,** against today's number, read the same way each week.
-- **Its flat price,** as a line item.
 
 The weeks are an order of work, not deadlines. A week starts once the week before is working and you've approved it.
 
@@ -83,15 +82,15 @@ In Metairie, Kenner or elsewhere in Jefferson Parish? [AI consultant in Metairie
 
 **How much do AI consultants charge?**
 
-Every consultant prices differently. Mine starts with the AI Opportunity Assessment: it starts at $500, based on the size of your business, quoted as one flat price in writing first and credited toward setup if you go ahead within 60 days. If you want me to run what the report points to, Get Found or AI Front Desk is $750 a month plus setup, and both together are $1,250 a month. Anything else is quoted as a flat price, never hourly. Every price is on [one page](https://autoants.com/prices/).
+Every consultant prices differently. Mine starts with the AI Opportunity Assessment, $500 for companies under 20 people, and it comes off your setup if you go ahead within 60 days. After that, Get Found, Social Media and AI Back Office are $750 a month each, and AI Front Desk is $500. Setup is one month's price of whatever you pick. With 20 people or more, you get a quote: one flat monthly price in writing, based on your size. [See prices](https://autoants.com/prices/).
 
 **What can AI do for my business?**
 
-Take on work that repeats. AI can answer the calls and texts you can't get to, follow up quotes, send reminders, draft review replies, check supplier bills against what you agreed to pay, and put your weekly numbers on one page. It shouldn't make promises to customers or send money without a person's OK. Which of these is worth doing first depends on how your business runs, and that's what the assessment works out.
+Take on work that repeats. AI can answer the calls you can't get to, follow up quotes, send reminders, draft review replies, check supplier bills against what you agreed to pay, and put your weekly numbers on one page. It shouldn't make promises to customers or send money without a person's OK. Which of these is worth doing first depends on how your business runs, and that's what the assessment works out.
 
 **Is my business too small for this?**
 
-Not if your phone rings with work and someone keeps the office moving. If your numbers are small, the report says so and points you to the smaller option. It never sells you a fix you don't need.
+Not if your phone rings with work and someone keeps the office moving. If your numbers are small, the report says so. It never sells you a fix you don't need.
 
 **Will AI replace my staff?**
 

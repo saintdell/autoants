@@ -296,7 +296,7 @@ def page():
   </section>
   <section>
     <div class="assess-note"><b>Not sure what you need?</b> Start with a free 15-minute call, or <a href="index.html#assessment">the assessment</a>
-      (from $500, by company size, credited toward setup, any remainder to the first month): a written report on what to automate first, and what each fix is worth.</div>
+      ($500 for companies under 20 people; larger companies get a quote): a written report on what to automate first, and what each fix is worth.</div>
   </section>
   <section>
     <h2>How it works</h2>
@@ -329,6 +329,9 @@ def make_pdf():
 
 
 if __name__ == "__main__":
+    # who-we-help.html has been edited by hand since this last ran (sections, prices, the 2026-12-21 offer), and this file
+    # still holds the old wording and prices. Bring page() up to date with the live page before letting it write again.
+    sys.exit("Stopped: who-we-help.html is now edited by hand. Running this would bring old prices back.")
     open(os.path.join(SITE, "who-we-help.html"), "w").write(page())
     make_pdf()
     print("who-we-help.html, brand/print/brochure/autoants-brochure.pdf")

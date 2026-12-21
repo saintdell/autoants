@@ -25,7 +25,7 @@
     <a class="ghost" href="../services.html">Services</a>
     <a class="ghost" href="mailto:hello@autoants.com">Email us</a>
   </nav>
-  <p class="draft" id="draft-banner" hidden><b>Draft preview.</b> <span id="draft-count"></span> The Pay buttons point at placeholders and won't take a payment.</p>
+  <p class="draft" id="draft-banner" hidden><b>Draft preview.</b> <span id="draft-count"></span> The Pay button points at a placeholder and won't take a payment.</p>
 
   <main id="main">
   <header class="hero">
@@ -33,14 +33,14 @@
     <h1>Pay <em>autoants</em></h1>
     <p class="sub">Two ways to pay. Either way, checkout runs on Stripe, our payment processor. Your card details go to Stripe, never to autoants.com, and we never see them.</p>
     <div class="paths">
-      <a class="path" href="#invoice"><span class="n">01</span><span class="t">Pay an invoice or quote</span><span class="d">We sent you a custom quote or an invoice by email.</span></a>
-      <a class="path" href="#plans"><span class="n">02</span><span class="t">Start a plan</span><span class="d">The assessment, Try one, or a monthly plan.</span></a>
+      <a class="path" href="#invoice"><span class="n">01</span><span class="t">Pay an invoice</span><span class="d">Setup, monthly plans, a website or custom work. We email you the invoice.</span></a>
+      <a class="path" href="#plans"><span class="n">02</span><span class="t">Pay for the assessment</span><span class="d">The AI Opportunity Assessment, for companies under 20 people.</span></a>
     </div>
   </header>
 
   <section id="invoice" aria-labelledby="invoice-h">
-    <h2 class="sec" id="invoice-h">Pay an invoice or quote</h2>
-    <p class="sec-lede">Custom work, bigger projects and anything we quoted for you by hand gets its own invoice. You pay it on a page Stripe hosts, not on this one.</p>
+    <h2 class="sec" id="invoice-h">Pay an invoice</h2>
+    <p class="sec-lede">Monthly plans start with a written quote. Once you say yes, the invoice comes by email, and each month&rsquo;s invoice comes the same way. You pay it on a page Stripe hosts, not on this one.</p>
     <ol class="steps">
       <li><b>Find our email</b>The invoice comes from Stripe on behalf of AutoAnts LLC, with the amount, what it covers and the due date.</li>
       <li><b>Open "Pay this invoice"</b>The page that opens is on <span style="font-family:var(--mono)">invoice.stripe.com</span>. Pay by card, or by bank transfer if the invoice offers it.</li>
@@ -50,8 +50,8 @@
   </section>
 
   <section id="plans" aria-labelledby="plans-h">
-    <h2 class="sec" id="plans-h">Start a plan</h2>
-    <p class="sec-lede">The same prices as on our <a href="../services.html">services page</a>. Pick one, read the agreement, and pay on Stripe's checkout.</p>
+    <h2 class="sec" id="plans-h">Pay for the assessment</h2>
+    <p class="sec-lede">For companies under 20 people. Read the agreement, tick the box, and pay on Stripe's checkout. Larger companies get <a href="/?interest=A%20quote#contact">a quote</a> and an invoice.</p>
 
     <div class="gate" id="gate">
       <label class="check" for="agree">
@@ -59,23 +59,19 @@
         <span>I've read and agree to the <a href="../terms/" target="_blank" rel="noopener">autoants service agreement<span class="sr"> (opens in a new tab)</span></a></span>
       </label>
       <ul class="terms-lines" id="gate-terms">
-        <li><b>Getting started:</b> once you say go and send us what we need, we start the work and tell you the go-live date in writing (for anything that texts, the carriers&rsquo; approval comes first).</li>
-        <li><b>Monthly plans:</b> billed in advance on the same day each month. Cancel any time after the first three months, effective the end of the paid month.</li>
-        <li><b>Setup fees</b> are due when you say go.</li>
+        <li><b>Getting started:</b> once you&rsquo;ve paid, we set the time for your interview.</li>
+        <li><b>Nothing else is charged.</b> A monthly plan is quoted separately, in writing, if you want one after the report.</li>
       </ul>
-      <p class="gate-status" id="gate-status" role="status" aria-live="polite">The Pay buttons stay off until you tick the box.</p>
-      <noscript><p class="gate-status">The Pay buttons need JavaScript. Email hello@autoants.com and we'll send you a payment link instead.</p></noscript>
+      <p class="gate-status" id="gate-status" role="status" aria-live="polite">The Pay button stays off until you tick the box.</p>
+      <noscript><p class="gate-status">The Pay button needs JavaScript. Email hello@autoants.com and we'll send you a payment link instead.</p></noscript>
     </div>
 
-    <p class="founding"><b>Prices for our first 3 shops.</b> These prices are for our first 3 shops on each plan, and yours stays the same for your first 12 months of service. What follows is on <a href="/prices/#details">the prices page</a>.</p>
-
-    <h3 class="group-title">Start here</h3>
     <div class="offers">
       <article class="offer" aria-labelledby="o-assessment">
         <p class="tag">One-time</p>
         <h3 id="o-assessment">The AI Opportunity Assessment</h3>
-        <div class="price">$500 <small>if that's the price I quoted you</small></div>
-        <div class="today">Due today: <b>$500</b>. The price depends on the size of your business. If I quoted you a different one, I'll send an invoice for it. <a href="/?interest=AI%20Opportunity%20Assessment#contact">No quote yet? Ask for your flat price.</a></div>
+        <div class="price">$500 <small>once</small></div>
+        <div class="today">Due today: <b>$500</b>. For companies under 20 people. <a href="/?interest=A%20quote#contact">20 or more? Request a quote.</a></div>
         <ul>
           <li>A one-on-one interview, in person or over Zoom, about how your business runs, from the first call to getting paid</li>
           <li>A bound, printed report with its own report number: what to fix first, and what to leave alone</li>
@@ -83,74 +79,13 @@
           <li>Quick wins and ready-made AI tools, set up by me</li>
           <li>Yours to keep, either way.</li>
         </ul>
-        <p class="note"><b>Credited toward your setup</b> if you continue within 60 days. When you do, we send the setup as an invoice with the $500 taken off, and if your setup is less than $500, the rest comes off your first month. Don't use the buttons below for it.</p>
+        <p class="note"><b>It comes off your setup</b> if you go ahead within 60 days. We take the $500 off your setup invoice.</p>
         <a class="pay" data-offer="assessment" href="#gate" aria-disabled="true"><span class="lbl">Pay $500</span><span class="sr"> for the assessment</span> <span class="lock" aria-hidden="true">tick the agreement box first</span></a>
       </article>
-
-      <article class="offer" aria-labelledby="o-golive">
-        <p class="tag">One-time</p>
-        <h3 id="o-golive">Try one</h3>
-        <div class="price">$500 <small>once</small></div>
-        <div class="today">Due today: <b>$500</b></div>
-        <p class="d">One assistant on your phone. $500 once. Most shops start with texting back every missed call.</p>
-        <ul>
-          <li>Or pick another: website-form answers, booking and reminders, the review ask, service-due or invoice reminders, or a &ldquo;book now&rdquo; box on your site</li>
-          <li>Texts run on your own phone-and-text account (Twilio)</li>
-          <li>Price for our first 3 shops</li>
-        </ul>
-        <a class="pay" data-offer="go_live" href="#gate" aria-disabled="true"><span class="lbl">Pay $500</span><span class="sr"> for Try one</span> <span class="lock" aria-hidden="true">tick the agreement box first</span></a>
-      </article>
     </div>
 
-    <h3 class="group-title">Monthly plans</h3>
-    <div class="offers">
-      <article class="offer feat" aria-labelledby="o-growth">
-        <p class="tag">Monthly · most shops</p>
-        <h3 id="o-growth">Get Found + AI Front Desk</h3>
-        <div class="price">$1,250<small> a month + $1,250 setup</small></div>
-        <div class="today">Due today: <b>$2,500</b> ($1,250 setup + first month). Then $1,250 a month.</div>
-        <p class="d">We get you found on Google and answer the calls you miss.</p>
-        <ul>
-          <li>Missed calls answered, quotes followed up, appointments lined up for you to confirm, with reminders, reviews requested</li>
-          <li>Your Google profile kept right and posted to every week, your listings kept right, 2 new pages a month</li>
-          <li>What AI answers say about you, checked every month</li>
-          <li>Review replies drafted; your website kept up</li>
-          <li>A monthly market pack: permit share, jobs coming due, neighborhood pages, competitor watch</li>
-        </ul>
-        <p class="note">Price for our first 3 shops: $250 a month less than the two bought one at a time.</p>
-        <a class="pay" data-offer="growth" href="#gate" aria-disabled="true"><span class="lbl">Start: $2,500 today</span><span class="sr"> for Get Found + AI Front Desk</span> <span class="lock" aria-hidden="true">tick the agreement box first</span></a>
-      </article>
-
-      <article class="offer" aria-labelledby="o-om">
-        <p class="tag">Monthly · one fix</p>
-        <h3 id="o-om">AI Front Desk</h3>
-        <div class="price">$750<small> a month + $750 setup</small></div>
-        <div class="today">Due today: <b>$1,500</b> ($750 setup + first month). Then $750 a month.</div>
-        <p class="d">Just the calls: missed calls answered, quotes followed up, appointments lined up for you to confirm, with reminders, reviews requested, Facebook and Instagram messages answered, plus a &ldquo;book now&rdquo; box on your site.</p>
-        <p class="note">Price for our first 3 shops. Paying per job instead ($250 a month + $25 a job, never more than $750)? We send that as an invoice.</p>
-        <a class="pay" data-offer="office_manager" href="#gate" aria-disabled="true"><span class="lbl">Start: $1,500 today</span><span class="sr"> for AI Front Desk</span> <span class="lock" aria-hidden="true">tick the agreement box first</span></a>
-      </article>
-
-      <article class="offer" aria-labelledby="o-found">
-        <p class="tag">Monthly · one fix</p>
-        <h3 id="o-found">Get Found</h3>
-        <div class="price">$750<small> a month + $500 setup</small></div>
-        <div class="today">Due today: <b>$1,250</b> ($500 setup + first month). Then $750 a month.</div>
-        <p class="d">Just Google: your Google profile kept right and posted to every week, your listings kept right, 2 new pages a month, what AI answers say about you checked every month, review replies drafted, and your website kept up.</p>
-        <p class="note">Price for our first 3 shops.</p>
-        <a class="pay" data-offer="search_plan" href="#gate" aria-disabled="true"><span class="lbl">Start: $1,250 today</span><span class="sr"> for Get Found</span> <span class="lock" aria-hidden="true">tick the agreement box first</span></a>
-      </article>
-
-      <article class="offer" aria-labelledby="o-pro">
-        <p class="tag">Monthly · with the add-on</p>
-        <h3 id="o-pro">Both, plus Social Media</h3>
-        <div class="price">$2,500<small> a month + $1,750 setup</small></div>
-        <div class="today">Due today: <b>$4,250</b> ($1,750 setup + first month). Then $2,500 a month.</div>
-        <p class="d">Get Found + AI Front Desk, plus social and marketing: weekly posts and short videos from your own photos, news and offers, postcards to the neighbors ($1.30 a card), door hangers around every job, postcards to past customers, and New Owner Week: offers to people who just bought a house near you.</p>
-        <p class="note">Price for our first 3 shops.</p>
-        <a class="pay" data-offer="pro" href="#gate" aria-disabled="true"><span class="lbl">Start: $4,250 today</span><span class="sr"> for both, plus Social Media</span> <span class="lock" aria-hidden="true">tick the agreement box first</span></a>
-      </article>
-    </div>
+    <h3 class="group-title" id="monthly">Monthly plans</h3>
+    <p>There&rsquo;s nothing to buy on this page. Tell us which of the four you want. You get the price in writing, and the invoice comes after you say yes. <a href="/prices/">See prices</a>, or <a href="/contact/">get in touch</a>.</p>
   </section>
   </main>
 
@@ -187,10 +122,10 @@
       }
     });
     if (!announce) return;
-    if (!agreed) setStatus('The Pay buttons stay off until you tick the box.', false);
-    else if (loadFailed) setStatus('The payment links did not load. Email hello@autoants.com and we will send one.', false);
-    else if (!links) setStatus('Loading the payment links...', false);
-    else setStatus('Thanks. The Pay buttons are on.', true);
+    if (!agreed) setStatus('The Pay button stays off until you tick the box.', false);
+    else if (loadFailed) setStatus('The payment link did not load. Email hello@autoants.com and we will send one.', false);
+    else if (!links) setStatus('Loading the payment link...', false);
+    else setStatus('Thanks. The Pay button is on.', true);
   }
 
   buttons.forEach(function (a) {

@@ -1,16 +1,7 @@
 {
-  "_readme": "The only place payment links live. Paste each Stripe Payment Link (https://buy.stripe.com/...) over its REPLACE_ placeholder, then run: python3 pay/check_links.py. It fails while any REPLACE_ remains. Setup steps: tle-main/docs/launch/stripe-setup.md",
+  "_readme": "The only place payment links live. Since 2026-12-21 only the AI Opportunity Assessment is paid on the page; monthly plans, setup and websites are invoiced after a written quote. A placeholder starts with REPLACE_. Run python3 pay/check_links.py after any change. Setup steps: tle-main/docs/launch/stripe-setup.md",
   "offers": {
-    "assessment": "https://buy.stripe.com/aFa5kD7xa6U80IxaORaIM01",
-    "go_live": "https://buy.stripe.com/00w3cvg3G92gfDr5uxaIM02",
-    "office_manager": "https://buy.stripe.com/dRmeVd8BediwfDrg9baIM03",
-    "growth": "https://buy.stripe.com/6oUeVdcRu2DS9f37CFaIM0c",
-    "pro": "https://buy.stripe.com/00w9AT4kY4M00Ixe13aIM0d",
-    "search_plan": "https://buy.stripe.com/dRmbJ1dVycesbnbcWZaIM0b",
-    "site_care": "https://buy.stripe.com/28EdR9cRu6U876V9KNaIM05",
-    "social_engine": "https://buy.stripe.com/9B614n3gU7Yc9f36yBaIM06",
-    "shorts_addon": "https://buy.stripe.com/5kQ00jdVy2DSaj78GJaIM07",
-    "explainer": "https://buy.stripe.com/aFa6oHbNq1zO0Ix2ilaIM08"
+    "assessment": "https://buy.stripe.com/aFa5kD7xa6U80IxaORaIM01"
   },
   "kickoff_call": "https://calendar.app.google/uWt1jq9C2fYNE8X38"
 }

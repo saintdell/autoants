@@ -3,11 +3,11 @@
 
     python3 brand/pages/ai_readable.py            # build everything, then run the checks
     python3 brand/pages/ai_readable.py --check    # checks only; writes nothing; exit 1 on a problem
-    OFFER_MAP=/path/to/offer-map.md python3 brand/pages/ai_readable.py   # also check prices against the offer map
 
 Where things come from (edit these, never the outputs):
-  brand/pages/site_facts.json    name, founder, contact, hours, service area, prices and terms. The prices use the
-                                 offer map's "Say it this way" wording and must match /prices/ word for word.
+  brand/pages/site_facts.json    name, founder, contact, hours, service area, the one offer (assessment, monthly plan, the
+                                 four things) and terms. The offer is tle-main docs/playbooks/price-sheet-2027.md and
+                                 must match /prices/ word for word.
   brand/pages/llms_sections.md   the page lists at the end of llms.txt (key pages, HVAC and trade pages, answer pages,
                                  the New Orleans guide). The guide's draft list (nola/guide-llms.draft.txt) goes here.
   each HTML page                 its markdown twin (page.md or page/index.md) is converted from the page itself, so the
@@ -30,14 +30,17 @@ F = json.load(open(os.path.join(HERE, "site_facts.json")))
 TWINS = [
     ("index.html", "index.md", "body", {"transform", "build", "roi", "contact"},
      {"dispatch", "mbar", "final", "nl-form", "o3-top", "thumb", "live-dot"},
-     ("Home", "what autoants does, the assistants, how it works, the two ways to start, and owners' first questions")),
+     ("Home", "what autoants does, how it works, the monthly prices, and owners' first questions")),
     ("assessment/index.html", "assessment/index.md", "main", set(), set(),
      ("The AI Opportunity Assessment", "the main offer: a one-on-one interview, in person or over Zoom, and a bound, printed report, what's in it, "
       "what it costs and the free first step before it")),
     ("prices/index.html", "prices/index.md", "main", set(), set(),
-     ("Prices", "every price, the fine print and the other options")),
+     ("Prices", "the assessment, the monthly prices and the terms")),
     ("services.html", "services.md", "body", set(), {"noprint"},
-     ("What we do", "Get Found, AI Front Desk and Social Media, and what each includes")),
+     ("What we do", "the assessment, then Get Found, Social Media, AI Front Desk and AI Back Office, and what each includes")),
+    ("plan-reading/index.html", "plan-reading/index.md", "main", set(), set(),
+     ("Bids and plans, for contractors who bid", "public bids in your trade watched, and the plan sets you send read: room measurements, what doesn't match and questions "
+      "for the general contractor; part of AI Back Office, for flooring, ceiling and painting contractors")),
     ("who-we-help.html", "who-we-help.md", "body", {"permits-pulled"}, {"printonly", "cta", "noprint"},
      ("Who we help", "every kind of local business we help, and what we automate for each")),
     ("about-lane/index.html", "about-lane/index.md", "main", set(), set(),
@@ -53,9 +56,9 @@ TWINS = [
      ("For business buyers", "the AI upside review before you close and the 100-day plan after, for buyers of home-service companies")),
     ("larger-companies/index.html", "larger-companies/index.md", "main", set(), set(),
      ("For larger companies", "AI consulting for larger companies and multi-location operations: the assessment scoped to the company, "
-      "Operations Math, custom builds quoted flat, back-office work for companies with an accounting or office staff "
-      "(supplier bills, payment reminders, insurance certificates and paperwork, software bills) and custom AI "
-      "assistants, inside the systems they already run")),
+      "then Lane in charge of AI for the whole company, back-office work for companies with an accounting or office staff "
+      "(supplier bills, payment reminders, insurance certificates and paperwork, software bills), "
+      "inside the systems they already run")),
     ("ai-consultant-new-orleans/index.html", "ai-consultant-new-orleans/index.md", "main", set(), set(),
      ("AI consultant in New Orleans", "who Lane Davis II is, what an AI consultant does for a small business, how the "
       "AI Opportunity Assessment works and what it costs")),
@@ -467,21 +470,24 @@ def amount(price):
     return m.group(0)[1:].replace(",", "") if m else None
 
 
+FOUR_NAMES = ", ".join(c["name"] for c in F["four"][:-1]) + " or " + F["four"][-1]["name"]
+
+
 def facts_schema():
     a = F["assessment"]
     offers = [{"@type": "Offer", "name": a["name"],
-               "priceSpecification": {"@type": "PriceSpecification", "minPrice": amount(a["price"]), "priceCurrency": "USD"},
-               "description": a["what"], "url": a["url"]},
+               "price": amount(a["price"]), "priceCurrency": "USD",
+               "description": f"{a['price'][0].upper() + a['price'][1:]}. {a['what']}", "url": a["url"]},
               {"@type": "Offer", "name": "Free first step: coffee or lunch, or a 15-minute call", "price": "0",
                "priceCurrency": "USD", "description": F["free_first"], "url": BASE + "book/"}]
-    for c in F["choices"]:
-        name = c["name"].replace("Not ready? ", "")
-        o = {"@type": "Offer", "name": name, "description": c["price"], "priceCurrency": "USD",
-             "price": amount(c["price"]), "url": BASE + "prices/"}
-        if "a month" in c["price"]:
-            o["priceSpecification"] = {"@type": "UnitPriceSpecification", "price": amount(c["price"]),
-                                       "priceCurrency": "USD", "unitText": "month"}
-        offers.append(o)
+    for name, price in [(c["name"], c["price"]) for c in F["four"]]:
+        offers.append({"@type": "Offer", "name": name, "priceCurrency": "USD", "price": amount(price), "url": BASE + "prices/",
+                       "description": f"{price} for companies under 20 people. {F['monthly']['setup']}",
+                       "priceSpecification": {"@type": "UnitPriceSpecification", "price": amount(price),
+                                              "priceCurrency": "USD", "unitText": "month"}})
+    w = F["website"]
+    offers.append({"@type": "Offer", "name": w["name"], "priceCurrency": "USD", "price": amount(w["price"]),
+                   "description": w["what"], "url": BASE + "prices/"})
     return {
         "@context": "https://schema.org",
         "@type": "ProfessionalService",
@@ -508,9 +514,8 @@ def facts_schema():
 
 def build_facts():
     li = lambda items: "\n".join(f"      <li>{E(x)}</li>" for x in items)
-    ch = "\n".join(f'      <li><b>{E(c["name"])}:</b> {E(c["price"])}. {E(c["what"])}</li>' for c in F["choices"])
-    # ai_price: what AI readers are told when it differs from the /prices/ line (Ops Math: MESSAGE.md §3, 2026-12-01)
-    oth = "\n".join(f'      <li><b>{E(c["name"])}:</b> {E(c.get("ai_price", c["price"]))}.</li>' for c in F["other_options"])
+    four = "\n".join(f'      <li><b>{E(c["name"])}, {E(c["price"])}:</b> {E(c["what"])}</li>' for c in F["four"])
+    w, m, o = F["website"], F["monthly"], F["officer"]
     a = F["assessment"]
     body = f"""    <p class="eyebrow">Facts</p>
     <h1>autoants, the facts</h1>
@@ -554,18 +559,18 @@ def build_facts():
     <h2>Prices, in short</h2>
     <p>Start here: <b>{E(a['name'])}</b>, {E(lower1(a['price']))}. {E(a['what'])} <a href="/assessment/">autoants.com/assessment</a></p>
     <p>Free first step: {E(lower1(F['free_first']))}</p>
-    <p>What the assessment can lead to:</p>
+    <p>Then we handle these every month, starting with one. The prices are for companies under 20 people:</p>
     <ul>
-{ch}
+{four}
     </ul>
-    <p>Other options, when the owner asks or the assessment points to one:</p>
+    <p>Start with one and add another when you&rsquo;re ready. The prices just add up. {E(m['setup'])}</p>
+    <p><b>{E(w['name'])}:</b> {E(w['price'])}. {E(w['what'])}</p>
+    <p><b>{E(o['who'])}:</b> {E(o['what'])} <a href="/fractional-ai-officer/">What an AI officer does</a>.</p>
+    <p>{E(F['separate'])}</p>
     <ul>
-{oth}
+{li(F['terms'])}
     </ul>
-    <p>{E(F['first_3_note'])} Every price, with what each includes: <a href="/prices/">autoants.com/prices</a>.</p>
-    <ul>
-{li(F['terms'][:3])}
-    </ul>
+    <p>The price page: <a href="/prices/">autoants.com/prices</a>.</p>
 
     <h2>The rules we keep</h2>
     <ul>
@@ -608,7 +613,7 @@ def build_book():
     </ul>
 
     <h2>Or a 15-minute call (also free)</h2>
-    <p>If coffee or lunch doesn't fit your week: 15 minutes on the phone, before you pay anything. Ask what you want about AI and your business, and Lane gives you a plain first read, including whether the assessment is worth it for you, or whether one fix is enough.</p>
+    <p>If coffee or lunch doesn't fit your week: 15 minutes on the phone, before you pay anything. Ask what you want about AI and your business, and Lane gives you a plain first read, including whether the assessment is worth it for you.</p>
     <ul>
       <li><b>Email:</b> <a href="{E(call15)}">{F['email']}</a>, subject &ldquo;15-minute call&rdquo;. Include your business name, your town and a number to call you back.</li>
       <li><b>Call:</b> <a href="tel:{F['phone_e164']}">{F['phone']}</a>, {E(F['hours'])}.</li>
@@ -619,7 +624,7 @@ def build_book():
     <ol>
       <li>The free first step, if you want one (coffee or lunch, or the 15-minute call): is the assessment worth it for your business? You talk with Lane Davis II, the founder, a person.</li>
       <li>The assessment: a one-on-one interview, in person or over Zoom, then a bound, printed report and a walkthrough. Yours to keep, either way.</li>
-      <li>autoants sets up what the report recommends. The report can point to {E(F['choices'][0]['name'])}, {E(F['choices'][0]['price'])}. What you pay for the assessment counts toward setup within 60 days. <a href="/prices/">Every price</a>.</li>
+      <li>autoants sets up what the report recommends. For companies under 20 people, {E(F['monthly']['price'])}. Larger companies get a quote. What you pay for the assessment comes off your setup if you go ahead within 60 days. <a href="/prices/">Prices</a>.</li>
     </ol>
     <p>Nothing is charged until you see the price in writing. We don't promise calls, rankings or jobs.</p>
 
@@ -643,22 +648,16 @@ def build_llms():
          f"- In one breath: \"{F['one_breath']}\"",
          f"- Start here: {a['name']}, {lower1(a['price'])}. {a['what']} {a['url']}",
          f"- Free first step: {F['free_first']}",
-         "- What the assessment can lead to (published prices for owner-run businesses; larger and "
-         "multi-location companies are quoted after the assessment: https://autoants.com/larger-companies/; full list: "
+         "- Then autoants handles these every month, starting with one (prices for companies under 20 people: "
          "https://autoants.com/prices/):"]
-    for i, c in enumerate(F["choices"], 1):
-        L.append(f"  {i}. {c['name']}: {c['price']}. {c['what']}")
-    L.append("- Other options, offered when the owner asks or the assessment points to one:")
-    for c in F["other_options"]:
-        extra = f" ({c['url']})" if c.get("url") else ""
-        price = c.get("ai_price", c["price"])
-        L.append(f"  - {c['name']}{extra}: {price[0].upper() + price[1:]}. {c['what']}")
-    L.append(f"- The offer, simply: \"{F['owner_sentence']}\"")
-    # after-founding price pairs are said on /prices/ only (tle-main docs/brand/MESSAGE.md §4, 2026-12-01)
-    L += [f"- {F['both_saving']}", f"- {F['first_3_note']}",
-          "- On every monthly plan: " + " ".join(F["terms"]), "",
-          "## The assistants (\"Ants\")", f"- {F['ants_note']}"]
-    L += [f"- {a}: {b}" for a, b in F["ants"]]
+    L += [f"  - {c['name']}, {c['price']}: {c['what']}" for c in F["four"]]
+    w, m, o = F["website"], F["monthly"], F["officer"]
+    L += [f"- Start with one and add another later. The prices just add up. {m['setup']}",
+          f"- {w['name']}: {w['price']}. {w['what']}",
+          f"- {o['who']}: {o['what']} {o['url']}",
+          f"- {F['separate']}",
+          f"- The offer, simply: \"{F['owner_sentence']}\"",
+          "- On every monthly plan: " + " ".join(F["terms"])]
     L += ["", "## How it works", F["how_it_works"][0]] + [f"{i}. {s}" for i, s in enumerate(F["how_it_works"][1:], 1)]   # the free talk, then the three steps
     L += ["", "## Who it's for"] + [f"- {s}" for s in F["who_for"]] + [f"- Details: {F['who_for_url']}",
                                                                      f"- Larger and multi-location companies: {F['larger_url']}",
@@ -694,7 +693,7 @@ def build_llms():
 
 def build_sitemap(s):
     today = datetime.date.today().isoformat()
-    for path, pri in (("facts/", "0.6"), ("book/", "0.7"), ("larger-companies/", "0.7")):
+    for path, pri in (("facts/", "0.6"), ("book/", "0.7"), ("larger-companies/", "0.7"), ("plan-reading/", "0.6")):
         loc = f"<loc>{BASE}{path}</loc>"
         if loc not in s:
             s = s.replace("</urlset>", f"  <url>{loc}<lastmod>{today}</lastmod><priority>{pri}</priority></url>\n</urlset>")
@@ -710,6 +709,10 @@ def visible_text(src):
 
 
 NEW = set()
+
+OUR_PRICES = {"llms.txt", "facts/index.md", "book/index.md", "prices/index.md", "services.md", "ai/index.md", "assessment/index.md",
+              "plan-reading/index.md", "larger-companies/index.md", "ai-consultant-new-orleans/index.md",
+              "ai-consultant-metairie/index.md", "buyers/index.md", "who-we-help.md", "index.md"}
 
 
 def target_exists(url):
@@ -727,32 +730,21 @@ def check(outputs):
     errs, warns = [], []
     NEW.update(outputs)
     prices_txt = visible_text(open(os.path.join(SITE, "prices/index.html"), encoding="utf-8").read())
-    for c in [F["assessment"]] + F["choices"] + F["other_options"]:
-        if norm(c["price"]) not in prices_txt:
-            errs.append(f"/prices/ does not say {c['name']!r} = {c['price']!r}")
-    for s in F["after_first_3_check"] + F["terms_check"] + [F["first_3_note"], F["both_saving"]]:
-        if norm(s) not in prices_txt:
-            errs.append(f"/prices/ does not say {s!r}")
-    # ...and only /prices/ says the after-founding pairs (MESSAGE.md §4): not llms.txt, /facts/, /book/ or any twin,
-    # /ai/ included (its twin is converted from the page, so a pair on the page shows up here too)
+    for x in [F["assessment"]["price_check"], F["monthly"]["price_check"], F["website"]["price_check"]] + F["terms_check"]:
+        if norm(x) not in prices_txt:
+            errs.append(f"/prices/ does not say {x!r}")
+    # One offer everywhere: no retired name or price, and on the pages that state our prices no dollar amount but ours.
+    # A price for 20 or more people is never published, so any other amount there is a mistake.
     for rel, text in outputs.items():
-        if rel.startswith("prices/"):
-            continue
-        for s in F["after_first_3_check"]:
-            if norm(s) in norm(text):
-                errs.append(f"{rel}: says the after-founding price {s!r}; that belongs on /prices/ only")
-        if re.search(r"\(then \$\d|\bafter the first 3 shops\b", norm(text), re.I):
-            errs.append(f"{rel}: has an after-founding price pair; that belongs on /prices/ only")
-    om = os.environ.get("OFFER_MAP")
-    if om:
-        omt = norm(open(om, encoding="utf-8").read()).lower()
-        for c in [F["assessment"]] + F["choices"] + F["other_options"]:
-            for s in c["offer_map"]:
-                if norm(s).lower() not in omt:
-                    errs.append(f"offer map does not say {s!r} ({c['name']})")
-        for s in F["terms_offer_map"]:
-            if norm(s).lower() not in omt:
-                errs.append(f"offer map does not say {s!r} (terms)")
+        seen = visible_text(text) if rel.endswith(".html") else norm(text)
+        for x in F["retired"]:
+            if x.lower() in seen.lower():
+                errs.append(f"{rel}: says the retired {x!r}")
+        if rel in OUR_PRICES:
+            if "$1,500" in seen and "website" not in seen.lower():
+                errs.append(f"{rel}: $1,500 is only the price of a new website")
+            for amt in sorted({m.rstrip(",.") for m in MONEY.findall(seen)} - {"$500", "$750", "$1,500"}):
+                errs.append(f"{rel}: {amt} is not one of our published prices")
     authored = {"llms.txt", "facts/index.html", "book/index.html", "facts/index.md", "book/index.md"}
     for rel, text in outputs.items():
         for m in MONEY.finditer(text):

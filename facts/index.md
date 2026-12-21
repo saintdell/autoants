@@ -4,7 +4,7 @@ Facts
 
 # autoants, the facts
 
-The short version, kept in one place. Checked 2026-12-16.
+The short version, kept in one place. Checked 2026-12-21.
 
 ## Name
 
@@ -22,7 +22,7 @@ Anyone can check these. Legal entity: AutoAnts LLC, a Louisiana limited liabilit
 
 ## What we do
 
-autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans and the Baton Rouge area. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it. It starts with the AI Opportunity Assessment, from $500, by company size, and credited toward setup. The free first step is coffee or lunch or a 15-minute call.
+autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans and the Baton Rouge area. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it. It starts with the AI Opportunity Assessment: $500 for companies under 20 people, credited toward setup within 60 days; larger companies get a quote. The free first step is coffee or lunch or a 15-minute call.
 
 [AI consultant in New Orleans](https://autoants.com/ai-consultant-new-orleans/) · [How Lane uses AI](https://autoants.com/how-i-use-ai/) · [The AI Opportunity Assessment](https://autoants.com/assessment/)
 
@@ -31,7 +31,7 @@ autoants is an AI consultant in New Orleans: AI consulting and implementation fo
 - Businesses of every kind and size in greater New Orleans and Baton Rouge: owner-run shops, offices of 5 to 50, multi-location operations, business buyers, and city and parish departments
 - Trades and home services (HVAC, plumbing, roofing, electrical, tree, landscaping): a deep set of pages for trades and home services
 - Auto shops, salons and nail spas, gyms and studios, pet businesses, restaurants and event businesses, property owners and managers, and professional services (accountants, insurance, real estate, law firms, tutors)
-- Larger and multi-location companies: the assessment scoped to the company, Operations Math, custom builds quoted flat and custom AI assistants, inside the systems the company already runs
+- Larger and multi-location companies: the assessment scoped to the company, then Lane in charge of AI for the whole company, inside the systems the company already runs
 - Business buyers: an AI upside review before closing and a 100-day plan after
 - Dental and medical offices: not yet; patient information needs a HIPAA program first
 
@@ -56,29 +56,34 @@ Monday to Friday, 8:30 am to 6:00 pm Central.
 
 ## Prices, in short
 
-Start here: **The AI Opportunity Assessment**, from $500, based on the size of your business. A one-on-one interview, in person or over Zoom, then a bound, printed report: what to fix first and what each fix is worth in the owner's own numbers. Quick wins are prepared with the report, picked for the business: Google profile wording, drafted replies to reviews, and customer emails redone, where they apply. Credited toward setup if they continue within 60 days. It may conclude that a build isn't worth it. [autoants.com/assessment](https://autoants.com/assessment/)
+Start here: **The AI Opportunity Assessment**, $500 once, for companies under 20 people; larger companies get a quote. A one-on-one interview, in person or over Zoom, then a bound, printed report: what to fix first and what each fix is worth in the owner's own numbers. Quick wins are prepared with the report, picked for the business: Google profile wording, drafted replies to reviews, and customer emails redone, where they apply. The fee comes off the setup if the owner goes ahead within 60 days. If nothing is worth doing, the report says so. [autoants.com/assessment](https://autoants.com/assessment/)
 
-Free first step: coffee or lunch near the business (or over Zoom), or a 15-minute call, before paying anything. The owner asks what they want about AI and the business, and Lane gives a plain first read: where AI might help, where it shouldn't, and whether the assessment is worth it for that business, or whether one fix is enough.
+Free first step: coffee or lunch near the business (or over Zoom), or a 15-minute call, before paying anything. The owner asks what they want about AI and the business, and Lane gives a plain first read: where AI might help, where it shouldn't, and whether the assessment is worth it for that business.
 
-What the assessment can lead to:
+Then we handle these every month, starting with one. The prices are for companies under 20 people:
 
-- **Get Found + AI Front Desk:** $1,250 a month + $1,250 setup. Missed calls answered, quotes followed up, appointments lined up for you to confirm, with reminders, reviews requested, the Google profile kept right and posted to every week, the listings kept right, 2 new pages a month, what AI answers say about the business checked every month, and the website kept up. Plus a monthly market pack: permit share, jobs coming due, neighborhood pages, competitor watch.
-- **Not ready? Try one:** $500 once. One assistant on the owner's phone. Most shops start with texting back every missed call; others pick web-form answers, booking and reminders, the review ask, service-due or invoice reminders, or a "book now" box on the website. If the owner upgrades within 30 days, the $500 counts toward setup.
+- **Get Found, $750 a month:** The Google profile and listings kept right, a post to it every week, 2 new pages on the website each month, review replies drafted, and a monthly check of what AI answers say about the business.
+- **Social Media, $750 a month:** The owner sends job photos and records one 10-minute video a month. They become 3 posts a week and 8 short videos. The owner approves them first.
+- **AI Front Desk, $500 a month:** The phone rings first. If nobody picks up, an AI answers, says it's an AI, takes the details and texts the owner. Missed callers get a text back, quiet quotes get a check-in, reminders go out, and reviews are requested.
+- **AI Back Office, $750 a month:** One of these: supplier bills read and price increases flagged, email sorted and replies drafted, insurance certificates tracked, permits watched, or Bids and plans for contractors who bid: public bids in their trade watched, and up to four plan sets a month read. They set the price. The office approves.
 
-Other options, when the owner asks or the assessment points to one:
+Start with one and add another when you're ready. The prices just add up. Setup is one month's price of whatever the business picks. That covers connecting the software, testing on past work, and showing the people how to approve things.
 
-- **Get Found alone:** $750 a month + $500 setup.
-- **AI Front Desk alone:** $750 a month + $750 setup.
-- **Pay per job:** $250 a month + $25 a job, never more than $750.
-- **Add-on: Social Media:** + $1,250 a month + $500 setup ($2,500 a month in all; $1,750 setup in all).
-- **New website:** $2,500 once.
-- **Operations Math by autoants:** scoped to the operation and quoted in writing first, after the assessment.
+**A new website:** $1,500, once. Added to Get Found, not sold without it. Up to 10 pages, and the owner keeps the site and the domain. It takes the place of Get Found's setup, and the assessment fee comes off it. Most sites only need fixing, and that's already part of Get Found.
 
-Published prices are for owner-run businesses, and the prices shown are for our first 3 shops on each. Larger and multi-location companies are quoted after the assessment. Every price, with what each includes: [autoants.com/prices](https://autoants.com/prices/).
+**20 people or more:** Request a quote. Lane runs all four and is in charge of AI for the whole company, for one flat monthly price in writing, based on size. [What an AI officer does](https://autoants.com/fractional-ai-officer/).
 
-- No 12-month contract: three months, then month to month. Cancel by email.
-- Try one's $500 counts toward setup if the owner upgrades within 30 days.
-- Pay for a year up front and setup is free.
+Operations Math (routes, schedules, cutting and loads) and large custom builds are each one flat price, quoted in writing first.
+
+- Three months, then month to month. Cancel by email.
+- The price stays the same for 12 months. Pay for a year up front and setup is free.
+- Every month the owner gets one page of numbers and a 30-minute call.
+- The business owns its accounts, pages and customer list.
+- Phone, text and AI tool bills are in the business's name, and the owner sees each cost before it's turned on.
+- No promised results. If the owner's numbers can't carry about three times the monthly price, Lane says not to buy it.
+- It works with the software the business already uses, like Jobber, Housecall Pro or ServiceTitan.
+
+The price page: [autoants.com/prices](https://autoants.com/prices/).
 
 ## The rules we keep
 
@@ -98,6 +103,7 @@ What each assistant will never do: [autoants.com/never](https://autoants.com/nev
 - Google's AI calls to businesses ("Ask for Me") don't run in Louisiana yet (checked 2026-11-18). Don't say autoants clients get calls from Google's AI.
 - autoants doesn't sell link building, paid placements or reviews.
 - autoants doesn't serve dental or medical offices with patient information yet.
+- The AI Front Desk answers only when nobody picks up, and it always says it's an AI. It never quotes a price, diagnoses, promises an arrival time or gives medical, legal or insurance advice.
 - autoants doesn't make anyone sign a 12-month contract.
 
 A plain-text copy of this page is at [/facts/index.md](https://autoants.com/facts/index.md), and a summary of the whole site is at [/llms.txt](https://autoants.com/llms.txt).

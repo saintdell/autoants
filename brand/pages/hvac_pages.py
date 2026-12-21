@@ -7,9 +7,9 @@ Why a generator: every FAQ answer is printed on the page and in the FAQPage JSON
 two can't drift (the seo skill's character-for-character rule), and a price change is one edit here.
 
 Copy rules (Lane's, for every autoants page): plain words; no "#1", no rank or result promises; no prices ending
-in 9; the receptionist is always "an AI" and says so; no Google ratings or reviews of named businesses and no
+in 9; the AI Front Desk answers when nobody picks up, is always "an AI" and says so; no Google ratings or reviews of named businesses and no
 competitor named in a negative way (these pages name none); no attorney credential; signed autoants. The first step is
-the AI Opportunity Assessment (from $500, by company size); "Questions first?" is the free 15-minute call, with no free report promised
+the AI Opportunity Assessment ($500 for companies under 20 people; larger companies get a quote); "Questions first?" is the free 15-minute call, with no free report promised
 (tle-main docs/brand/MESSAGE.md §3 and §6, 2026-12-01: "mini assessment" is retired). Every number
 carries its source and the date it was pulled. The numbers come from tle-main's stats ledger
 (products/assessment/stats/stats.jsonl), the language-targeting run (data/language-targeting/stats-2026-10-20.json),
@@ -23,6 +23,8 @@ SITE = os.path.normpath(os.path.join(HERE, "..", ".."))
 BASE = "https://autoants.com"
 TODAY = "2026-10-20"          # the day these pages were written and their facts checked (from `date`)
 TODAY_WORDS = "October 20, 2026"
+UPDATED = "2026-12-21"        # the day the prices were last checked against /prices/ (from `date`)
+UPDATED_WORDS = "December 21, 2026"
 E = html.escape
 
 # ---------------------------------------------------------------- sources (shown at the foot of each page)
@@ -75,24 +77,70 @@ SRC = {
     "gsc": ("Google Search Central, “Introducing Search Generative AI performance reports in Search Console” "
             "(June 3, 2026; rolled out to all websites worldwide as of August 31, 2026)",
             "https://developers.google.com/search/blog/2026/06/gen-ai-performance-reports", "Checked October 20, 2026"),
-    "prices": ("autoants prices page. Prices are for our first 3 shops on each plan; the page lists what they become "
-               "after", BASE + "/prices/", "Checked October 20, 2026"),
+    "prices": ("autoants prices page", BASE + "/prices/", "Checked " + UPDATED_WORDS),
     "rules": ("autoants, Texts and calls: carrier registration, STOP and the AI disclosure",
               BASE + "/rules/", "Checked October 20, 2026"),
     "compare": ("autoants vs a traditional answering service: the other side's prices from their own pages, each "
                 "dated", BASE + "/compare/answering-service/", "Checked October 20, 2026"),
 }
 
-# ---------------------------------------------------------------- prices (as on /prices, checked TODAY)
-P_BOTH = "$1,250 a month + $1,250 setup"
-P_TRY = "$500 once"
-P_NMJ = "$750 a month + $750 setup"
-P_GF = "$750 a month + $500 setup"
-P_PPJ = "$250 a month + $25 for each job we save from a call you missed, never more than $750 a month"
-P_ASSESS = "from $500, based on the size of your business"
+# ---------------------------------------------------------------- the one offer (as on /prices/, checked UPDATED)
+# Source: tle-main docs/playbooks/price-sheet-2027.md. A price for 20 or more people is never written here.
+P_SETUP = "Setup is one month's price."
+P_BIG = "With 20 people or more, request a quote: one flat monthly price in writing, based on your size."
+# What the AI Front Desk does on the phone (Lane, 2026-12-21). Its monthly price is P_FD, here and nowhere else in the generators.
+P_FD = "$500"
+FRONT_DESK = ("Yes, when nobody picks up. Your phone rings first. If nobody answers, an AI does. It says it's an AI in its "
+              "first sentence, takes the details and texts you. You choose whether it covers every missed call or only "
+              "after hours.")
+P_COST = ("For a company under 20 people, Get Found, Social Media and AI Back Office are $750 a month each, and AI Front Desk "
+          f"is {P_FD}. If you pick more than one, the prices add up. Setup is one month's price of whatever you pick.")
+P_ASSESS = "$500 for companies under 20 people (larger companies get a quote)"
 # the first step, in the words of /prices/ and the home page (MESSAGE.md §3)
 ASSESS = ("a one-on-one interview, in person or over Zoom, and a report on where AI belongs in your business, as a PDF "
           "and a bound copy")
+
+
+def price_table():
+    """The assessment, the four things and the monthly price, the same on every trade page."""
+    return table(["What", "Price"], [
+        [f"<b>The AI Opportunity Assessment</b>: {ASSESS}. It comes off your setup if you go ahead within 60 days",
+         "$500 once, for companies under 20 people. Larger companies get a quote"],
+        ["<b>Get Found</b>: your Google profile and listings kept right, a post every week and 2 new pages a month",
+         "$750 a month"],
+        ["<b>Social Media</b>: 3 posts a week and 8 short videos from your job photos and one 10-minute video a month",
+         "$750 a month"],
+        ["<b>AI Front Desk</b>: an AI answers when nobody picks up and texts you, missed callers get a text back, quotes "
+         "followed up, reminders sent, reviews requested", P_FD + " a month"],
+        ["<b>AI Back Office</b>: supplier bills read and price increases flagged, your email sorted, certificates or permits "
+         "tracked, or bids and plans for contractors who bid",
+         "$750 a month"],
+        ["<b>Setup</b>: connecting your software, testing on your past work, and showing your people how to approve things",
+         "One month's price of whatever you pick"],
+        ["<b>20 people or more</b>: all four, with Lane in charge of AI for the whole company",
+         "Request a quote: one flat monthly price in writing, based on your size"],
+    ])
+
+
+def price_offers():
+    """The same offer as JSON-LD."""
+    def monthly(name, price):
+        return {"@type": "Offer", "name": name, "price": price, "priceCurrency": "USD",
+                "description": f"${int(price):,} a month for companies under 20 people. {P_SETUP}",
+                "priceSpecification": {"@type": "UnitPriceSpecification", "price": price, "priceCurrency": "USD",
+                                       "unitText": "month"}, "url": BASE + "/prices/"}
+    return [{"@type": "Offer", "name": "AI Opportunity Assessment",
+             "price": "500", "priceCurrency": "USD",
+             "description": ASSESS[0].upper() + ASSESS[1:] + f", {P_ASSESS}", "url": BASE + "/assessment/"},
+            monthly("Get Found", "750"), monthly("Social Media", "750"), monthly("AI Front Desk", P_FD.strip("$")),
+            monthly("AI Back Office", "750")]
+
+
+PRICE_TERMS = """<li>You own everything: your accounts, pages and customer list.</li>
+    <li>Three months, then month to month. Cancel by email. Your price stays the same for 12 months. Pay for a year up front and setup is free.</li>
+    <li>We don't promise results. We count your calls and jobs before and after, and show you every month.</li>
+    <li>Phone, text and AI tool bills are in your name. You see each cost before we turn it on.</li>"""
+
 CALL = "index.html?interest=Coffee%20or%20lunch&amp;ref=hvac#contact"
 
 PAGES = [
@@ -286,7 +334,7 @@ def page(path, title, desc, h1, crumbs_html, answer_paras, body, faq, srcs, grap
   <p class="crumbs">{crumbs_html}</p>
   <h1>{E(h1)}</h1>
   <div class="answer">{ans}</div>
-  <p class="stamp">By autoants · checked {TODAY_WORDS} · prices for our first 3 shops</p>
+  <p class="stamp">By autoants · checked {TODAY_WORDS} · prices checked {UPDATED_WORDS}</p>
 {f'  <p><a class="btn" href="{p}{CALL}">Let&rsquo;s get coffee or lunch</a></p>' if top_cta else ""}
 {body}
 {faq_block(faq) if faq else ""}
@@ -319,7 +367,7 @@ def breadcrumb(slug, name):
 
 
 def faq_ld(url, faq):
-    return {"@type": "FAQPage", "@id": url + "#questions", "url": url, "dateModified": TODAY, "inLanguage": "en-US",
+    return {"@type": "FAQPage", "@id": url + "#questions", "url": url, "dateModified": UPDATED, "inLanguage": "en-US",
             "isPartOf": {"@id": BASE + "/hvac/#webpage"}, "publisher": {"@id": BASE + "/#business"},
             "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
                            for q, a in faq]}
@@ -338,21 +386,20 @@ def related(p, skip):
 def hub():
     p = "../"
     url = BASE + "/hvac/"
-    title = "Get Found and AI Front Desk: autoants for HVAC companies"
-    desc = ("For HVAC owners in New Orleans, Metairie, Kenner and the Northshore: missed calls answered, phone "
-            "booking, reviews, and getting found on Google and in AI answers.")
+    title = "AI for HVAC companies: missed calls, quotes and getting found"
+    desc = ("For HVAC owners in New Orleans, Metairie, Kenner and the Northshore: missed calls answered, "
+            "quotes followed up, reviews, and getting found on Google and in AI answers.")
     answer = [
-        "<b>autoants</b> answers the calls your HVAC shop misses, follows up your quotes, lets customers book from "
-        "the first phone screen and asks every customer for a review. We also keep your Google profile right and "
-        "check what AI assistants say about you.",
+        "<b>autoants</b> answers when nobody at your HVAC shop can pick up, texts back missed callers, follows up your quotes and asks every customer for "
+        "a review. We can also keep your Google profile right, turn your job photos into posts, and read your "
+        "supplier bills.",
         "We work with HVAC owners in New Orleans, Metairie, Kenner and the Northshore. It starts with the AI "
-        f"Opportunity Assessment, {P_ASSESS}: {ASSESS}. Then it's "
-        f"{P_BOTH} for both, or {P_TRY} to try one assistant.",
+        f"Opportunity Assessment, {P_ASSESS}: {ASSESS}. {P_COST} {P_BIG}",
     ]
     cards = [
         ("Missed calls answered",
-         "Every missed call gets a text from your business within seconds, naming your shop. If you want the phone "
-         "answered too, an AI can answer it, and it always says it's an AI.",
+         "Your phone rings first. If nobody picks up, an AI answers, says it's an AI, takes the details and texts you. "
+         "Missed callers also get a text from your business, naming your shop.",
          "missed-calls-summer", "Missed calls in the July rush"),
         ("Booking on the first phone screen",
          "A Book button or a “next opening” box at the top of your site as it shows on a phone, tied to times "
@@ -360,14 +407,19 @@ def hub():
         ("Quotes followed up",
          "A quote that goes quiet gets a nudge. A reply stops it, and nothing goes out without your OK.", None, None),
         ("Pre-season tune-up reminders",
-         "Past customers who agreed to hear from you get a reminder before the season, at no extra price inside "
-         "AI Front Desk.", None, None),
+         "Past customers who agreed to hear from you get a reminder before the season. It's part of "
+         "the AI Front Desk.", None, None),
         ("Every customer asked for a review",
          "The same ask after every job, with your link. It never picks who gets asked and never pays for reviews.",
          "more-google-reviews", "More reviews, inside Google's rules"),
         ("Found on Google and in AI answers",
          "Your Google profile, listings and pages kept right, and a monthly check of what AI assistants say when "
          "someone asks for an AC company.", "show-up-in-ai-answers", "Showing up in AI answers"),
+        ("Posts and short videos",
+         "You send job photos and record one 10-minute video a month. We turn them into 3 posts a week and 8 short "
+         "videos, and you approve them first.", None, None),
+        ("Supplier bills read",
+         "Each bill gets checked and price increases get flagged, so your office sees them before it pays.", None, None),
         ("A Spanish option",
          "Spanish pages for your site and the missed-call text and review ask in Spanish, each wording reviewed by a "
          "person who reads Spanish.", "spanish-line", "Do you need a Spanish line?"),
@@ -395,22 +447,7 @@ def hub():
         ["Jefferson Parish residents (5 and over) who speak Spanish at home", "14.3%", "Census ACS 2020-2024, table C16001"],
         ["Kenner residents (5 and over) who speak Spanish at home", "23%", "Census ACS 2020-2024, table C16001"],
     ])
-    prices = table(["What", "Price"], [
-        [f"<b>The AI Opportunity Assessment</b>: {ASSESS}. Credited toward setup if you go ahead within 60 days",
-         P_ASSESS[0].upper() + P_ASSESS[1:]],
-        ["<b>Questions first?</b> A free first talk, near you or by phone", "Free"],
-        ["<b>Get Found + AI Front Desk</b>: missed calls answered, quotes followed up, appointments lined up for "
-         "you to confirm, with reminders (pre-season tune-ups included), reviews requested, your Google profile kept right and posted to "
-         "every week, your listings kept right, 2 new pages a month, what AI answers say about you checked every "
-         "month, and your website kept up", P_BOTH],
-        ["<b>Not ready? Try one</b>: one assistant on your phone (most shops start with texting back every missed "
-         "call)", P_TRY],
-        ["<b>AI Front Desk</b> alone: just the calls", P_NMJ],
-        ["<b>Get Found</b> alone: just Google and AI answers", P_GF],
-        ["<b>Pay per job</b>: AI Front Desk, paid by the job", P_PPJ],
-        ["<b>AI phone answering</b>: an AI that answers when nobody can, always says it's an AI, and texts you the "
-         "job", "Part of AI Front Desk ($750 a month + $750 setup), not a separate offer; minutes written into the agreement"],
-    ])
+    prices = price_table()
     body = f"""
   <h2>What we do for HVAC shops</h2>
   {card_html}
@@ -423,13 +460,10 @@ def hub():
   <p>Two things the records can't tell you: how many calls <i>your</i> shop misses, and when. Permits track installs and replacements, not repair calls. So before we start, we count one real week of your own calls, nights and weekends included, and show you the same numbers every month after.</p>
 
   <h2>What it costs</h2>
-  <p>Most shops need both, so that's where we start. Prices as on {link(p, "prices/", "autoants.com/prices")}, checked {TODAY_WORDS}.</p>
+  <p>The assessment picks which one comes first: the one costing you the most. Prices as on {link(p, "prices/", "autoants.com/prices")}, checked {UPDATED_WORDS}.</p>
   {prices}
   <ul>
-    <li>You own everything: your accounts, pages and customer list.</li>
-    <li>No 12-month contract: three months, then month to month. Cancel by email.</li><li>Try one counts toward setup if you upgrade within 30 days. Pay for a year up front and setup is free.</li>
-    <li>We don't promise results. We count your calls and jobs before and after, and show you every month.</li>
-    <li>Prices shown are for our first 3 shops. Texts and phone minutes run on your own account, billed to you directly.</li>
+    {PRICE_TERMS}
   </ul>
 
   <h2>What we never do</h2>
@@ -451,20 +485,14 @@ def hub():
     graph = [
         ORG,
         {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "description": desc,
-         "inLanguage": "en-US", "datePublished": TODAY, "dateModified": TODAY,
+         "inLanguage": "en-US", "datePublished": TODAY, "dateModified": UPDATED,
          "publisher": {"@id": BASE + "/#business"}, "about": {"@id": url + "#service"}},
         {"@type": "Service", "@id": url + "#service",
          "name": "autoants for HVAC companies",
-         "serviceType": "Missed-call answering, booking, quote follow-up, review requests and local search for HVAC companies",
+         "serviceType": "Missed-call answering, quote follow-up, review requests, social media and local search for HVAC companies",
          "provider": {"@id": BASE + "/#business"}, "areaServed": ORG["areaServed"],
          "audience": {"@type": "BusinessAudience", "audienceType": "HVAC and air conditioning companies"},
-         "offers": [
-             {"@type": "Offer", "name": "Get Found + AI Front Desk", "price": "1250", "priceCurrency": "USD",
-              "description": P_BOTH + ", for our first 3 shops", "url": BASE + "/prices/"},
-             {"@type": "Offer", "name": "Try one", "price": "500", "priceCurrency": "USD",
-              "description": "One assistant, $500 once, for our first 3 shops", "url": BASE + "/prices/"},
-             {"@type": "Offer", "name": "AI Opportunity Assessment", "priceSpecification": {"@type": "PriceSpecification", "minPrice": "500", "priceCurrency": "USD"},
-              "description": ASSESS[0].upper() + ASSESS[1:] + f", {P_ASSESS}", "url": BASE + "/assessment/"}]},
+         "offers": price_offers()},
         breadcrumb(None, None),
     ]
     srcs = ["noaa", "firstscreen", "spanishsites", "aien", "permits", "acs", "prices"]
@@ -478,8 +506,8 @@ def p_missed():
     url = f"{BASE}/hvac/{slug}/"
     h1 = H1[slug]
     answer = [
-        "Make sure every call gets an answer even when nobody can pick up: a text back from your business within "
-        "seconds, an AI that answers and texts you the job, or both. In New Orleans the normal July high is "
+        "Make sure every call gets an answer even when nobody can pick up: a text back from your business, a "
+        "person at an answering service, or an AI that takes the details. In New Orleans the normal July high is "
         "91&deg;F with about 23 days at 90&deg;F or hotter, so a caller with no cool air has every reason to try the "
         "next shop.",
     ]
@@ -488,14 +516,14 @@ def p_missed():
         ["August", "91.3&deg;F", "23.0"], ["September", "88.1&deg;F", "12.8"]])
     faq = [
         ("Does a missed-call text replace answering the phone?",
-         "No. It holds the caller while you finish the job, and their reply comes straight to you. If you want calls "
-         "answered too, that's AI phone answering: an AI that always says it's an AI and texts you the job."),
+         "No. It holds the caller while you finish the job, and their reply comes straight to you. If you want "
+         "calls answered too, the AI Front Desk does that: an AI that says it's an AI and texts you the details."),
         ("When should an HVAC shop set this up?",
          "Before May. Business texting has to be registered with the carriers first, and that review usually takes "
          "two to three weeks."),
         ("What does it cost at autoants?",
-         "The text-back on its own is Try one, $500 once. AI Front Desk, with quote follow-up, booking, "
-         "reminders and the review ask, is $750 a month + $750 setup. Both are prices for our first 3 shops."),
+         "The text-back is part of the AI Front Desk, with an AI that answers when nobody picks up, quote follow-up, appointments lined up for you to confirm, "
+         "reminders and the review ask. For a shop under 20 people that's " + P_FD + " a month. " + P_SETUP + " " + P_BIG),
         ("Can you tell me how many calls my shop misses?",
          "Yes, for your own phone. Before we start we count one real week of your calls, nights and weekends "
          "included. We don't guess it from other shops."),
@@ -512,11 +540,11 @@ def p_missed():
 
   <h2>Three ways to cover the calls you miss</h2>
   <ol>
-    <li><b>Text back every missed call.</b> The caller gets a text from your business within seconds, naming your shop, with STOP to opt out. It never texts a call you answered, and never texts the same caller twice inside 12 hours. A landline can't receive it.</li>
-    <li><b>Let an AI answer.</b> It says it's an AI in its first sentence, takes the details, texts you the job and passes a real emergency to a person by rules you write. It never quotes a price, diagnoses a system or promises an arrival time.</li>
+    <li><b>Text back every missed call.</b> The caller gets a text from your business, naming your shop, with STOP to opt out. It never texts a call you answered, and never texts the same caller twice inside 12 hours. A landline can't receive it.</li>
+    <li><b>Let an AI answer when nobody can.</b> It says it's an AI in its first sentence, takes the details, texts you the job and passes a real emergency to a person by rules you write. It never quotes a price, diagnoses a system or promises an arrival time.</li>
     <li><b>Have a person answer.</b> An answering service or someone on staff. That's the better choice when callers need a person every time. See {link(p, "hvac/ai-receptionist-vs-answering-service/", "AI receptionist, answering service or a dispatcher")}.</li>
   </ol>
-  <p>Most shops start with the first. The second covers nights and weekends.</p>
+  <p>The AI Front Desk does both. You choose whether the AI covers every missed call or only after hours.</p>
 
   <h2>Set it up in spring, not in July</h2>
   <ol>
@@ -533,7 +561,7 @@ def p_missed():
     graph = [faq_ld(url, faq), breadcrumb(slug, h1), ORG]
     return page(f"hvac/{slug}/", "How HVAC companies stop missing calls in the July rush · autoants",
                 "In New Orleans the normal July high is 91°F. How an HVAC shop covers the calls it can't pick up: "
-                "a text back in seconds, an AI that answers, or both.",
+                "a text back, an answering service or an AI that answers.",
                 h1, crumbs(p, "Missed calls"), answer, body, faq, ["noaa", "permits", "rules", "prices"], graph, p)
 
 
@@ -547,11 +575,11 @@ def p_receptionist():
         "answering service or a dispatcher on staff is the better choice.",
     ]
     t = table(["Option", "Who answers", "What it costs", "Fits when"], [
-        ["<b>Missed-call text-back</b> (autoants)", "Nobody by voice: a text from your business goes back within "
-         "seconds", f"Try one, {P_TRY}; or inside AI Front Desk, {P_NMJ}", "Calls ring out while techs are on "
+        ["<b>Missed-call text-back</b> (autoants)", "Nobody by voice: a text from your business goes "
+         "back", "Part of the AI Front Desk: " + P_FD + " a month for a shop under 20 people. " + P_SETUP, "Calls ring out while techs are on "
          "jobs"],
         ["<b>AI receptionist</b> (autoants)", "An AI that says it's an AI in its first sentence, then texts you the "
-         "job", "Part of AI Front Desk ($750 a month + $750 setup), not a separate offer; minutes written into the agreement",
+         "job", "Part of the AI Front Desk too, at the same price. Its minutes are written into the agreement",
          "Nights, weekends, lunch, and techs on a roof"],
         ["<b>Answering service</b>", "Live people, often 24/7", "Published plans are priced by the minute; see our "
          f'{link(p, "compare/answering-service/", "dated comparison")}', "Callers expect a person every time"],
@@ -561,14 +589,14 @@ def p_receptionist():
     faq = [
         ("Will callers know it's an AI?",
          "Yes. It says it's an AI in its first sentence, and again if anyone asks."),
-        ("Can the AI book a tech?",
-         "It takes the job details and texts them to you. You text back to approve before the customer hears yes."),
+        ("Does autoants offer an AI receptionist?",
+         "Yes, as part of the AI Front Desk. Your phone rings first, and the AI answers only when nobody picks up. It takes "
+         "the details, asks for an appointment where your calendar allows, and texts you. You confirm."),
         ("What does the AI never do?",
-         "It never quotes a price, diagnoses a system, promises an arrival time or takes a card number. Those calls "
-         "go to you."),
+         "It never quotes a price, diagnoses a system, promises an arrival time or takes a card number. Those calls go to you."),
         ("Can I keep my answering service?",
-         "Yes. Some shops keep a live service for calls and use autoants for the text-back, quote follow-ups and "
-         "booking."),
+         "Yes. Some shops keep a live service for calls and use autoants for the text-back, quote "
+         "follow-ups and reminders."),
     ]
     body = f"""
   <h2>The four options side by side</h2>
@@ -622,8 +650,8 @@ def p_booking():
          "No. The box can show a time from your calendar or from a simple rule you set, and it says “same-day "
          "when available” when it can't check. It never shows a time your crew won't keep."),
         ("What does it cost at autoants?",
-         "It can be your one assistant in Try one, $500 once, and it's included in AI Front Desk, $750 a month + "
-         "$750 setup. Both are prices for our first 3 shops."),
+         "It's part of the AI Front Desk, with the missed-call text-back, quote follow-up, appointments lined up for you to "
+         "confirm and the review ask. For a shop under 20 people that's " + P_FD + " a month. " + P_SETUP + " " + P_BIG),
         ("Which sites didn't have a way to book?",
          "We count them; we don't name them."),
     ]
@@ -691,8 +719,8 @@ def p_reviews():
          "Yes, the same way for every customer. Don't give techs a review quota or tell customers what to write; "
          "Google's policy bans both."),
         ("What does the review ask cost at autoants?",
-         "It can be your one assistant in Try one, $500 once, and it's part of AI Front Desk, $750 a month + $750 "
-         "setup. Both are prices for our first 3 shops."),
+         "It's part of the AI Front Desk, with the missed-call text-back and quote follow-up. For a shop under 20 people "
+         "that's " + P_FD + " a month. " + P_SETUP + " " + P_BIG),
     ]
     body = f"""
   <h2>What Google and the FTC say</h2>
@@ -749,8 +777,8 @@ def p_ai():
          "There's no honest way to buy a place in an AI answer, and we don't sell one. No paid placements, no fake "
          "reviews and no planted mentions."),
         ("What does it cost at autoants?",
-         "The monthly AI-answer check is part of Get Found, $750 a month + $500 setup, and of Get Found + AI "
-         "Front Desk, $1,250 a month + $1,250 setup. Both are prices for our first 3 shops."),
+         "The monthly AI-answer check is part of Get Found. For a shop under 20 people that's $750 a month. " +
+         P_SETUP + " " + P_BIG),
     ]
     body = f"""
   <h2>What one AI said when we asked</h2>

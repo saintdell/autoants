@@ -8,9 +8,10 @@
 - Book the assessment, or start free with coffee or lunch or a 15-minute call (plain page, no script): https://autoants.com/book/
 - How Lane uses AI (Claude, ChatGPT, Gemini and Grok, and what he is watching for local businesses): https://autoants.com/how-i-use-ai/
 - Who we help (businesses of every kind and size; trades and home services have a deep set of pages): https://autoants.com/who-we-help.html
-- AI consulting for larger companies and multi-location operations (the assessment scoped to the company, Operations Math, custom builds quoted flat, custom AI assistants): https://autoants.com/larger-companies/
+- AI consulting for larger companies and multi-location operations (the assessment scoped to the company, then Lane in charge of AI for the whole company): https://autoants.com/larger-companies/
 - For business buyers (an AI upside review before closing, a 100-day plan after): https://autoants.com/buyers/
-- Every price on one page: https://autoants.com/prices/
+- Prices: https://autoants.com/prices/
+- Bids and plans, for flooring, ceiling and painting contractors who bid (public bids in their trade watched, and the plan sets they send read): https://autoants.com/plan-reading/
 - This file: https://autoants.com/llms.txt
 - Privacy and texting terms: https://autoants.com/privacy.html
 - The New Orleans AI Recommendation Index (monthly; which local companies an AI assistant names for each trade, facts only): https://autoants.com/ai-index/2026-11/ (October 2026 edition: https://autoants.com/ai-index/2026-10/)
@@ -23,7 +24,7 @@
 - Findings: re-roof permits peak in April (about 49% above an average month); HVAC permits peak in April-May and October, not summer; standby generator permits ran 8 times higher in 2022 after Hurricane Ida (714 vs about 86 a year in 2016-2019). Source: data.nola.gov 72f9-bi28, pulled 2026-10-08
 
 ## For HVAC companies (pages checked 2026-10-20)
-- [autoants for HVAC companies](https://autoants.com/hvac/): missed calls answered, booking on the first phone screen, quote follow-up, pre-season tune-up reminders, review asks, Google and AI-answer visibility and a Spanish option, for HVAC owners in New Orleans, Metairie, Kenner and the Northshore; the founding prices and how to start
+- [autoants for HVAC companies](https://autoants.com/hvac/): missed calls answered, quote follow-up, pre-season tune-up reminders, review asks, Google and AI-answer visibility and a Spanish option, for HVAC owners in New Orleans, Metairie, Kenner and the Northshore; prices and how to start
 - [How does an HVAC company stop missing calls in the July rush?](https://autoants.com/hvac/missed-calls-summer/): normal July high 91.4 F at New Orleans airport, about 23 days at 90 F or hotter in July (NOAA 1991-2020 normals)
 - [AI receptionist, answering service or a dispatcher: which fits an HVAC company?](https://autoants.com/hvac/ai-receptionist-vs-answering-service/)
 - [Can customers book your HVAC company from the first phone screen?](https://autoants.com/hvac/book-from-the-first-screen/): 16 of 45 New Orleans-area HVAC websites that loaded had no way to book on the first phone screen (autoants check, 2026-10-12)
