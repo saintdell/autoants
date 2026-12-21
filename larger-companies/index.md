@@ -8,7 +8,7 @@ autoants is for businesses of every kind and size in greater New Orleans and Bat
 
 ## 1. Start with the assessment, scoped to your company
 
-The [AI Opportunity Assessment](https://autoants.com/assessment/) looks at where your company loses calls, jobs and hours, what to fix first, and what each fix is worth in your own numbers. For a larger or multi-location company, the interview runs as long as your operation needs (more people, a site walk-through, more than one session), scoped and quoted in writing before we start. It can include short interviews with several people on your team, not just the owner, and show which roles would work differently. It may conclude that a build isn't worth it.
+The [AI Opportunity Assessment](https://autoants.com/assessment/) looks at where your company loses calls, jobs and hours, what to fix first, and what each fix is worth in your own numbers. For a larger or multi-location company, the interview runs as long as your operation needs (more people, a site walk-through, more than one session), agreed in writing before we start. It can include short interviews with several people on your team, not just the owner, and show which roles would work differently. It may conclude that a build isn't worth it.
 
 ## 2. Then I run it, for one monthly price
 
@@ -19,7 +19,7 @@ For a company of 20 people or more, I run all four, and I'm in charge of AI for 
 - **AI Front Desk:** an AI answers when nobody picks up, missed callers get a text back, quotes get followed up, reviews get requested.
 - **AI Back Office:** supplier bills, certificates, permits, email sorting, or bids and plans. More below.
 
-**Request a quote.** One price to build it and one monthly price to run it, both in writing. The assessment is quoted the same way, and it comes off your setup if you go ahead within 60 days. [Request a quote](https://autoants.com/?interest=A%20quote#contact).
+**Request a quote.** One price to build it and one monthly price to run it, both in writing. The assessment is $500. It covers your interview and up to three of your people at one location. If you need more than that, we agree on it in writing first. It comes off your first build price if you go ahead within 60 days. [Request a quote](https://autoants.com/?interest=A%20quote#contact).
 
 **Quoted on their own, one flat price in writing first:** Operations Math, which plans routes, schedules, cutting and loads from one of your own past weeks and shows them next to what your crews did ([see a side-by-side](https://autoants.com/demo/ops-math/)), and large custom builds.
 

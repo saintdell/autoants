@@ -12,7 +12,7 @@ The AI Opportunity Assessment
 
 I interview you and write a report on what to fix first and what it costs. It comes off your setup if you go ahead within 60 days. If nothing is worth doing, the report says so.
 
-$500 once, under 20 people
+$500 once
 
 [See the assessment](https://autoants.com/assessment/)
 

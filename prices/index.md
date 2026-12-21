@@ -8,7 +8,7 @@ Step 1: Find it
 
 ## AI Opportunity Assessment
 
-$500 once, for companies under 20 people
+$500 once
 
 I interview you and write a report on what to fix first and what it costs. It comes off your setup if you go ahead within 60 days. If nothing is worth doing, the report says so.
 
@@ -31,7 +31,7 @@ Setup is one month's price. It covers connecting your software, testing on your 
 
 Request a quote
 
-For larger companies, I run all four, advise you all year, and take charge of AI for the whole company. General contractors are quoted by how many jobs they have running, assessment included. Either way, you get one price to build it and one monthly price to run it, both in writing. [What an AI officer does](https://autoants.com/fractional-ai-officer/).
+For larger companies, I run all four, advise you all year, and take charge of AI for the whole company. The assessment is $500 at any size. General contractors are quoted by how many jobs they have running. Either way, you get one price to build it and one monthly price to run it, both in writing. [What an AI officer does](https://autoants.com/fractional-ai-officer/).
 
 ## What you can count on
 

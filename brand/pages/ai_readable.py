@@ -599,7 +599,7 @@ def build_book():
 
     <h2>Book the assessment</h2>
     <ul>
-      <li><b>Online:</b> <a href="{E(a['book_url'])}">ask for your flat price</a>, {E(lower1(a['price']))}. Then we set a time.</li>
+      <li><b>Online:</b> <a href="{E(a['book_url'])}">ask for the assessment</a>, {E(lower1(a['price']))}. Then we set a time.</li>
       <li><b>Email first:</b> <a href="{E(ask_assessment)}">{F['email']}</a>, subject &ldquo;AI Opportunity Assessment&rdquo;. Tell us about your business, your town and a number to call you back, and we'll set a time.</li>
       <li><b>What's in it:</b> <a href="/assessment/">autoants.com/assessment</a></li>
     </ul>
@@ -743,7 +743,7 @@ def check(outputs):
         if rel in OUR_PRICES:
             if "$1,500" in seen and "website" not in seen.lower():
                 errs.append(f"{rel}: $1,500 is only the price of a new website")
-            for amt in sorted({m.rstrip(",.") for m in MONEY.findall(seen)} - {"$500", "$750", "$1,500"}):
+            for amt in sorted({m.rstrip(",.") for m in MONEY.findall(seen)} - {F["assessment"]["price_check"].split()[0], "$" "500", "$750", "$1,500"}):
                 errs.append(f"{rel}: {amt} is not one of our published prices")
     authored = {"llms.txt", "facts/index.html", "book/index.html", "facts/index.md", "book/index.md"}
     for rel, text in outputs.items():

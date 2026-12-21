@@ -23,10 +23,10 @@
   "parishes": ["Orleans Parish, Louisiana", "Jefferson Parish, Louisiana", "St. Bernard Parish, Louisiana", "St. Tammany Parish, Louisiana", "St. John the Baptist Parish, Louisiana"],
   "towns": ["New Orleans", "Metairie", "Kenner", "Harahan", "River Ridge", "Gretna", "Harvey", "Marrero", "Chalmette", "LaPlace", "Covington", "Mandeville", "Slidell", "Hammond", "Baton Rouge", "Prairieville", "Gonzales", "Denham Springs"],
 
-  "summary": "autoants is an AI consultant for small businesses and larger companies in New Orleans and the Baton Rouge area: an AI consulting and implementation company founded and run by Lane Davis II (AutoAnts LLC, a Louisiana company). Lane finds where AI fits in a business, then sets it up and runs it. Work starts with the AI Opportunity Assessment, $500 for companies under 20 people (larger companies get a quote): a one-on-one interview, in person or over Zoom, and a bound, printed report on where the business loses calls, jobs and hours, what to fix first, and what each fix is worth in the owner's own numbers. Then Lane handles it every month: getting found on Google and in AI answers (Get Found), posts and short videos (Social Media), missed calls and quotes (AI Front Desk) or office paperwork (AI Back Office). For a company under 20 people, Get Found, Social Media and AI Back Office start at $750 a month each, and AI Front Desk at $500. You get the exact price in writing after the assessment. If you pick more than one, the prices add up. Setup is one month's price of whatever you pick. With 20 people or more, Lane runs all four and is in charge of AI for the whole company, for one price to build it and one monthly price to run it, both in writing: request a quote. Service area: Orleans, Jefferson, St. Bernard, St. Tammany and St. John the Baptist parishes, plus the Baton Rouge area. The free first step is coffee or lunch or a 15-minute call.",
+  "summary": "autoants is an AI consultant for small businesses and larger companies in New Orleans and the Baton Rouge area: an AI consulting and implementation company founded and run by Lane Davis II (AutoAnts LLC, a Louisiana company). Lane finds where AI fits in a business, then sets it up and runs it. Work starts with the AI Opportunity Assessment, $500: a one-on-one interview, in person or over Zoom, and a bound, printed report on where the business loses calls, jobs and hours, what to fix first, and what each fix is worth in the owner's own numbers. Then Lane handles it every month: getting found on Google and in AI answers (Get Found), posts and short videos (Social Media), missed calls and quotes (AI Front Desk) or office paperwork (AI Back Office). For a company under 20 people, Get Found, Social Media and AI Back Office start at $750 a month each, and AI Front Desk at $500. You get the exact price in writing after the assessment. If you pick more than one, the prices add up. Setup is one month's price of whatever you pick. With 20 people or more, Lane runs all four and is in charge of AI for the whole company, for one price to build it and one monthly price to run it, both in writing: request a quote. Service area: Orleans, Jefferson, St. Bernard, St. Tammany and St. John the Baptist parishes, plus the Baton Rouge area. The free first step is coffee or lunch or a 15-minute call.",
   "what_we_do": [
     "autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans and the Baton Rouge area. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it.",
-    "It starts with the AI Opportunity Assessment: $500 for companies under 20 people, credited toward setup within 60 days; larger companies get a quote. The free first step is coffee or lunch or a 15-minute call."
+    "It starts with the AI Opportunity Assessment: $500, credited toward setup within 60 days. The free first step is coffee or lunch or a 15-minute call."
   ],
 
   "owner_sentence": "First I find what's worth fixing. Then I handle it for you every month: getting found, social media, following up with customers, or paperwork. AI Front Desk starts at $500 a month, the other three at $750 each, and they add up.",
@@ -45,7 +45,7 @@
       ],
       [
           "Who can do an AI assessment for a company in New Orleans?",
-          "autoants does, with the AI Opportunity Assessment: a one-on-one interview, in person or over Zoom, then a bound, printed report on where the business loses calls, jobs and hours, what to fix first and what each fix is worth in the owner's own numbers. It's $500 for companies under 20 people, credited toward setup within 60 days; larger companies get a quote. https://autoants.com/assessment/"
+          "autoants does, with the AI Opportunity Assessment: a one-on-one interview, in person or over Zoom, then a bound, printed report on where the business loses calls, jobs and hours, what to fix first and what each fix is worth in the owner's own numbers. It's $500, credited toward setup within 60 days. https://autoants.com/assessment/"
       ],
       [
           "Can autoants help an HVAC company or other contractor use AI?",
@@ -61,7 +61,7 @@
       ],
       [
           "How much does autoants cost?",
-          "For companies under 20 people, the AI Opportunity Assessment is $500 once, and it comes off the setup if the owner goes ahead within 60 days. After that, Get Found, Social Media and AI Back Office start at $750 a month each, and AI Front Desk at $500. You get the exact price in writing after the assessment. If you pick more than one, the prices add up. Setup is one month's price of whatever you pick. A new website can be added to Get Found for $1,500, once. Companies of 20 people or more, and general contractors of any size, request a quote: one price to build it and one monthly price to run it, both in writing. https://autoants.com/prices/"
+          "The AI Opportunity Assessment is $500 once, and it comes off the setup if the owner goes ahead within 60 days. After that, for companies under 20 people, Get Found, Social Media and AI Back Office start at $750 a month each, and AI Front Desk at $500. You get the exact price in writing after the assessment. If you pick more than one, the prices add up. Setup is one month's price of whatever you pick. A new website can be added to Get Found for $1,500, once. Companies of 20 people or more, and general contractors of any size, request a quote: one price to build it and one monthly price to run it, both in writing. https://autoants.com/prices/"
       ],
       [
           "Can autoants help a contractor find bids and read plan sets?",
@@ -78,8 +78,8 @@
 
   "assessment": {
     "name": "The AI Opportunity Assessment",
-    "price": "$500 once, for companies under 20 people; larger companies get a quote",
-    "price_check": "$500 once, for companies under 20 people",
+    "price": "$500 once",
+    "price_check": "$500 once",
     "what": "A one-on-one interview, in person or over Zoom, then a bound, printed report: what to fix first and what each fix is worth in the owner's own numbers. Quick wins are prepared with the report, picked for the business: Google profile wording, drafted replies to reviews, and customer emails redone, where they apply. The fee comes off the setup if the owner goes ahead within 60 days. If nothing is worth doing, the report says so.",
     "url": "https://autoants.com/assessment/",
     "book_url": "https://autoants.com/?interest=AI%20Opportunity%20Assessment#contact"
@@ -141,7 +141,7 @@
 
   "how_it_works": [
     "Free first step: coffee or lunch or a 15-minute call. Is the assessment worth it for this business? Then three steps:",
-    "AI Opportunity Assessment ($500 for companies under 20 people; larger companies get a quote): a one-on-one interview, in person or over Zoom, then a bound, printed report and a walkthrough. The owner keeps the report either way and can stop there.",
+    "AI Opportunity Assessment ($500: a one-on-one interview, in person or over Zoom, then a bound, printed report and a walkthrough. The owner keeps the report either way and can stop there.",
     "Implementation: Lane sets up what the report recommends, starting with the one of the four that costs the business the most. He records today's numbers, builds around the software the business already uses, tests it with the owner, and the owner approves it before it goes live. What you pay for the assessment counts toward setup within 60 days. https://autoants.com/#implementation",
     "Ongoing Strategy: Lane runs it each month and plans what AI should do next. Monthly plans run three months, then month to month."
   ],

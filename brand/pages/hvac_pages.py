@@ -9,7 +9,7 @@ two can't drift (the seo skill's character-for-character rule), and a price chan
 Copy rules (Lane's, for every autoants page): plain words; no "#1", no rank or result promises; no prices ending
 in 9; the AI Front Desk answers when nobody picks up, is always "an AI" and says so; no Google ratings or reviews of named businesses and no
 competitor named in a negative way (these pages name none); no attorney credential; signed autoants. The first step is
-the AI Opportunity Assessment ($500 for companies under 20 people; larger companies get a quote); "Questions first?" is the free 15-minute call, with no free report promised
+the AI Opportunity Assessment ($500; "Questions first?" is the free 15-minute call, with no free report promised
 (tle-main docs/brand/MESSAGE.md §3 and §6, 2026-12-01: "mini assessment" is retired). Every number
 carries its source and the date it was pulled. The numbers come from tle-main's stats ledger
 (products/assessment/stats/stats.jsonl), the language-targeting run (data/language-targeting/stats-2026-10-20.json),
@@ -95,7 +95,7 @@ FRONT_DESK = ("Yes, when nobody picks up. Your phone rings first. If nobody answ
               "after hours.")
 P_COST = ("For a company under 20 people, Get Found, Social Media and AI Back Office start at $750 a month each, and AI Front Desk "
           f"at {P_FD}. You get the exact price in writing after the assessment. If you pick more than one, the prices add up. Setup is one month's price of whatever you pick.")
-P_ASSESS = "$500 for companies under 20 people (larger companies get a quote)"
+P_ASSESS = "$500"
 # the first step, in the words of /prices/ and the home page (MESSAGE.md §3)
 ASSESS = ("a one-on-one interview, in person or over Zoom, and a report on where AI belongs in your business, as a PDF "
           "and a bound copy")
@@ -105,7 +105,7 @@ def price_table():
     """The assessment, the four things and the monthly price, the same on every trade page."""
     return table(["What", "Price"], [
         [f"<b>The AI Opportunity Assessment</b>: {ASSESS}. It comes off your setup if you go ahead within 60 days",
-         "$500 once, for companies under 20 people. Larger companies get a quote"],
+         "$500 once"],
         ["<b>Get Found</b>: your Google profile and listings kept right, a post every week and 2 new pages a month",
          "From $750 a month"],
         ["<b>Social Media</b>: 3 posts a week and 8 short videos from your job photos and one 10-minute video a month",

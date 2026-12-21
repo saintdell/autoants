@@ -10,7 +10,7 @@ Each FAQ answer is printed on the page and in the FAQPage JSON-LD from the same 
 Copy rules (Lane's, for every autoants page): plain words; "autoants" lowercase; no "#1", "best", "guarantee",
 "never miss", no rank or result promises and no timing promises (the go-live promise was removed 2026-11-12); no
 prices ending in 9; the AI Front Desk answers when nobody picks up, is always "an AI" and says so; no attorney credential. The first step is the AI Opportunity
-Assessment ($500 for companies under 20 people: a one-on-one interview, then a report as a PDF and a bound copy); "Questions first?" is the free
+Assessment ($500: a one-on-one interview, then a report as a PDF and a bound copy); "Questions first?" is the free
 15-minute call, which promises no free report (tle-main docs/brand/MESSAGE.md §3 and §6, 2026-12-01: "mini assessment"
 is retired). The price table, terms and offer JSON-LD come from
 hvac_pages.py, so a price change is one edit there. Every number carries its source and date. Trade traps (from the trade-assessment-engine playbook): plumbing "callback" means a failed-fix return trip, so

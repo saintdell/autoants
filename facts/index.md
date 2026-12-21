@@ -22,7 +22,7 @@ Anyone can check these. Legal entity: AutoAnts LLC, a Louisiana limited liabilit
 
 ## What we do
 
-autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans and the Baton Rouge area. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it. It starts with the AI Opportunity Assessment: $500 for companies under 20 people, credited toward setup within 60 days; larger companies get a quote. The free first step is coffee or lunch or a 15-minute call.
+autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans and the Baton Rouge area. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it. It starts with the AI Opportunity Assessment: $500, credited toward setup within 60 days. The free first step is coffee or lunch or a 15-minute call.
 
 [AI consultant in New Orleans](https://autoants.com/ai-consultant-new-orleans/) · [How Lane uses AI](https://autoants.com/how-i-use-ai/) · [The AI Opportunity Assessment](https://autoants.com/assessment/)
 
@@ -56,7 +56,7 @@ Monday to Friday, 8:30 am to 6:00 pm Central.
 
 ## Prices, in short
 
-Start here: **The AI Opportunity Assessment**, $500 once, for companies under 20 people; larger companies get a quote. A one-on-one interview, in person or over Zoom, then a bound, printed report: what to fix first and what each fix is worth in the owner's own numbers. Quick wins are prepared with the report, picked for the business: Google profile wording, drafted replies to reviews, and customer emails redone, where they apply. The fee comes off the setup if the owner goes ahead within 60 days. If nothing is worth doing, the report says so. [autoants.com/assessment](https://autoants.com/assessment/)
+Start here: **The AI Opportunity Assessment**, $500 once. A one-on-one interview, in person or over Zoom, then a bound, printed report: what to fix first and what each fix is worth in the owner's own numbers. Quick wins are prepared with the report, picked for the business: Google profile wording, drafted replies to reviews, and customer emails redone, where they apply. The fee comes off the setup if the owner goes ahead within 60 days. If nothing is worth doing, the report says so. [autoants.com/assessment](https://autoants.com/assessment/)
 
 Free first step: coffee or lunch near the business (or over Zoom), or a 15-minute call, before paying anything. The owner asks what they want about AI and the business, and Lane gives a plain first read: where AI might help, where it shouldn't, and whether the assessment is worth it for that business.
 

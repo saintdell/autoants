@@ -8,7 +8,7 @@ I'm Lane Davis II, an AI consultant and the founder of autoants. I grew up in Me
 
 **[Lane Davis II](https://autoants.com/about-lane/)** Founder, autoants [(504) 499-1194](tel:+15044991194)
 
-$500 for companies under 20 people, and it comes off your setup if you go ahead within 60 days. Larger companies get a quote. Not sure yet? [Take the 2-minute readiness check.](https://autoants.com/readiness/)
+$500, and it comes off your setup if you go ahead within 60 days. Larger companies get a quote. Not sure yet? [Take the 2-minute readiness check.](https://autoants.com/readiness/)
 
 ## How we work together
 
@@ -21,7 +21,7 @@ You can stop after the report; it's yours to keep.
 ## What it costs
 
 - **First talk**: Free. Near your business, or 15 minutes by phone, before you pay anything.
-- **Assessment**: The AI Opportunity Assessment, $500 for companies under 20 people. It comes off your setup if you go ahead within 60 days. Larger companies get a quote.
+- **Assessment**: The AI Opportunity Assessment, $500. It comes off your setup if you go ahead within 60 days. Larger companies get a quote.
 - **Setup**: One month's price of whatever you pick. Free if you pay for a year up front.
 - **Monthly**: For companies under 20 people: Get Found, Social Media or AI Back Office starts at $750 a month, and AI Front Desk starts at $500. If you pick more than one, the prices add up. With 20 people or more, [request a quote](https://autoants.com/?interest=A%20quote#contact).
 
@@ -33,7 +33,7 @@ I look at how your week actually runs: how calls come in, how jobs get quoted, b
 
 - **Who**: Lane Davis II, founder of autoants (AutoAnts LLC). One person, start to finish.
 - **Where**: Metairie, Kenner, Harahan, River Ridge and the rest of Jefferson Parish, plus New Orleans. At your office or shop, or by phone or Zoom.
-- **Starts with**: The [AI Opportunity Assessment](https://autoants.com/assessment/?ref=ai-consultant-metairie), $500 for companies under 20 people. Larger companies get a quote.
+- **Starts with**: The [AI Opportunity Assessment](https://autoants.com/assessment/?ref=ai-consultant-metairie), $500.
 - **You get**: A one-on-one interview (in person or over Zoom), a bound, printed report, a 30-minute walkthrough and a 90-day re-check.
 - **After that**: I handle what you pick, every month: getting found, social media, the front desk or the back office. Nothing starts without your OK.
 - **Contact**: [(504) 499-1194](tel:+15044991194) · [hello@autoants.com](mailto:hello@autoants.com)
@@ -82,7 +82,7 @@ In New Orleans? [AI consultant in New Orleans](https://autoants.com/ai-consultan
 
 **What does it cost?**
 
-It starts with the AI Opportunity Assessment, $500 for companies under 20 people, and it comes off your setup if you go ahead within 60 days. After that, Get Found, Social Media and AI Back Office start at $750 a month each, and AI Front Desk at $500. You get the exact price in writing after the assessment. Setup is one month's price of whatever you pick. With 20 people or more, or if you run jobs as a general contractor, you get a quote: one price to build it and one monthly price to run it, both in writing. [See prices](https://autoants.com/prices/).
+It starts with the AI Opportunity Assessment, $500, and it comes off your setup if you go ahead within 60 days. After that, Get Found, Social Media and AI Back Office start at $750 a month each, and AI Front Desk at $500. You get the exact price in writing after the assessment. Setup is one month's price of whatever you pick. With 20 people or more, or if you run jobs as a general contractor, you get a quote: one price to build it and one monthly price to run it, both in writing. [See prices](https://autoants.com/prices/).
 
 **Do you come to Metairie?**
 

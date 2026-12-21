@@ -14,7 +14,7 @@ AI Consultant · New Orleans
 
 I'm Lane Davis II. I find where AI fits, set it up with you, and run it each month. It starts with an interview and a bound report.
 
-One flat price, based on the size of your business, in writing before anything starts.
+One flat price, the same for every business.
 
 Questions first? Let's get coffee or lunch
 
@@ -65,7 +65,7 @@ Before we meet, I read what's public about your business; the interview fills in
 
 Flat price Based on your size · in writing
 
-The price depends on the size of your business. Tell me how many people you have and how many locations, and I'll give you one flat price in writing before anything starts. It's credited toward setup if you go ahead within 60 days, and if your numbers say a build isn't worth it, the report says so.
+It's one flat price, the same for every business, and it's on the [Prices page](https://autoants.com/prices/). It's credited toward setup if you go ahead within 60 days, and if your numbers say a build isn't worth it, the report says so.
 
 **The report is only as thorough as what you share.** I can only deliver an assessment when there's enough information to assess. The more you share about your numbers, your software, and how work moves through your office, the more thorough the report. The free first talk is where we check there's enough to go on.
 
@@ -192,7 +192,7 @@ No. The report is yours to keep. If you want help carrying it out, I quote the i
 
 **What does the assessment cost?**
 
-It depends on the size of your business. You get one flat price in writing before anything starts, and it's credited toward setup if you go ahead within 60 days. [How I work with larger companies](https://autoants.com/larger-companies/)
+It's one flat price, the same for every business. It's on the Prices page, and it's credited toward setup if you go ahead within 60 days. [How I work with larger companies](https://autoants.com/larger-companies/)
 
 **Does the AI Front Desk answer my phone?**
 
