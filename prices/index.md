@@ -12,7 +12,7 @@ $500 once
 
 I interview you and write a report on what to fix first and what it costs. It comes off your setup if you go ahead within 60 days. If nothing is worth doing, the report says so.
 
-Step 2: Hand it to me
+Step 2: Hand it to me (companies under 20 people)
 
 - **Get Found**: From $750 a month. I keep your Google profile and listings right, post to it every week, and add 2 pages to your website each month.
 - **Social Media**: From $750 a month. You send job photos and record one 10-minute video a month. I turn them into 3 posts a week and 8 short videos. You approve them first.
