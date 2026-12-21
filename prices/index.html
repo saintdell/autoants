@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Prices · autoants</title>
-<meta name="description" content="Every autoants price on one page. Start with the AI Opportunity Assessment: from $500, by company size, credited toward setup. What it can lead to: Get Found + AI Front Desk, $1,250 a month.">
+<meta name="description" content="Two steps, two prices. Start with the AI Opportunity Assessment, from $500. Then one monthly plan: $750 for one job or $1,250 for two. 25 people or more: one flat price by size.">
 <link rel="canonical" href="https://autoants.com/prices/">
 <link rel="alternate" type="text/markdown" href="/prices/index.md">
 <meta name="theme-color" content="#0b1712">
@@ -18,18 +18,19 @@
 <link rel="stylesheet" href="/assets/trust.css">
 <link rel="stylesheet" href="/assets/site.css">
 <style>
-.cmp{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0 8px}
-.cmp>div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
-.cmp h3{margin:0 0 2px;font-size:17px}.cmp .tag{margin:0 0 8px;color:var(--muted);font-size:14px}
-.cmp dl{margin:0}.cmp dt{font-weight:700;font-size:13px;color:var(--muted);margin-top:8px;text-transform:uppercase;letter-spacing:.04em}
-.cmp dd{margin:2px 0 0}
-@media (max-width:640px){.cmp{grid-template-columns:1fr}}
+.step{margin:26px 0 8px;font-weight:700;color:var(--muted);font-size:15px}
+.card.free h2{margin:0 0 2px}.card.free .big{font-size:22px;font-weight:700;margin:0 0 8px}
+.prices .who{display:block;color:var(--muted);font-size:15px;margin:0 0 8px}
+.prices.plans .amt{display:block}
+.prices.plans .amt{font-size:21px;line-height:1.35}.prices.plans .name{font-size:19px}.prices.plans .what{display:block;margin-top:8px}
+.card.free{max-width:none}main>h2+ul li:first-child{margin-top:0}
 @media (min-width:1000px){
   /* Lane 2026-12-02: "the prices page is formatted for an iphone": wider page and side-by-side plans on desktop; phones unchanged */
   .wrap{max-width:1080px}
   .lede{max-width:62ch}
   .card.free p{max-width:none}
-  .prices.plans{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;align-items:start}
+  .prices.jobs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.prices.jobs li{margin:0}
+  .prices.plans{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:stretch}
   .prices.plans li{margin:0}
   main > h2 + ul{columns:2;column-gap:48px}
   main > h2 + ul li{break-inside:avoid;max-width:none}
@@ -38,7 +39,7 @@
 }
 </style>
 <meta property="og:image" content="https://autoants.com/brand/2026/web/og-image.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://autoants.com/prices/#page", "url": "https://autoants.com/prices/", "name": "Prices · autoants", "description": "Every autoants price on one page. Start with the AI Opportunity Assessment: from $500, by company size, credited toward setup. What it can lead to: Get Found + AI Front Desk, $1,250 a month.", "inLanguage": "en-US", "about": {"@id": "https://autoants.com/#business"}, "mainEntity": {"@id": "https://autoants.com/prices/#catalog"}}, {"@type": "Organization", "@id": "https://autoants.com/#business", "name": "autoants", "legalName": "AutoAnts LLC", "url": "https://autoants.com/", "founder": {"@type": "Person", "@id": "https://autoants.com/about-lane/#lane", "name": "Lane Davis II"}}, {"@type": "OfferCatalog", "@id": "https://autoants.com/prices/#catalog", "name": "autoants prices", "url": "https://autoants.com/prices/", "itemListElement": [{"@type": "Offer", "name": "The AI Opportunity Assessment", "description": "From $500, based on the size of your business, quoted in writing first and credited toward setup.", "seller": {"@id": "https://autoants.com/#business"}, "url": "https://autoants.com/assessment/", "priceSpecification": {"@type": "PriceSpecification", "minPrice": "500", "priceCurrency": "USD"}}, {"@type": "Offer", "name": "Get Found + AI Front Desk", "description": "$1,250 a month + $1,250 setup", "seller": {"@id": "https://autoants.com/#business"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": "1250", "priceCurrency": "USD", "unitText": "month"}}, {"@type": "Offer", "name": "Get Found", "description": "$750 a month + $500 setup", "seller": {"@id": "https://autoants.com/#business"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": "750", "priceCurrency": "USD", "unitText": "month"}}, {"@type": "Offer", "name": "AI Front Desk", "description": "$750 a month + $750 setup", "seller": {"@id": "https://autoants.com/#business"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": "750", "priceCurrency": "USD", "unitText": "month"}}, {"@type": "Offer", "name": "Try one", "description": "One assistant on your phone. If you upgrade within 30 days, the $500 counts toward setup.", "seller": {"@id": "https://autoants.com/#business"}, "price": "500", "priceCurrency": "USD"}, {"@type": "Offer", "name": "Add-on: Social Media", "description": "+ $1,250 a month + $500 setup ($2,500 a month in all; $1,750 setup in all)", "seller": {"@id": "https://autoants.com/#business"}, "priceSpecification": {"@type": "UnitPriceSpecification", "price": "1250", "priceCurrency": "USD", "unitText": "month"}}, {"@type": "Offer", "name": "New website", "description": "A page for everything you sell, up to 10 pages, built for you. You own it and your domain.", "seller": {"@id": "https://autoants.com/#business"}, "price": "2500", "priceCurrency": "USD"}, {"@type": "Offer", "name": "Operations Math by autoants", "description": "$1,500 30-day pilot, credited to month one", "seller": {"@id": "https://autoants.com/#business"}, "price": "1500", "priceCurrency": "USD"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://autoants.com/prices/#page", "url": "https://autoants.com/prices/", "name": "Prices · autoants", "description": "Two steps, two prices. Start with the AI Opportunity Assessment, from $500. Then one monthly plan: $750 for one job or $1,250 for two. 25 people or more: one flat price by size.", "inLanguage": "en-US", "about": {"@id": "https://autoants.com/#business"}, "mainEntity": {"@id": "https://autoants.com/prices/#catalog"}}, {"@type": "Organization", "@id": "https://autoants.com/#business", "name": "autoants", "legalName": "AutoAnts LLC", "url": "https://autoants.com/", "founder": {"@type": "Person", "@id": "https://autoants.com/about-lane/#lane", "name": "Lane Davis II"}}, {"@type": "OfferCatalog", "@id": "https://autoants.com/prices/#catalog", "name": "autoants prices", "url": "https://autoants.com/prices/", "itemListElement": [{"@type": "Offer", "name": "The AI Opportunity Assessment", "description": "From $500, based on the size of your business, quoted in writing first and credited toward setup.", "seller": {"@id": "https://autoants.com/#business"}, "url": "https://autoants.com/assessment/", "priceSpecification": {"@type": "PriceSpecification", "minPrice": "500", "priceCurrency": "USD"}}, {"@type": "Offer", "name": "Monthly plan, one job", "description": "$750 a month + $750 setup, for businesses under 25 people.", "seller": {"@id": "https://autoants.com/#business"}, "url": "https://autoants.com/prices/", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "750", "priceCurrency": "USD", "unitText": "MONTH"}}, {"@type": "Offer", "name": "Monthly plan, two jobs", "description": "$1,250 a month + $1,250 setup, for businesses under 25 people.", "seller": {"@id": "https://autoants.com/#business"}, "url": "https://autoants.com/prices/", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "1250", "priceCurrency": "USD", "unitText": "MONTH"}}, {"@type": "Offer", "name": "Fractional AI officer", "description": "One flat monthly price based on company size, quoted in writing after the assessment. For companies of 25 or more people.", "seller": {"@id": "https://autoants.com/#business"}, "url": "https://autoants.com/fractional-ai-officer/"}]}]}</script>
 </head>
 <body>
 <div class="sn"><div class="sn-in">
@@ -51,119 +52,63 @@
 </div></div>
 <div class="wrap">
   <main id="main">
-    <!-- The main view carries the approved plain words (Lane Davis II, 2026-10-19; tle-main docs/playbooks/offer-map.md
-         "Say it this way"; first step per tle-main docs/brand/MESSAGE.md §3, 2026-12-01): the first step and two choices, nothing else. Everything else lives in "Other options".
-         Check: python3 ~/tle-main/scripts/readability/fk.py prices/index.html -->
+    <!-- One assessment, two monthly plans (Lane Davis II, 2026-12-21: "I think we should have relatively few packages"; approved "yes").
+         Source: tle-main docs/playbooks/price-sheet-2027.md. A 25-150 person price is never printed here. -->
     <!-- main-view -->
     <h1>Prices</h1>
-    <p class="lede">The first step is our AI Opportunity Assessment. After it, any work it points to is quoted as a flat price, in writing, before anything starts.</p>
+    <p class="lede">It starts with an assessment. Then I run it for you every month, for one flat price.</p>
 
+    <p class="step">Step 1</p>
     <div class="card free">
-      <p><b>It starts with our <a href="/assessment/">AI Opportunity Assessment</a>:</b> a one-on-one interview, in person or over Zoom, and a report on where AI belongs in your business, as a PDF and a bound copy. From $500, based on the size of your business, quoted in writing first and credited toward setup.</p>
+      <h2>AI Opportunity Assessment</h2>
+      <p class="big">From $500, once</p>
+      <p>I interview you, in person or over Zoom, and write a report on where AI belongs in your business and what to fix first. The price depends on the size of your business, and it comes off your setup if you go ahead within 60 days. If nothing is worth doing, the report says so.</p>
       <div class="acts" style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn" href="/assessment/">See the assessment</a><a class="btn ghost-btn" href="/?interest=Coffee%20or%20lunch#contact">Let&rsquo;s get coffee or lunch</a></div>
     </div>
 
+    <p class="step">Step 2, if the report finds something worth doing</p>
     <ul class="prices plans">
-      <!-- plan:both -->
-      <li class="lead"><span class="name">Get Found + AI Front Desk</span><span class="amt">$1,250 a month + $1,250 setup</span><span class="what">We get you found on Google and answer the calls you miss. Missed calls answered, quotes followed up, appointments lined up for you to confirm, with reminders, reviews requested, your Google profile kept right and posted to every week, your listings kept right, 2 new pages a month, what AI answers say about you checked every month, and your website kept up. Plus a monthly market pack: permit share, jobs coming due, neighborhood pages, competitor watch.</span><a class="btn" href="/?interest=Get%20found%20and%20catch%20missed%20calls#contact">Start here</a></li>
-      <!-- /plan:both -->
-      <!-- plan:try-one -->
-      <li><span class="name">Not ready? Try one</span><span class="amt">$500 once</span><span class="what">One assistant on your phone. If you upgrade within 30 days, the $500 counts toward setup.</span></li>
-      <!-- /plan:try-one -->
+      <!-- plan:monthly -->
+      <li class="lead"><span class="name">Monthly plan</span><span class="who">Under 25 people</span><span class="amt">$750 a month for one job</span><span class="amt">$1,250 a month for two</span><span class="what">I set up the job, keep it running, and show you each month what it did. The assessment tells us which job comes first.</span></li>
+      <!-- /plan:monthly -->
+      <!-- plan:officer -->
+      <li class="lead"><span class="name">Fractional AI officer</span><span class="who">25 people or more</span><span class="amt">One flat monthly price, by size</span><span class="what">I&rsquo;m in charge of AI for the whole company. I keep a list of what&rsquo;s worth doing and work down it, one job at a time. You get the price in writing after the assessment. <a href="/fractional-ai-officer/">What an AI officer does</a>.</span></li>
+      <!-- /plan:officer -->
+    </ul>
+    <p>Setup costs the same as one month. That&rsquo;s the whole price list.</p>
+
+    <h2>What counts as a job</h2>
+    <ul class="prices jobs">
+      <li><span class="name">Get Found</span><span class="what">Your Google profile and listings kept right, a post every week, 2 new pages on your site each month, and a monthly check of what AI answers say about you.</span></li>
+      <li><span class="name">Answer and follow up</span><span class="what">Missed calls and messages answered, quotes followed up, appointments lined up for you to confirm, and reviews requested.</span></li>
+      <li><span class="name">Clear the paperwork</span><span class="what">Supplier bills read with price changes flagged, insurance certificates tracked, or your inbox sorted with replies drafted. Your office approves.</span></li>
     </ul>
 
-    <h2>Why it&rsquo;s monthly</h2>
-    <p>The work doesn&rsquo;t stop. Google and AI answers change every month, your listings can change without you touching them (anyone can suggest an edit to your Google profile), and the front desk answers calls every day. Each month you get one page: your calls, quotes and booked jobs next to last month&rsquo;s; what changed about you online and what we fixed; what&rsquo;s coming in your trade, like new homeowners nearby, public bids and busy seasons; and the one thing worth doing next, with its price. If nothing&rsquo;s worth your time, it says so.</p>
-    <p>You&rsquo;re also paying for what I learn. AI tools change every day, and keeping up is a job in itself. What I know today is the least I&rsquo;ll ever know. Anything outside your plan is quoted as a flat price first. Think of it as adding someone to your team whose job is keeping up, and who gets more valuable to you every month.</p>
+    <h2>Every plan includes</h2>
+    <ul>
+      <li>One page each month: what ran, what it did, and what went wrong.</li>
+      <li>A 30-minute call each month to pick what&rsquo;s next.</li>
+      <li>Fixes and updates when Google, the AI or your software changes.</li>
+      <li>One flat price first for anything outside your plan, like a new website.</li>
+    </ul>
 
     <h2>Fine print</h2>
     <ul>
       <li>You own everything: your accounts, pages and customer list.</li>
-      <li>No 12-month contract: three months, then month to month. Cancel by email.</li>
+      <li>Three months, then month to month. Cancel by email.</li>
+      <li>Your monthly price stays the same for your first 12 months.</li>
       <li>Pay for a year up front and setup is free.</li>
-      <li>We don&rsquo;t promise results. We count your calls and jobs before and after, and every month you get a report in booked jobs and dollars.</li>
-      <li>A person steps in for emergencies and for callers who want one.</li>
-      <li>We work with the software you already use, like Jobber, Housecall Pro or ServiceTitan. You don&rsquo;t switch.</li>
-      <li>Published prices are for owner-run businesses, and the prices shown are for our first 3 shops on each. <a href="/larger-companies/">Larger and multi-location companies</a> are quoted after the assessment.</li>
-      <li>A written quote is good for 30 days from its date.</li>
-      <li>Once you sign, your monthly price stays the same for your first 12 months. After that, we give you at least 30 days&rsquo; written notice before any change.</li>
+      <li>Phone, text and AI tool bills are in your name. You see each cost before we turn it on.</li>
+      <li>We don&rsquo;t promise results. We count your numbers before we start and show you the same numbers every month.</li>
+      <li>If your numbers can&rsquo;t carry about three times the monthly price, I&rsquo;ll tell you not to buy it.</li>
+      <li>A written quote is good for 30 days.</li>
     </ul>
     <!-- /main-view -->
 
-    <details class="included" id="details">
-      <summary>Other options</summary>
-
-      <p>Most shops need both. When your assessment shows you only need one, or you&rsquo;re ready for more, these are here too. Need both? Get Found + AI Front Desk is $1,250 a month. That&rsquo;s $250 a month less than buying them one at a time.</p>
-      <ul class="prices">
-        <!-- plan:get-found -->
-        <li><span class="name">Get Found</span><span class="amt">$750 a month + $500 setup</span><span class="what">Just Google: your Google profile kept right and posted to every week, your listings kept right, 2 new pages a month, what AI answers say about you checked every month, review replies drafted, and your website kept up. Setup includes business email on your own domain set up so quotes don&rsquo;t land in spam.</span></li>
-        <!-- /plan:get-found -->
-        <!-- plan:never-miss -->
-        <li><span class="name">AI Front Desk</span><span class="amt">$750 a month + $750 setup</span><span class="what">Just the calls: missed calls answered, quotes followed up, appointments lined up for you to confirm, with reminders, reviews requested, Facebook and Instagram messages answered, plus a &ldquo;book now&rdquo; box on your site.</span></li>
-        <!-- /plan:never-miss -->
-        <li><span class="name">Pay per job</span><span class="amt">$250 a month + $25 a job, never more than $750</span><span class="what">Prefer to pay per job? AI Front Desk is also $250 a month + $25 for each job we save from a call you missed. Never more than $750.</span></li>
-        <!-- plan:next-job -->
-        <li><span class="name">Add-on: Social Media</span><span class="amt">+ $1,250 a month + $500 setup ($2,500 a month in all; $1,750 setup in all)</span><span class="what">Social and marketing, on top of Get Found + AI Front Desk: posts for Facebook, Instagram, LinkedIn, TikTok, YouTube Shorts and your Google Business Profile, made from your own photos, news and offers, written in your voice, on a regular schedule you approve; postcards to the neighbors, door hangers around every job, postcards and emails to past customers, and New Owner Week: offers to people who just bought a house near you.</span></li>
-        <!-- /plan:next-job -->
-        <!-- plan:website -->
-        <li><span class="name">New website</span><span class="amt">$2,500 once</span><span class="what">A page for everything you sell, up to 10 pages, built for you. You own it and your domain. Start Get Found or Get Found + AI Front Desk with it and it covers that plan's setup.</span></li>
-        <!-- /plan:website -->
-        <li><span class="name">Operations Math by autoants</span><span class="amt">$1,500 30-day pilot, credited to month one</span><span class="what">For big operations: routes, schedules, cutting and loads, planned from your own weeks. Then priced by the size of the operation, written into the agreement.</span></li>
-        <li><span class="name">The AI Opportunity Assessment</span><span class="amt">from $500, based on the size of your business, and quoted in writing first</span><span class="what">A one-on-one interview, in person or over Zoom, recorded with your OK so nothing gets missed (usually about 45 minutes for an owner-run business; as long as a larger operation needs, scoped and quoted in writing before we start), then a bound, printed report with its own report number: what to fix first, in your own numbers, and how your market looks from public records. Quick wins prepared with your report, picked for your business: your Google profile wording, drafted replies to your reviews, and your customer emails redone, where they apply. Yours to keep. Credited toward setup if you continue within 60 days, up to the whole setup; any remainder comes off your first month. It becomes $750 after two reference clients with measured before-and-after numbers, then $1,000 after five. The assessment may conclude that a build isn't worth it.</span></li>
-      </ul>
-
-      <h2>After our first 3 shops</h2>
-      <p>The prices above are for our first 3 shops on each. After that: AI Front Desk is $1,000 a month + $1,500 setup; Get Found is $1,000 a month + $500 setup; Get Found + AI Front Desk is $2,000 a month + $2,000 setup, the same as the two bought one at a time, and only the plan with both comes with the monthly market pack; the Social Media add-on is + $1,500 a month + $1,000 setup ($3,500 a month in all; $3,000 setup in all). Try one becomes $750, and on pay per job the most you pay in a month becomes $1,000.</p>
-
-      <h2>Everything that&rsquo;s included</h2>
-      <ul class="prices">
-        <li><span class="name">Try one</span><span class="what">One assistant, set up on your phone: the missed-call text-back (most shops start here), answers to your website form, booking with reminders, the review ask, service-due reminders, invoice reminders, or the &ldquo;book now&rdquo; box (the next opening and a Book button on your site as it shows on a phone). Texts run on your own Twilio account.</span></li>
-        <li><span class="name">Get Found</span><span class="what">Your Google profile, listings and map work; a Google profile post every week, made from your real job photos and sent to you by text to approve; 2 new service-and-town or AI-answer pages a month and a monthly check of what AI answers say about you; review replies drafted for you every week; website hosting and upkeep (if we already built you a preview site, the setup puts it live on your own domain; a full rebuild is the New website, priced on its own); in the setup, business email on your own domain set up so quotes don&rsquo;t land in spam.</span></li>
-        <li><span class="name">AI Front Desk</span><span class="what">Every assistant: missed calls texted back, website-form, Facebook and Instagram messages answered, appointments lined up for you to confirm, with quote follow-up and reminders, the review ask after every job, service-due reminders (pre-season tune-ups for HVAC), invoice reminders, call tracking matched to jobs, and the &ldquo;book now&rdquo; box. Email cleanup is included in the setup.</span></li>
-        <li><span class="name">Get Found + AI Front Desk</span><span class="what">Both of the above, plus a 30-minute call each month, replies by the next business day, and the monthly market pack: a report on your share of the permits pulled for your trade in your area, your past jobs coming due for service (and a campaign to reach those customers), pages for your site about the neighborhoods you&rsquo;ve worked in, from your own permits, and a watch on nearby competitors.</span></li>
-        <li><span class="name">Social Media (add-on)</span><span class="what">Posts for Facebook, Instagram, LinkedIn, TikTok, YouTube Shorts and your Google Business Profile, made from your own photos, news and offers, on a regular schedule you approve; the citywide permit-timed postcard for your trade (cards $1.30 each); door hangers around each finished job; postcards to past customers on their job&rsquo;s anniversary, and emails to past customers when they&rsquo;re due for service again, written in your voice and approved by you before any go out; and New Owner Week: offers to people who just bought a house in your area, in their first weeks.</span></li>
-        <li><span class="name">New website</span><span class="what">Up to 10 pages on your own domain, yours to keep. We start from a free preview made from what&rsquo;s public about your business, then use your own photos and words. After launch, Site Care keeps it hosted and up to date for $100 a month, or we hand you the files to take anywhere.</span></li>
-        <li><span class="name">Pay per job, in full</span><span class="what">Same setup as AI Front Desk. You pay $25 for each completed, paid job we recover from a call or lead nobody at the shop answered that an assistant caught (a text-back reply, an after-hours answer or a quote follow-up). Booked jobs that cancel are never billed. Each one is listed on your monthly statement with the call it came from, and you can dispute any one by email at <a href="mailto:hello@autoants.com">hello@autoants.com</a>. We don&rsquo;t predict how many there will be. Same three-month minimum, then month to month.</span></li>
-        <li><span class="name">AI phone answering</span><span class="amt">Part of AI Front Desk, $750 a month + $750 setup; not a separate offer</span><span class="what">An AI that answers when nobody can, always says it&rsquo;s an AI, and texts you the job. It never quotes or promises. Its minutes are written into the agreement.</span></li>
-        <li><span class="name">Anything not listed here</span><span class="amt">Quoted in writing first</span><span class="what">Scoped in writing before any work starts.</span></li>
-      </ul>
-      <p>We recommend what your own numbers can carry: if the assessment shows less than about three times the monthly fee in time and jobs recovered, we recommend the smaller option.</p>
-      <p class="small">Same on every monthly plan: you own every account, page, listing and list, and we don&rsquo;t promise results. Three-month minimum, then month to month, cancel by email; no 12-month contract. Try one counts toward setup if you upgrade within 30 days, and setup is free if you pay for a year up front. Phone numbers and texts run on your own Twilio account.</p>
-
-      <h2>Offices, clinics and larger companies</h2>
-      <p>Law firms, accounting and tax offices, medical and dental offices, and companies with more than one location start the same way: the AI Opportunity Assessment, from $500, based on the size of your business, quoted in writing first. The report ends with up to three options, each with one flat price, never hourly.</p>
-      <ul>
-        <li><b>Law firms:</b> everything runs in the firm&rsquo;s own accounts, and we keep no copy of client information. autoants provides consulting and technology, not legal services.</li>
-        <li><b>Medical and dental offices:</b> we work on the business side only, such as getting found, your website and social media. Nothing we set up touches patient information.</li>
-        <li><b>Larger and multi-location companies:</b> <a href="/larger-companies/">priced by the size of the operation</a>, in writing, before any work starts.</li>
-      </ul>
-
-      <h2>A free first talk, or the assessment?</h2>
-      <div class="cmp" role="group" aria-label="The free first talk compared with the AI Opportunity Assessment">
-        <div>
-          <h3>A free first talk</h3><p class="tag">Free</p>
-          <dl>
-            <dt>What happens</dt><dd>Coffee or lunch near your business (or over Zoom), or a 15-minute call if that&rsquo;s easier. Ask what you want about AI and your business, and get a plain first read. <a href="/coffee/">How it works</a>.</dd>
-            <dt>Answers</dt><dd>&ldquo;Is the assessment worth it for my business?&rdquo;</dd>
-          </dl>
-        </div>
-        <div>
-          <h3>The AI Opportunity Assessment</h3><p class="tag">From $500, based on the size of your business, credited toward setup</p>
-          <dl>
-            <dt>Looks at</dt><dd>How your week actually runs: calls, quotes, follow-up, your software</dd>
-            <dt>Made from</dt><dd>A one-on-one interview (usually about 45 minutes for an owner-run business; as long as a larger operation needs), with the numbers you choose to share</dd>
-            <dt>You get</dt><dd>A bound, printed report: what to fix first, what each fix is worth, what AI can and can&rsquo;t do, and a plan in order</dd>
-            <dt>Answers</dt><dd>&ldquo;What should I change, and what first?&rdquo;</dd>
-          </dl>
-        </div>
-      </div>
-
-      <h2>What these prices don&rsquo;t cover</h2>
-      <ul>
-        <li>Tools that run on your own account and card: phone numbers and minutes, postage. You see those bills directly.</li>
-        <li>Results. We won&rsquo;t promise a number of calls or jobs; nobody honest can. We measure from your own numbers, and you decide if it&rsquo;s worth keeping.</li>
-      </ul>
-    </details>
+    <h2>Questions about price</h2>
+    <details class="included" id="details"><summary>Do I need to buy new software?</summary><p>Usually not. We work with what you already use, like Jobber, Housecall Pro or ServiceTitan.</p></details>
+    <details class="included"><summary>Which job would you start with?</summary><p>The one costing you the most. That&rsquo;s what the assessment is for.</p></details>
+    <details class="included"><summary>We&rsquo;re a law firm or a medical office. Is it different?</summary><p>You start the same way. For law firms, everything runs in the firm&rsquo;s own accounts and we keep no copy of client information. autoants provides consulting and technology, not legal services. For medical and dental offices, we work on the business side only and touch no patient information.</p></details>
 
     <p>You&rsquo;d see the price in writing before anything is charged. <a href="/plain-terms/">The terms, in plain words</a>.</p>
   </main>
@@ -182,10 +127,6 @@
     </ul>
   </nav>
 </div>
-<script>
-  // Open the details when someone lands on /prices/#details.
-  (function(){var d=document.getElementById('details');if(!d)return;function o(){if(location.hash==='#details')d.open=true;}o();addEventListener('hashchange',o);})();
-</script>
 <script src="/assets/v.js" defer></script>
 <footer class="sf"><div class="sf-in">
   <div class="cols">
