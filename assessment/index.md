@@ -77,13 +77,13 @@ Established local businesses with a phone that rings with jobs and an office tha
 
 ## What it costs
 
-- **The AI Opportunity Assessment**: $500, for companies under 20 people. The interview and the bound report. It comes off your setup if you go ahead within 60 days. If nothing is worth doing, the report says so. 20 people or more? [Request a quote](https://autoants.com/?interest=A%20quote#contact).
+- **The AI Opportunity Assessment**: $500, for companies under 20 people. The interview and the bound report. It comes off your setup if you go ahead within 60 days. If nothing is worth doing, the report says so. 20 people or more, or a general contractor? [Request a quote](https://autoants.com/?interest=A%20quote#contact).
 
 If the report shows less than about three times the monthly fee in time and jobs recovered, I'll say so, and I won't recommend it. [See prices](https://autoants.com/prices/).
 
 ## How it works
 
-1. **Book it.** Tell me how many people you have, and we set a time. With 20 people or more, you get one flat price in writing first.
+1. **Book it.** Tell me how many people you have, and we set a time. With 20 people or more, or if you run jobs as a general contractor, you get one flat price in writing first.
 2. **A short prep text** with the few numbers worth having handy: roughly how many calls, quotes and jobs in a normal week.
 3. **The interview,** in person or over Zoom, recorded with your OK so nothing gets missed: usually about 45 minutes for an owner-run business; as long as a larger operation needs.
 4. **I confirm the numbers with you** before anything goes in the report.
