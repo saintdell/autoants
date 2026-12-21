@@ -68,7 +68,7 @@
       "type": "price",
       "heading": "How It's Priced",
       "text": [
-        "**Request a quote.** You get one flat monthly price in writing, based on the size of your company. Never by the hour.",
+        "**Request a quote.** You get one flat monthly price in writing, based on what you need. Never by the hour.",
         "It covers all four things I handle: Get Found, Social Media, AI Front Desk and AI Back Office. The assessment is a one-time price, quoted the same way.",
         "You see what's in it before any work begins. What you pay for the assessment comes off your setup for the next 60 days."
       ]
@@ -137,7 +137,7 @@
           "tag": "Paid",
           "title": "The AI Opportunity Assessment",
           "text": "This comes next, if we both want to go further. First you fill out a 10-minute form about your goals, your tools and anything that's off-limits. Then I come to your office, you walk me through your operations, and I interview you and a few of your people.",
-          "after": "You get a bound report on where AI fits, what each fix is worth and what to do first. The price is flat, based on your size, and in writing before we begin."
+          "after": "You get a bound report on where AI fits, what each fix is worth and what to do first. The price is flat, based on what you need, and in writing before we begin."
         }
       ]
     }

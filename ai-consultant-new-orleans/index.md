@@ -82,7 +82,7 @@ In Metairie, Kenner or elsewhere in Jefferson Parish? [AI consultant in Metairie
 
 **How much do AI consultants charge?**
 
-Every consultant prices differently. Mine starts with the AI Opportunity Assessment, $500 for companies under 20 people, and it comes off your setup if you go ahead within 60 days. After that, Get Found, Social Media and AI Back Office start at $750 a month each, and AI Front Desk at $500. You get the exact price in writing after the assessment. Setup is one month's price of whatever you pick. With 20 people or more, or if you run jobs as a general contractor, you get a quote: one flat monthly price in writing, based on your size. [See prices](https://autoants.com/prices/).
+Every consultant prices differently. Mine starts with the AI Opportunity Assessment, $500 for companies under 20 people, and it comes off your setup if you go ahead within 60 days. After that, Get Found, Social Media and AI Back Office start at $750 a month each, and AI Front Desk at $500. You get the exact price in writing after the assessment. Setup is one month's price of whatever you pick. With 20 people or more, or if you run jobs as a general contractor, you get a quote: one flat monthly price in writing, based on what you need. [See prices](https://autoants.com/prices/).
 
 **What can AI do for my business?**
 

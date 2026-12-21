@@ -140,7 +140,7 @@ from **$750**a month
 
 **Start with one. Add another when you're ready.** These are starting prices. You get the exact price in writing after the assessment. The prices just add up. Setup is one month's price. Three months, then month to month. [See prices](https://autoants.com/prices/)
 
-**20 people or more?** I run all four and I'm in charge of AI for the whole company, for one flat monthly price in writing, based on your size. Request a quote
+**20 people or more?** I run all four and I'm in charge of AI for the whole company, for one flat monthly price in writing, based on what you need. Request a quote
 
 Need a new website? Add it to Get Found for $1,500, once: up to 10 pages, and you own it. Most sites only need fixing, and that's already included.
 
@@ -208,7 +208,7 @@ Yes. Your number stays the same.
 
 **What does it cost?**
 
-It starts with the assessment. After that, for a company under 20 people, Get Found, Social Media and AI Back Office start at $750 a month each, and AI Front Desk at $500. You get the exact price in writing after the assessment. If you pick more than one, the prices add up. Setup is one month's price of whatever you pick. With 20 people or more, or if you run jobs as a general contractor, ask for a quote: one flat monthly price in writing, based on your size. Three months, then month to month, cancel by email. [See prices](https://autoants.com/prices/).
+It starts with the assessment. After that, for a company under 20 people, Get Found, Social Media and AI Back Office start at $750 a month each, and AI Front Desk at $500. You get the exact price in writing after the assessment. If you pick more than one, the prices add up. Setup is one month's price of whatever you pick. With 20 people or more, or if you run jobs as a general contractor, ask for a quote: one flat monthly price in writing, based on what you need. Three months, then month to month, cancel by email. [See prices](https://autoants.com/prices/).
 
 **What do you need from me?**
 

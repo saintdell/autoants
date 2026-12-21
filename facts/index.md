@@ -71,7 +71,7 @@ Start with one and add another when you're ready. The prices just add up. Setup 
 
 **A new website:** $1,500, once. Added to Get Found, not sold without it. Up to 10 pages, and the owner keeps the site and the domain. It takes the place of Get Found's setup, and the assessment fee comes off it. Most sites only need fixing, and that's already part of Get Found.
 
-**20 people or more, or a general contractor:** Request a quote. Lane runs all four and is in charge of AI for the whole company, for one flat monthly price in writing, based on size. General contractors are quoted by how many jobs they have running, assessment included. [What an AI officer does](https://autoants.com/fractional-ai-officer/).
+**20 people or more, or a general contractor:** Request a quote. Lane runs all four and is in charge of AI for the whole company, for one flat monthly price in writing, based on what you need. General contractors are quoted by how many jobs they have running, assessment included. [What an AI officer does](https://autoants.com/fractional-ai-officer/).
 
 Operations Math (routes, schedules, cutting and loads) and large custom builds are each one flat price, quoted in writing first.
 
