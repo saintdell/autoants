@@ -61,7 +61,7 @@
       ],
       [
           "How much does autoants cost?",
-          "For companies under 20 people, the AI Opportunity Assessment is $500 once, and it comes off the setup if the owner goes ahead within 60 days. After that, Get Found, Social Media and AI Back Office are $750 a month each, and AI Front Desk is $500. If you pick more than one, the prices add up. Setup is one month's price of whatever you pick. A new website can be added to Get Found for $1,500, once. Companies of 20 people or more request a quote: one flat monthly price in writing, based on size. https://autoants.com/prices/"
+          "For companies under 20 people, the AI Opportunity Assessment is $500 once, and it comes off the setup if the owner goes ahead within 60 days. After that, Get Found, Social Media and AI Back Office are $750 a month each, and AI Front Desk is $500. If you pick more than one, the prices add up. Setup is one month's price of whatever you pick. A new website can be added to Get Found for $1,500, once. Companies of 20 people or more, and general contractors of any size, request a quote: one flat monthly price in writing. https://autoants.com/prices/"
       ],
       [
           "Can autoants help a contractor find bids and read plan sets?",
@@ -121,8 +121,8 @@
     "price_check": "Add it to Get Found for $1,500, once."
   },
   "officer": {
-    "who": "20 people or more",
-    "what": "Request a quote. Lane runs all four and is in charge of AI for the whole company, for one flat monthly price in writing, based on size.",
+    "who": "20 people or more, or a general contractor",
+    "what": "Request a quote. Lane runs all four and is in charge of AI for the whole company, for one flat monthly price in writing, based on size. General contractors are quoted by how many jobs they have running, assessment included.",
     "url": "https://autoants.com/fractional-ai-officer/"
   },
   "separate": "Operations Math (routes, schedules, cutting and loads) and large custom builds are each one flat price, quoted in writing first.",
@@ -136,7 +136,7 @@
     "No promised results. If the owner's numbers can't carry about three times the monthly price, Lane says not to buy it.",
     "It works with the software the business already uses, like Jobber, Housecall Pro or ServiceTitan."
   ],
-  "terms_check": ["Three months, then month to month.", "Your price stays the same for 12 months. Pay for a year up front and setup is free.", "one page of numbers and a 30-minute call", "Setup is one month's price", "You get one flat monthly price in writing, based on your size."],
+  "terms_check": ["Three months, then month to month.", "Your price stays the same for 12 months. Pay for a year up front and setup is free.", "one page of numbers and a 30-minute call", "Setup is one month's price", "Either way, you get one flat monthly price in writing."],
   "retired": ["Any two", "$1,250", "Get Found + AI Front Desk", "Follow up is", "Try one", "Social Media add-on", "pay per job", "first 3 shops", "founding price", "founding rate", "Site Care", "$500 to go live"],
 
   "how_it_works": [

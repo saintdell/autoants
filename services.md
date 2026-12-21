@@ -88,7 +88,7 @@ Setup is one month's price. Three months, then month to month. Every month you g
 
 ### 20 people or more?
 
-I run all four and I'm in charge of AI for the whole company. You get one flat monthly price in writing, based on your size. Routes and schedules (Operations Math) and large custom builds get their own flat price first. [What an AI officer does](https://autoants.com/fractional-ai-officer/)
+I run all four and I'm in charge of AI for the whole company. You get one flat monthly price in writing, based on your size. General contractors are quoted by how many jobs they have running. Routes and schedules (Operations Math) and large custom builds get their own flat price first. [What an AI officer does](https://autoants.com/fractional-ai-officer/)
 
 [Request a quote](https://autoants.com/index.html?interest=A%20quote#contact)
 
