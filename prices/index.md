@@ -33,6 +33,12 @@ Request a quote
 
 For larger companies, I run all four, advise you all year, and take charge of AI for the whole company. The assessment is $500 at any size. General contractors are quoted by how many jobs they have running. Either way, you get one price to build it and one monthly price to run it, both in writing. [What an AI officer does](https://autoants.com/fractional-ai-officer/).
 
+## Custom builds
+
+Quoted separately
+
+Need something that isn't common office work? If I don't already have a tool for it, I can build one. Some I've built: a list of homes near an HVAC company's last job with no AC permit in 10 years, the next day's route for every truck, and a check for extra work a contractor did and never billed. You see the price before I start.
+
 ## What you can count on
 
 - Advice is included. Every month you get one page of numbers and a 30-minute call on what to do next.
