@@ -62,10 +62,10 @@ Free first step: coffee or lunch near the business (or over Zoom), or a 15-minut
 
 Then we handle these every month, starting with one. The prices are for companies under 20 people:
 
-- **Get Found, $750 a month:** The Google profile and listings kept right, a post to it every week, 2 new pages on the website each month, review replies drafted, and a monthly check of what AI answers say about the business.
-- **Social Media, $750 a month:** The owner sends job photos and records one 10-minute video a month. They become 3 posts a week and 8 short videos. The owner approves them first.
-- **AI Front Desk, $500 a month:** The phone rings first. If nobody picks up, an AI answers, says it's an AI, takes the details and texts the owner. Missed callers get a text back, quiet quotes get a check-in, reminders go out, and reviews are requested.
-- **AI Back Office, $750 a month:** One of these: supplier bills read and price increases flagged, email sorted and replies drafted, insurance certificates tracked, permits watched, or Bids and plans for contractors who bid: public bids in their trade watched, and up to four plan sets a month read. They set the price. The office approves.
+- **Get Found, from $750 a month:** The Google profile and listings kept right, a post to it every week, 2 new pages on the website each month, review replies drafted, and a monthly check of what AI answers say about the business.
+- **Social Media, from $750 a month:** The owner sends job photos and records one 10-minute video a month. They become 3 posts a week and 8 short videos. The owner approves them first.
+- **AI Front Desk, from $500 a month:** The phone rings first. If nobody picks up, an AI answers, says it's an AI, takes the details and texts the owner. Missed callers get a text back, quiet quotes get a check-in, reminders go out, and reviews are requested.
+- **AI Back Office, from $750 a month:** One of these: supplier bills read and price increases flagged, email sorted and replies drafted, insurance certificates tracked, permits watched, or Bids and plans for contractors who bid: public bids in their trade watched, and up to four plan sets a month read. They set the price. The office approves.
 
 Start with one and add another when you're ready. The prices just add up. Setup is one month's price of whatever the business picks. That covers connecting the software, testing on past work, and showing the people how to approve things.
 

@@ -481,9 +481,9 @@ def facts_schema():
               {"@type": "Offer", "name": "Free first step: coffee or lunch, or a 15-minute call", "price": "0",
                "priceCurrency": "USD", "description": F["free_first"], "url": BASE + "book/"}]
     for name, price in [(c["name"], c["price"]) for c in F["four"]]:
-        offers.append({"@type": "Offer", "name": name, "priceCurrency": "USD", "price": amount(price), "url": BASE + "prices/",
-                       "description": f"{price} for companies under 20 people. {F['monthly']['setup']}",
-                       "priceSpecification": {"@type": "UnitPriceSpecification", "price": amount(price),
+        offers.append({"@type": "Offer", "name": name, "url": BASE + "prices/",
+                       "description": f"{price[0].upper() + price[1:]} for companies under 20 people. {F['monthly']['setup']}",
+                       "priceSpecification": {"@type": "UnitPriceSpecification", "minPrice": amount(price),
                                               "priceCurrency": "USD", "unitText": "month"}})
     w = F["website"]
     offers.append({"@type": "Offer", "name": w["name"], "priceCurrency": "USD", "price": amount(w["price"]),

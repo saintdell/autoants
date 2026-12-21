@@ -23,7 +23,7 @@ You can stop after the report; it's yours to keep.
 - **First talk**: Free. Near your business, or 15 minutes by phone, before you pay anything.
 - **Assessment**: The AI Opportunity Assessment, $500 for companies under 20 people. It comes off your setup if you go ahead within 60 days. Larger companies get a quote.
 - **Setup**: One month's price of whatever you pick. Free if you pay for a year up front.
-- **Monthly**: For companies under 20 people: Get Found, Social Media or AI Back Office is $750 a month, and AI Front Desk is $500. If you pick more than one, the prices add up. With 20 people or more, [request a quote](https://autoants.com/?interest=A%20quote#contact).
+- **Monthly**: For companies under 20 people: Get Found, Social Media or AI Back Office starts at $750 a month, and AI Front Desk starts at $500. If you pick more than one, the prices add up. With 20 people or more, [request a quote](https://autoants.com/?interest=A%20quote#contact).
 
 [See prices](https://autoants.com/prices/)
 
@@ -82,7 +82,7 @@ In Metairie, Kenner or elsewhere in Jefferson Parish? [AI consultant in Metairie
 
 **How much do AI consultants charge?**
 
-Every consultant prices differently. Mine starts with the AI Opportunity Assessment, $500 for companies under 20 people, and it comes off your setup if you go ahead within 60 days. After that, Get Found, Social Media and AI Back Office are $750 a month each, and AI Front Desk is $500. Setup is one month's price of whatever you pick. With 20 people or more, you get a quote: one flat monthly price in writing, based on your size. [See prices](https://autoants.com/prices/).
+Every consultant prices differently. Mine starts with the AI Opportunity Assessment, $500 for companies under 20 people, and it comes off your setup if you go ahead within 60 days. After that, Get Found, Social Media and AI Back Office start at $750 a month each, and AI Front Desk at $500. You get the exact price in writing after the assessment. Setup is one month's price of whatever you pick. With 20 people or more, you get a quote: one flat monthly price in writing, based on your size. [See prices](https://autoants.com/prices/).
 
 **What can AI do for my business?**
 

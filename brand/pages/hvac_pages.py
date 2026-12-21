@@ -93,8 +93,8 @@ P_FD = "$500"
 FRONT_DESK = ("Yes, when nobody picks up. Your phone rings first. If nobody answers, an AI does. It says it's an AI in its "
               "first sentence, takes the details and texts you. You choose whether it covers every missed call or only "
               "after hours.")
-P_COST = ("For a company under 20 people, Get Found, Social Media and AI Back Office are $750 a month each, and AI Front Desk "
-          f"is {P_FD}. If you pick more than one, the prices add up. Setup is one month's price of whatever you pick.")
+P_COST = ("For a company under 20 people, Get Found, Social Media and AI Back Office start at $750 a month each, and AI Front Desk "
+          f"at {P_FD}. You get the exact price in writing after the assessment. If you pick more than one, the prices add up. Setup is one month's price of whatever you pick.")
 P_ASSESS = "$500 for companies under 20 people (larger companies get a quote)"
 # the first step, in the words of /prices/ and the home page (MESSAGE.md §3)
 ASSESS = ("a one-on-one interview, in person or over Zoom, and a report on where AI belongs in your business, as a PDF "
@@ -107,14 +107,14 @@ def price_table():
         [f"<b>The AI Opportunity Assessment</b>: {ASSESS}. It comes off your setup if you go ahead within 60 days",
          "$500 once, for companies under 20 people. Larger companies get a quote"],
         ["<b>Get Found</b>: your Google profile and listings kept right, a post every week and 2 new pages a month",
-         "$750 a month"],
+         "From $750 a month"],
         ["<b>Social Media</b>: 3 posts a week and 8 short videos from your job photos and one 10-minute video a month",
-         "$750 a month"],
+         "From $750 a month"],
         ["<b>AI Front Desk</b>: an AI answers when nobody picks up and texts you, missed callers get a text back, quotes "
-         "followed up, reminders sent, reviews requested", P_FD + " a month"],
+         "followed up, reminders sent, reviews requested", "From " + P_FD + " a month"],
         ["<b>AI Back Office</b>: supplier bills read and price increases flagged, your email sorted, certificates or permits "
          "tracked, or bids and plans for contractors who bid",
-         "$750 a month"],
+         "From $750 a month"],
         ["<b>Setup</b>: connecting your software, testing on your past work, and showing your people how to approve things",
          "One month's price of whatever you pick"],
         ["<b>20 people or more</b>: all four, with Lane in charge of AI for the whole company",
@@ -125,9 +125,9 @@ def price_table():
 def price_offers():
     """The same offer as JSON-LD."""
     def monthly(name, price):
-        return {"@type": "Offer", "name": name, "price": price, "priceCurrency": "USD",
-                "description": f"${int(price):,} a month for companies under 20 people. {P_SETUP}",
-                "priceSpecification": {"@type": "UnitPriceSpecification", "price": price, "priceCurrency": "USD",
+        return {"@type": "Offer", "name": name,
+                "description": f"From ${int(price):,} a month for companies under 20 people. {P_SETUP}",
+                "priceSpecification": {"@type": "UnitPriceSpecification", "minPrice": price, "priceCurrency": "USD",
                                        "unitText": "month"}, "url": BASE + "/prices/"}
     return [{"@type": "Offer", "name": "AI Opportunity Assessment",
              "price": "500", "priceCurrency": "USD",
@@ -523,7 +523,7 @@ def p_missed():
          "two to three weeks."),
         ("What does it cost at autoants?",
          "The text-back is part of the AI Front Desk, with an AI that answers when nobody picks up, quote follow-up, appointments lined up for you to confirm, "
-         "reminders and the review ask. For a shop under 20 people that's " + P_FD + " a month. " + P_SETUP + " " + P_BIG),
+         "reminders and the review ask. For a shop under 20 people that starts at " + P_FD + " a month. " + P_SETUP + " " + P_BIG),
         ("Can you tell me how many calls my shop misses?",
          "Yes, for your own phone. Before we start we count one real week of your calls, nights and weekends "
          "included. We don't guess it from other shops."),
@@ -576,7 +576,7 @@ def p_receptionist():
     ]
     t = table(["Option", "Who answers", "What it costs", "Fits when"], [
         ["<b>Missed-call text-back</b> (autoants)", "Nobody by voice: a text from your business goes "
-         "back", "Part of the AI Front Desk: " + P_FD + " a month for a shop under 20 people. " + P_SETUP, "Calls ring out while techs are on "
+         "back", "Part of the AI Front Desk: from " + P_FD + " a month for a shop under 20 people. " + P_SETUP, "Calls ring out while techs are on "
          "jobs"],
         ["<b>AI receptionist</b> (autoants)", "An AI that says it's an AI in its first sentence, then texts you the "
          "job", "Part of the AI Front Desk too, at the same price. Its minutes are written into the agreement",
@@ -651,7 +651,7 @@ def p_booking():
          "when available” when it can't check. It never shows a time your crew won't keep."),
         ("What does it cost at autoants?",
          "It's part of the AI Front Desk, with the missed-call text-back, quote follow-up, appointments lined up for you to "
-         "confirm and the review ask. For a shop under 20 people that's " + P_FD + " a month. " + P_SETUP + " " + P_BIG),
+         "confirm and the review ask. For a shop under 20 people that starts at " + P_FD + " a month. " + P_SETUP + " " + P_BIG),
         ("Which sites didn't have a way to book?",
          "We count them; we don't name them."),
     ]
@@ -720,7 +720,7 @@ def p_reviews():
          "Google's policy bans both."),
         ("What does the review ask cost at autoants?",
          "It's part of the AI Front Desk, with the missed-call text-back and quote follow-up. For a shop under 20 people "
-         "that's " + P_FD + " a month. " + P_SETUP + " " + P_BIG),
+         "that starts at " + P_FD + " a month. " + P_SETUP + " " + P_BIG),
     ]
     body = f"""
   <h2>What Google and the FTC say</h2>
@@ -777,7 +777,7 @@ def p_ai():
          "There's no honest way to buy a place in an AI answer, and we don't sell one. No paid placements, no fake "
          "reviews and no planted mentions."),
         ("What does it cost at autoants?",
-         "The monthly AI-answer check is part of Get Found. For a shop under 20 people that's $750 a month. " +
+         "The monthly AI-answer check is part of Get Found. For a shop under 20 people that starts at $750 a month. " +
          P_SETUP + " " + P_BIG),
     ]
     body = f"""

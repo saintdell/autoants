@@ -32,7 +32,7 @@ If coffee or lunch doesn't fit your week: 15 minutes on the phone, before you pa
 
 1. The free first step, if you want one (coffee or lunch, or the 15-minute call): is the assessment worth it for your business? You talk with Lane Davis II, the founder, a person.
 2. The assessment: a one-on-one interview, in person or over Zoom, then a bound, printed report and a walkthrough. Yours to keep, either way.
-3. autoants sets up what the report recommends. For companies under 20 people, Get Found, Social Media and AI Back Office are $750 a month each, and AI Front Desk is $500. Start with one and add another when ready; the prices just add up. Larger companies get a quote. What you pay for the assessment comes off your setup if you go ahead within 60 days. [Prices](https://autoants.com/prices/).
+3. autoants sets up what the report recommends. For companies under 20 people, Get Found, Social Media and AI Back Office start at $750 a month each, and AI Front Desk at $500. You get the exact price in writing after the assessment. Start with one and add another when ready; the prices just add up. Larger companies get a quote. What you pay for the assessment comes off your setup if you go ahead within 60 days. [Prices](https://autoants.com/prices/).
 
 Nothing is charged until you see the price in writing. We don't promise calls, rankings or jobs.
 

@@ -14,14 +14,16 @@ I interview you and write a report on what to fix first and what it costs. It co
 
 Step 2: Hand it to me
 
-- **Get Found**: $750 a month. I keep your Google profile and listings right, post to it every week, and add 2 pages to your website each month.
-- **Social Media**: $750 a month. You send job photos and record one 10-minute video a month. I turn them into 3 posts a week and 8 short videos. You approve them first.
-- **AI Front Desk**: $500 a month. Your phone rings first. If nobody picks up, an AI answers, takes the details and texts you. When a quote goes quiet, your customer gets a check-in.
-- **AI Back Office**: $750 a month. Supplier bills get read and price increases flagged. Or your email gets sorted and replies drafted. Or, if you bid on work, I find the bids and read the plans.
+- **Get Found**: From $750 a month. I keep your Google profile and listings right, post to it every week, and add 2 pages to your website each month.
+- **Social Media**: From $750 a month. You send job photos and record one 10-minute video a month. I turn them into 3 posts a week and 8 short videos. You approve them first.
+- **AI Front Desk**: From $500 a month. Your phone rings first. If nobody picks up, an AI answers, takes the details and texts you. When a quote goes quiet, your customer gets a check-in.
+- **AI Back Office**: From $750 a month. Supplier bills get read and price increases flagged. Or your email gets sorted and replies drafted. Or, if you bid on work, I find the bids and read the plans.
 
 Start with one. Add another when you're ready.
 
-The prices just add up. Setup is one month's price, and it covers connecting your software, testing on your past work, and showing your people how to approve things.
+These are starting prices, and they just add up. After the assessment you get one exact price in writing. Only three things raise it: more volume, more locations or software to connect, or work where a mistake would cost you real money.
+
+Setup is one month's price. It covers connecting your software, testing on your past work, and showing your people how to approve things.
 
 **Need a new website?** Add it to Get Found for $1,500, once. It takes the place of Get Found's setup, it's up to 10 pages, and you own it. Most sites only need fixing, and that's already included.
 
@@ -29,11 +31,11 @@ The prices just add up. Setup is one month's price, and it covers connecting you
 
 Request a quote
 
-For larger companies, I run all four and I'm in charge of AI for the whole company. General contractors are quoted by how many jobs they have running, assessment included. Either way, you get one flat monthly price in writing. [What an AI officer does](https://autoants.com/fractional-ai-officer/).
+For larger companies, I run all four, advise you all year, and take charge of AI for the whole company. General contractors are quoted by how many jobs they have running, assessment included. Either way, you get one flat monthly price in writing. [What an AI officer does](https://autoants.com/fractional-ai-officer/).
 
 ## What you can count on
 
-- Every month you get one page of numbers and a 30-minute call.
+- Advice is included. Every month you get one page of numbers and a 30-minute call on what to do next.
 - When something breaks or changes, I fix it.
 - You own your accounts, pages and customer list.
 - Three months, then month to month. Cancel by email.

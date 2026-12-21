@@ -34,7 +34,7 @@ Show up when people search, and when they ask an AI who to call.
 
 **Need a new website?** Add it here for $1,500, once: up to 10 pages, and you own it. Most sites only need fixing, and that's already included.
 
-$750 a month
+from $750 a month
 
 02
 
@@ -47,7 +47,7 @@ You send job photos and record one 10-minute video a month. I turn them into pos
 - For Facebook, Instagram and Google
 - You approve them first
 
-$750 a month
+from $750 a month
 
 03
 
@@ -63,7 +63,7 @@ For the calls and quotes you can't get to.
 
 Your phone rings first. If nobody picks up, an AI answers. It says it's an AI, takes the details and texts you. You choose whether it covers every missed call or only after hours.
 
-$500 a month
+from $500 a month
 
 04
 
@@ -78,11 +78,11 @@ One kind of office work, handled. Your office approves.
 
 Do you bid from plans? Pick [Bids and plans](https://autoants.com/plan-reading/): we watch public bids in your trade and read the plan sets you send.
 
-$750 a month
+from $750 a month
 
 Start with one. Add another when you're ready.
 
-Setup is one month's price. Three months, then month to month. Every month you get one page of numbers and a 30-minute call.
+You get the exact price in writing after the assessment. Setup is one month's price. Three months, then month to month. Every month you get one page of numbers and a 30-minute call.
 
 [See prices](https://autoants.com/prices/)
 

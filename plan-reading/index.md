@@ -24,9 +24,9 @@ We check one room against your own takeoff before you rely on the rest. If the n
 
 ## What it costs
 
-$750 a month, up to four sets a month
+From $750 a month, up to four sets a month
 
-For companies under 20 people. Setup is one month's price. Three months, then month to month. It's a choice in the AI Back Office, one of the [four things I handle](https://autoants.com/services.html). [See prices](https://autoants.com/prices/).
+For companies under 20 people. Setup is one month's price. Three months, then month to month. You get the exact price in writing first. It's a choice in the AI Back Office, one of the [four things I handle](https://autoants.com/services.html). [See prices](https://autoants.com/prices/).
 
 ## Questions
 
@@ -48,7 +48,7 @@ No. You set the price. I don't suggest a number.
 
 **How many sets do I get?**
 
-Up to four a month. The bid alerts come with it.
+Up to four a month at the starting price. If you need more, I quote it. The bid alerts come with it.
 
 **What if we have 20 people or more?**
 
