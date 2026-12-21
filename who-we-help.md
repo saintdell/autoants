@@ -114,7 +114,7 @@ The same start, scoped to your company: the AI Opportunity Assessment, then what
 
 ### Larger and multi-location companies
 
-The assessment scoped to your company, then I run all four and I'm in charge of AI for the whole company. One flat monthly price in writing, based on what you need.
+The assessment scoped to your company, then I run all four and I'm in charge of AI for the whole company. One price to build it and one monthly price to run it, both in writing.
 
 [AI consulting for larger companies →](https://autoants.com/larger-companies/)
 

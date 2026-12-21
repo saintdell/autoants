@@ -223,7 +223,7 @@ def faq(t):
          "included, and we show you the same numbers every month after."),
         ("What does it cost, and for how long?",
          f"{hp.P_COST} {hp.P_BIG} It's three months, then month to month, and you cancel by email. Your price stays the "
-         "same for 12 months, and setup is free if you pay for a year up front. You own your accounts, pages and "
+         "same for 12 months, and under 20 people, setup is free if you pay for a year up front. You own your accounts, pages and "
          "customer list."),
     ]
 

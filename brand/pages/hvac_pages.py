@@ -87,7 +87,7 @@ SRC = {
 # ---------------------------------------------------------------- the one offer (as on /prices/, checked UPDATED)
 # Source: tle-main docs/playbooks/price-sheet-2027.md. A price for 20 or more people is never written here.
 P_SETUP = "Setup is one month's price."
-P_BIG = "With 20 people or more, request a quote: one flat monthly price in writing, based on what you need."
+P_BIG = "With 20 people or more, request a quote: one price to build it and one monthly price to run it, both in writing."
 # What the AI Front Desk does on the phone (Lane, 2026-12-21). Its monthly price is P_FD, here and nowhere else in the generators.
 P_FD = "$500"
 FRONT_DESK = ("Yes, when nobody picks up. Your phone rings first. If nobody answers, an AI does. It says it's an AI in its "
@@ -118,7 +118,7 @@ def price_table():
         ["<b>Setup</b>: connecting your software, testing on your past work, and showing your people how to approve things",
          "One month's price of whatever you pick"],
         ["<b>20 people or more</b>: all four, with Lane in charge of AI for the whole company",
-         "Request a quote: one flat monthly price in writing, based on what you need"],
+         "Request a quote: one price to build it and one monthly price to run it, both in writing"],
     ])
 
 
@@ -137,7 +137,7 @@ def price_offers():
 
 
 PRICE_TERMS = """<li>You own everything: your accounts, pages and customer list.</li>
-    <li>Three months, then month to month. Cancel by email. Your price stays the same for 12 months. Pay for a year up front and setup is free.</li>
+    <li>Three months, then month to month. Cancel by email. Your price stays the same for 12 months. Under 20 people, pay for a year up front and setup is free.</li>
     <li>We don't promise results. We count your calls and jobs before and after, and show you every month.</li>
     <li>Phone, text and AI tool bills are in your name. You see each cost before we turn it on.</li>"""
 

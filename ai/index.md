@@ -40,10 +40,10 @@ The offer, simply: "First I find what's worth fixing. Then I handle it for you e
 | **AI Back Office**: one of supplier bills read and price increases flagged, email sorted and replies drafted, insurance certificates tracked, permits watched, or [Bids and plans](https://autoants.com/plan-reading/) for contractors who bid (public bids in their trade watched, and up to four plan sets a month read). The office approves | From $750 a month |
 | **Setup**: connecting the software, testing on past work, and showing the people how to approve things | One month's price of whatever they pick. The prices just add up |
 | **A new website**, added to Get Found and not sold without it: up to 10 pages, and the owner keeps the site and the domain. Most sites only need fixing, and that's already part of Get Found | $1,500, once. It takes the place of Get Found's setup |
-| **20 people or more**: Lane runs all four and is in charge of AI for the whole company, as its [fractional AI officer](https://autoants.com/fractional-ai-officer/) | Request a quote: one flat monthly price in writing, based on what you need |
+| **20 people or more**: Lane runs all four and is in charge of AI for the whole company, as its [fractional AI officer](https://autoants.com/fractional-ai-officer/) | Request a quote: one price to build it and one monthly price to run it, both in writing |
 | Operations Math (routes, schedules, cutting, loads) and large custom builds | One flat price, quoted in writing first |
 
-On every monthly plan: three months, then month to month, cancel by email; the price stays the same for 12 months; setup is free with a year paid up front; every month the owner gets one page of numbers and a 30-minute call; the business owns its accounts, pages and customer list; phone, text and AI tool bills are in the business's name; no promised results.
+On every monthly plan: three months, then month to month, cancel by email; the price stays the same for 12 months; under 20 people, setup is free with a year paid up front; every month the owner gets one page of numbers and a 30-minute call; the business owns its accounts, pages and customer list; phone, text and AI tool bills are in the business's name; no promised results.
 
 ## What makes it different
 

@@ -31,7 +31,7 @@ Setup is one month's price. It covers connecting your software, testing on your 
 
 Request a quote
 
-For larger companies, I run all four, advise you all year, and take charge of AI for the whole company. General contractors are quoted by how many jobs they have running, assessment included. Either way, you get one flat monthly price in writing. [What an AI officer does](https://autoants.com/fractional-ai-officer/).
+For larger companies, I run all four, advise you all year, and take charge of AI for the whole company. General contractors are quoted by how many jobs they have running, assessment included. Either way, you get one price to build it and one monthly price to run it, both in writing. [What an AI officer does](https://autoants.com/fractional-ai-officer/).
 
 ## What you can count on
 
@@ -39,7 +39,7 @@ For larger companies, I run all four, advise you all year, and take charge of AI
 - When something breaks or changes, I fix it.
 - You own your accounts, pages and customer list.
 - Three months, then month to month. Cancel by email.
-- Your price stays the same for 12 months. Pay for a year up front and setup is free.
+- Your price stays the same for 12 months. Under 20 people, pay for a year up front and setup is free.
 - Phone, text and AI tool bills are in your name. You see each cost before we turn it on.
 - I don't promise results. If your numbers can't carry about three times the monthly price, I'll tell you not to buy it.
 

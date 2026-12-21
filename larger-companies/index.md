@@ -19,7 +19,7 @@ For a company of 20 people or more, I run all four, and I'm in charge of AI for 
 - **AI Front Desk:** an AI answers when nobody picks up, missed callers get a text back, quotes get followed up, reviews get requested.
 - **AI Back Office:** supplier bills, certificates, permits, email sorting, or bids and plans. More below.
 
-**Request a quote.** One flat monthly price in writing, based on what you need. The assessment is quoted the same way, and it comes off your setup if you go ahead within 60 days. [Request a quote](https://autoants.com/?interest=A%20quote#contact).
+**Request a quote.** One price to build it and one monthly price to run it, both in writing. The assessment is quoted the same way, and it comes off your setup if you go ahead within 60 days. [Request a quote](https://autoants.com/?interest=A%20quote#contact).
 
 **Quoted on their own, one flat price in writing first:** Operations Math, which plans routes, schedules, cutting and loads from one of your own past weeks and shows them next to what your crews did ([see a side-by-side](https://autoants.com/demo/ops-math/)), and large custom builds.
 
