@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Pages named for what owners type into Google: AI receptionist, SEO.
+"""Pages named for what owners type into Google: AI receptionist, SEO, and the areas Lane drives to.
 
     python3 brand/pages/search_pages.py     # then menu.py and ai_readable.py
 
 The head, menu and footer come from /ai-consultant-new-orleans/, so a design change there carries over on the next run.
 Questions are written once: the visible answer and the search markup come from the same text.
 Prices must match /prices/. No promise of rank, results or timing.
+One page per area with its own facts, never one per town: town pages that differ only by name are doorway pages to Google.
 """
 import html
 import json
@@ -20,7 +21,85 @@ START = ('It starts with the <a href="/assessment/">AI Opportunity Assessment</a
          'you go ahead within 30 days of your walkthrough.')
 BIG = 'With 20 people or more, <a href="/larger-companies/">you get one monthly price in writing</a>.'
 
+RUN = """
+    <h2>What it costs</h2>
+    <p>""" + START + """</p>
+    <p>After that, pick what you want me to run: an <a href="/ai-receptionist-new-orleans/">AI receptionist</a> from $500 a month, or <a href="/seo-new-orleans/">SEO</a>, social media or back office help from $750 a month each. Those prices are for companies under 20 people. """ + BIG + """</p>
+"""
+
 PAGES = {
+    "ai-consultant-baton-rouge": {
+        "title": "AI Consultant in Baton Rouge: SEO, AI Receptionist · autoants",
+        "desc": "AI consulting, SEO and an AI receptionist for small businesses in Baton Rouge, Prairieville, Gonzales and Denham Springs. It starts with a $500 assessment.",
+        "service": "AI consulting for small businesses", "price": "500", "place": "Baton Rouge",
+        "area": [("City", "Baton Rouge"), ("City", "Prairieville"), ("City", "Gonzales"), ("City", "Denham Springs")],
+        "eyebrow": "AI consultant · Baton Rouge",
+        "h1": "AI consultant for small businesses in Baton Rouge",
+        "lede": "I&rsquo;m Lane Davis II, the founder of autoants. I find where AI fits in your business, set it up with you, and run it each month.",
+        "body": """
+    <h2>I come to you</h2>
+    <p>I&rsquo;m based in New Orleans, and I drive to Baton Rouge, Prairieville, Gonzales and Denham Springs. We can also meet by phone or Zoom. You deal with me directly.</p>
+    <p>I interview you at your office or shop. After that, most of the work happens inside your own accounts, so you don&rsquo;t need me down the street to keep it running.</p>
+""" + RUN + """
+    <h2>Do you bid on public work?</h2>
+    <p>My free list of public bids covers East Baton Rouge Parish. <a href="/bids/">See the list</a>.</p>
+""",
+        "faq": [
+            ("Do you have an office in Baton Rouge?", "No. I&rsquo;m based in New Orleans and I come to you, or we meet by phone or Zoom."),
+            ("What does an AI consultant do?", "I look at how your week runs: calls, quotes, jobs, bills and paperwork. Then I tell you where AI would help, where it wouldn&rsquo;t, and what each fix is worth in your own numbers."),
+            ("How much does it cost?", 'It starts with the AI Opportunity Assessment, $500. After that, services start at $500 a month for a company under 20 people. <a href="/prices/">See prices</a>.'),
+        ],
+    },
+    "ai-consultant-metairie": {
+        "title": "AI Consultant in Metairie, Kenner and Jefferson Parish · autoants",
+        "desc": "AI consulting, SEO and an AI receptionist for small businesses in Metairie, Kenner, Gretna and the rest of Jefferson Parish. It starts with a $500 assessment.",
+        "service": "AI consulting for small businesses", "price": "500", "place": "Jefferson Parish",
+        "area": [("AdministrativeArea", "Jefferson Parish, Louisiana"), ("City", "Metairie"), ("City", "Kenner"), ("City", "Harahan"), ("City", "Gretna")],
+        "eyebrow": "AI consultant · Jefferson Parish",
+        "h1": "AI consultant for small businesses in Metairie and Jefferson Parish",
+        "lede": "I&rsquo;m Lane Davis II, the founder of autoants. I grew up in Metairie. I find where AI fits in your business, set it up with you, and run it each month.",
+        "body": """
+    <h2>Both sides of the river</h2>
+    <p><b>East Bank:</b> Metairie, Kenner, Harahan, River Ridge and Jefferson.<br><b>West Bank:</b> Gretna, Harvey, Marrero and Westwego.</p>
+    <p>We can meet at your office or shop, or over coffee nearby. You deal with me directly.</p>
+
+    <h2>What AI said about Kenner</h2>
+    <p>In October 2026 I asked one AI assistant 8 questions about air conditioning companies in Kenner, three times each. It named 27 different companies. Only 5 came up in half the answers or more.</p>
+    <p>So a good company in Kenner can be missing when a customer asks. <a href="/hvac/show-up-in-ai-answers/">See what I found</a>.</p>
+""" + RUN + """
+    <h2>Contractors: parish work</h2>
+    <p>My free list of public bids covers Jefferson Parish. <a href="/bids/">See the list</a>.</p>
+""",
+        "faq": [
+            ("Which parts of Jefferson Parish do you cover?", "All of it, on both sides of the river: Metairie, Kenner, Harahan, River Ridge, Gretna, Harvey, Marrero, Westwego and nearby."),
+            ("Can we meet in person?", 'Yes. I come to your office or shop. If you have questions first, <a href="/?interest=Coffee%20or%20lunch#contact">let&rsquo;s get coffee or lunch</a>.'),
+            ("Is my business too small for this?", "Not if your phone rings with work and someone keeps the office moving. If your numbers are small, the report says so."),
+            ("What if AI isn&rsquo;t worth it for me?", "Then the report says that. It&rsquo;s yours to keep, and you can stop there."),
+        ],
+    },
+    "ai-consultant-northshore": {
+        "title": "AI Consultant on the Northshore: Mandeville to Slidell · autoants",
+        "desc": "AI consulting, SEO and an AI receptionist for small businesses in St. Tammany Parish: Mandeville, Covington, Slidell and nearby. Starts with a $500 assessment.",
+        "service": "AI consulting for small businesses", "price": "500", "place": "St. Tammany Parish",
+        "area": [("AdministrativeArea", "St. Tammany Parish, Louisiana"), ("City", "Mandeville"), ("City", "Covington"), ("City", "Slidell")],
+        "eyebrow": "AI consultant · St. Tammany Parish",
+        "h1": "AI consultant for small businesses on the Northshore",
+        "lede": "I&rsquo;m Lane Davis II, the founder of autoants. I work across St. Tammany Parish: Mandeville, Covington, Slidell and the towns in between.",
+        "body": """
+    <h2>I come to you</h2>
+    <p>I&rsquo;m based in New Orleans, and I cross the lake to meet at your office or shop. We can also meet by phone or Zoom. You deal with me directly.</p>
+
+    <h2>What AI said about Slidell</h2>
+    <p>In October 2026 I asked one AI assistant 8 questions about air conditioning companies in Slidell, three times each. It named 33 different companies. Only 4 came up in half the answers or more.</p>
+    <p>Being named for New Orleans doesn&rsquo;t mean you&rsquo;ll be named across the lake. AI has to be able to find that you serve Slidell, Mandeville or Covington. <a href="/hvac/show-up-in-ai-answers/">See what I found</a>.</p>
+""" + RUN,
+        "faq": [
+            ("Which Northshore towns do you cover?", "All of St. Tammany Parish, including Mandeville, Covington and Slidell."),
+            ("Do you have an office on the Northshore?", "No. I&rsquo;m based in New Orleans and I come to you, or we meet by phone or Zoom."),
+            ("Can you help me show up on both sides of the lake?", 'That&rsquo;s part of the <a href="/seo-new-orleans/">SEO work</a>. Each area you serve needs its own clear information on your website. Nobody can promise you a spot.'),
+            ("How much does it cost?", 'It starts with the AI Opportunity Assessment, $500. After that, services start at $500 a month for a company under 20 people. <a href="/prices/">See prices</a>.'),
+        ],
+    },
     "ai-receptionist-new-orleans": {
         "title": "AI Receptionist in New Orleans: Cost and How It Works · autoants",
         "desc": "An AI receptionist for small businesses in New Orleans, from $500 a month. Your phone rings first. If nobody picks up, day or night, it answers and texts you.",
@@ -119,8 +198,8 @@ def build(slug, d, src):
     old = re.search(r'<script type="application/ld\+json">(.*?)</script>', src, re.S)[1]
     biz = json.loads(old)["@graph"][0]
     graph = [biz,
-             {"@type": "Service", "@id": url + "#service", "name": d["service"] + " in New Orleans", "serviceType": d["service"], "url": url,
-              "provider": {"@id": "https://autoants.com/#business"}, "areaServed": biz["areaServed"],
+             {"@type": "Service", "@id": url + "#service", "name": d["service"] + " in " + d.get("place", "New Orleans"), "serviceType": d["service"], "url": url,
+              "provider": {"@id": "https://autoants.com/#business"}, "areaServed": [{"@type": k, "name": n} for k, n in d["area"]] if "area" in d else biz["areaServed"],
               "offers": {"@type": "Offer", "url": "https://autoants.com/prices/", "priceSpecification": {
                   "@type": "UnitPriceSpecification", "minPrice": d["price"], "priceCurrency": "USD", "unitText": "month"}}},
              {"@type": "FAQPage", "@id": url + "#faq", "mainEntity": [

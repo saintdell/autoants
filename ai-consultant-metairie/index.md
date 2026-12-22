@@ -1,122 +1,54 @@
-> Plain-text version of https://autoants.com/ai-consultant-metairie/ (AI Consultant in Metairie: Cost and How It Works · autoants), made from that page. If the two ever differ, the page is right.
+> Plain-text version of https://autoants.com/ai-consultant-metairie/ (AI Consultant in Metairie, Kenner and Jefferson Parish · autoants), made from that page. If the two ever differ, the page is right.
 
-AI consultant · Metairie
+AI consultant · Jefferson Parish
 
-# I'll find where AI belongs in your Metairie business. Then I'll implement it.
+# AI consultant for small businesses in Metairie and Jefferson Parish
 
-I'm Lane Davis II, an AI consultant and the founder of autoants. I grew up in Metairie, and I help small businesses across Jefferson Parish: Metairie, Kenner, Harahan, River Ridge and the West Bank. You deal with me directly.
+I'm Lane Davis II, the founder of autoants. I grew up in Metairie. I find where AI fits in your business, set it up with you, and run it each month.
 
-**[Lane Davis II](https://autoants.com/about-lane/)** Founder, autoants [(504) 499-1194](tel:+15044991194)
+Questions first? Call [(504) 499-1194](tel:+15044991194), or [let's get coffee or lunch](https://autoants.com/?interest=Coffee%20or%20lunch#contact).
 
-$500, and it counts toward your first month or your build if you go ahead within 30 days of your walkthrough. Not sure yet? [Take the 2-minute readiness check.](https://autoants.com/readiness/)
+## Both sides of the river
 
-## How we work together
+**East Bank:** Metairie, Kenner, Harahan, River Ridge and Jefferson. **West Bank:** Gretna, Harvey, Marrero and Westwego.
 
-- **Step 1**: **AI Opportunity Assessment.** I interview you, then write up where AI belongs in your work.
-- **Step 2**: **Implementation.** I set it up with you. You approve it before it goes live. [See how setup works](https://autoants.com/#services).
-- **Step 3**: **Ongoing Strategy.** I run it each month and plan what AI should do next.
+We can meet at your office or shop, or over coffee nearby. You deal with me directly.
 
-You can stop after the report; it's yours to keep.
+## What AI said about Kenner
+
+In October 2026 I asked one AI assistant 8 questions about air conditioning companies in Kenner, three times each. It named 27 different companies. Only 5 came up in half the answers or more.
+
+So a good company in Kenner can be missing when a customer asks. [See what I found](https://autoants.com/hvac/show-up-in-ai-answers/).
 
 ## What it costs
 
-- **First talk**: Free. Near your business, or 15 minutes by phone, before you pay anything.
-- **Assessment**: The AI Opportunity Assessment, $500 for any size. It counts toward your first month or your build if you go ahead within 30 days of your walkthrough.
-- **How you pay**: Standard services are just monthly. The first month is due the day work starts. If you need something built just for you, I'll quote the build before I start.
-- **Monthly**: For companies under 20 people: Get Found, Social Media or AI Back Office starts at $750 a month, and AI Front Desk starts at $500. If you pick more than one, the prices add up. With 20 people or more, [request a quote](https://autoants.com/?interest=A%20quote#contact).
+It starts with the [AI Opportunity Assessment](https://autoants.com/assessment/), $500. It counts toward your first month if you go ahead within 30 days of your walkthrough.
 
-[See prices](https://autoants.com/prices/)
+After that, pick what you want me to run: an [AI receptionist](https://autoants.com/ai-receptionist-new-orleans/) from $500 a month, or [SEO](https://autoants.com/seo-new-orleans/), social media or back office help from $750 a month each. Those prices are for companies under 20 people. With 20 people or more, [you get one monthly price in writing](https://autoants.com/larger-companies/).
 
-## What an AI consultant does for a small business
+## Contractors: parish work
 
-I look at how your week actually runs: how calls come in, how jobs get quoted, booked, followed up and paid, and where your own hours go. Then I tell you where AI tools save time or win work, and where they don't. You decide what to do. If you want help, I set it up.
+My free list of public bids covers Jefferson Parish. [See the list](https://autoants.com/bids/).
 
-- **Who**: Lane Davis II, founder of autoants (AutoAnts LLC). One person, start to finish.
-- **Where**: Metairie, Kenner, Harahan, River Ridge and the rest of Jefferson Parish, plus New Orleans. At your office or shop, or by phone or Zoom.
-- **Starts with**: The [AI Opportunity Assessment](https://autoants.com/assessment/?ref=ai-consultant-metairie), $500.
-- **You get**: A one-on-one interview (in person or over Zoom), a bound, printed report, a 30-minute walkthrough and a 90-day re-check.
-- **After that**: I handle what you pick, every month: getting found, social media, the front desk or the back office. Nothing starts without your OK.
-- **Contact**: [(504) 499-1194](tel:+15044991194) · [hello@autoants.com](mailto:hello@autoants.com)
+## Questions owners ask
 
-## What the report gives you
+**Which parts of Jefferson Parish do you cover?**
 
-- **Where calls, jobs and hours slip,** from the first call to the review, and what's working that you should leave alone.
-- **What AI can and can't take over** in your business, in plain words.
-- **A money table built only from the numbers you give me.** No industry averages.
-- **Quick wins I set up for you,** including ready-made AI tools that fit how you work.
-- **A four-week rollout** on the last page, so the report is the start of the work, not a file for a drawer.
+All of it, on both sides of the river: Metairie, Kenner, Harahan, River Ridge, Gretna, Harvey, Marrero, Westwego and nearby.
 
-Pages from a sample report for a made-up HVAC company. Every name and number in it is fictional; your report is built from your own.
+**Can we meet in person?**
 
-**Sample report, fictional business**The summary: the one fix to start with, and why.
-
-**Sample report, fictional business**Where jobs slip, from the first call to the review.
-
-[See everything in the assessment](https://autoants.com/assessment/?ref=ai-consultant-metairie)
-
-## The four-week rollout
-
-The report ends with a plan for your first four weeks: one change a week. Week 1 is the fix the report names first. If that fix is the riskiest one (it touches money or customer records), week 1 is the safest change worth doing instead, and the report says why. Each week names three things:
-
-- **The one change.**
-- **Who approves it:** you, or your office manager for back-office work.
-- **What gets measured,** against today's number, read the same way each week.
-
-The weeks are an order of work, not deadlines. A week starts once the week before is working and you've approved it.
-
-## The 90-day re-check
-
-About 90 days after the report, I run the same checks again, the same way, and add a before-and-after page to your report. It's included in the price.
-
-## Who it's for
-
-- **Trades and home services:** [heating and air](https://autoants.com/hvac/), [plumbing](https://autoants.com/plumbing/), [electrical](https://autoants.com/electrical/), [roofing](https://autoants.com/roofing/), and other shops that run on calls, quotes and follow-ups.
-- **Property owners** who manage their own rentals.
-- **CPA and law offices.**
-- **Dental offices,** on the business side only. I don't take patient information.
-- **New businesses.** Just starting out? See the free [Louisiana start-up checklist](https://autoants.com/start-a-business/).
-
-In New Orleans? [AI consultant in New Orleans](https://autoants.com/ai-consultant-new-orleans/).
-
-## Straight answers
-
-**What does it cost?**
-
-It starts with the AI Opportunity Assessment, $500, and it counts toward your first month or your build if you go ahead within 30 days of your walkthrough. After that, Get Found, Social Media and AI Back Office start at $750 a month each, and AI Front Desk at $500. You get the exact price in writing after the assessment. Standard services are just monthly: the first month is due the day work starts. With 20 people or more, or if you run jobs as a general contractor, you get one monthly price in writing after the assessment. [See prices](https://autoants.com/prices/).
-
-**Do you come to Metairie?**
-
-Yes. I grew up in Metairie. The assessment interview can be at your office or shop in Metairie, Kenner, Harahan or River Ridge, or over Zoom.
+Yes. I come to your office or shop. If you have questions first, [let's get coffee or lunch](https://autoants.com/?interest=Coffee%20or%20lunch#contact).
 
 **Is my business too small for this?**
 
-Not if your phone rings with work and someone keeps the office moving. If your numbers are small, the report says so. It never sells you a fix you don't need.
+Not if your phone rings with work and someone keeps the office moving. If your numbers are small, the report says so.
 
-**Will AI replace my staff?**
+**What if AI isn't worth it for me?**
 
-I don't promise to cut anyone. The report names tasks: which repeat work AI can take on, and who checks and approves it. Roles may change as that work moves; who you employ stays your call.
+Then the report says that. It's yours to keep, and you can stop there.
 
-**What happens to my data?**
-
-For the assessment I only need the conversation and the numbers you choose to share. No passwords. If you go ahead, your accounts, your domain, your Google profile and your customer list stay in your business's name. You add me as a user and can remove me anytime. Dental and medical offices: no patient information. More on [your data](https://autoants.com/your-data/).
-
-**What AI tools do you use?**
-
-Claude, ChatGPT and Gemini, plus the software you already pay for. Before I suggest anything new, I check what your current software can already do. More on [how I use AI](https://autoants.com/how-i-use-ai/).
-
-**Do you promise results?**
-
-No. The report shows what I found and what each fix is worth in your own numbers. What happens after that depends on your business, and I won't promise an outcome I can't control.
-
-**Is autoants legit?**
-
-Yes. autoants is AutoAnts LLC, a Louisiana company, and I run it myself. Our [BBB business profile](https://www.bbb.org/us/la/arabi/profile/marketing-consultant/autoants-0985-90047674), mailing address (PO Box 172, Arabi, LA 70032), phone and every other public record are on [the Facts page](https://autoants.com/facts/#public-records). The domain is new because the company is new.
-
-[Start with the AI Opportunity Assessment](https://autoants.com/assessment/?ref=ai-consultant-metairie)
-
-Questions first? [Start with coffee or lunch.](https://autoants.com/?interest=Coffee%20or%20lunch&ref=ai-consultant-metairie#contact)
-
-Lane Davis II Founder, autoants · Metairie and New Orleans
+Lane Davis II Founder of autoants and [AI consultant in New Orleans](https://autoants.com/ai-consultant-new-orleans/)
 
 ---
 

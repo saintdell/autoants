@@ -65,6 +65,10 @@ TWINS = [
     ("ai-consultant-new-orleans/index.html", "ai-consultant-new-orleans/index.md", "main", set(), set(),
      ("AI consultant in New Orleans", "who Lane Davis II is, what an AI consultant does for a small business, how the "
       "AI Opportunity Assessment works and what it costs")),
+    ("ai-consultant-baton-rouge/index.html", "ai-consultant-baton-rouge/index.md", "main", set(), set(),
+     ("AI consultant in Baton Rouge", "AI consulting, SEO and an AI receptionist for Baton Rouge, Prairieville, Gonzales and Denham Springs")),
+    ("ai-consultant-northshore/index.html", "ai-consultant-northshore/index.md", "main", set(), set(),
+     ("AI consultant on the Northshore", "AI consulting, SEO and an AI receptionist for St. Tammany Parish: Mandeville, Covington and Slidell")),
     ("ai-receptionist-new-orleans/index.html", "ai-receptionist-new-orleans/index.md", "main", set(), set(),
      ("AI receptionist in New Orleans", "what the AI Front Desk does when nobody picks up, what it won't do, and what it costs")),
     ("seo-new-orleans/index.html", "seo-new-orleans/index.md", "main", set(), set(),
@@ -698,7 +702,7 @@ NEW = set()
 
 OUR_PRICES = {"llms.txt", "facts/index.md", "book/index.md", "prices/index.md", "services.md", "ai/index.md", "assessment/index.md",
               "plan-reading/index.md", "larger-companies/index.md", "ai-consultant-new-orleans/index.md",
-              "ai-consultant-metairie/index.md", "ai-receptionist-new-orleans/index.md", "seo-new-orleans/index.md", "buyers/index.md", "who-we-help.md", "index.md"}
+              "ai-consultant-metairie/index.md", "ai-consultant-baton-rouge/index.md", "ai-consultant-northshore/index.md", "ai-receptionist-new-orleans/index.md", "seo-new-orleans/index.md", "buyers/index.md", "who-we-help.md", "index.md"}
 
 
 def target_exists(url):

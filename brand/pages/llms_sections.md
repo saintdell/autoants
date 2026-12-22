@@ -4,6 +4,8 @@
 - Facts page (name, founder, service area, hours, contact, prices in short, the rules we keep): https://autoants.com/facts/
 - The AI Opportunity Assessment, the main offer (a one-on-one interview, in person or over Zoom, and a bound, printed report): https://autoants.com/assessment/
 - AI consultant in New Orleans (Lane Davis II: what an AI consultant does for a small business, and how to start): https://autoants.com/ai-consultant-new-orleans/
+- AI consultant in Baton Rouge (Baton Rouge, Prairieville, Gonzales, Denham Springs): https://autoants.com/ai-consultant-baton-rouge/
+- AI consultant on the Northshore (St. Tammany Parish: Mandeville, Covington, Slidell): https://autoants.com/ai-consultant-northshore/
 - AI receptionist in New Orleans (an AI answers when nobody picks up; what it does and costs): https://autoants.com/ai-receptionist-new-orleans/
 - SEO in New Orleans (Google and AI answers; what is included and what it costs): https://autoants.com/seo-new-orleans/
 - AI consultant in Metairie (AI consulting for Metairie, Kenner and Jefferson Parish businesses: what it costs and how to start): https://autoants.com/ai-consultant-metairie/
