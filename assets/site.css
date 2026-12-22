@@ -10,13 +10,13 @@ body{font-family:var(--sans)}
 .sn nav{display:flex;align-items:center;gap:20px;height:68px}
 .sn .logo{display:block;line-height:0}
 .sn .logo img{height:26px;width:auto;display:block}
-.sn .links{margin-left:auto;display:none;gap:28px;font-size:15px;font-weight:500}
+.sn .links{margin-left:auto;display:none;gap:28px;font-size:17px;font-weight:500}
 .sn .links a{text-decoration:none;color:var(--muted)}
 .sn .links a:hover,.sn .links a[aria-current="page"]{color:var(--ink)}
-.sn .btn.sm{display:none;min-height:0;padding:10px 16px;font:600 15px var(--sans);border-radius:10px;background:var(--forest);color:#0b1712}
+.sn .btn.sm{display:none;min-height:0;padding:10px 16px;font:600 17px var(--sans);border-radius:10px;background:var(--forest);color:#0b1712}
 .sn .btn.sm:hover{background:#ffffff;color:#0b1712}
 .mmenu{position:relative;margin-left:auto}
-.mmenu summary{list-style:none;cursor:pointer;border:1px solid var(--rule);border-radius:10px;padding:9px 13px;font:600 15px var(--sans);min-height:44px;display:flex;align-items:center}
+.mmenu summary{list-style:none;cursor:pointer;border:1px solid var(--rule);border-radius:10px;padding:9px 13px;font:600 17px var(--sans);min-height:44px;display:flex;align-items:center}
 .mmenu summary::-webkit-details-marker{display:none}
 .mpanel{position:absolute;right:0;top:calc(100% + 8px);width:min(16rem,calc(100vw - 2rem));background:#16231d;border:1px solid var(--rule);border-radius:12px;padding:6px;box-shadow:0 20px 50px rgba(0,0,0,.31);display:flex;flex-direction:column}
 .mpanel a{padding:11px 12px;border-radius:8px;text-decoration:none;font-weight:500;color:var(--ink)}
@@ -24,9 +24,9 @@ body{font-family:var(--sans)}
 @media (min-width:860px){.sn-in,.sf-in{padding:0 32px}.sn .links,.sn .btn.sm{display:flex}.sn .btn.sm{display:inline-flex}.mmenu{display:none}.sn .logo img{height:30px}}
 
 /* footer */
-.sf{border-top:1px solid var(--rule);padding:48px 0 60px;font-size:15px;color:var(--muted);margin-top:56px;background-color:transparent}
+.sf{border-top:1px solid var(--rule);padding:48px 0 60px;font-size:17px;color:var(--muted);margin-top:56px;background-color:transparent}
 .sf .cols{display:grid;grid-template-columns:1fr;gap:28px}
-.sf h4{font:500 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin:0 0 12px}
+.sf h4{font:500 15px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin:0 0 12px}
 .sf p{margin:0;max-width:none}
 .sf a{display:block;text-decoration:none;padding:3px 0;color:inherit}
 .sf a:hover{color:var(--ink)}
@@ -64,7 +64,7 @@ main{padding-top:12px}
 @media (min-width:1000px){main{padding-top:40px}.eyebrow{margin-top:8px}}
 
 /* About Lane (2026-12-02): portrait beside the story on desktop, like a firm's partner page */
-.about .portrait figcaption{margin-top:10px;font:500 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:center}
+.about .portrait figcaption{margin-top:10px;font:500 15px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:center}
 .about .photo{width:min(260px,70vw);border-radius:4px}
 @media (min-width:1000px){
   main.about{display:grid;grid-template-columns:340px minmax(0,1fr);column-gap:72px;align-items:start}
@@ -79,8 +79,8 @@ main{padding-top:12px}
 /* 2026-12-02 (Lane): match the homepage: AI CONSULTING lockup top left, wider page on big screens, content aligned to the logo */
 .sn .logo img.sm{display:none}
 .sn .logo img.lk{height:54px;width:auto}
-.sn .links{font-size:16px}
-.sn .btn.sm{font-size:16px}
+.sn .links{font-size:18px}
+.sn .btn.sm{font-size:18px}
 @media (min-width:761px){.sn nav{height:88px}}
 @media (max-width:760px){.sn .logo img.lk{display:none}.sn .logo img.sm{display:block;height:26px}}
 @media (min-width:1280px){
@@ -101,22 +101,22 @@ main{padding-top:12px}
 /* 2026-12-02 (Lane): top bar like the 11-27 site: autoants wordmark left, eight links, the button right */
 .sn nav{height:72px!important;gap:28px}
 .sn .logo img.wm{height:32px;width:auto;display:block}
-.sn .links{margin:0 auto;gap:24px;font-size:15px}
-.sn .btn.sm{font-size:15px}
+.sn .links{margin:0 auto;gap:24px;font-size:17px}
+.sn .btn.sm{font-size:17px}
 @media (max-width:1180px){.sn .links,.sn .btn.sm{display:none!important}.sn .mmenu{display:block;margin-left:auto}}
 @media (min-width:1181px){.sn .mmenu{display:none}}
 
 .sn .links{gap:30px}
 
 /* 2026-12-02: phone number top right instead of the button */
-.sn .navphone{font:600 16px var(--sans);color:var(--forest);text-decoration:none;white-space:nowrap}
+.sn .navphone{font:600 18px var(--sans);color:var(--forest);text-decoration:none;white-space:nowrap}
 .sn .links{gap:36px}
 @media (max-width:1180px){.sn .navphone{display:none}}
 
 /* About: background facts */
 .bg{display:grid;grid-template-columns:max-content 1fr;gap:6px 28px;margin:6px 0 14px;max-width:62ch}
-.bg dt{grid-column:1;font:500 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--forest);padding-top:5px}
-.bg dd{grid-column:2;margin:0;font-size:17px}
+.bg dt{grid-column:1;font:500 15px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--forest);padding-top:5px}
+.bg dd{grid-column:2;margin:0;font-size:18px}
 .bg dt:not(:first-child){margin-top:14px}
 .bg dt:not(:first-child)+dd{margin-top:14px}
 @media (max-width:600px){.bg{grid-template-columns:1fr}.bg dt,.bg dd{grid-column:1}.bg dt:not(:first-child)+dd{margin-top:0}}
@@ -127,7 +127,7 @@ main.about.bio > *{grid-column:auto}
 .bio-side .portrait{position:static;margin:24px 0 18px}
 .bio-side .bg{grid-template-columns:1fr;gap:4px;margin:0 0 12px}
 .bio-side .bg dt,.bio-side .bg dd{grid-column:1}
-.bio-side .bg dd{font-size:15px;line-height:1.45}
+.bio-side .bg dd{font-size:17px;line-height:1.45}
 .bio-side .bg dt:not(:first-child){margin-top:16px}
 .bio-side .bg dt:not(:first-child)+dd{margin-top:0}
 .bio-main p{max-width:62ch}
@@ -163,13 +163,13 @@ main.about.bio > *{grid-column:auto}
 .letter .greet{margin-bottom:1.1em}
 .letter .signoff{margin:28px 0 4px}
 .letter .sig{font:400 italic 44px/1 var(--serif);color:var(--forest);margin:0 0 6px}
-.letter .sigline{font:500 13px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0}
+.letter .sigline{font:500 15px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0}
 
 /* About page, letter first (2026-12-22): name and photo, the letter, then education and licenses */
 .lf .creds{display:grid;gap:20px;margin:0 0 14px}
 .lf .creds .bg{grid-template-columns:1fr;gap:4px;margin:0;align-content:start}
 .lf .creds .bg dt,.lf .creds .bg dd{grid-column:1}
-.lf .creds .bg dd{font-size:15px;line-height:1.45}
+.lf .creds .bg dd{font-size:17px;line-height:1.45}
 .lf .bio-main h2{margin-top:36px}
 @media (min-width:640px){.lf .creds{grid-template-columns:1fr 1fr;gap:32px}}
 @media (max-width:899px){.lf .bio-side .portrait{margin:16px 0 14px}.lf .bio-side .photo{width:min(100%,240px);height:auto}}
@@ -180,3 +180,4 @@ h1,h2{font-family:"Unbounded",var(--sans);font-weight:500;letter-spacing:-.015em
 h1,main.about h1{font-size:clamp(28px,3vw,44px);line-height:1.14}
 h2{font-size:clamp(20px,1.7vw,25px);line-height:1.25}
 h1 em,h2 em{font-style:normal}
+@media (max-width:350px){.mmenu summary{padding:9px 10px;font-size:16px}nav img,.mmenu+img{max-width:150px}}

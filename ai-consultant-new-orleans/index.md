@@ -1,4 +1,4 @@
-> Plain-text version of https://autoants.com/ai-consultant-new-orleans/ (AI consultant in New Orleans: what it costs and how it works · autoants), made from that page. If the two ever differ, the page is right.
+> Plain-text version of https://autoants.com/ai-consultant-new-orleans/ (AI Consultant in New Orleans: Cost and How It Works · autoants), made from that page. If the two ever differ, the page is right.
 
 AI consultant · New Orleans
 

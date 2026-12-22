@@ -99,6 +99,8 @@ FRONT_DESK = ("Yes, when nobody picks up. Your phone rings first. If nobody answ
 P_COST = ("For a company under 20 people, Get Found, Social Media and AI Back Office start at $750 a month each, and AI Front Desk "
           f"at {P_FD}. You get the exact price in writing after the assessment. If you pick more than one, the prices add up. Standard services are just monthly: the first month is due the day work starts.")
 P_ASSESS = "$500"
+START = (f"It starts with the <a class=\"in\" href=\"../assessment/\">AI Opportunity Assessment</a>, {P_ASSESS}: Lane interviews you, then writes "
+         "a report on what to fix first. After that, services start at $500 a month. <a class=\"in\" href=\"#cost\">See what it costs</a>.")
 # the first step, in the words of /prices/ and the home page (MESSAGE.md §3)
 ASSESS = ("a one-on-one interview, in person or over Zoom, and a report on where AI belongs in your business, as a PDF "
           "and a bound copy")
@@ -163,19 +165,19 @@ CSS = """
         color-scheme:light}
   *{box-sizing:border-box}
   html{-webkit-text-size-adjust:100%}
-  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
   a{color:inherit}
   a:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
   .wrap{max-width:820px;margin:0 auto;padding:0 16px;overflow-wrap:break-word}
   nav{display:flex;align-items:center;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
   nav .sp{margin-left:auto}
-  nav a.ghost{color:var(--muted);text-decoration:none;font-weight:600;font-size:14px;white-space:nowrap;padding:10px 0}
-  .crumbs{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--faint);margin:32px 0 0}
+  nav a.ghost{color:var(--muted);text-decoration:none;font-weight:600;font-size:17px;white-space:nowrap;padding:10px 0}
+  .crumbs{font-family:var(--mono);font-size:15px;letter-spacing:.08em;color:var(--faint);margin:32px 0 0}
   .crumbs a{color:var(--mint);text-decoration:none}
   h1{font-family:var(--disp);font-weight:800;font-size:clamp(28px,5.4vw,44px);line-height:1.08;letter-spacing:-.01em;margin:10px 0 16px;text-wrap:balance}
   .answer{font-size:18px;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--mint);border-radius:12px;padding:14px 18px;margin:0 0 8px}
   .answer p{color:var(--ink);margin:.45em 0;max-width:none}
-  .stamp{font-family:var(--mono);font-size:12px;color:var(--faint);margin:10px 0 24px}
+  .stamp{font-family:var(--mono);font-size:15px;color:var(--faint);margin:10px 0 24px}
   h2{font-family:var(--disp);font-weight:800;font-size:clamp(22px,4vw,26px);line-height:1.2;margin:42px 0 10px;text-wrap:balance}
   h3{font-family:var(--disp);font-weight:700;font-size:18px;line-height:1.3;margin:22px 0 4px}
   p,li{color:var(--muted);max-width:68ch}
@@ -185,14 +187,14 @@ CSS = """
   .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0 6px}
   .stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px}
   .stat .n{font-family:var(--disp);font-weight:800;font-size:30px;line-height:1;color:var(--mint);font-variant-numeric:tabular-nums}
-  .stat .l{font-size:14px;color:var(--muted);margin-top:6px;line-height:1.4}
-  .stat .s{font-family:var(--mono);font-size:11px;color:var(--faint);margin-top:8px;line-height:1.4}
-  .src{font-family:var(--mono);font-size:12px;color:var(--faint);margin:6px 0 0;max-width:none}
+  .stat .l{font-size:17px;color:var(--muted);margin-top:6px;line-height:1.4}
+  .stat .s{font-family:var(--mono);font-size:15px;color:var(--faint);margin-top:8px;line-height:1.4}
+  .src{font-family:var(--mono);font-size:15px;color:var(--faint);margin:6px 0 0;max-width:none}
   .tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0 0;border-radius:12px}
-  table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:12px;font-size:15px}
+  table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:12px;font-size:17px}
   th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
   tr:last-child td{border-bottom:0}
-  th{color:var(--ink);font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-weight:500}
+  th{color:var(--ink);font-family:var(--mono);font-size:15px;letter-spacing:.06em;text-transform:uppercase;font-weight:500}
   td{color:var(--muted)} td b{color:var(--ink)} td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
   .cards{display:grid;gap:10px;margin:12px 0}
   .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
@@ -204,24 +206,27 @@ CSS = """
   .more{background:var(--surface-2);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:36px 0}
   .more p{color:var(--ink)}
   .more a:not(.btn){color:var(--mint)}
-  ol.sources{padding-left:1.4rem} ol.sources li{font-size:14px;margin:.6em 0}
+  ol.sources{padding-left:1.4rem} ol.sources li{font-size:17px;margin:.6em 0}
   ol.sources a{color:var(--mint);word-break:break-all}
-  footer{color:var(--faint);font-size:13px;padding:30px 0 48px;border-top:1px solid var(--line);margin-top:44px}
+  footer{color:var(--faint);font-size:16px;padding:30px 0 48px;border-top:1px solid var(--line);margin-top:44px}
   footer p{color:var(--faint);margin:.3em 0;max-width:none}
   footer a{color:var(--muted);display:inline-block;padding:6px 0}
   @media (max-width:560px){
     .stats{grid-template-columns:1fr}
-    table{font-size:14px} th,td{padding:8px 8px}
-    th{letter-spacing:0;text-transform:none;font-size:12px} td.num{white-space:normal}
+    table{font-size:17px} th,td{padding:8px 8px}
+    th{letter-spacing:0;text-transform:none;font-size:15px} td.num{white-space:normal}
     table.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
     table.stack,table.stack tbody,table.stack tr,table.stack td{display:block;width:100%}
     table.stack tr{border-bottom:1px solid var(--line);padding:6px 0}
     table.stack tr:last-child{border-bottom:0}
     table.stack td{border:0;padding:4px 12px}
     table.stack td:first-child{padding-top:8px}
-    table.stack td:not(:first-child)::before{content:attr(data-label) ": ";font-family:var(--mono);font-size:11px;color:var(--faint);letter-spacing:.04em}
-    .answer{font-size:17px}
+    table.stack td:not(:first-child)::before{content:attr(data-label) ": ";font-family:var(--mono);font-size:15px;color:var(--faint);letter-spacing:.04em}
+    .answer{font-size:18px}
   }
+nav .ghost{white-space:nowrap}
+@media (max-width:560px){nav a[href$="assessment/"]{display:none}nav img{height:20px!important}nav .ghost{padding-left:6px;padding-right:6px}}
+@media (max-width:350px){nav a[href$="prices/"]{display:none}}
 """
 
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
@@ -330,8 +335,9 @@ def page(path, title, desc, h1, crumbs_html, answer_paras, body, faq, srcs, grap
   <nav>
     <a href="{p}index.html"><img src="{p}brand/2026/autoants-logo.svg" alt="autoants home" width="167" height="26" style="height:26px;width:auto;display:block"></a>
     <div class="sp"></div>
+    <a class="ghost" href="{p}assessment/">The Assessment</a>
     <a class="ghost" href="{p}prices/">Prices</a>
-    <a class="ghost" href="{p}index.html#contact">Contact</a>
+    <a class="ghost tel" href="tel:+15044991194">(504) 499-1194</a>
   </nav>
   <main>
   <p class="crumbs">{crumbs_html}</p>
@@ -389,15 +395,14 @@ def related(p, skip):
 def hub():
     p = "../"
     url = BASE + "/hvac/"
-    title = "AI for HVAC companies: missed calls, quotes and getting found"
+    title = "AI for HVAC Companies in New Orleans: Calls, Quotes"
     desc = ("For HVAC owners in New Orleans, Metairie, Kenner and the Northshore: missed calls answered, "
             "quotes followed up, reviews, and getting found on Google and in AI answers.")
     answer = [
         "<b>autoants</b> answers when nobody at your HVAC shop can pick up, texts back missed callers, follows up your quotes and asks every customer for "
         "a review. We can also keep your Google profile right, turn your job photos into posts, and read your "
         "supplier bills.",
-        "We work with HVAC owners in New Orleans, Metairie, Kenner and the Northshore. It starts with the AI "
-        f"Opportunity Assessment, {P_ASSESS}: {ASSESS}. {P_COST} {P_BIG}",
+        START,
     ]
     cards = [
         ("Missed calls answered",
@@ -462,7 +467,7 @@ def hub():
   {src_line("noaa", "permits", "acs")}
   <p>Two things the records can't tell you: how many calls <i>your</i> shop misses, and when. Permits track installs and replacements, not repair calls. So before we start, we count one real week of your own calls, nights and weekends included, and show you the same numbers every month after.</p>
 
-  <h2>What it costs</h2>
+  <h2 id="cost">What it costs</h2>
   <p>The assessment picks which one comes first: the one costing you the most. Prices as on {link(p, "prices/", "autoants.com/prices")}, checked {UPDATED_WORDS}.</p>
   {prices}
   <ul>
@@ -499,7 +504,7 @@ def hub():
         breadcrumb(None, None),
     ]
     srcs = ["noaa", "firstscreen", "spanishsites", "aien", "permits", "acs", "prices"]
-    return page("hvac/", title + " · autoants", desc, title, crumbs(p), answer, body, None, srcs, graph, p,
+    return page("hvac/", title + " · autoants", desc, "AI for HVAC companies in New Orleans", crumbs(p), answer, body, None, srcs, graph, p,
                 top_cta=True, counter=True)
 
 

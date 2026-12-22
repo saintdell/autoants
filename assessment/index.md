@@ -1,4 +1,4 @@
-> Plain-text version of https://autoants.com/assessment/ (AI Assessment in New Orleans: The AI Opportunity Assessment · autoants), made from that page. If the two ever differ, the page is right.
+> Plain-text version of https://autoants.com/assessment/ (AI Assessment for New Orleans Businesses · autoants), made from that page. If the two ever differ, the page is right.
 
 The AI Opportunity Assessment
 

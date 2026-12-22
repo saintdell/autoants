@@ -8,9 +8,7 @@ Skip to the details
 
 [The Assessment](https://autoants.com/assessment/) [Prices](https://autoants.com/prices/) [About Lane](https://autoants.com/about-lane/) Book the assessment [Call (504) 499-1194](tel:+15044991194)
 
-AI Consultant · New Orleans
-
-# Let's put AI to work in your business.
+# AI Consultant · New Orleans Let's put AI to work in your business.
 
 I'm Lane Davis II. I find where AI fits, set it up with you, and run it each month. It starts with an interview and a bound report.
 
@@ -43,13 +41,15 @@ Then I can run any of these for you:
   from **$750** a month
   Supplier bills checked, or email sorted.
 
+I help owner-run companies: [HVAC](https://autoants.com/hvac/), [plumbing](https://autoants.com/plumbing/), [roofing](https://autoants.com/roofing/), [electrical](https://autoants.com/electrical/) and [many more](https://autoants.com/who-we-help.html).
+
 Need something built just for you? I'll quote it in writing. Prices shown are for companies under 20 people. [All prices](https://autoants.com/prices/)
 
 ## You know your business. I know today's AI tools.
 
 > I started autoants because I saw a big opportunity. AI capabilities have exploded in recent months, but most owners and their teams haven't had time to figure out what AI can now do for them. Bridging that gap is the work I set out to do.
 
-**Lane Davis II**, founder. Based in New Orleans and taking my first clients now.
+**Lane Davis II**, founder of autoants and [AI consultant in New Orleans](https://autoants.com/ai-consultant-new-orleans/). Taking my first clients now.
 
 ## Four problems I look for first.
 

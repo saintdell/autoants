@@ -1,4 +1,4 @@
-> Plain-text version of https://autoants.com/prices/ (Prices · autoants), made from that page. If the two ever differ, the page is right.
+> Plain-text version of https://autoants.com/prices/ (AI Consulting Prices in New Orleans · autoants), made from that page. If the two ever differ, the page is right.
 
 # Prices
 

@@ -233,13 +233,12 @@ def page(slug):
     t = TRADES[slug]
     p = "../"
     url = f"{BASE}/{slug}/"
-    h1 = f"AI answering, text-back and quote follow-up for {t['who']} in New Orleans"
-    title = h1 + " · autoants"
+    h1 = f"AI for {t['who']} in New Orleans"
+    title = f"AI for {t['who'].title()} in New Orleans: Calls, Quotes, Reviews · autoants"
     desc = (f"For {t['owners']} in New Orleans and Jefferson Parish: get found on Google and ChatGPT, missed "
-            f"calls answered, and reviews from finished jobs. It starts with the AI Opportunity Assessment.")
+            f"calls answered, more reviews. Starts with a {P_ASSESS} assessment.")
     answer = t["answer"] + [
-        f"It starts with the AI Opportunity Assessment, {P_ASSESS}: {ASSESS}. Questions first? Start with a free first talk, "
-        f"near you or by phone. {hp.P_COST} {hp.P_BIG}"]
+        hp.START]
     qa = faq(t)
     cards = '<div class="cards">' + "".join(
         f'<div class="card"><h3>{E(h)}</h3><p>{E(b)}</p></div>' for h, b in t["cards"] + SHARED_CARDS) + "</div>"
@@ -314,8 +313,9 @@ def page(slug):
   <nav>
     <a href="{p}index.html"><img src="{p}brand/2026/autoants-logo.svg" alt="autoants home" width="167" height="26" style="height:26px;width:auto;display:block"></a>
     <div class="sp"></div>
+    <a class="ghost" href="{p}assessment/">The Assessment</a>
     <a class="ghost" href="{p}prices/">Prices</a>
-    <a class="ghost" href="{p}index.html#contact">Contact</a>
+    <a class="ghost tel" href="tel:+15044991194">(504) 499-1194</a>
   </nav>
   <main>
   <p class="crumbs">{E(t['crumb'])} · New Orleans and Jefferson Parish</p>
@@ -333,7 +333,7 @@ def page(slug):
   <p class="src">Source: autoants first-screen check (checked October 14, 2026); Census County Business Patterns 2023 (read October 16, 2026). <a href="#sources" style="color:inherit">Full list below</a>.</p>
   <p>What the records can't tell you is how many calls <i>your</i> shop misses, and when. So before we start, we count one real week of your own calls, nights and weekends included, and show you the same numbers every month after.</p>
 
-  <h2>What it costs</h2>
+  <h2 id="cost">What it costs</h2>
   <p>The assessment picks which one comes first: the one costing you the most. Prices as on {hp.link(p, "prices/", "autoants.com/prices")}, checked {UPDATED_WORDS}.</p>
   {prices}
   <ul>

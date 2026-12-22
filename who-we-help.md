@@ -1,58 +1,16 @@
-> Plain-text version of https://autoants.com/who-we-help.html (Who We Help: businesses of every kind and size · autoants), made from that page. If the two ever differ, the page is right.
+> Plain-text version of https://autoants.com/who-we-help.html (Who We Help: AI for New Orleans Businesses · autoants), made from that page. If the two ever differ, the page is right.
 
 Who we help
 
 # Businesses of *every kind and size.*
 
-autoants is for businesses of every kind and size in greater New Orleans and Baton Rouge: owner-run shops, offices of 5 to 50, multi-location operations, business buyers, and city and parish departments. Trades and home services have a deep set of pages of their own. Here is who we help, and how.
-
-## The usual setup, by business
-
-What I'd likely set up for these five. Your AI Opportunity Assessment decides what comes first.
-
-### Home services
-
-HVAC, plumbing, electrical, roofing, pool
-
-- **Get Found:** show up when someone searches "AC repair near me" or asks ChatGPT who to call.
-- **AI Front Desk:** calls you can't get to on a job or after hours are answered, and the job is texted to you to confirm.
-- **Social Media:** regular posts for Facebook, Instagram and your Google profile, from your own photos, news and offers.
-
-Full pages: [HVAC](https://autoants.com/hvac/) · [Plumbing](https://autoants.com/plumbing/) · [Electrical](https://autoants.com/electrical/) · [Roofing](https://autoants.com/roofing/)
-
-### Property owners who manage their own rentals
-
-5 to 50 doors
-
-- **Get Found:** your vacancies show up on Google and the rental sites renters use.
-- **AI Front Desk:** tenant calls and repair requests are taken and sent to you, and showing requests are collected.
-- **Social Media:** vacancy posts with real photos, worded to fair housing rules.
-
-### Law firms
-
-Family, criminal, immigration, successions, bankruptcy
-
-- **Get Found:** show up when someone searches "divorce lawyer New Orleans" or asks an AI who to hire.
-- **AI Front Desk:** intake only. It says it's an AI, takes the caller's details and the other party's name for your conflict check, and sends it to you. It never gives legal advice or says whether someone has a case.
-- **Social Media:** I interview you on camera about the questions clients ask, and it becomes a month of clips and posts.
-
-I'm a Louisiana lawyer too, so I know the advertising rules your firm works under.
-
-### Pet groomers
-
-- **Get Found:** show up for "dog groomer near me."
-- **AI Front Desk:** booking calls and texts are answered when your hands are full, and appointments are sent to you to confirm.
-- **Social Media:** before-and-after photos of the dogs, with their owners' permission.
-
-### Dental offices
-
-- **Get Found:** show up on Google and in AI answers for "dentist near me."
-- **AI Front Desk:** not yet. Patient calls need a HIPAA program and signed agreements, and I'm building that first.
-- **Social Media:** posts about your office and team, and review replies that never confirm someone is a patient.
+If customers call you or book with you, AI can probably take some work off your plate. autoants is for businesses of every kind and size in greater New Orleans and Baton Rouge.
 
 ## The businesses we help
 
 Find yours. Don't see it? If customers call or book with you, ask us.
+
+Full pages: [HVAC](https://autoants.com/hvac/) · [Plumbing](https://autoants.com/plumbing/) · [Roofing](https://autoants.com/roofing/) · [Electrical](https://autoants.com/electrical/)
 
 ### Home services
 
@@ -135,6 +93,52 @@ An AI upside review of the company you're buying, before you close, and a 100-da
 An AI assessment scoped to the department, on the tools the office already approves, with no personal data in consumer AI tools.
 
 [Ask about your department →](https://autoants.com/book/)
+
+**See the usual setup for five kinds of business**
+
+## The usual setup, by business
+
+What I'd likely set up for these five. Your AI Opportunity Assessment decides what comes first.
+
+### Home services
+
+HVAC, plumbing, electrical, roofing, pool
+
+- **Get Found:** show up when someone searches "AC repair near me" or asks ChatGPT who to call.
+- **AI Front Desk:** calls you can't get to on a job or after hours are answered, and the job is texted to you to confirm.
+- **Social Media:** regular posts for Facebook, Instagram and your Google profile, from your own photos, news and offers.
+
+Full pages: [HVAC](https://autoants.com/hvac/) · [Plumbing](https://autoants.com/plumbing/) · [Electrical](https://autoants.com/electrical/) · [Roofing](https://autoants.com/roofing/)
+
+### Property owners who manage their own rentals
+
+5 to 50 doors
+
+- **Get Found:** your vacancies show up on Google and the rental sites renters use.
+- **AI Front Desk:** tenant calls and repair requests are taken and sent to you, and showing requests are collected.
+- **Social Media:** vacancy posts with real photos, worded to fair housing rules.
+
+### Law firms
+
+Family, criminal, immigration, successions, bankruptcy
+
+- **Get Found:** show up when someone searches "divorce lawyer New Orleans" or asks an AI who to hire.
+- **AI Front Desk:** intake only. It says it's an AI, takes the caller's details and the other party's name for your conflict check, and sends it to you. It never gives legal advice or says whether someone has a case.
+- **Social Media:** I interview you on camera about the questions clients ask, and it becomes a month of clips and posts.
+
+I'm a Louisiana lawyer too, so I know the advertising rules your firm works under.
+
+### Pet groomers
+
+- **Get Found:** show up for "dog groomer near me."
+- **AI Front Desk:** booking calls and texts are answered when your hands are full, and appointments are sent to you to confirm.
+- **Social Media:** before-and-after photos of the dogs, with their owners' permission.
+
+### Dental offices
+
+- **Get Found:** show up on Google and in AI answers for "dentist near me."
+- **AI Front Desk:** not yet. Patient calls need a HIPAA program and signed agreements, and I'm building that first.
+- **Social Media:** posts about your office and team, and review replies that never confirm someone is a patient.
 
 ## Will Lane work with my business?
 
