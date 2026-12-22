@@ -86,6 +86,26 @@ PAGES = {
             ("How much does it cost?", 'The AI Opportunity Assessment is $500, the same for any size. If you want help after the report, you get that price in writing before anything starts. <a href="/prices/">See prices</a>.'),
         ],
     },
+    "ai-consultant-houston": {
+        "title": "AI Consultant for Small Businesses in Houston, TX · autoants",
+        "desc": "AI consulting for small businesses in Houston, over Zoom. It starts with a 1-on-1 interview about how your week runs, then a written report. $500.",
+        "service": "AI consulting for small businesses", "price": "500", "place": "Houston, Texas",
+        "area": [("City", "Houston, Texas"), ("City", "Katy, Texas"), ("City", "Sugar Land, Texas"), ("City", "Pearland, Texas"), ("City", "The Woodlands, Texas")],
+        "eyebrow": "AI consultant · Houston, by Zoom",
+        "h1": "AI consultant for small businesses in Houston",
+        "note": '<a href="/?interest=Zoom%20call#contact">let&rsquo;s talk over Zoom</a>',
+        "lede": "I&rsquo;m Lane Davis II, the founder of autoants. I&rsquo;m on the AI tools every day, looking for edges a Houston business can use. I&rsquo;ll show you where you can modernize to generate more business.",
+        "body": """
+    <h2>How it works from Houston</h2>
+    <p>I&rsquo;m based in New Orleans, so we meet over Zoom. You can share your screen and show me the software you use, the way you&rsquo;d show a new hire. It works the same in Katy, Sugar Land, Pearland and The Woodlands.</p>
+""" + RUN,
+        "faq": [
+            ("Do you have an office in Houston?", "No. I&rsquo;m in New Orleans. The interview and the walkthrough are both over Zoom, and you get the PDF and a bound copy."),
+            ("Why hire someone in New Orleans?", "You may want someone local, and that&rsquo;s fair. With me, you know the price before we start and you deal with me directly. The report is yours, so you can hand it to anyone in Houston to do the work."),
+            ("Can you set things up from New Orleans?", "Most of what I set up is software, so yes. If something in your report needs a person on site, the report will say so."),
+            ("How much does it cost?", 'The AI Opportunity Assessment is $500, the same for any size. If you want help after the report, you get that price in writing before anything starts. <a href="/prices/">See prices</a>.'),
+        ],
+    },
     "ai-consultant-metairie": {
         "title": "AI Consultant in Metairie, Kenner and Jefferson Parish · autoants",
         "desc": "AI consulting for small businesses in Metairie, Kenner, Gretna and the rest of Jefferson Parish. It starts with a 1-on-1 interview and a written report, $500.",
@@ -227,7 +247,9 @@ def build(slug, d, src):
     graph = [biz,
              {"@type": "Service", "@id": url + "#service", "name": d["service"] + " in " + d.get("place", "New Orleans"), "serviceType": d["service"], "url": url,
               "provider": {"@id": "https://autoants.com/#business"}, "areaServed": [{"@type": k, "name": n} for k, n in d["area"]] if "area" in d else biz["areaServed"],
-              "offers": {"@type": "Offer", "url": "https://autoants.com/prices/", "priceSpecification": {
+              "offers": {"@type": "Offer", "url": "https://autoants.com/assessment/", "price": d["price"], "priceCurrency": "USD",
+                         "description": "AI Opportunity Assessment: one flat price, paid once"} if d["service"].startswith("AI consulting") else {
+                  "@type": "Offer", "url": "https://autoants.com/prices/", "priceSpecification": {
                   "@type": "UnitPriceSpecification", "minPrice": d["price"], "priceCurrency": "USD", "unitText": "month"}}},
              {"@type": "FAQPage", "@id": url + "#faq", "mainEntity": [
                  {"@type": "Question", "name": text(q), "acceptedAnswer": {"@type": "Answer", "text": text(a)}} for q, a in d["faq"]]}]
@@ -241,7 +263,7 @@ def build(slug, d, src):
     <h1>{d['h1']}</h1>
     <p class="lede">{d['lede']}</p>
     <div class="ctas"><a class="btn" href="{BOOK}" data-cta>Book the assessment</a></div>
-    <p>Questions first? Call <a href="tel:+15044991194">(504) 499-1194</a>, or <a href="{COFFEE}">let&rsquo;s get coffee or lunch</a>.</p>
+    <p>Questions first? Call <a href="tel:+15044991194">(504) 499-1194</a>, or {d.get("note") or f'<a href="{COFFEE}">let&rsquo;s get coffee or lunch</a>'}.</p>
 {d['body']}
     <h2>Questions owners ask</h2>
     <div class="faq">
