@@ -14,24 +14,24 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;700;800&display=swap">
 <style>
 :root{
-  --night:#0b1712; --forest:#0f5132; --mint:#3ddcae; --stone:#ebe8e2; --deep:#0f2a1d;
-  --ground:#f3f1ec; --card:#ffffff; --ink:#0f2a1d; --muted:#4d5f55; --line:#d7d3ca; --soft:#e4f0ea;
-  --accent:#0f5132; --on-accent:#ffffff; --hi:#3ddcae; --hi-soft:#d3f5e8; --hi-ink:#0f5132;
-  --flag-bg:#0f2a1d; --flag-ink:#ffffff; --phone:#ffffff; --bubble-in:#e8ebe9; --bubble-out:#0f5132; --bubble-out-ink:#ffffff;
-  color-scheme:light;
+  --night:#0b1712; --forest:#ebe8e2; --mint:#ebe8e2; --stone:#ebe8e2; --deep:rgba(255,255,255,.05);
+  --ground:#0b1712; --card:rgba(255,255,255,.05); --ink:#f3f1ec; --muted:rgba(235,232,226,.74); --line:rgba(235,232,226,.14); --soft:rgba(255,255,255,.07);
+  --accent:#ebe8e2; --on-accent:#0b1712; --hi:#ebe8e2; --hi-soft:rgba(255,255,255,.07); --hi-ink:#ebe8e2;
+  --flag-bg:rgba(255,255,255,.07); --flag-ink:#f3f1ec; --phone:#111d18; --bubble-in:#22352b; --bubble-out:#ebe8e2; --bubble-out-ink:#0b1712;
+  color-scheme:dark;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --ground:#0b1712; --card:#13211a; --ink:#e6ece7; --muted:#a3b5aa; --line:#27392f; --soft:#17291f;
-    --accent:#3ddcae; --on-accent:#0b1712; --hi-soft:#123528; --hi-ink:#3ddcae;
-    --flag-bg:#3ddcae; --flag-ink:#0b1712; --phone:#0f1d16; --bubble-in:#22332a; --bubble-out:#3ddcae; --bubble-out-ink:#0b1712;
+    --ground:#0b1712; --card:rgba(255,255,255,.05); --ink:#f3f1ec; --muted:rgba(235,232,226,.74); --line:rgba(235,232,226,.14); --soft:rgba(255,255,255,.07);
+    --accent:#ebe8e2; --on-accent:#0b1712; --hi-soft:rgba(255,255,255,.07); --hi-ink:#ebe8e2;
+    --flag-bg:rgba(255,255,255,.07); --flag-ink:#f3f1ec; --phone:#111d18; --bubble-in:#22352b; --bubble-out:#ebe8e2; --bubble-out-ink:#0b1712;
     color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
-  --ground:#0b1712; --card:#13211a; --ink:#e6ece7; --muted:#a3b5aa; --line:#27392f; --soft:#17291f;
-  --accent:#3ddcae; --on-accent:#0b1712; --hi-soft:#123528; --hi-ink:#3ddcae;
-  --flag-bg:#3ddcae; --flag-ink:#0b1712; --phone:#0f1d16; --bubble-in:#22332a; --bubble-out:#3ddcae; --bubble-out-ink:#0b1712;
+  --ground:#0b1712; --card:rgba(255,255,255,.05); --ink:#f3f1ec; --muted:rgba(235,232,226,.74); --line:rgba(235,232,226,.14); --soft:rgba(255,255,255,.07);
+  --accent:#ebe8e2; --on-accent:#0b1712; --hi-soft:rgba(255,255,255,.07); --hi-ink:#ebe8e2;
+  --flag-bg:rgba(255,255,255,.07); --flag-ink:#f3f1ec; --phone:#111d18; --bubble-in:#22352b; --bubble-out:#ebe8e2; --bubble-out-ink:#0b1712;
   color-scheme:dark;
 }
 *{box-sizing:border-box}
@@ -40,7 +40,7 @@ html,body{margin:0;background:var(--ground);color:var(--ink);font:500 16px/1.5 O
 main{max-width:640px;margin:0 auto;padding:12px 16px 56px;display:flex;flex-direction:column;gap:16px}
 a{color:var(--hi-ink)}
 .banner{margin:0;background:var(--hi-soft);color:var(--hi-ink);border-radius:12px;padding:10px 14px;font-size:14px;font-weight:700;display:flex;gap:8px;align-items:center}
-.banner::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--hi);flex:none}
+.banner::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--hi);flex:none;color:#0b1712}
 .back{font-size:15px;font-weight:700;text-decoration:none;align-self:flex-start;padding:6px 0}
 .back:hover{text-decoration:underline}
 header{display:flex;flex-direction:column;gap:6px}
@@ -102,7 +102,7 @@ footer{font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips input{position:absolute;opacity:0;pointer-events:none}
 .chips label{border:1px solid var(--line);border-radius:999px;padding:10px 14px;cursor:pointer;font-size:15px;background:var(--card);min-height:44px;display:flex;align-items:center}
-.chips input:checked+label{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:700}
+.chips input:checked+label{background:rgba(255,255,255,.07);border-color:var(--accent);color:#f3f1ec;font-weight:700}
 .chips input:focus-visible+label{outline:3px solid var(--hi);outline-offset:2px}
 .range{font-size:clamp(32px,9vw,44px);font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1.05}
 .label{display:inline-block;background:var(--hi-soft);color:var(--hi-ink);border-radius:8px;padding:4px 10px;font-weight:800;font-size:14px;align-self:flex-start}
@@ -112,6 +112,7 @@ footer{font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:
 .visit{background:var(--soft);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:6px}
 
 </style>
+<style id="night">:root{color-scheme:dark}html{background:#0b1712}body{background-image:radial-gradient(75% 560px at 88% 0,rgba(18,96,58,.32),transparent 70%);background-repeat:no-repeat}:where(main > section:nth-of-type(odd),body > section:nth-of-type(odd)){background-image:radial-gradient(62% 45% at 12% 50%,rgba(18,96,58,.3),transparent 70%)}:where(main > section:nth-of-type(even),body > section:nth-of-type(even)){background-image:radial-gradient(62% 45% at 85% 50%,rgba(18,96,58,.3),transparent 70%)}select option{color:#0b1712;background:#ebe8e2}::selection{background:rgba(235,232,226,.85);color:#0b1712}@media print{:root{color-scheme:light}html,body{background:#fff!important;color:#111!important}body{background-image:none!important}body *{color:#111!important;background:transparent!important;border-color:#bbb!important;box-shadow:none!important;text-shadow:none!important}img[src*="-reverse.svg"]{filter:invert(1)}}</style>
 </head>
 <body>
 <main>
@@ -130,17 +131,17 @@ footer{font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:
         <button class="primary" type="button" id="addphoto">Add the sample photo</button>
       </div>
       <div id="photobox" hidden><svg class="photo" viewBox="0 0 320 220" role="img" aria-label="Sample photo, a drawing: brick piers under a raised house, one pier leaning with a crack">
-  <rect width="320" height="220" fill="#2b3a33"/>
-  <rect x="0" y="0" width="320" height="56" fill="#6e5f50"/>
-  <rect x="0" y="50" width="320" height="10" fill="#4e443a"/>
-  <path d="M0 60 L320 60 L320 66 L0 72 Z" fill="#3a332c"/>
-  <rect x="0" y="160" width="320" height="60" fill="#55606a"/>
-  <g fill="#8a5a44" stroke="#5b3a2c" stroke-width="1">
+  <rect width="320" height="220" fill="#ebe8e2"/>
+  <rect x="0" y="0" width="320" height="56" fill="#7a6c5e"/>
+  <rect x="0" y="50" width="320" height="10" fill="#ebe8e2"/>
+  <path d="M0 60 L320 60 L320 66 L0 72 Z" fill="#ebe8e2"/>
+  <rect x="0" y="160" width="320" height="60" fill="#ebe8e2"/>
+  <g fill="#936753" stroke="#82695f" stroke-width="1">
     <rect x="34" y="70" width="34" height="92"/>
     <rect x="144" y="74" width="34" height="88"/>
     <g transform="rotate(5 270 162)"><rect x="252" y="78" width="34" height="86"/></g>
   </g>
-  <g stroke="#5b3a2c" stroke-width="1" opacity=".8">
+  <g stroke="#82695f" stroke-width="1" opacity=".8">
     <path d="M34 92h34M34 115h34M34 138h34M144 96h34M144 118h34M144 140h34"/>
   </g>
   <path d="M262 84 l8 18 -6 12 10 16 -4 14 6 14" stroke="#111" stroke-width="2.5" fill="none"/>

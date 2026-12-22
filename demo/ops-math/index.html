@@ -14,24 +14,24 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;700;800&display=swap">
 <style>
 :root{
-  --night:#0b1712; --forest:#0f5132; --mint:#3ddcae; --stone:#ebe8e2; --deep:#0f2a1d;
-  --ground:#f3f1ec; --card:#ffffff; --ink:#0f2a1d; --muted:#4d5f55; --line:#d7d3ca; --soft:#e4f0ea;
-  --accent:#0f5132; --on-accent:#ffffff; --hi:#3ddcae; --hi-soft:#d3f5e8; --hi-ink:#0f5132;
-  --flag-bg:#0f2a1d; --flag-ink:#ffffff; --phone:#ffffff; --bubble-in:#e8ebe9; --bubble-out:#0f5132; --bubble-out-ink:#ffffff;
-  color-scheme:light;
+  --night:#0b1712; --forest:#ebe8e2; --mint:#ebe8e2; --stone:#ebe8e2; --deep:rgba(255,255,255,.05);
+  --ground:#0b1712; --card:rgba(255,255,255,.05); --ink:#f3f1ec; --muted:rgba(235,232,226,.74); --line:rgba(235,232,226,.14); --soft:rgba(255,255,255,.07);
+  --accent:#ebe8e2; --on-accent:#0b1712; --hi:#ebe8e2; --hi-soft:rgba(255,255,255,.07); --hi-ink:#ebe8e2;
+  --flag-bg:rgba(255,255,255,.07); --flag-ink:#f3f1ec; --phone:#111d18; --bubble-in:#22352b; --bubble-out:#ebe8e2; --bubble-out-ink:#0b1712;
+  color-scheme:dark;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --ground:#0b1712; --card:#13211a; --ink:#e6ece7; --muted:#a3b5aa; --line:#27392f; --soft:#17291f;
-    --accent:#3ddcae; --on-accent:#0b1712; --hi-soft:#123528; --hi-ink:#3ddcae;
-    --flag-bg:#3ddcae; --flag-ink:#0b1712; --phone:#0f1d16; --bubble-in:#22332a; --bubble-out:#3ddcae; --bubble-out-ink:#0b1712;
+    --ground:#0b1712; --card:rgba(255,255,255,.05); --ink:#f3f1ec; --muted:rgba(235,232,226,.74); --line:rgba(235,232,226,.14); --soft:rgba(255,255,255,.07);
+    --accent:#ebe8e2; --on-accent:#0b1712; --hi-soft:rgba(255,255,255,.07); --hi-ink:#ebe8e2;
+    --flag-bg:rgba(255,255,255,.07); --flag-ink:#f3f1ec; --phone:#111d18; --bubble-in:#22352b; --bubble-out:#ebe8e2; --bubble-out-ink:#0b1712;
     color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
-  --ground:#0b1712; --card:#13211a; --ink:#e6ece7; --muted:#a3b5aa; --line:#27392f; --soft:#17291f;
-  --accent:#3ddcae; --on-accent:#0b1712; --hi-soft:#123528; --hi-ink:#3ddcae;
-  --flag-bg:#3ddcae; --flag-ink:#0b1712; --phone:#0f1d16; --bubble-in:#22332a; --bubble-out:#3ddcae; --bubble-out-ink:#0b1712;
+  --ground:#0b1712; --card:rgba(255,255,255,.05); --ink:#f3f1ec; --muted:rgba(235,232,226,.74); --line:rgba(235,232,226,.14); --soft:rgba(255,255,255,.07);
+  --accent:#ebe8e2; --on-accent:#0b1712; --hi-soft:rgba(255,255,255,.07); --hi-ink:#ebe8e2;
+  --flag-bg:rgba(255,255,255,.07); --flag-ink:#f3f1ec; --phone:#111d18; --bubble-in:#22352b; --bubble-out:#ebe8e2; --bubble-out-ink:#0b1712;
   color-scheme:dark;
 }
 *{box-sizing:border-box}
@@ -40,7 +40,7 @@ html,body{margin:0;background:var(--ground);color:var(--ink);font:500 16px/1.5 O
 main{max-width:640px;margin:0 auto;padding:12px 16px 56px;display:flex;flex-direction:column;gap:16px}
 a{color:var(--hi-ink)}
 .banner{margin:0;background:var(--hi-soft);color:var(--hi-ink);border-radius:12px;padding:10px 14px;font-size:14px;font-weight:700;display:flex;gap:8px;align-items:center}
-.banner::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--hi);flex:none}
+.banner::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--hi);flex:none;color:#0b1712}
 .back{font-size:15px;font-weight:700;text-decoration:none;align-self:flex-start;padding:6px 0}
 .back:hover{text-decoration:underline}
 header{display:flex;flex-direction:column;gap:6px}
@@ -95,9 +95,9 @@ th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute
 footer{font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--line);padding-top:14px}
 
 /* page */
-:root{--t1:#0f5132;--t2:#2563eb;--t3:#7c3aed;--t4:#0e7490;--t5:#475569}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--t1:#3ddcae;--t2:#60a5fa;--t3:#a78bfa;--t4:#22d3ee;--t5:#cbd5e1}}
-:root[data-theme="dark"]{--t1:#3ddcae;--t2:#60a5fa;--t3:#a78bfa;--t4:#22d3ee;--t5:#cbd5e1}
+:root{--t1:#ebe8e2;--t2:#2563eb;--t3:#864aee;--t4:#ebe8e2;--t5:#647081}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--t1:#ebe8e2;--t2:#ebe8e2;--t3:#a78bfa;--t4:#ebe8e2;--t5:#cbd5e1}}
+:root[data-theme="dark"]{--t1:#ebe8e2;--t2:#ebe8e2;--t3:#a78bfa;--t4:#ebe8e2;--t5:#cbd5e1}
 .seg{display:inline-flex;background:var(--ground);border:1px solid var(--line);border-radius:999px;padding:3px;align-self:flex-start}
 .seg button{border:0;background:transparent;min-height:40px;border-radius:999px;font-size:15px}
 .seg button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
@@ -114,6 +114,7 @@ footer{font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:
 .cmp td:not(:first-child),.cmp th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 
 </style>
+<style id="night">:root{color-scheme:dark}html{background:#0b1712}body{background-image:radial-gradient(75% 560px at 88% 0,rgba(18,96,58,.32),transparent 70%);background-repeat:no-repeat}:where(main > section:nth-of-type(odd),body > section:nth-of-type(odd)){background-image:radial-gradient(62% 45% at 12% 50%,rgba(18,96,58,.3),transparent 70%)}:where(main > section:nth-of-type(even),body > section:nth-of-type(even)){background-image:radial-gradient(62% 45% at 85% 50%,rgba(18,96,58,.3),transparent 70%)}select option{color:#0b1712;background:#ebe8e2}::selection{background:rgba(235,232,226,.85);color:#0b1712}@media print{:root{color-scheme:light}html,body{background:#fff!important;color:#111!important}body{background-image:none!important}body *{color:#111!important;background:transparent!important;border-color:#bbb!important;box-shadow:none!important;text-shadow:none!important}img[src*="-reverse.svg"]{filter:invert(1)}}</style>
 </head>
 <body>
 <main>
@@ -198,7 +199,7 @@ function draw(v){g.innerHTML="";var R=RD[v];
   document.querySelectorAll(".seg button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.v===v?"true":"false")})}
 document.querySelectorAll(".seg button").forEach(function(b){b.onclick=function(){draw(b.dataset.v)}});
 var k=document.getElementById("keys");T.forEach(function(t,i){var s=document.createElement("span");s.innerHTML='<i style="background:var(--t'+(i+1)+')"></i>Tech '+t.slice(-1);k.appendChild(s)});
-var s=document.createElement("span");s.innerHTML='<i style="background:var(--ink);width:8px;height:8px"></i>shop / home base';k.appendChild(s);
+var s=document.createElement("span");s.innerHTML='<i style="background:rgba(255,255,255,.05);width:8px;height:8px"></i>shop / home base';k.appendChild(s);
 draw("given");
 })();
 </script>

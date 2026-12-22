@@ -21,6 +21,9 @@ import datetime, html, json, os, re, sys
 from html.parser import HTMLParser
 from urllib.parse import urljoin, urlparse
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import dark_palette  # noqa: E402  (the site's dark look, applied to /facts/ and /book/)
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.normpath(os.path.join(HERE, "..", ".."))
 BASE = "https://autoants.com/"
@@ -786,8 +789,8 @@ def check(outputs):
 def main():
     only_check = "--check" in sys.argv
     outputs = {}
-    outputs["facts/index.html"] = build_facts()
-    outputs["book/index.html"] = build_book()
+    outputs["facts/index.html"] = dark_palette.convert_html(build_facts(), os.path.join(SITE, "facts/index.html"))
+    outputs["book/index.html"] = dark_palette.convert_html(build_book(), os.path.join(SITE, "book/index.html"))
     if not only_check:
         for rel in ("facts/index.html", "book/index.html"):
             os.makedirs(os.path.dirname(os.path.join(SITE, rel)), exist_ok=True)

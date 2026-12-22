@@ -1,17 +1,17 @@
 /* autoants trust pages (/prices/, /never/, /setup/, /works-with/, /rules/, /your-data/, /terms/, /about-lane/)
    and the /cards/ answer cards. Phone first, light and dark.
-   Brand: night #0b1712, forest #0f5132, mint #3ddcae, stone #ebe8e2, ink #0f2a1d. Onest. No gold or warm accents. */
+   Brand: night #0b1712 with a dark-green glow, stone #ebe8e2 text and buttons. Onest. No cream, no mint, no gold or warm accents. */
 :root{
-  --forest:#0f5132; --mint:#3ddcae; --stone:#ebe8e2; --night:#0b1712; --ink-brand:#0f2a1d;
-  --ground:#f5f3ee; --card:#ffffff; --ink:#0f2a1d; --muted:#4f5e55; --line:#d9d5cc; --soft:#e7efe9;
-  --accent:var(--forest); --on-accent:#ffffff; --accent-ink:var(--forest);
-  --draft-bg:#dff3ea; --draft-ink:#0b3d26; --draft-line:#a9dcc6;
+  --forest:#ebe8e2; --mint:#ebe8e2; --stone:#ebe8e2; --night:#0b1712; --ink-brand:#f3f1ec;
+  --ground:#0b1712; --card:rgba(255,255,255,.05); --ink:#f3f1ec; --muted:rgba(235,232,226,.74); --line:rgba(235,232,226,.14); --soft:rgba(255,255,255,.07);
+  --accent:var(--forest); --on-accent:#0b1712; --accent-ink:var(--forest);
+  --draft-bg:rgba(255,255,255,.07); --draft-ink:#f3f1ec; --draft-line:rgba(235,232,226,.22);
 }
-/* 2026-11-27: light everywhere (Lane wants the site lighter); dark only if a page sets data-theme="dark". */
+/* 2026-12-22 (Lane: "I don't want cream or mint"): dark everywhere, like the homepage. */
 :root[data-theme="dark"]{
-  --ground:#0b1712; --card:#13211a; --ink:#e6ece7; --muted:#a3b5a9; --line:#26372d; --soft:#17291f;
-  --accent:#3ddcae; --on-accent:#0b1712; --accent-ink:#3ddcae;
-  --draft-bg:#123326; --draft-ink:#bff0dc; --draft-line:#1f5a42;
+  --ground:#0b1712; --card:rgba(255,255,255,.05); --ink:#f3f1ec; --muted:rgba(235,232,226,.74); --line:rgba(235,232,226,.14); --soft:rgba(255,255,255,.07);
+  --accent:#ebe8e2; --on-accent:#0b1712; --accent-ink:#ebe8e2;
+  --draft-bg:rgba(255,255,255,.07); --draft-ink:#f3f1ec; --draft-line:rgba(235,232,226,.22);
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -28,7 +28,7 @@ a{color:var(--accent-ink);text-underline-offset:3px}
 .top a.ghost[aria-current="page"]{color:var(--ink)}
 @media (max-width:400px){.top{gap:10px}.top a.ghost{font-size:14px}}
 @media (max-width:360px){.top{flex-wrap:wrap;row-gap:0;padding-bottom:8px}.top .sp{flex-basis:100%;height:0}}
-.logo .on-dark{display:none}
+.logo .on-light{display:none}
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .logo .on-light{display:none} :root:not([data-theme="light"]) .logo .on-dark{display:block} }
 :root[data-theme="dark"] .logo .on-light{display:none} :root[data-theme="dark"] .logo .on-dark{display:block}
 

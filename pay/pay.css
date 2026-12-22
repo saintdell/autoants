@@ -1,9 +1,9 @@
 /* Shared styles for /pay/, /pay/thanks.html and /terms/. Tokens match services.html. */
 :root{
-  --bg:#0b1712; --surface:#14261e; --surface2:#1a2f25; --ink:#f4f1e8; --muted:#a3b0a8;
-  --faint:#8a978f; --amber:#3ddcae; --amber-deep:#22b892; --amber-ink:#062a1d; --ok:#7bc96a;
+  --bg:#0b1712; --surface:rgba(255,255,255,.05); --surface2:rgba(255,255,255,.07); --ink:#f3f1ec; --muted:rgba(235,232,226,.74);
+  --faint:rgba(235,232,226,.62); --amber:#ebe8e2; --amber-deep:#ffffff; --amber-ink:#0b1712; --ok:#ebe8e2;
   --warn:#f2c14e; --warn-ink:#2a1f02;
-  --line:rgba(244,241,232,.12); --line2:rgba(244,241,232,.2);
+  --line:rgba(235,232,226,.14); --line2:rgba(235,232,226,.22);
   --disp:"Archivo",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif;
   --mono:"JetBrains Mono",ui-monospace,monospace;
 }
@@ -24,7 +24,7 @@ nav .sp{margin-left:auto}
 nav a.ghost{color:var(--muted);text-decoration:none;font-weight:600;font-size:14px;padding:6px 2px}
 nav a.ghost:hover{color:var(--ink)}
 
-.draft{background:var(--warn);color:var(--warn-ink);font-weight:600;font-size:14px;padding:10px 14px;border-radius:10px;margin:14px 0 0}
+.draft{background:#2e2410;color:#a19c90;font-weight:600;font-size:14px;padding:10px 14px;border-radius:10px;margin:14px 0 0}
 .draft b{font-family:var(--disp)}
 .draft[hidden]{display:none}
 
@@ -64,7 +64,7 @@ section{padding:34px 0;border-top:1px solid var(--line)}
 .check{display:flex;gap:12px;align-items:flex-start;font-family:var(--disp);font-weight:700;font-size:18px;line-height:1.35;cursor:pointer}
 .check input{appearance:none;-webkit-appearance:none;flex:0 0 auto;width:28px;height:28px;margin:0;border:2px solid var(--amber);border-radius:7px;background:var(--bg);display:grid;place-content:center;cursor:pointer}
 .check input::after{content:"";width:14px;height:8px;border-left:3px solid var(--amber-ink);border-bottom:3px solid var(--amber-ink);transform:translateY(-2px) rotate(-45deg);opacity:0}
-.check input:checked{background:var(--amber)}
+.check input:checked{background:var(--amber);color:#0b1712}
 .check input:checked::after{opacity:1}
 .check a{color:var(--amber)}
 .terms-lines{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px;font-size:15px;color:var(--muted)}
@@ -94,7 +94,7 @@ section{padding:34px 0;border-top:1px solid var(--line)}
 .offer .note{font-size:13.5px;color:var(--muted);margin:0 0 14px;padding:9px 11px;border:1px dashed var(--line2);border-radius:9px}
 .offer .note b{color:var(--ink)}
 .pay{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 14px;border-radius:10px;font-family:var(--disp);font-weight:800;font-size:17px;text-decoration:none;text-align:center;background:var(--amber);color:var(--amber-ink);border:2px solid var(--amber)}
-.pay:hover{background:var(--amber-deep);border-color:var(--amber-deep)}
+.pay:hover{background:var(--amber-deep);border-color:var(--amber-deep);color:#0b1712}
 .pay[aria-disabled="true"]{background:transparent;color:var(--muted);border:2px dashed var(--line2);cursor:not-allowed}
 .pay[aria-disabled="true"]:hover{background:transparent;border-color:var(--muted)}
 .pay{flex-wrap:wrap;column-gap:6px;row-gap:2px}
@@ -112,7 +112,7 @@ section{padding:34px 0;border-top:1px solid var(--line)}
 .card-list li b{font-family:var(--disp);font-size:17px;display:block}
 .card-list li span{color:var(--muted);font-size:15px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:10px;background:var(--amber);color:var(--amber-ink);font-family:var(--disp);font-weight:800;font-size:17px;text-decoration:none}
-.btn:hover{background:var(--amber-deep)}
+.btn:hover{background:var(--amber-deep);color:#0b1712}
 
 footer{color:var(--muted);font-size:14px;padding:30px 0 44px;text-align:center;border-top:1px solid var(--line)}
 footer .q{font-family:var(--disp);font-weight:700;font-size:18px;color:var(--ink);margin:0 0 6px}

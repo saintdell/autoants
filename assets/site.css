@@ -1,10 +1,11 @@
 /* Shared site chrome (2026-12-02): the homepage's nav, footer and type on every inside page that loads trust.css.
-   Loaded after trust.css. Brand: forest #0f5132, mint #3ddcae, stone ground, Newsreader headings, Onest body. */
-:root{--rule:rgba(15,42,29,.14);--serif:"Newsreader",Georgia,serif;--sans:"Onest",system-ui,-apple-system,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;--ground:#f7f5f0;--muted:#4b5a52}
+   Loaded after trust.css. 2026-12-22 (Lane: "I don't want cream or mint"): the homepage's near-black ground with a dark-green glow,
+   stone text and buttons, Newsreader headings, Onest body. */
+:root{--rule:rgba(235,232,226,.14);--serif:"Newsreader",Georgia,serif;--sans:"Onest",system-ui,-apple-system,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;--ground:#0b1712;--muted:rgba(235,232,226,.74)}
 body{font-family:var(--sans)}
 
 /* nav */
-.sn{position:sticky;top:0;z-index:40;background:rgba(247,245,240,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--rule)}
+.sn{position:sticky;top:0;z-index:40;background:rgba(8,18,13,.8);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--rule)}
 .sn-in,.sf-in{max-width:1180px;margin:0 auto;padding:0 18px}
 .sn nav{display:flex;align-items:center;gap:20px;height:68px}
 .sn .logo{display:block;line-height:0}
@@ -12,18 +13,18 @@ body{font-family:var(--sans)}
 .sn .links{margin-left:auto;display:none;gap:28px;font-size:15px;font-weight:500}
 .sn .links a{text-decoration:none;color:var(--muted)}
 .sn .links a:hover,.sn .links a[aria-current="page"]{color:var(--ink)}
-.sn .btn.sm{display:none;min-height:0;padding:10px 16px;font:600 15px var(--sans);border-radius:10px;background:var(--forest);color:#fff}
-.sn .btn.sm:hover{background:#0b3d26}
+.sn .btn.sm{display:none;min-height:0;padding:10px 16px;font:600 15px var(--sans);border-radius:10px;background:var(--forest);color:#0b1712}
+.sn .btn.sm:hover{background:#ffffff;color:#0b1712}
 .mmenu{position:relative;margin-left:auto}
 .mmenu summary{list-style:none;cursor:pointer;border:1px solid var(--rule);border-radius:10px;padding:9px 13px;font:600 15px var(--sans);min-height:44px;display:flex;align-items:center}
 .mmenu summary::-webkit-details-marker{display:none}
-.mpanel{position:absolute;right:0;top:calc(100% + 8px);width:min(16rem,calc(100vw - 2rem));background:#fff;border:1px solid var(--rule);border-radius:12px;padding:6px;box-shadow:0 20px 50px rgba(15,42,29,.14);display:flex;flex-direction:column}
+.mpanel{position:absolute;right:0;top:calc(100% + 8px);width:min(16rem,calc(100vw - 2rem));background:#16231d;border:1px solid var(--rule);border-radius:12px;padding:6px;box-shadow:0 20px 50px rgba(0,0,0,.31);display:flex;flex-direction:column}
 .mpanel a{padding:11px 12px;border-radius:8px;text-decoration:none;font-weight:500;color:var(--ink)}
 .mpanel a:hover{background:var(--ground)}
 @media (min-width:860px){.sn-in,.sf-in{padding:0 32px}.sn .links,.sn .btn.sm{display:flex}.sn .btn.sm{display:inline-flex}.mmenu{display:none}.sn .logo img{height:30px}}
 
 /* footer */
-.sf{border-top:1px solid var(--rule);padding:48px 0 60px;font-size:14px;color:var(--muted);margin-top:56px;background:var(--ground)}
+.sf{border-top:1px solid var(--rule);padding:48px 0 60px;font-size:14px;color:var(--muted);margin-top:56px;background-color:transparent}
 .sf .cols{display:grid;grid-template-columns:1fr;gap:28px}
 .sf h4{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin:0 0 12px}
 .sf p{margin:0;max-width:none}
@@ -87,14 +88,14 @@ main{padding-top:12px}
   body .wrap{max-width:1680px;padding:0 64px 72px}
 }
 
-/* 2026-12-02 (Lane): more forest green: the shared footer is forest on every page */
-.sf{background:#0b3d26;color:#b9cdc1;border-top:0}
+/* footer: the homepage's, black with a faint rule above it */
+.sf{background-color:transparent;color:rgba(235,232,226,.74);border-top:1px solid rgba(235,232,226,.12)}
 .sf h4{color:#fff}
 .sf a:hover{color:#fff}
 .sf .base{border-top-color:rgba(255,255,255,.15)}
 .sf .base a{color:#fff}
 
-/* 2026-12-02 (Lane: "I do not like the mint green"): focus ring and accents in forest, no mint */
+/* 2026-12-02 (Lane: "I do not like the mint green"): focus ring and accents in stone, no mint */
 :focus-visible{outline-color:var(--forest)}
 
 /* 2026-12-02 (Lane): top bar like the 11-27 site: autoants wordmark left, eight links, the button right */
@@ -155,7 +156,7 @@ main.about.bio > *{grid-column:auto}
 @media (min-width:1000px){main.about.bio{grid-template-columns:minmax(0,760px) 340px;justify-content:space-between}}
 
 /* 2026-12-02 (Lane): the About story as a letter */
-.letter{background:#fbfaf6;border:1px solid var(--rule);border-radius:6px;padding:clamp(24px,4vw,48px);margin:8px 0 36px;box-shadow:0 1px 0 var(--rule),0 24px 48px -32px rgba(15,42,29,.25)}
+.letter{background:rgba(255,255,255,.05);border:1px solid var(--rule);border-radius:6px;padding:clamp(24px,4vw,48px);margin:8px 0 36px;box-shadow:0 1px 0 var(--rule),0 24px 48px -32px rgba(0,0,0,.55)}
 /* 2026-12-04 (Lane: "weird font sizing and spacing"): one body size per screen, paragraph gaps wider than line gaps, greeting the same size as the letter */
 .letter p{font:400 18px/1.6 var(--serif);color:var(--ink);max-width:62ch;margin:0 0 1.1em}
 @media (min-width:1000px){.letter p{font-size:19px}}

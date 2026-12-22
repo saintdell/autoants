@@ -31,6 +31,9 @@ Standard library only.
 """
 import glob, html, json, os, re, shutil, subprocess, sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import dark_palette  # noqa: E402  (the site's dark look, applied to what this file builds)
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.normpath(os.path.join(HERE, "..", ".."))
 OFFERS = os.path.join(HERE, "offers")
@@ -494,8 +497,8 @@ def main():
     outputs, errs = {}, []
     for o in offers:
         rel = f"{o['slug']}/index.html"
-        outputs[rel] = build(o, write=not only_check)
         path = os.path.join(SITE, rel)
+        outputs[rel] = dark_palette.convert_html(build(o, write=not only_check), path)
         if only_check:
             if not os.path.exists(path) or open(path, encoding="utf-8").read() != outputs[rel]:
                 errs.append(f"{rel} is out of date: run brand/pages/offer_pages.py")

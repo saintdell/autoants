@@ -16,8 +16,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
-  :root{--bg:#f7f5f0;--surface:#ffffff;--ink:#0f2a1d;--muted:#4b5a52;--faint:#56655d;--mint:#0f5132;--mint-ink:#ffffff;--ok:#7bc96a;
-        --line:rgba(15,42,29,.12);--disp:"Onest",system-ui,sans-serif;--body:"Onest",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
+  :root{--bg:#0b1712;--surface:rgba(255,255,255,.05);--ink:#f3f1ec;--muted:rgba(235,232,226,.74);--faint:rgba(235,232,226,.62);--mint:#ebe8e2;--mint-ink:#0b1712;--ok:#ebe8e2;
+        --line:rgba(235,232,226,.14);--disp:"Onest",system-ui,sans-serif;--body:"Onest",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.6;-webkit-font-smoothing:antialiased}
   a{color:inherit}
@@ -40,7 +40,7 @@
   .grp h3{font-family:var(--disp);font-weight:800;font-size:19px;margin:0 0 4px}
   .grp p{margin:0 0 12px;color:var(--muted);font-size:14px;line-height:1.45}
   .chips{display:flex;flex-wrap:wrap;gap:6px}
-  .chips span{font-size:13px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:rgba(15,81,50,.06)}
+  .chips span{font-size:13px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.05)}
   .sells{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
   .sell{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--mint);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px}
   .sell h3{font-family:var(--disp);font-weight:800;font-size:19px;margin:0;text-wrap:balance}
@@ -72,7 +72,7 @@
   #bigger .more{margin:0;font-size:14px} #bigger .more a{color:var(--mint);font-weight:600}
   .crews{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
   .crew{display:flex;gap:12px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px}
-  .crew .ic{flex:0 0 40px;width:40px;height:40px;border-radius:10px;background:#ebe8e2;display:grid;place-items:center}
+  .crew .ic{flex:0 0 40px;width:40px;height:40px;border-radius:10px;background:rgba(255,255,255,.05);display:grid;place-items:center}
   .crew .ic svg{width:28px;height:28px}
   .crew b{font-family:var(--disp);font-size:16px}
   .crew p{margin:2px 0 0;color:var(--muted);font-size:14px;line-height:1.45}
@@ -130,18 +130,19 @@
 <meta property="og:description" content="AI consulting for businesses of every kind and size in greater New Orleans and Baton Rouge: owner-run shops, offices of 5 to 50, multi-location operations, business buyers, and city and parish departments.">
 <meta property="og:url" content="https://autoants.com/who-we-help.html">
 <meta property="og:image" content="https://autoants.com/brand/2026/web/og-image.png">
+<style id="night">:root{color-scheme:dark}html{background:#0b1712}body{background-image:radial-gradient(75% 560px at 88% 0,rgba(18,96,58,.32),transparent 70%);background-repeat:no-repeat}:where(main > section:nth-of-type(odd),body > section:nth-of-type(odd)){background-image:radial-gradient(62% 45% at 12% 50%,rgba(18,96,58,.3),transparent 70%)}:where(main > section:nth-of-type(even),body > section:nth-of-type(even)){background-image:radial-gradient(62% 45% at 85% 50%,rgba(18,96,58,.3),transparent 70%)}select option{color:#0b1712;background:#ebe8e2}::selection{background:rgba(235,232,226,.85);color:#0b1712}@media print{:root{color-scheme:light;--bg:#f7f5f0;--surface:#ffffff;--ink:#0f2a1d;--muted:#4b5a52;--faint:#56655d;--mint:#0f5132;--mint-ink:#ffffff;--ok:#7bc96a;--line:rgba(15,42,29,.12)}html,body{background:#fff}body{background-image:none}}</style>
 </head>
 <body>
 <div class="wrap">
   <nav>
-    <a href="index.html"><img src="brand/2026/autoants-logo.svg" alt="autoants home" style="height:28px;width:auto;display:block"></a>
+    <a href="index.html"><img src="brand/2026/autoants-logo-reverse.svg" alt="autoants home" style="height:28px;width:auto;display:block"></a>
     <div class="sp"></div>
     <a class="ghost" href="index.html">Home</a>
     <a class="ghost" href="services.html">Services</a>
     <a class="btn" href="index.html?interest=Coffee%20or%20lunch#contact">Let&rsquo;s get coffee or lunch</a>
   </nav>
   <header>
-    <img class="printonly" src="brand/2026/autoants-logo.svg" alt="autoants" style="height:34px;width:auto;margin-bottom:14px">
+    <img class="printonly" src="brand/2026/autoants-logo-reverse.svg" alt="autoants" style="height:34px;width:auto;margin-bottom:14px">
     <div class="eyebrow">Who we help</div>
     <h1>Businesses of <em>every kind and size.</em></h1>
     <p class="sub">autoants is for businesses of every kind and size in greater New Orleans and Baton Rouge: owner-run shops, offices of 5 to 50, multi-location operations, business buyers, and city and parish departments. Trades and home services have a deep set of pages of their own. Here is who we help, and how.</p>

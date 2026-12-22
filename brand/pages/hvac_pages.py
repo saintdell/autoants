@@ -18,6 +18,9 @@ URLs carry no place name (expansion rule, 2026-10-12): local wording lives in th
 """
 import html, json, os, sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import dark_palette  # noqa: E402  (the site's dark look, applied to what this file builds)
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.normpath(os.path.join(HERE, "..", ".."))
 BASE = "https://autoants.com"
@@ -900,8 +903,8 @@ def main():
     check = "--check" in sys.argv
     bad = 0
     for rel, fn in BUILDERS:
-        out = fn()
         path = os.path.join(SITE, rel)
+        out = dark_palette.convert_html(fn(), path)
         if check:
             cur = open(path).read() if os.path.exists(path) else ""
             if cur != out:

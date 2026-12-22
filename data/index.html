@@ -17,7 +17,7 @@
 <meta name="twitter:title" content="New Orleans data, cleaned and joined · autoants">
 <meta name="twitter:description" content="Permits by trade since 2012, a 10-year seasonality index, new businesses by category and the next job after each project.">
 <meta name="twitter:image" content="https://autoants.com/brand/2026/web/og-image.png">
-<meta name="theme-color" content="#f7f5f0">
+<meta name="theme-color" content="#0b1712">
 <link rel="icon" href="/brand/2026/web/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/brand/2026/web/apple-touch-icon.png">
 <link rel="icon" href="../brand/2026/web/favicon.svg" type="image/svg+xml">
@@ -35,18 +35,18 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
-  /* autoants tokens: night #0b1712, mint #3ddcae. The site is dark-only, so there is no light theme to switch to. */
+  /* autoants tokens: night #0b1712, mint #ebe8e2. The site is dark-only, so there is no light theme to switch to. */
   :root{
-    --bg:#f7f5f0; --bg2:#ebe8e2; --surface:#ffffff; --surface2:#efece6;
-    --ink:#0f2a1d; --muted:#4b5a52; --faint:#56655d;
-    --mint:#0f5132; --mint-ink:#ffffff;
-    --line:rgba(15,42,29,.12); --line2:rgba(15,42,29,.16);
-    --paper:#fcfcfb; --ok:#2f7a3a; --dev:#5f5b52;
+    --bg:#0b1712; --bg2:rgba(255,255,255,.07); --surface:rgba(255,255,255,.05); --surface2:rgba(255,255,255,.07);
+    --ink:#f3f1ec; --muted:rgba(235,232,226,.74); --faint:rgba(235,232,226,.62);
+    --mint:#ebe8e2; --mint-ink:#0b1712;
+    --line:rgba(235,232,226,.14); --line2:rgba(235,232,226,.22);
+    --paper:rgba(255,255,255,.05); --ok:#ebe8e2; --dev:rgba(235,232,226,.74);
     --disp:'Archivo',-apple-system,system-ui,sans-serif;
     --body:'Inter',-apple-system,system-ui,sans-serif;
     --mono:'JetBrains Mono',ui-monospace,monospace;
     --wrap:72rem;
-    color-scheme:light;
+    color-scheme:dark;
   }
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
@@ -58,11 +58,11 @@
   .eyebrow{font-family:var(--mono);font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--mint)}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font-family:var(--disp);font-weight:800;font-size:1rem;padding:.9rem 1.4rem;border-radius:11px;cursor:pointer;border:0;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}
   .btn:active{transform:scale(.98)}
-  .btn-mint{background:var(--mint);color:var(--mint-ink);box-shadow:0 10px 30px rgba(61,220,174,.2)}
+  .btn-mint{background:var(--mint);color:var(--mint-ink);box-shadow:0 10px 30px rgba(235,232,226,.2)}
   .btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--line2)}
   .btn-ghost:hover{border-color:var(--mint);color:var(--mint)}
 
-  nav{position:sticky;top:0;z-index:50;background:rgba(247,245,240,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  nav{position:sticky;top:0;z-index:50;background:rgba(8,18,13,.8);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
   nav .wrap{display:flex;align-items:center;gap:1.4rem;height:62px}
   nav .links{display:flex;gap:1.5rem;margin-left:auto;font-size:.92rem;font-weight:500;color:var(--muted)}
   nav .links a{text-decoration:none}
@@ -71,7 +71,7 @@
   @media(max-width:760px){nav .links{display:none} nav .btn{margin-left:auto}}
 
   header{position:relative;padding:4.2rem 0 3rem;overflow:hidden}
-  header:before{content:"";position:absolute;inset:0;background:radial-gradient(56rem 30rem at 85% -10%,rgba(61,220,174,.12),transparent 62%);pointer-events:none}
+  header:before{content:"";position:absolute;inset:0;background:radial-gradient(56rem 30rem at 85% -10%,rgba(235,232,226,.05),transparent 62%);pointer-events:none}
   header .wrap{position:relative}
   header h1{font-size:clamp(2.3rem,6vw,3.9rem);font-weight:900;margin:.9rem 0 1.1rem;max-width:16ch}
   header h1 span{color:var(--mint)}
@@ -86,7 +86,7 @@
   .src a{color:var(--muted)}
 
   section{padding:4rem 0}
-  .band{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .band{background-color:transparent;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
   .sec-head{max-width:44rem;margin-bottom:2rem}
   .sec-head h2{font-size:clamp(1.8rem,4vw,2.5rem);font-weight:800;margin:.6rem 0 .6rem}
   .sec-head p{color:var(--muted);font-size:1.03rem}
@@ -98,7 +98,7 @@
   .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:1.4rem 1.35rem 1.3rem;display:flex;flex-direction:column;gap:.7rem;min-width:0}
   .card .top{display:flex;align-items:center;justify-content:space-between;gap:.8rem}
   .pill{font-family:var(--mono);font-size:.64rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:.22rem .55rem;border-radius:6px;white-space:nowrap}
-  .pill.on{background:var(--mint);color:var(--mint-ink)}
+  .pill.on{background:rgba(255,255,255,.07);color:#f3f1ec}
   .pill.dev{background:transparent;color:var(--dev);border:1px dashed var(--dev)}
   .card .kind{font-family:var(--mono);font-size:.68rem;color:var(--faint);letter-spacing:.06em;text-transform:uppercase}
   .card h3{font-size:1.25rem;font-weight:800}
@@ -132,7 +132,7 @@
   /* ways to get it */
   .ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17.5rem),1fr));gap:1.1rem}
   .way{background:var(--surface);border:1px solid var(--line2);border-radius:18px;padding:1.7rem 1.5rem;display:flex;flex-direction:column;gap:.7rem;position:relative;overflow:hidden}
-  .way:before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--mint)}
+  .way:before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--mint);color:#0b1712}
   .way .num{font-family:var(--mono);font-size:.72rem;font-weight:700;letter-spacing:.18em;color:var(--mint)}
   .way h3{font-size:1.5rem;font-weight:800}
   .way p{color:var(--muted);font-size:.95rem}
@@ -172,11 +172,12 @@
   .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
   @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
+<style id="night">:root{color-scheme:dark}html{background:#0b1712}body{background-image:radial-gradient(75% 560px at 88% 0,rgba(18,96,58,.32),transparent 70%);background-repeat:no-repeat}:where(main > section:nth-of-type(odd),body > section:nth-of-type(odd)){background-image:radial-gradient(62% 45% at 12% 50%,rgba(18,96,58,.3),transparent 70%)}:where(main > section:nth-of-type(even),body > section:nth-of-type(even)){background-image:radial-gradient(62% 45% at 85% 50%,rgba(18,96,58,.3),transparent 70%)}select option{color:#0b1712;background:#ebe8e2}::selection{background:rgba(235,232,226,.85);color:#0b1712}@media print{:root{color-scheme:light}html,body{background:#fff!important;color:#111!important}body{background-image:none!important}body *{color:#111!important;background:transparent!important;border-color:#bbb!important;box-shadow:none!important;text-shadow:none!important}img[src*="-reverse.svg"]{filter:invert(1)}}</style>
 </head>
 <body>
 
 <nav><div class="wrap">
-  <a href="../" aria-label="autoants home"><img src="../brand/2026/autoants-logo.svg" alt="autoants" style="height:28px;width:auto;display:block"></a>
+  <a href="../" aria-label="autoants home"><img src="../brand/2026/autoants-logo-reverse.svg" alt="autoants" style="height:28px;width:auto;display:block"></a>
   <div class="links"><a href="#catalog">Datasets</a><a href="#proof">Findings</a><a href="#get">Get it</a><a href="#practices">Data practices</a></div>
   <a class="btn btn-mint" href="#ask" data-interest="Data">Ask about data</a>
 </div></nav>
@@ -424,7 +425,7 @@
 </div></section>
 
 <footer><div class="wrap">
-  <a href="../" aria-label="autoants home"><img src="../brand/2026/autoants-logo.svg" alt="autoants" style="height:22px;width:auto;display:block"></a>
+  <a href="../" aria-label="autoants home"><img src="../brand/2026/autoants-logo-reverse.svg" alt="autoants" style="height:22px;width:auto;display:block"></a>
   <span>autoants · AI consulting &amp; implementation · New Orleans · <a href="tel:+15044991194" style="color:inherit">(504) 499-1194</a> · <a href="mailto:hello@autoants.com" style="color:inherit">hello@autoants.com</a> · <a href="../privacy.html">Privacy</a> · <a href="../services.html">Services</a> · <a href="../who-we-help.html">Who we help</a> · <a href="../nola/data/">Guide data</a></span>
 </div></footer>
 

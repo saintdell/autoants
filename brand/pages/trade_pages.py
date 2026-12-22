@@ -28,6 +28,7 @@ import html, json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import hvac_pages as hp  # noqa: E402  (CSS, fonts, the organization node, stat() and table())
+import dark_palette  # noqa: E402  (the site's dark look, applied to what this file builds)
 
 SITE = hp.SITE
 BASE = hp.BASE
@@ -374,7 +375,7 @@ def main():
     drift = []
     for slug in TRADES:
         path = os.path.join(SITE, slug, "index.html")
-        doc = page(slug)
+        doc = dark_palette.convert_html(page(slug), path)
         if check:
             if not os.path.exists(path) or open(path).read() != doc:
                 drift.append(path)
