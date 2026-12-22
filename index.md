@@ -43,7 +43,11 @@ Then I can run any of these for you:
 
 I help owner-run companies: [HVAC](https://autoants.com/hvac/), [plumbing](https://autoants.com/plumbing/), [roofing](https://autoants.com/roofing/), [electrical](https://autoants.com/electrical/) and [many more](https://autoants.com/who-we-help.html).
 
-Need something built just for you? I'll quote it in writing. Prices shown are for companies under 20 people. [All prices](https://autoants.com/prices/)
+### 20 people or more?
+
+I run all four and take charge of AI for the whole company, for one monthly price in writing. [For larger companies](https://autoants.com/larger-companies/)
+
+Prices shown are for companies under 20 people. Need something built just for you? I'll quote it in writing. [All prices](https://autoants.com/prices/)
 
 ## You know your business. I know today's AI tools.
 
@@ -56,7 +60,7 @@ Need something built just for you? I'll quote it in writing. Prices shown are fo
 1. ### You miss calls
    **The fix:** an AI answers when nobody can, takes the details and texts you.
 2. ### It's all in your head
-   **The fix:** we write down how you do things, so your team can look it up.
+   **The fix:** a company brain. Your team asks a question and gets your answer, from your own price book, warranties and checklists.
 3. ### Paperwork at night
    **The fix:** AI drafts the job notes, invoices and follow-ups. You approve them.
 4. ### You don't know what a job really costs
