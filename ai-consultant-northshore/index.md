@@ -4,13 +4,13 @@ AI consultant · St. Tammany Parish
 
 # AI consultant for small businesses on the Northshore
 
-I'm Lane Davis II, the founder of autoants. I work across St. Tammany Parish: Mandeville, Covington, Slidell and the towns in between.
+I'm Lane Davis II, the founder of autoants. I'm on the AI tools every day, looking for edges a Northshore business can use. I'll show you where you can modernize to generate more business.
 
 Questions first? Call [(504) 499-1194](tel:+15044991194), or [let's get coffee or lunch](https://autoants.com/?interest=Coffee%20or%20lunch#contact).
 
 ## I come to you
 
-I'm based in New Orleans, and I cross the lake to meet at your office or shop. We can also meet by phone or Zoom. You deal with me directly.
+I'm based in New Orleans, and I cross the lake to meet at your office or shop in Mandeville, Covington, Slidell or anywhere in St. Tammany. We can also meet by phone or Zoom. You deal with me directly.
 
 ## The AI Opportunity Assessment
 

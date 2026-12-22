@@ -67,6 +67,25 @@ PAGES = {
             ("How much does it cost?", 'The AI Opportunity Assessment is $500, the same for any size. If you want help after the report, you get that price in writing before anything starts. <a href="/prices/">See prices</a>.'),
         ],
     },
+    "ai-consultant-lafayette": {
+        "title": "AI Consultant in Lafayette, LA for Small Business · autoants",
+        "desc": "AI consulting for small businesses in Lafayette, Broussard, Youngsville, Carencro and Scott. It starts with a 1-on-1 interview and a written report, $500.",
+        "service": "AI consulting for small businesses", "price": "500", "place": "Lafayette, Louisiana",
+        "area": [("City", "Lafayette"), ("City", "Broussard"), ("City", "Youngsville"), ("City", "Carencro"), ("City", "Scott")],
+        "eyebrow": "AI consultant · Lafayette",
+        "h1": "AI consultant for small businesses in Lafayette",
+        "lede": "I&rsquo;m Lane Davis II, the founder of autoants. I&rsquo;m on the AI tools every day, looking for edges a Lafayette business can use. I&rsquo;ll show you where you can modernize to generate more business.",
+        "body": """
+    <h2>How we&rsquo;d meet</h2>
+    <p>I&rsquo;m based in New Orleans. I can drive to Lafayette, Broussard, Youngsville, Carencro or Scott for the interview, or we can do it over Zoom. Either way, it&rsquo;s you and me.</p>
+""" + RUN + asked("Lafayette", "I asked 8 questions, three times each. It named about 40 companies, and only 4 came up in half the answers or more."),
+        "faq": [
+            ("Do you have an office in Lafayette?", "No. I&rsquo;m based in New Orleans. I can drive over, or we meet by phone or Zoom."),
+            ("Can the whole assessment be done over Zoom?", "Yes. The interview and the walkthrough both work over Zoom. You still get the PDF and a bound copy."),
+            ("What kinds of businesses do you work with?", 'Owner-run companies of every kind. <a href="/who-we-help.html">See some of them</a>.'),
+            ("How much does it cost?", 'The AI Opportunity Assessment is $500, the same for any size. If you want help after the report, you get that price in writing before anything starts. <a href="/prices/">See prices</a>.'),
+        ],
+    },
     "ai-consultant-metairie": {
         "title": "AI Consultant in Metairie, Kenner and Jefferson Parish · autoants",
         "desc": "AI consulting for small businesses in Metairie, Kenner, Gretna and the rest of Jefferson Parish. It starts with a 1-on-1 interview and a written report, $500.",
@@ -97,10 +116,10 @@ PAGES = {
         "area": [("AdministrativeArea", "St. Tammany Parish, Louisiana"), ("City", "Mandeville"), ("City", "Covington"), ("City", "Slidell")],
         "eyebrow": "AI consultant · St. Tammany Parish",
         "h1": "AI consultant for small businesses on the Northshore",
-        "lede": "I&rsquo;m Lane Davis II, the founder of autoants. I work across St. Tammany Parish: Mandeville, Covington, Slidell and the towns in between.",
+        "lede": "I&rsquo;m Lane Davis II, the founder of autoants. I&rsquo;m on the AI tools every day, looking for edges a Northshore business can use. I&rsquo;ll show you where you can modernize to generate more business.",
         "body": """
     <h2>I come to you</h2>
-    <p>I&rsquo;m based in New Orleans, and I cross the lake to meet at your office or shop. We can also meet by phone or Zoom. You deal with me directly.</p>
+    <p>I&rsquo;m based in New Orleans, and I cross the lake to meet at your office or shop in Mandeville, Covington, Slidell or anywhere in St. Tammany. We can also meet by phone or Zoom. You deal with me directly.</p>
 """ + RUN + asked("Slidell", "I asked 8 questions, three times each. It named 33 companies, and only 4 came up in half the answers or more."),
         "faq": [
             ("Which Northshore towns do you cover?", "All of St. Tammany Parish, including Mandeville, Covington and Slidell."),
