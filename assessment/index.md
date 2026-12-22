@@ -14,6 +14,10 @@ $500, the same for any size. Questions first? [Let's get coffee or lunch](https:
 - **My own checks.** Before we meet, I contact your business the way a customer would, and ask AI assistants who to call in your area.
 - **Quick wins, ready to use,** like your Google profile wording and drafted replies to your reviews, where they apply.
 
+## Who I work best with
+
+Open-minded, optimistic owners who are committed to improving their business. You're willing to try new ways to run it and advertise it, and you'll take an active part in the interview, the report and the work that follows. You don't have to be outgoing, and you don't need to know anything about AI.
+
 ## What the interview covers
 
 Everything. This isn't a quick chat. I'll ask a lot of questions, and some may sound simple. You know the ins and outs of your business, and I don't. The more you tell me, the better I can advise you.

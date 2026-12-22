@@ -45,6 +45,8 @@ You send job photos and record one 10-minute video a month. I turn them into pos
 - For Facebook, Instagram and Google
 - You approve them first
 
+**Like being on camera?** We can go further with a podcast, short videos where you explain your work, or clips made from one recording session.
+
 from $750 a month
 
 03
