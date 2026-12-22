@@ -201,7 +201,7 @@
   @media (max-width:1100px){.areas{grid-template-columns:1fr 1fr}.areas li:nth-child(3){padding-left:0;border-left:0}.areas li:nth-child(n+3){border-top:1px solid var(--rule)}}
   @media (max-width:600px){.areas{grid-template-columns:1fr}.areas li,.areas li+li{padding:22px 0 18px;border-left:0}.areas li+li{border-top:1px solid var(--rule)}}
 
-  /* 01 the three steps: all three forest with white text (Lane, 2026-12-21: fewer colors; replaces forest/black/mint of 2026-12-16) */
+  /* 01 the three steps: one color, white text */
   .three{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:48px;border-radius:6px;overflow:hidden}
   .three li{display:flex;flex-direction:column;padding:44px 36px 36px;color:#fff}
   .three .num{font:600 168px/.76 var(--sans);letter-spacing:-.05em;color:#fff}
@@ -320,6 +320,25 @@
     body{padding-bottom:76px}
   }
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+  /* ---------- one background: black at the film, forest in the middle, black at the end ---------- */
+  :root{--forest:#ebe8e2;--paper:rgba(255,255,255,.05);--ink:#f3f1ec;--muted:rgba(235,232,226,.74);--rule:rgba(235,232,226,.16)}
+  body{background:#0f3d28;color:#ebe8e2}
+  .sec.stone,.sec.dark{background:transparent}
+  #how{background:linear-gradient(180deg,#0b1712 0,#0b1712 8%,#0f3d28 100%)}
+  #faq{background:linear-gradient(180deg,#0f3d28 0,#0f3d28 45%,#0d2a1d 100%)}
+  #contact{background:linear-gradient(180deg,#0d2a1d 0,#0b1712 55%)}
+  footer{background:#0b1712;border-top:1px solid rgba(235,232,226,.12)}
+  .navbar.solid,html.nojs .navbar{background:rgba(8,18,13,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+  .mbar{background:rgba(8,18,13,.8);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+  .three li{background:rgba(255,255,255,.06);border:1px solid rgba(235,232,226,.12)}
+  .three li+li{border-left:1px solid rgba(235,232,226,.12)}
+  .btn.forest{background:#ebe8e2;color:#0b1712}.btn.forest:hover{background:#fff}
+  .btn.ghost{border-color:rgba(235,232,226,.42)}
+  .terms{border-top-color:#ebe8e2}
+  .cform{border:1px solid rgba(235,232,226,.14);background:rgba(255,255,255,.05)}
+  .cform input,.cform select,.cform textarea{background:rgba(255,255,255,.07);color:#f3f1ec;border-color:rgba(235,232,226,.2)}
+  .cform select option{color:#0b1712}
 </style>
 </head>
 <body>
