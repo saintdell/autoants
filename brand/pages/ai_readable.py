@@ -589,7 +589,7 @@ def build_book():
     coffee = mailto("Coffee or lunch")
     body = f"""    <p class="eyebrow">Book</p>
     <h1>Book the AI Opportunity Assessment, or start with coffee or lunch</h1>
-    <p class="lede">autoants is AI consulting for local businesses. It starts with the AI Opportunity Assessment: a one-on-one interview, in person or over Zoom, then a bound, printed report on where your business loses calls, jobs and hours, what to fix first, and what each fix is worth in your own numbers. {E(a['price'])}, credited toward your first month or your build. Not sure yet? Start free: coffee or lunch or a 15-minute call.</p>
+    <p class="lede">autoants is AI consulting for local businesses. It starts with the AI Opportunity Assessment: a one-on-one interview, in person or over Zoom, then a bound, printed report on where AI belongs in your business, where it doesn't, what to do first, and what it's worth in your own numbers. {E(a['price'])}, credited toward your first month or your build. Not sure yet? Start free: coffee or lunch or a 15-minute call.</p>
 
     <h2>Book the assessment</h2>
     <ul>

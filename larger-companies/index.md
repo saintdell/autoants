@@ -8,7 +8,7 @@ autoants is for businesses of every kind and size in greater New Orleans and Bat
 
 ## 1. Start with the assessment, scoped to your company
 
-The [AI Opportunity Assessment](https://autoants.com/assessment/) looks at where your company loses calls, jobs and hours, what to fix first, and what each fix is worth in your own numbers. For a larger or multi-location company, the interview runs as long as your operation needs (more people, a site walk-through, more than one session), agreed in writing before we start. It can include short interviews with several people on your team, not just the owner, and show which roles would work differently. It may conclude that a build isn't worth it.
+The [AI Opportunity Assessment](https://autoants.com/assessment/) looks at where AI belongs in your company, where it doesn't, what to do first, and what it's worth in your own numbers. For a larger or multi-location company, the interview runs as long as your operation needs (more people, a site walk-through, more than one session), agreed in writing before we start. It can include short interviews with several people on your team, not just the owner, and show which roles would work differently. It may conclude that a build isn't worth it.
 
 ## 2. Then I run it, for one monthly price
 
