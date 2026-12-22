@@ -83,11 +83,16 @@ If the report shows less than about three times the monthly fee in time and jobs
 
 ## How it works
 
-1. **Book it.** Write or call, and we set a time.
-2. **A short prep text** with the few numbers worth having handy: roughly how many calls, quotes and jobs in a normal week.
-3. **The interview,** in person or over Zoom, recorded with your OK so nothing gets missed: usually about 45 minutes for an owner-run business; as long as a larger operation needs.
-4. **I confirm the numbers with you** before anything goes in the report.
-5. **A 30-minute review call** where I walk you through the report, and you get your bound copy and the PDF.
+1. **A free first talk, if you want one.** Coffee, lunch, or a 15-minute call.
+2. **Book the assessment.** $500, and we set a time.
+3. **A short pre-interview form** with the few numbers worth having handy: roughly how many calls, quotes and jobs in a normal week.
+4. **My own checks, before we meet:** I contact your business the way a customer would and ask AI assistants who to call in your area.
+5. **The one-on-one interview,** in person or over Zoom, recorded with your OK so nothing gets missed.
+6. **I prepare your report,** and confirm the numbers with you before anything goes in it.
+7. **A 30-minute walkthrough** of the report. You get your bound copy and the PDF.
+8. **Implementation, if you want it.** You name one person on your team to own it, and nothing goes live until you say yes.
+9. **Ongoing Strategy, if you want it.** I run it every month and we meet about what to do next.
+10. **A 90-day re-check,** included: the same checks again, next to where you started.
 
 ## After the report, I handle it for you
 
@@ -98,7 +103,7 @@ The report is yours to keep, and you can stop there. If you want it done, I run 
 - **AI Front Desk:** your phone rings first. If nobody picks up, an AI answers, says it's an AI, takes the details and texts you. It also texts back missed callers, checks in on quiet quotes, sends reminders and asks for reviews.
 - **AI Back Office:** one of supplier bills, email sorting, certificates, permits, or bids and plans.
 
-For companies under 20 people, AI Front Desk starts at $500 a month and the other three at $750 each. You get the exact price in writing with the report. It's just monthly: the first month is due the day work starts, and your $500 counts toward it if you go ahead within 60 days. If you need something built just for you, I'll quote the build before I start. Nothing starts without your OK. [See prices](https://autoants.com/prices/).
+For companies under 20 people, AI Front Desk starts at $500 a month and the other three at $750 each. You get the exact price in writing with the report. It's just monthly: the first month is due the day work starts, and your $500 counts toward it if you go ahead within 60 days. Every monthly plan includes me: I run it, report on it, and we meet every month. If it changes something you already have, it's included. If it's something new, I'll quote the build before I start. Nothing starts without your OK. [See prices](https://autoants.com/prices/).
 
 ## Straight answers
 

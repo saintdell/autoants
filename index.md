@@ -75,7 +75,7 @@ What the assessment looks for Four problems
 
 ## Four problems I look for first.
 
-Most owner-run companies have at least one. The report shows which, and what fixing it is worth.
+The report shows which of these you have, and what fixing each one is worth.
 
 1. 01
    ### Calls missed or handled badly
@@ -96,13 +96,13 @@ Steps 2 and 3 · After the report Monthly prices, in writing
 
 ## If you want help, I set it up and keep it running.
 
-**Implementation:** I set it up with you, and nothing goes live until you say yes. **Ongoing Strategy:** I run it each month and plan what AI should do next. The report is yours to keep either way.
+If you want me to handle it, it's one monthly price. That includes me running it and meeting with you every month about what to do next. If you need something new built just for you, I'll quote it before I start. Nothing goes live until you say yes.
 
 01
 
 ### Get Found: Google and AI search
 
-Your Google profile, website and listings kept right, so you show up in Google and in answers from ChatGPT, Claude, Gemini and Grok. If your website needs rebuilding, that's included.
+Your Google profile, website and listings kept right: work that helps you show up in Google and in answers from ChatGPT, Claude, Gemini and Grok. If your website needs rebuilding, that's included.
 
 from **$750**a month
 
@@ -140,7 +140,7 @@ Something new, made just for your company: a tool for quoting, scheduling or rep
 
 **Quoted**build price in writing, plus a monthly fee
 
-**Standard services are just monthly.** The first month is due the day work starts. If you need something built just for you, I'll quote the build before I start: half to start, half when it goes live. The monthly prices are starting prices for companies under 20 people, they add up, and you get the exact price in writing after the assessment. Three months, then month to month. [See prices](https://autoants.com/prices/)
+**Standard services are just monthly.** The first month is due the day work starts. Prices shown are starting prices for companies under 20 people. [All prices](https://autoants.com/prices/)
 
 **20 people or more, or a general contractor?** You get one monthly price in writing after the assessment. [How I work with larger companies](https://autoants.com/larger-companies/) Request a quote
 
