@@ -8,7 +8,7 @@ I'm Lane Davis II, an AI consultant in New Orleans and the founder of autoants. 
 
 **[Lane Davis II](https://autoants.com/about-lane/)** Founder, autoants [(504) 499-1194](tel:+15044991194)
 
-$500, and it counts toward your first month or your build if you go ahead within 60 days. Not sure yet? [Take the 2-minute readiness check.](https://autoants.com/readiness/)
+$500, and it counts toward your first month or your build if you go ahead within 30 days of your walkthrough. Not sure yet? [Take the 2-minute readiness check.](https://autoants.com/readiness/)
 
 ## How we work together
 
@@ -21,7 +21,7 @@ You can stop after the report; it's yours to keep.
 ## What it costs
 
 - **First talk**: Free. Near your business, or 15 minutes by phone, before you pay anything.
-- **Assessment**: The AI Opportunity Assessment, $500 for any size. It counts toward your first month or your build if you go ahead within 60 days.
+- **Assessment**: The AI Opportunity Assessment, $500 for any size. It counts toward your first month or your build if you go ahead within 30 days of your walkthrough.
 - **How you pay**: Standard services are just monthly. The first month is due the day work starts. If you need something built just for you, I'll quote the build before I start.
 - **Monthly**: For companies under 20 people: Get Found, Social Media or AI Back Office starts at $750 a month, and AI Front Desk starts at $500. If you pick more than one, the prices add up. With 20 people or more, [request a quote](https://autoants.com/?interest=A%20quote#contact).
 
@@ -82,7 +82,7 @@ In Metairie, Kenner or elsewhere in Jefferson Parish? [AI consultant in Metairie
 
 **How much do AI consultants charge?**
 
-Every consultant prices differently. Mine starts with the AI Opportunity Assessment, $500, and it counts toward your first month or your build if you go ahead within 60 days. After that, Get Found, Social Media and AI Back Office start at $750 a month each, and AI Front Desk at $500. You get the exact price in writing after the assessment. Standard services are just monthly: the first month is due the day work starts. With 20 people or more, or if you run jobs as a general contractor, you get one monthly price in writing after the assessment. [See prices](https://autoants.com/prices/).
+Every consultant prices differently. Mine starts with the AI Opportunity Assessment, $500, and it counts toward your first month or your build if you go ahead within 30 days of your walkthrough. After that, Get Found, Social Media and AI Back Office start at $750 a month each, and AI Front Desk at $500. You get the exact price in writing after the assessment. Standard services are just monthly: the first month is due the day work starts. With 20 people or more, or if you run jobs as a general contractor, you get one monthly price in writing after the assessment. [See prices](https://autoants.com/prices/).
 
 **What can AI do for my business?**
 

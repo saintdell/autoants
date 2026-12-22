@@ -211,7 +211,7 @@ def faq(t):
     return [
         ("How do we start?",
          f"With the AI Opportunity Assessment: {ASSESS}, about how your {t['shop']} runs and where it could grow. "
-         f"It's {P_ASSESS}, credited toward your first month or your build if you go ahead within 60 days. Questions first? Start with a free "
+         f"It's {P_ASSESS}, credited toward your first month or your build if you go ahead within 30 days of your walkthrough. Questions first? Start with a free "
          "first talk, near you or by phone, and we'll tell you plainly whether the assessment is worth it for you."),
         ("Does the AI Front Desk answer my phone?",
          hp.FRONT_DESK + " It never quotes a price, promises an arrival time or tells a caller what's wrong. "

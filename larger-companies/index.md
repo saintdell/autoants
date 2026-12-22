@@ -19,7 +19,7 @@ For a company of 20 people or more, I run all four, and I'm in charge of AI for 
 - **AI Front Desk:** an AI answers when nobody picks up, missed callers get a text back, quotes get followed up, reviews get requested.
 - **AI Back Office:** supplier bills, certificates, permits, email sorting, or bids and plans. More below.
 
-**Request a quote.** One monthly price in writing after the assessment. Anything built just for your company is a custom build, quoted in writing before I start: half to start, half when it goes live. The assessment is $500. It covers your interview and up to three of your people at one location. If you need more than that, we agree on it in writing first. It counts toward your first month or your first build if you go ahead within 60 days. [Request a quote](https://autoants.com/?interest=A%20quote#contact).
+**Request a quote.** One monthly price in writing after the assessment. Anything built just for your company is a custom build, quoted in writing before I start: half to start, half when it goes live. The assessment is $500. It covers your interview and up to three of your people at one location. If you need more than that, we agree on it in writing first. It counts toward your first month or your first build if you go ahead within 30 days of your walkthrough. [Request a quote](https://autoants.com/?interest=A%20quote#contact).
 
 **Quoted on their own, one flat price in writing first:** Operations Math, which plans routes, schedules, cutting and loads from one of your own past weeks and shows them next to what your crews did ([see a side-by-side](https://autoants.com/demo/ops-math/)), and large custom builds.
 

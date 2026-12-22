@@ -67,7 +67,7 @@ You walk me through how the business runs. I check how you look to customers, th
 
 Flat price Same for any size · in writing
 
-It's one flat price, the same for any size, and it's on the [Prices page](https://autoants.com/prices/). It's credited toward your first month or your build if you go ahead within 60 days, and if your numbers say a build isn't worth it, the report says so.
+It's one flat price, the same for any size, and it's on the [Prices page](https://autoants.com/prices/). It's credited toward your first month or your build if you go ahead within 30 days of your walkthrough, and if your numbers say a build isn't worth it, the report says so.
 
 **The report is only as thorough as what you share.** I can only deliver an assessment when there's enough information to assess. The more you share about your numbers, your software, and how work moves through your office, the more thorough the report. The free first talk is where we check there's enough to go on.
 

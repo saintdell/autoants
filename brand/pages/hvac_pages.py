@@ -104,7 +104,7 @@ ASSESS = ("a one-on-one interview, in person or over Zoom, and a report on where
 def price_table():
     """The assessment, the four things and the monthly price, the same on every trade page."""
     return table(["What", "Price"], [
-        [f"<b>The AI Opportunity Assessment</b>: {ASSESS}. It's credited toward your first month or your build if you go ahead within 60 days",
+        [f"<b>The AI Opportunity Assessment</b>: {ASSESS}. It's credited toward your first month or your build if you go ahead within 30 days of your walkthrough",
          "$500 once"],
         ["<b>Get Found</b>: your Google profile and listings kept right, a post every week and 2 new pages a month",
          "From $750 a month"],

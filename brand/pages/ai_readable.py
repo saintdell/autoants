@@ -624,7 +624,7 @@ def build_book():
     <ol>
       <li>The free first step, if you want one (coffee or lunch, or the 15-minute call): is the assessment worth it for your business? You talk with Lane Davis II, the founder, a person.</li>
       <li>The assessment: a one-on-one interview, in person or over Zoom, then a bound, printed report and a walkthrough. Yours to keep, either way.</li>
-      <li>autoants sets up what the report recommends. For companies under 20 people, {E(F['monthly']['price'])}. Standard services are just monthly, and the first month is due the day work starts. If you need something built just for you, the build is quoted in writing before it starts. Larger companies get a quote. What you pay for the assessment is credited toward your first month or your build if you go ahead within 60 days. <a href="/prices/">Prices</a>.</li>
+      <li>autoants sets up what the report recommends. For companies under 20 people, {E(F['monthly']['price'])}. Standard services are just monthly, and the first month is due the day work starts. If you need something built just for you, the build is quoted in writing before it starts. Larger companies get a quote. What you pay for the assessment is credited toward your first month or your build if you go ahead within 30 days of your walkthrough. <a href="/prices/">Prices</a>.</li>
     </ol>
     <p>Nothing is charged until you see the price in writing. We don't promise calls, rankings or jobs.</p>
 

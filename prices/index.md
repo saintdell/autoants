@@ -10,7 +10,7 @@ Step 1: Find it
 
 $500 once, for any size
 
-I interview you and write a report on what to fix first and what it costs. It counts toward your first month or your build if you go ahead within 60 days. If nothing is worth doing, the report says so.
+I interview you and write a report on what to fix first and what it costs. It counts toward your first month or your build if you go ahead within 30 days of your walkthrough. If nothing is worth doing, the report says so.
 
 Step 2: Hand it to me (companies under 20 people)
 
