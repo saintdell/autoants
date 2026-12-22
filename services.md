@@ -22,7 +22,7 @@ These prices are for companies under 20 people. The assessment picks which one c
 
 ## Get Found
 
-Show up when people search, and when they ask an AI who to call.
+Search engine optimization (SEO): show up when people search, and when they ask an AI who to call.
 
 - Your Google profile and listings kept right
 - A post to it every week
@@ -53,9 +53,9 @@ from $750 a month
 
 For the calls and quotes you can't get to.
 
-- An AI answers when nobody picks up
+- A 24/7 AI receptionist when nobody picks up
 - Missed callers texted back
-- Quotes that went quiet followed up
+- Automated follow-ups on quiet quotes, sent once you approve
 - Appointments lined up for you to confirm, with reminders
 - Reviews requested
 
