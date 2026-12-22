@@ -10,9 +10,9 @@ Skip to the details
 
 # AI Consultant · New Orleans You know your business. I know today's AI tools.
 
-I'm Lane Davis II. I'm on the AI tools every day, looking for edges a New Orleans business can use. I'll show you where you can modernize to generate more business.
+With Lane Davis II, you get someone who's on the AI tools every day, looking for edges your business can use. You find out where you can modernize to generate more business.
 
-I offer a paid AI Opportunity Assessment, with a 1-on-1 interview about how your week actually runs.
+You get an AI Opportunity Assessment: a 1-on-1 interview about how your week actually runs, then a report you keep.
 
 The $500 counts toward your first month or your build.
 
@@ -28,7 +28,7 @@ AI capabilities have exploded in recent months, but most owners and their teams 
 
 ## The AI Opportunity Assessment
 
-It's consulting, for one flat price. You tell me how your business works. I tell you where AI belongs in it.
+It's consulting, for one flat price. You talk through how your business works. You find out where AI belongs in it.
 
 ### What you get
 
@@ -37,20 +37,20 @@ A bound report, written for your business: where AI belongs, where it doesn't, w
 **$500** once
 
 1. 1
-   ### We talk
-   A 1-on-1 interview, usually about 45 minutes, in person or over Zoom. You walk me through your week.
+   ### You talk
+   A 1-on-1 interview, usually about 45 minutes, in person or over Zoom. You walk through your week, start to finish.
 2. 2
-   ### I write your report
-   I check the numbers with you before anything goes in it.
+   ### You get your report
+   You check your numbers before they go in it. You keep the bound copy and the PDF.
 3. 3
-   ### We go over it together
-   30 minutes. You keep the bound copy and the PDF. I check again at 90 days.
+   ### You decide what's next
+   You get a 30-minute walkthrough now and a check-in at 90 days.
 
 For owner-run companies of every kind. [See everything in the assessment](https://autoants.com/assessment/)
 
 ## After the report, if you want help
 
-Whatever the report turns up, I can set it up for you. It could be:
+Whatever your report turns up, you can have it set up for you. It could be:
 
 - ### Missed calls
   An [AI receptionist](https://autoants.com/ai-receptionist-new-orleans/) answers when nobody picks up, then texts you.
@@ -59,11 +59,11 @@ Whatever the report turns up, I can set it up for you. It could be:
 - ### Paperwork
   AI drafts it or checks it. You approve it.
 
-Nothing goes live until you say yes. After that, I run it every month, and we meet about what to do next.
+Nothing goes live until you say yes. After that, you don't have to run it. It's handled for you every month, and we meet about what to do next.
 
-Or stop at the report. It's yours to keep. If you go ahead within 30 days of our walkthrough, the $500 counts toward it. [See prices](https://autoants.com/prices/)
+Or stop at the report. It's yours either way. If you go ahead within 30 days of our walkthrough, the $500 counts toward it. [See prices](https://autoants.com/prices/)
 
-20 people or more? I can take charge of AI for the whole company. [For larger companies](https://autoants.com/larger-companies/)
+20 people or more? You can have one person in charge of AI for the whole company. [For larger companies](https://autoants.com/larger-companies/)
 
 ---
 
