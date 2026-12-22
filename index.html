@@ -321,13 +321,15 @@
   }
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
-  /* ---------- one background: black at the film, forest in the middle, black at the end ---------- */
+  /* ---------- one background: black, with a soft dark-green glow behind each section ---------- */
   :root{--forest:#ebe8e2;--paper:rgba(255,255,255,.05);--ink:#f3f1ec;--muted:rgba(235,232,226,.74);--rule:rgba(235,232,226,.16)}
-  body{background:#0f3d28;color:#ebe8e2}
-  .sec.stone,.sec.dark{background:transparent}
-  #how{background:linear-gradient(180deg,#0b1712 0,#0b1712 8%,#0f3d28 100%)}
-  #faq{background:linear-gradient(180deg,#0f3d28 0,#0f3d28 45%,#0d2a1d 100%)}
-  #contact{background:linear-gradient(180deg,#0d2a1d 0,#0b1712 55%)}
+  body{background:#0b1712;color:#ebe8e2}
+  .sec,.sec.stone,.sec.dark{background:#0b1712}
+  #how{background:radial-gradient(65% 45% at 15% 50%,rgba(18,96,58,0.38),transparent 70%),#0b1712}
+  #looks{background:radial-gradient(60% 45% at 88% 50%,rgba(18,96,58,0.3),transparent 70%),#0b1712}
+  #services{background:radial-gradient(65% 45% at 12% 50%,rgba(18,96,58,0.3),transparent 70%),#0b1712}
+  #about{background:radial-gradient(60% 45% at 85% 50%,rgba(18,96,58,0.32),transparent 70%),#0b1712}
+  #contact{background:radial-gradient(70% 45% at 72% 50%,rgba(18,96,58,0.4),transparent 70%),#0b1712}
   footer{background:#0b1712;border-top:1px solid rgba(235,232,226,.12)}
   .navbar.solid,html.nojs .navbar{background:rgba(8,18,13,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
   .mbar{background:rgba(8,18,13,.8);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
