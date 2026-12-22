@@ -1,4 +1,4 @@
-> Plain-text version of https://autoants.com/ai-consultant-baton-rouge/ (AI Consultant in Baton Rouge: SEO, AI Receptionist · autoants), made from that page. If the two ever differ, the page is right.
+> Plain-text version of https://autoants.com/ai-consultant-baton-rouge/ (AI Consultant in Baton Rouge for Small Business · autoants), made from that page. If the two ever differ, the page is right.
 
 AI consultant · Baton Rouge
 
@@ -14,11 +14,23 @@ I'm based in New Orleans, and I drive to Baton Rouge, Prairieville, Gonzales and
 
 I interview you at your office or shop. After that, most of the work happens inside your own accounts, so you don't need me down the street to keep it running.
 
-## What it costs
+## The AI Opportunity Assessment
 
-It starts with the [AI Opportunity Assessment](https://autoants.com/assessment/), $500. It counts toward your first month if you go ahead within 30 days of your walkthrough.
+It's consulting, for one flat price: **$500**. You tell me how your business works. I tell you where AI belongs in it.
 
-After that, pick what you want me to run: an [AI receptionist](https://autoants.com/ai-receptionist-new-orleans/) from $500 a month, or [SEO](https://autoants.com/seo-new-orleans/), social media or back office help from $750 a month each. Those prices are for companies under 20 people. With 20 people or more, [you get one monthly price in writing](https://autoants.com/larger-companies/).
+- **We talk.** A 1-on-1 interview, usually about 45 minutes. You walk me through your week.
+- **I write your report.** Where AI belongs, where it doesn't, what to do first, and what it's worth in your own numbers.
+- **We go over it together.** You keep the bound copy and the PDF.
+
+[See everything in the assessment](https://autoants.com/assessment/).
+
+## After the report
+
+If you want help, I set it up with you, then run it every month and plan what's next. If you go ahead within 30 days of our walkthrough, the $500 counts toward it. Or stop there. The report is yours to keep. [See prices](https://autoants.com/prices/).
+
+## Before we meet, I do some homework
+
+One thing I check is what AI says when someone in your area asks who to call. I tried it for air conditioning companies in Baton Rouge. I asked 8 questions, three times each. It named about 25 companies, and only 5 came up in half the answers or more. [See how I test it](https://autoants.com/hvac/show-up-in-ai-answers/).
 
 ## Do you bid on public work?
 
@@ -36,7 +48,7 @@ I look at how your week runs: calls, quotes, jobs, bills and paperwork. Then I t
 
 **How much does it cost?**
 
-It starts with the AI Opportunity Assessment, $500. After that, services start at $500 a month for a company under 20 people. [See prices](https://autoants.com/prices/).
+The AI Opportunity Assessment is $500, the same for any size. If you want help after the report, you get that price in writing before anything starts. [See prices](https://autoants.com/prices/).
 
 Lane Davis II Founder of autoants and [AI consultant in New Orleans](https://autoants.com/ai-consultant-new-orleans/)
 

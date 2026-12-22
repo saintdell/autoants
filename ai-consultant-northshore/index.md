@@ -12,17 +12,23 @@ Questions first? Call [(504) 499-1194](tel:+15044991194), or [let's get coffee o
 
 I'm based in New Orleans, and I cross the lake to meet at your office or shop. We can also meet by phone or Zoom. You deal with me directly.
 
-## What AI said about Slidell
+## The AI Opportunity Assessment
 
-In October 2026 I asked one AI assistant 8 questions about air conditioning companies in Slidell, three times each. It named 33 different companies. Only 4 came up in half the answers or more.
+It's consulting, for one flat price: **$500**. You tell me how your business works. I tell you where AI belongs in it.
 
-Being named for New Orleans doesn't mean you'll be named across the lake. AI has to be able to find that you serve Slidell, Mandeville or Covington. [See what I found](https://autoants.com/hvac/show-up-in-ai-answers/).
+- **We talk.** A 1-on-1 interview, usually about 45 minutes. You walk me through your week.
+- **I write your report.** Where AI belongs, where it doesn't, what to do first, and what it's worth in your own numbers.
+- **We go over it together.** You keep the bound copy and the PDF.
 
-## What it costs
+[See everything in the assessment](https://autoants.com/assessment/).
 
-It starts with the [AI Opportunity Assessment](https://autoants.com/assessment/), $500. It counts toward your first month if you go ahead within 30 days of your walkthrough.
+## After the report
 
-After that, pick what you want me to run: an [AI receptionist](https://autoants.com/ai-receptionist-new-orleans/) from $500 a month, or [SEO](https://autoants.com/seo-new-orleans/), social media or back office help from $750 a month each. Those prices are for companies under 20 people. With 20 people or more, [you get one monthly price in writing](https://autoants.com/larger-companies/).
+If you want help, I set it up with you, then run it every month and plan what's next. If you go ahead within 30 days of our walkthrough, the $500 counts toward it. Or stop there. The report is yours to keep. [See prices](https://autoants.com/prices/).
+
+## Before we meet, I do some homework
+
+One thing I check is what AI says when someone in your area asks who to call. I tried it for air conditioning companies in Slidell. I asked 8 questions, three times each. It named 33 companies, and only 4 came up in half the answers or more. [See how I test it](https://autoants.com/hvac/show-up-in-ai-answers/).
 
 ## Questions owners ask
 
@@ -34,13 +40,9 @@ All of St. Tammany Parish, including Mandeville, Covington and Slidell.
 
 No. I'm based in New Orleans and I come to you, or we meet by phone or Zoom.
 
-**Can you help me show up on both sides of the lake?**
-
-That's part of the [SEO work](https://autoants.com/seo-new-orleans/). Each area you serve needs its own clear information on your website. Nobody can promise you a spot.
-
 **How much does it cost?**
 
-It starts with the AI Opportunity Assessment, $500. After that, services start at $500 a month for a company under 20 people. [See prices](https://autoants.com/prices/).
+The AI Opportunity Assessment is $500, the same for any size. If you want help after the report, you get that price in writing before anything starts. [See prices](https://autoants.com/prices/).
 
 Lane Davis II Founder of autoants and [AI consultant in New Orleans](https://autoants.com/ai-consultant-new-orleans/)
 

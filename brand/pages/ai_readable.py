@@ -66,9 +66,9 @@ TWINS = [
      ("AI consultant in New Orleans", "who Lane Davis II is, what an AI consultant does for a small business, how the "
       "AI Opportunity Assessment works and what it costs")),
     ("ai-consultant-baton-rouge/index.html", "ai-consultant-baton-rouge/index.md", "main", set(), set(),
-     ("AI consultant in Baton Rouge", "AI consulting, SEO and an AI receptionist for Baton Rouge, Prairieville, Gonzales and Denham Springs")),
+     ("AI consultant in Baton Rouge", "AI consulting, starting with the AI Opportunity Assessment, for Baton Rouge, Prairieville, Gonzales and Denham Springs")),
     ("ai-consultant-northshore/index.html", "ai-consultant-northshore/index.md", "main", set(), set(),
-     ("AI consultant on the Northshore", "AI consulting, SEO and an AI receptionist for St. Tammany Parish: Mandeville, Covington and Slidell")),
+     ("AI consultant on the Northshore", "AI consulting, starting with the AI Opportunity Assessment, for St. Tammany Parish: Mandeville, Covington and Slidell")),
     ("ai-receptionist-new-orleans/index.html", "ai-receptionist-new-orleans/index.md", "main", set(), set(),
      ("AI receptionist in New Orleans", "what the AI Front Desk does when nobody picks up, what it won't do, and what it costs")),
     ("seo-new-orleans/index.html", "seo-new-orleans/index.md", "main", set(), set(),

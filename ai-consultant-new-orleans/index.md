@@ -4,7 +4,7 @@ AI consultant · New Orleans
 
 # AI consultant for small businesses in New Orleans
 
-I'm Lane Davis II, the founder of autoants. I find where AI belongs in your business, then I set it up. You deal with me directly.
+I'm Lane Davis II, the founder of autoants. I'm on the AI tools every day, looking for edges a New Orleans business can use. I'll show you where you can modernize to generate more business.
 
 **[Lane Davis II](https://autoants.com/about-lane/)** Founder, autoants [(504) 499-1194](tel:+15044991194)
 

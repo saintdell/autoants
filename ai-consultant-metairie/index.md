@@ -14,17 +14,23 @@ Questions first? Call [(504) 499-1194](tel:+15044991194), or [let's get coffee o
 
 We can meet at your office or shop, or over coffee nearby. You deal with me directly.
 
-## What AI said about Kenner
+## The AI Opportunity Assessment
 
-In October 2026 I asked one AI assistant 8 questions about air conditioning companies in Kenner, three times each. It named 27 different companies. Only 5 came up in half the answers or more.
+It's consulting, for one flat price: **$500**. You tell me how your business works. I tell you where AI belongs in it.
 
-So a good company in Kenner can be missing when a customer asks. [See what I found](https://autoants.com/hvac/show-up-in-ai-answers/).
+- **We talk.** A 1-on-1 interview, usually about 45 minutes. You walk me through your week.
+- **I write your report.** Where AI belongs, where it doesn't, what to do first, and what it's worth in your own numbers.
+- **We go over it together.** You keep the bound copy and the PDF.
 
-## What it costs
+[See everything in the assessment](https://autoants.com/assessment/).
 
-It starts with the [AI Opportunity Assessment](https://autoants.com/assessment/), $500. It counts toward your first month if you go ahead within 30 days of your walkthrough.
+## After the report
 
-After that, pick what you want me to run: an [AI receptionist](https://autoants.com/ai-receptionist-new-orleans/) from $500 a month, or [SEO](https://autoants.com/seo-new-orleans/), social media or back office help from $750 a month each. Those prices are for companies under 20 people. With 20 people or more, [you get one monthly price in writing](https://autoants.com/larger-companies/).
+If you want help, I set it up with you, then run it every month and plan what's next. If you go ahead within 30 days of our walkthrough, the $500 counts toward it. Or stop there. The report is yours to keep. [See prices](https://autoants.com/prices/).
+
+## Before we meet, I do some homework
+
+One thing I check is what AI says when someone in your area asks who to call. I tried it for air conditioning companies in Kenner. I asked 8 questions, three times each. It named 27 companies, and only 5 came up in half the answers or more. [See how I test it](https://autoants.com/hvac/show-up-in-ai-answers/).
 
 ## Contractors: parish work
 

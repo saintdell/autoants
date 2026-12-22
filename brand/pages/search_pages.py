@@ -22,15 +22,32 @@ START = ('It starts with the <a href="/assessment/">AI Opportunity Assessment</a
 BIG = 'With 20 people or more, <a href="/larger-companies/">you get one monthly price in writing</a>.'
 
 RUN = """
-    <h2>What it costs</h2>
-    <p>""" + START + """</p>
-    <p>After that, pick what you want me to run: an <a href="/ai-receptionist-new-orleans/">AI receptionist</a> from $500 a month, or <a href="/seo-new-orleans/">SEO</a>, social media or back office help from $750 a month each. Those prices are for companies under 20 people. """ + BIG + """</p>
+    <h2>The AI Opportunity Assessment</h2>
+    <p>It&rsquo;s consulting, for one flat price: <b>$500</b>. You tell me how your business works. I tell you where AI belongs in it.</p>
+    <ul>
+      <li><b>We talk.</b> A 1-on-1 interview, usually about 45 minutes. You walk me through your week.</li>
+      <li><b>I write your report.</b> Where AI belongs, where it doesn&rsquo;t, what to do first, and what it&rsquo;s worth in your own numbers.</li>
+      <li><b>We go over it together.</b> You keep the bound copy and the PDF.</li>
+    </ul>
+    <p><a href="/assessment/">See everything in the assessment</a>.</p>
+
+    <h2>After the report</h2>
+    <p>If you want help, I set it up with you, then run it every month and plan what&rsquo;s next. If you go ahead within 30 days of our walkthrough, the $500 counts toward it. Or stop there. The report is yours to keep. <a href="/prices/">See prices</a>.</p>
 """
+
+
+def asked(town, line):
+    """What the AI-answer test found in one area: part of what Lane checks before the interview."""
+    return f"""
+    <h2>Before we meet, I do some homework</h2>
+    <p>One thing I check is what AI says when someone in your area asks who to call. I tried it for air conditioning companies in {town}. {line} <a href="/hvac/show-up-in-ai-answers/">See how I test it</a>.</p>
+"""
+
 
 PAGES = {
     "ai-consultant-baton-rouge": {
-        "title": "AI Consultant in Baton Rouge: SEO, AI Receptionist · autoants",
-        "desc": "AI consulting, SEO and an AI receptionist for small businesses in Baton Rouge, Prairieville, Gonzales and Denham Springs. It starts with a $500 assessment.",
+        "title": "AI Consultant in Baton Rouge for Small Business · autoants",
+        "desc": "AI consulting for small businesses in Baton Rouge, Prairieville, Gonzales and Denham Springs. It starts with a 1-on-1 interview and a written report, $500.",
         "service": "AI consulting for small businesses", "price": "500", "place": "Baton Rouge",
         "area": [("City", "Baton Rouge"), ("City", "Prairieville"), ("City", "Gonzales"), ("City", "Denham Springs")],
         "eyebrow": "AI consultant · Baton Rouge",
@@ -40,19 +57,19 @@ PAGES = {
     <h2>I come to you</h2>
     <p>I&rsquo;m based in New Orleans, and I drive to Baton Rouge, Prairieville, Gonzales and Denham Springs. We can also meet by phone or Zoom. You deal with me directly.</p>
     <p>I interview you at your office or shop. After that, most of the work happens inside your own accounts, so you don&rsquo;t need me down the street to keep it running.</p>
-""" + RUN + """
+""" + RUN + asked("Baton Rouge", "I asked 8 questions, three times each. It named about 25 companies, and only 5 came up in half the answers or more.") + """
     <h2>Do you bid on public work?</h2>
     <p>My free list of public bids covers East Baton Rouge Parish. <a href="/bids/">See the list</a>.</p>
 """,
         "faq": [
             ("Do you have an office in Baton Rouge?", "No. I&rsquo;m based in New Orleans and I come to you, or we meet by phone or Zoom."),
             ("What does an AI consultant do?", "I look at how your week runs: calls, quotes, jobs, bills and paperwork. Then I tell you where AI would help, where it wouldn&rsquo;t, and what each fix is worth in your own numbers."),
-            ("How much does it cost?", 'It starts with the AI Opportunity Assessment, $500. After that, services start at $500 a month for a company under 20 people. <a href="/prices/">See prices</a>.'),
+            ("How much does it cost?", 'The AI Opportunity Assessment is $500, the same for any size. If you want help after the report, you get that price in writing before anything starts. <a href="/prices/">See prices</a>.'),
         ],
     },
     "ai-consultant-metairie": {
         "title": "AI Consultant in Metairie, Kenner and Jefferson Parish · autoants",
-        "desc": "AI consulting, SEO and an AI receptionist for small businesses in Metairie, Kenner, Gretna and the rest of Jefferson Parish. It starts with a $500 assessment.",
+        "desc": "AI consulting for small businesses in Metairie, Kenner, Gretna and the rest of Jefferson Parish. It starts with a 1-on-1 interview and a written report, $500.",
         "service": "AI consulting for small businesses", "price": "500", "place": "Jefferson Parish",
         "area": [("AdministrativeArea", "Jefferson Parish, Louisiana"), ("City", "Metairie"), ("City", "Kenner"), ("City", "Harahan"), ("City", "Gretna")],
         "eyebrow": "AI consultant · Jefferson Parish",
@@ -62,11 +79,7 @@ PAGES = {
     <h2>Both sides of the river</h2>
     <p><b>East Bank:</b> Metairie, Kenner, Harahan, River Ridge and Jefferson.<br><b>West Bank:</b> Gretna, Harvey, Marrero and Westwego.</p>
     <p>We can meet at your office or shop, or over coffee nearby. You deal with me directly.</p>
-
-    <h2>What AI said about Kenner</h2>
-    <p>In October 2026 I asked one AI assistant 8 questions about air conditioning companies in Kenner, three times each. It named 27 different companies. Only 5 came up in half the answers or more.</p>
-    <p>So a good company in Kenner can be missing when a customer asks. <a href="/hvac/show-up-in-ai-answers/">See what I found</a>.</p>
-""" + RUN + """
+""" + RUN + asked("Kenner", "I asked 8 questions, three times each. It named 27 companies, and only 5 came up in half the answers or more.") + """
     <h2>Contractors: parish work</h2>
     <p>My free list of public bids covers Jefferson Parish. <a href="/bids/">See the list</a>.</p>
 """,
@@ -79,7 +92,7 @@ PAGES = {
     },
     "ai-consultant-northshore": {
         "title": "AI Consultant on the Northshore: Mandeville to Slidell · autoants",
-        "desc": "AI consulting, SEO and an AI receptionist for small businesses in St. Tammany Parish: Mandeville, Covington, Slidell and nearby. Starts with a $500 assessment.",
+        "desc": "AI consulting for small businesses in St. Tammany Parish: Mandeville, Covington, Slidell and nearby. It starts with a 1-on-1 interview and a written report, $500.",
         "service": "AI consulting for small businesses", "price": "500", "place": "St. Tammany Parish",
         "area": [("AdministrativeArea", "St. Tammany Parish, Louisiana"), ("City", "Mandeville"), ("City", "Covington"), ("City", "Slidell")],
         "eyebrow": "AI consultant · St. Tammany Parish",
@@ -88,16 +101,11 @@ PAGES = {
         "body": """
     <h2>I come to you</h2>
     <p>I&rsquo;m based in New Orleans, and I cross the lake to meet at your office or shop. We can also meet by phone or Zoom. You deal with me directly.</p>
-
-    <h2>What AI said about Slidell</h2>
-    <p>In October 2026 I asked one AI assistant 8 questions about air conditioning companies in Slidell, three times each. It named 33 different companies. Only 4 came up in half the answers or more.</p>
-    <p>Being named for New Orleans doesn&rsquo;t mean you&rsquo;ll be named across the lake. AI has to be able to find that you serve Slidell, Mandeville or Covington. <a href="/hvac/show-up-in-ai-answers/">See what I found</a>.</p>
-""" + RUN,
+""" + RUN + asked("Slidell", "I asked 8 questions, three times each. It named 33 companies, and only 4 came up in half the answers or more."),
         "faq": [
             ("Which Northshore towns do you cover?", "All of St. Tammany Parish, including Mandeville, Covington and Slidell."),
             ("Do you have an office on the Northshore?", "No. I&rsquo;m based in New Orleans and I come to you, or we meet by phone or Zoom."),
-            ("Can you help me show up on both sides of the lake?", 'That&rsquo;s part of the <a href="/seo-new-orleans/">SEO work</a>. Each area you serve needs its own clear information on your website. Nobody can promise you a spot.'),
-            ("How much does it cost?", 'It starts with the AI Opportunity Assessment, $500. After that, services start at $500 a month for a company under 20 people. <a href="/prices/">See prices</a>.'),
+            ("How much does it cost?", 'The AI Opportunity Assessment is $500, the same for any size. If you want help after the report, you get that price in writing before anything starts. <a href="/prices/">See prices</a>.'),
         ],
     },
     "ai-receptionist-new-orleans": {
