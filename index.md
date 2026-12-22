@@ -20,9 +20,9 @@ Questions first? Let's get coffee or lunch
 
 ## Why I started autoants
 
-> I grew up in Metairie. At night I'd scroll through my phone to see what people were creating with AI, and I started putting real money into learning it myself.
+> I started autoants because I saw a big opportunity.
 
-AI can do far more than it could even a few months ago, but most owners haven't had time to figure out what it can do for them. Bridging that gap is the work I set out to do.
+AI capabilities have exploded in recent months, but most owners and their teams haven't had time to figure out what AI can now do for them. Bridging that gap is the work I set out to do.
 
 **Lane Davis II**, founder and [AI consultant in New Orleans](https://autoants.com/ai-consultant-new-orleans/). Taking my first clients now. [Read my full story](https://autoants.com/about-lane/)
 
