@@ -10,7 +10,7 @@ Questions first? Call [(504) 499-1194](tel:+15044991194), or [let's talk over Zo
 
 ## How the interview works on a screen
 
-I'm based in New Orleans. We set aside about 45 minutes, just you and me. You walk me through your week, and you share your screen to show me the software you use, the way you'd show a new hire.
+I'm based in New Orleans. We set aside at least 45 minutes, just you and me. You walk me through your week, and you share your screen to show me the software you use, the way you'd show a new hire.
 
 It helps to have three things ready:
 

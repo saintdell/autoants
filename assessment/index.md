@@ -14,12 +14,27 @@ $500, the same for any size. Questions first? [Let's get coffee or lunch](https:
 - **My own checks.** Before we meet, I contact your business the way a customer would, and ask AI assistants who to call in your area.
 - **Quick wins, ready to use,** like your Google profile wording and drafted replies to your reviews, where they apply.
 
+## What the interview covers
+
+Everything. This isn't a quick chat. I'll ask a lot of questions, and some may sound simple. You know the ins and outs of your business, and I don't. The more you tell me, the better I can advise you.
+
+- **Your goals and headaches:** where you want to be in three years, and what gets in the way.
+- **Marketing and social media:** how people find you, and who posts.
+- **Sales and quotes:** how a quote gets written, sent and followed up.
+- **Phone calls with clients:** who answers, and what happens after hours.
+- **Operations and logistics:** how a job gets from sold to finished: scheduling, crews and supplies.
+- **Billing and back office:** invoices, getting paid, and the paperwork behind it.
+- **Hiring and training:** how you find people and get them up to speed.
+- **Software and CRM:** what you pay for, what you use, and where your customer list lives.
+
+You can skip any question. Rough numbers are fine. I never need passwords, account numbers or your customers' names. [Here's what happens to what you share](https://autoants.com/your-data/).
+
 ## How it works, in nine steps
 
 1. **A free first talk, if you want one.** Coffee, lunch, or a 15-minute call.
 2. **Book the assessment.** $500, and we set a time.
 3. **A short pre-interview form** with the few numbers worth having handy: roughly how many calls, quotes and jobs in a normal week. The more you share, the more thorough the report.
-4. **The one-on-one interview,** in person or over Zoom, usually about 45 minutes. I record it only with your OK.
+4. **The one-on-one interview,** in person or over Zoom, at least 45 minutes. It can run a couple of hours if you have a lot to share. I record it only with your OK.
 5. **I prepare your report,** and confirm the numbers with you before anything goes in it.
 6. **A 30-minute walkthrough** of the report. You get your bound copy and the PDF.
 7. **Implementation, if you want it.** You name one person on your team to own it, and nothing goes live until you say yes.

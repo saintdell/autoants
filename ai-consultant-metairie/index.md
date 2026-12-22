@@ -18,7 +18,7 @@ We can meet at your office or shop, or over coffee nearby. You deal with me dire
 
 It's consulting, for one flat price: **$500**. You tell me how your business works. I tell you where AI belongs in it.
 
-- **We talk.** A 1-on-1 interview, usually about 45 minutes. You walk me through your week.
+- **We talk.** A 1-on-1 interview, at least 45 minutes. You walk me through your week.
 - **I write your report.** Where AI belongs, where it doesn't, what to do first, and what it's worth in your own numbers.
 - **We go over it together.** You keep the bound copy and the PDF.
 

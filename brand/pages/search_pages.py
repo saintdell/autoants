@@ -25,7 +25,7 @@ RUN = """
     <h2>The AI Opportunity Assessment</h2>
     <p>It&rsquo;s consulting, for one flat price: <b>$500</b>. You tell me how your business works. I tell you where AI belongs in it.</p>
     <ul>
-      <li><b>We talk.</b> A 1-on-1 interview, usually about 45 minutes. You walk me through your week.</li>
+      <li><b>We talk.</b> A 1-on-1 interview, at least 45 minutes. You walk me through your week.</li>
       <li><b>I write your report.</b> Where AI belongs, where it doesn&rsquo;t, what to do first, and what it&rsquo;s worth in your own numbers.</li>
       <li><b>We go over it together.</b> You keep the bound copy and the PDF.</li>
     </ul>
@@ -97,7 +97,7 @@ PAGES = {
         "lede": "I&rsquo;m Lane Davis II, the founder of autoants. I&rsquo;m on the AI tools every day, looking for edges a business can use. I&rsquo;ll show you where you can modernize to generate more business, wherever you are.",
         "body": """
     <h2>How the interview works on a screen</h2>
-    <p>I&rsquo;m based in New Orleans. We set aside about 45 minutes, just you and me. You walk me through your week, and you share your screen to show me the software you use, the way you&rsquo;d show a new hire.</p>
+    <p>I&rsquo;m based in New Orleans. We set aside at least 45 minutes, just you and me. You walk me through your week, and you share your screen to show me the software you use, the way you&rsquo;d show a new hire.</p>
     <p>It helps to have three things ready:</p>
     <ul>
       <li><b>The program your office lives in.</b> Scheduling, billing, email, or a spreadsheet you built yourself.</li>
@@ -331,7 +331,7 @@ def zoom_page(z):
     </ul>
 
     <h2>What you get for $500</h2>
-    <p>The AI Opportunity Assessment: a 1-on-1 interview, about 45 minutes, then a bound report on where AI belongs in your business and what to do first. <a href="/assessment/">See everything in it</a>.</p>
+    <p>The AI Opportunity Assessment: a 1-on-1 interview, at least 45 minutes, then a bound report on where AI belongs in your business and what to do first. <a href="/assessment/">See everything in it</a>.</p>
     <p>Whatever the report turns up, I can set it up for you: missed calls, <a href="/seo-new-orleans/">SEO</a>, paperwork or something else. The $500 counts toward it if you go ahead within 30 days of our walkthrough. <a href="/prices/">See prices</a>.</p>
 
     <h2>Companies your size</h2>

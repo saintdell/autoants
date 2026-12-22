@@ -38,18 +38,22 @@ A bound report, written for your business: where AI belongs, where it doesn't, w
 
 ### The interview covers everything
 
+This isn't a quick chat. I'll ask a lot of questions about every part of your business. The more you tell me, the better I can advise you.
+
+- Your goals and headaches
 - Marketing and social media
 - Sales and quotes
 - Phone calls with clients
-- Operations
-- Scheduling and logistics
+- Operations and logistics
 - Billing and back office
 - Hiring and training
 - Software and CRM
 
+You can skip any question, and I never need your passwords.
+
 1. 1
    ### You talk
-   A 1-on-1 interview, usually about 45 minutes, in person or over Zoom. You walk through your week, start to finish.
+   A thorough 1-on-1 interview, in person or over Zoom. Plan on at least 45 minutes. It can run a couple of hours if you have a lot to share.
 2. 2
    ### You get your report
    You check your numbers before they go in it. You keep the bound copy and the PDF.
