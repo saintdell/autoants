@@ -86,6 +86,41 @@ PAGES = {
             ("How much does it cost?", 'The AI Opportunity Assessment is $500, the same for any size. If you want help after the report, you get that price in writing before anything starts. <a href="/prices/">See prices</a>.'),
         ],
     },
+    "ai-consulting-by-zoom": {
+        "title": "AI Consulting Over Zoom for Small Businesses · autoants",
+        "desc": "AI consulting over Zoom for owner-run businesses outside Louisiana. A 1-on-1 interview about how your week runs, then a written report. $500, one flat price.",
+        "service": "AI consulting for small businesses", "price": "500", "place": "the United States",
+        "area": [("Country", "United States")],
+        "eyebrow": "AI consulting · by Zoom",
+        "h1": "AI consulting over Zoom",
+        "note": '<a href="/?interest=Zoom%20call#contact">let&rsquo;s talk over Zoom</a>',
+        "lede": "I&rsquo;m Lane Davis II, the founder of autoants. I&rsquo;m on the AI tools every day, looking for edges a business can use. I&rsquo;ll show you where you can modernize to generate more business, wherever you are.",
+        "body": """
+    <h2>How the interview works on a screen</h2>
+    <p>I&rsquo;m based in New Orleans. We set aside about 45 minutes, just you and me. You walk me through your week, and you share your screen to show me the software you use, the way you&rsquo;d show a new hire.</p>
+    <p>It helps to have three things ready:</p>
+    <ul>
+      <li><b>The program your office lives in.</b> Scheduling, billing, email, or a spreadsheet you built yourself.</li>
+      <li><b>One real job, start to finish.</b> From the first call to the day you got paid.</li>
+      <li><b>The task you put off.</b> The one that ends up on your kitchen table at night.</li>
+    </ul>
+    <p>Keep private records, like payroll or health information, off the screen. I don&rsquo;t need to see them.</p>
+
+    <h2>What you get for $500</h2>
+    <p>The AI Opportunity Assessment: the interview, then a bound report on where AI belongs in your business, where it doesn&rsquo;t, what to do first, and what it&rsquo;s worth in your own numbers. We go over it together on a second call. <a href="/assessment/">See everything in it</a>.</p>
+
+    <h2>After the report</h2>
+    <p>Whatever the report turns up, I can set it up for you. It could be answering missed calls, <a href="/seo-new-orleans/">SEO</a> or cutting paperwork. Go ahead within 30 days of our walkthrough and the $500 counts toward it. <a href="/prices/">See prices</a>.</p>
+
+    <h2>What Zoom is good for, and what it isn&rsquo;t</h2>
+    <p>Phones, email, scheduling, quotes, bills and your website all show up fine on a screen, and I can set those up from here. If the problem is out in your shop or on the truck, send me photos or a short video. If something needs a person on site, the report will say so.</p>
+""",
+        "faq": [
+            ("Should I hire someone local instead?", "You may want to, and that&rsquo;s fair. With me, you know the price before we start and you deal with me directly. The report is yours, so you can hand it to anyone near you to do the work."),
+            ("What if I&rsquo;m not good with Zoom?", "I&rsquo;ll send you one link to click. If it gives you trouble, call me at (504) 499-1194 and we&rsquo;ll start by phone."),
+            ("Are you anywhere near me?", 'I meet in person around <a href="/ai-consultant-new-orleans/">New Orleans</a>, <a href="/ai-consultant-metairie/">Jefferson Parish</a>, the <a href="/ai-consultant-northshore/">Northshore</a>, <a href="/ai-consultant-baton-rouge/">Baton Rouge</a> and <a href="/ai-consultant-lafayette/">Lafayette</a>. Everywhere else, it&rsquo;s Zoom.'),
+        ],
+    },
     "ai-consultant-metairie": {
         "title": "AI Consultant in Metairie, Kenner and Jefferson Parish · autoants",
         "desc": "AI consulting for small businesses in Metairie, Kenner, Gretna and the rest of Jefferson Parish. It starts with a 1-on-1 interview and a written report, $500.",
