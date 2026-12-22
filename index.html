@@ -325,9 +325,9 @@
   @media (max-width:560px){
     .hero{display:block;min-height:0;background:var(--night)}
     .hero::after,.hero .book,.hero .terms-line,#who .about figure{display:none}
-    .hero .me{display:block;position:relative;inset:auto;height:min(80vw,350px);overflow:hidden}
-    .hero .me img{position:static;display:block;width:100%;height:auto;object-fit:fill;margin-top:-7vw}
-    .hero .me::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,23,18,.5) 0,rgba(11,23,18,0) 26%,rgba(11,23,18,0) 60%,#0b1712 98%)}
+    .hero .me{display:block;position:relative;inset:auto;height:min(84vw,400px);overflow:hidden;background:radial-gradient(60% 62% at 50% 46%,#14502f 0,#10301f 55%,var(--night) 100%)}
+    .hero .me img{position:static;display:block;width:80%;height:auto;object-fit:fill;margin:-3vw auto 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
+    .hero .me::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,23,18,.5) 0,rgba(11,23,18,0) 22%,rgba(11,23,18,0) 70%,#0b1712 99%)}
     .hero-copy{padding:0 var(--g) 28px;margin-top:-30px}
     .hero h1{font-size:clamp(28px,8.4vw,36px);margin:0 0 14px}.hero h1 .label{margin-bottom:12px}
     .hero .sub{font-size:19px;margin:0}
