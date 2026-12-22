@@ -38,14 +38,14 @@ A bound report, written for your business: where AI belongs, where it doesn't, w
 
 ### The interview covers everything
 
-- Marketing
-- Social media
+- Marketing and social media
+- Sales and quotes
 - Phone calls with clients
 - Operations
-- Logistics
-- Back office
-- Software
-- Your CRM or customer list
+- Scheduling and logistics
+- Billing and back office
+- Hiring and training
+- Software and CRM
 
 1. 1
    ### You talk
