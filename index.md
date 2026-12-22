@@ -12,7 +12,7 @@ Skip to the details
 
 I'm Lane Davis II. I'm on the AI tools every day, looking for edges a New Orleans business can use. I'll show you where you can modernize to generate more business.
 
-You get an AI Opportunity Assessment: a 1-on-1 interview about how your week actually runs, then a report you keep.
+You get an AI Opportunity Assessment: a 1-on-1 interview that covers everything in your business, then a report you keep.
 
 The $500 counts toward your first month or your build.
 
@@ -35,6 +35,17 @@ It's consulting, for one flat price. You talk through how your business works. Y
 A bound report, written for your business: where AI belongs, where it doesn't, what to do first, and what it's worth in your own numbers.
 
 **$500** once
+
+### The interview covers everything
+
+- Marketing
+- Social media
+- Phone calls with clients
+- Operations
+- Logistics
+- Back office
+- Software
+- Your CRM or customer list
 
 1. 1
    ### You talk
