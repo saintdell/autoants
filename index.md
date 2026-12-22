@@ -8,7 +8,7 @@ Skip to the details
 
 [About Lane](https://autoants.com/about-lane/) [AI Opportunity Assessment](https://autoants.com/assessment/) [Prices](https://autoants.com/prices/) [FAQs](https://autoants.com/faq/) Book the assessment [Call (504) 499-1194](tel:+15044991194)
 
-# AI Consultant · New Orleans You know your business. I know what AI can do for it.
+# AI Consultant · New Orleans You know your business. I know today's AI tools.
 
 I'm Lane Davis II. I'm on the AI tools every day, looking for edges a New Orleans business can use. I'll show you where you can modernize to generate more business.
 
@@ -50,12 +50,18 @@ For owner-run companies of every kind. [See everything in the assessment](https:
 
 ## After the report, if you want help
 
-1. ### Implementation
-   I set up what the report recommends. Nothing goes live until you say yes.
-2. ### Ongoing Strategy
-   I run it every month, and we meet about what to do next.
+Whatever the report turns up, I can set it up for you. It could be:
 
-Or stop there. The report is yours to keep. If you go ahead within 30 days of our walkthrough, the $500 counts toward it. [See prices](https://autoants.com/prices/)
+- ### Missed calls
+  An [AI receptionist](https://autoants.com/ai-receptionist-new-orleans/) answers when nobody picks up, then texts you.
+- ### Getting found
+  [SEO](https://autoants.com/seo-new-orleans/), so you're easier to find on Google and ChatGPT.
+- ### Paperwork
+  AI drafts it or checks it. You approve it.
+
+Nothing goes live until you say yes. After that, I run it every month, and we meet about what to do next.
+
+Or stop at the report. It's yours to keep. If you go ahead within 30 days of our walkthrough, the $500 counts toward it. [See prices](https://autoants.com/prices/)
 
 20 people or more? I can take charge of AI for the whole company. [For larger companies](https://autoants.com/larger-companies/)
 

@@ -26,7 +26,7 @@ It's consulting, for one flat price: **$500**. You tell me how your business wor
 
 ## After the report
 
-If you want help, I set it up with you, then run it every month and plan what's next. If you go ahead within 30 days of our walkthrough, the $500 counts toward it. Or stop there. The report is yours to keep. [See prices](https://autoants.com/prices/).
+Whatever the report turns up, I can set it up for you. It could be answering missed calls, [SEO](https://autoants.com/seo-new-orleans/) or cutting paperwork. Then I run it every month and plan what's next. If you go ahead within 30 days of our walkthrough, the $500 counts toward it. Or stop there. The report is yours to keep. [See prices](https://autoants.com/prices/).
 
 ## Before we meet, I do some homework
 

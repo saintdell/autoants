@@ -288,7 +288,7 @@
   .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,23,18,.9) 0,rgba(11,23,18,.8) 32%,rgba(11,23,18,.35) 44%,rgba(11,23,18,0) 60%)}
   .hero-copy{position:relative;z-index:1;width:min(540px,28.5vw);box-sizing:content-box;padding:calc(var(--nav) + 16px) 0 40px var(--gx,var(--g))}
   .hero h1 .label{display:block;margin-bottom:18px}
-  .hero h1 .ln{display:block;text-wrap:balance}
+  .hero h1 .ln{display:block;white-space:nowrap}
   @media (max-width:640px){#who{padding-top:56px}#who .about{margin-top:22px}}
   /* what I offer: readable in one scroll */
   .start{display:flex;justify-content:space-between;align-items:center;gap:32px;margin-top:32px;padding:26px 30px;border:1px solid var(--rule);border-radius:12px;background:rgba(235,232,226,.05)}
@@ -318,8 +318,7 @@
   .nb{white-space:nowrap}
   .hero .sub+.sub{margin-top:12px}
   .lead1{font-size:20px;line-height:1.5;color:var(--ink);max-width:36em;margin-top:20px;text-wrap:pretty}
-  .areas.after{grid-template-columns:1fr 1fr}.areas.after h3{margin-top:0}
-  @media (max-width:600px){.areas.after{grid-template-columns:1fr}}
+  .areas.could{margin-top:26px}.areas.could h3{margin-top:0}
   #how .note+.note{margin-top:12px}
   /* phones open on Lane; the report photo moves to the assessment box */
   .hero .me,.start .cardbook{display:none}
@@ -337,8 +336,8 @@
   }
   @media (max-width:350px){.hero h1 .label{letter-spacing:.04em}}
   .hero h1{font-family:var(--sans);font-weight:700;letter-spacing:-.025em;line-height:1.14}
-  @media (max-width:560px){.hero h1{font-size:clamp(24px,7.9vw,38px)}}
-  @media (min-width:901px){.hero h1{font-size:clamp(24px,2.45vw,44px)}}
+  @media (max-width:560px){.hero h1{font-size:clamp(20px,7.7vw,38px)}}
+  @media (min-width:901px){.hero h1{font-size:clamp(22px,2.4vw,44px)}}
   @media (orientation:portrait) and (min-width:561px) and (max-width:900px){.hero .book img{top:150px}}
 </style>
 </head>
@@ -367,7 +366,7 @@
     <img src="assets/home/report-desktop.webp" width="1600" height="900" alt="A bound AI Opportunity Assessment report on a dark wooden desk, with a green autoants cover." fetchpriority="high">
   </picture>
   <div class="hero-copy">
-    <h1 id="h1"><span class="label">AI Consultant · New Orleans</span> <span class="ln">You know your business.</span> <span class="ln">I know what AI can do for it.</span></h1>
+    <h1 id="h1"><span class="label">AI Consultant · New Orleans</span> <span class="ln">You know your business.</span> <span class="ln">I know today's AI tools.</span></h1>
     <p class="sub">I'm Lane Davis II. I'm on the AI tools every day, looking for edges a New Orleans business can use. I'll show you where you can modernize to generate more business.</p>
     <p class="sub">I offer a paid AI Opportunity Assessment, with a <span class="nb">1-on-1</span> interview about how your week actually runs.</p>
     <p class="terms-line">The $500 counts toward your first month or your build.</p>
@@ -405,11 +404,14 @@
 
 <section class="sec" id="how" aria-labelledby="how-h"><div class="wrap">
   <h2 class="h" id="how-h">After the report, if you want help</h2>
-  <ol class="areas after">
-    <li><h3>Implementation</h3><p>I set up what the report recommends. Nothing goes live until you say yes.</p></li>
-    <li><h3>Ongoing Strategy</h3><p>I run it every month, and we meet about what to do next.</p></li>
-  </ol>
-  <p class="note">Or stop there. The report is yours to keep. If you go ahead within 30 days of our walkthrough, the $500 counts toward it. <a class="tlink" href="prices/">See prices</a></p>
+  <p class="lead1">Whatever the report turns up, I can set it up for you. It could be:</p>
+  <ul class="areas tensteps could">
+    <li><h3>Missed calls</h3><p>An <a class="tlink" href="ai-receptionist-new-orleans/">AI receptionist</a> answers when nobody picks up, then texts you.</p></li>
+    <li><h3>Getting found</h3><p><a class="tlink" href="seo-new-orleans/">SEO</a>, so you&rsquo;re easier to find on Google and ChatGPT.</p></li>
+    <li><h3>Paperwork</h3><p>AI drafts it or checks it. You approve it.</p></li>
+  </ul>
+  <p class="lead1">Nothing goes live until you say yes. After that, I run it every month, and we meet about what to do next.</p>
+  <p class="note">Or stop at the report. It&rsquo;s yours to keep. If you go ahead within 30 days of our walkthrough, the $500 counts toward it. <a class="tlink" href="prices/">See prices</a></p>
   <p class="note">20 people or more? I can take charge of AI for the whole company. <a class="tlink" href="larger-companies/">For larger companies</a></p>
 </div></section>
 

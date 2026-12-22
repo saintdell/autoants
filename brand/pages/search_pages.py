@@ -32,7 +32,7 @@ RUN = """
     <p><a href="/assessment/">See everything in the assessment</a>.</p>
 
     <h2>After the report</h2>
-    <p>If you want help, I set it up with you, then run it every month and plan what&rsquo;s next. If you go ahead within 30 days of our walkthrough, the $500 counts toward it. Or stop there. The report is yours to keep. <a href="/prices/">See prices</a>.</p>
+    <p>Whatever the report turns up, I can set it up for you. It could be answering missed calls, <a href="/seo-new-orleans/">SEO</a> or cutting paperwork. Then I run it every month and plan what&rsquo;s next. If you go ahead within 30 days of our walkthrough, the $500 counts toward it. Or stop there. The report is yours to keep. <a href="/prices/">See prices</a>.</p>
 """
 
 
