@@ -1,4 +1,4 @@
-> Plain-text version of https://autoants.com/services.html (AI Services for New Orleans Businesses · autoants), made from that page. If the two ever differ, the page is right.
+> Plain-text version of https://autoants.com/services.html (SEO, AI Receptionist and Social Media in New Orleans · autoants), made from that page. If the two ever differ, the page is right.
 
 Services
 
@@ -22,7 +22,7 @@ These prices are for companies under 20 people. The assessment picks which one c
 
 ## Get Found
 
-Search engine optimization (SEO): show up when people search, and when they ask an AI who to call.
+[Search engine optimization (SEO)](https://autoants.com/seo-new-orleans/): show up when people search, and when they ask an AI who to call.
 
 - Your Google profile and listings kept right
 - A post to it every week
@@ -53,7 +53,7 @@ from $750 a month
 
 For the calls and quotes you can't get to.
 
-- A 24/7 AI receptionist when nobody picks up
+- A [24/7 AI receptionist](https://autoants.com/ai-receptionist-new-orleans/) when nobody picks up
 - Missed callers texted back
 - Automated follow-ups on quiet quotes, sent once you approve
 - Appointments lined up for you to confirm, with reminders

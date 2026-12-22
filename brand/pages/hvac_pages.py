@@ -100,7 +100,8 @@ P_COST = ("For a company under 20 people, Get Found, Social Media and AI Back Of
           f"at {P_FD}. You get the exact price in writing after the assessment. If you pick more than one, the prices add up. Standard services are just monthly: the first month is due the day work starts.")
 P_ASSESS = "$500"
 START = (f"It starts with the <a class=\"in\" href=\"../assessment/\">AI Opportunity Assessment</a>, {P_ASSESS}: Lane interviews you, then writes "
-         "a report on what to fix first. After that, services start at $500 a month. <a class=\"in\" href=\"#cost\">See what it costs</a>.")
+         "a report on what to fix first. After that, services start at $500 a month. <a class=\"in\" href=\"#cost\">See what it costs</a>, "
+         "or read about the <a class=\"in\" href=\"../ai-receptionist-new-orleans/\">AI receptionist</a> and <a class=\"in\" href=\"../seo-new-orleans/\">SEO</a>.")
 # the first step, in the words of /prices/ and the home page (MESSAGE.md §3)
 ASSESS = ("a one-on-one interview, in person or over Zoom, and a report on where AI belongs in your business, as a PDF "
           "and a bound copy")
@@ -394,7 +395,7 @@ def related(p, skip):
 def hub():
     p = "../"
     url = BASE + "/hvac/"
-    title = "AI for HVAC Companies in New Orleans: Calls, Quotes"
+    title = "AI for HVAC Companies in New Orleans: Receptionist, SEO"
     desc = ("For HVAC owners in New Orleans, Metairie, Kenner and the Northshore: missed calls answered, "
             "quotes followed up, reviews, and getting found on Google and in AI answers.")
     answer = [

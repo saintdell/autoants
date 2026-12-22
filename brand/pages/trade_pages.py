@@ -234,7 +234,7 @@ def page(slug):
     p = "../"
     url = f"{BASE}/{slug}/"
     h1 = f"AI for {t['who']} in New Orleans"
-    title = f"AI for {t['who'].title()} in New Orleans: Calls, Quotes, Reviews · autoants"
+    title = f"AI for {t['who'].title()} in New Orleans: Receptionist, SEO · autoants"
     desc = (f"For {t['owners']} in New Orleans and Jefferson Parish: get found on Google and ChatGPT, missed "
             f"calls answered, more reviews. Starts with a {P_ASSESS} assessment.")
     answer = t["answer"] + [

@@ -1,10 +1,10 @@
-> Plain-text version of https://autoants.com/ai-consultant-new-orleans/ (AI Consultant in New Orleans: Cost and How It Works · autoants), made from that page. If the two ever differ, the page is right.
+> Plain-text version of https://autoants.com/ai-consultant-new-orleans/ (AI Consultant for Small Business in New Orleans · autoants), made from that page. If the two ever differ, the page is right.
 
 AI consultant · New Orleans
 
-# I'll find where AI belongs in your business. Then I'll implement it.
+# AI consultant for small businesses in New Orleans
 
-I'm Lane Davis II, an AI consultant in New Orleans and the founder of autoants. I help small businesses in Orleans and Jefferson parishes, and you deal with me directly.
+I'm Lane Davis II, the founder of autoants. I find where AI belongs in your business, then I set it up. You deal with me directly.
 
 **[Lane Davis II](https://autoants.com/about-lane/)** Founder, autoants [(504) 499-1194](tel:+15044991194)
 

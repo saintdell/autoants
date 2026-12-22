@@ -30,10 +30,10 @@ Then I can run any of these for you:
 
 - ### Get Found
   from **$750** a month
-  Search engine optimization (SEO), so you're easier to find on Google and ChatGPT.
+  [Search engine optimization (SEO)](https://autoants.com/seo-new-orleans/), so you're easier to find on Google and ChatGPT.
 - ### AI Front Desk
   from **$500** a month
-  A 24/7 AI receptionist for the calls you miss, plus automated follow-ups you approve.
+  A [24/7 AI receptionist](https://autoants.com/ai-receptionist-new-orleans/) for the calls you miss, plus automated follow-ups you approve.
 - ### Social Media
   from **$750** a month
   Posts and videos from your job photos.

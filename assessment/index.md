@@ -4,7 +4,7 @@ The AI Opportunity Assessment
 
 # Let's figure out where AI belongs in your business.
 
-I interview you one-on-one, in person or over Zoom, about how your week runs. Then you get a bound report on what to fix first, what it's worth in your own numbers, and what AI can and can't do for you.
+I interview you one-on-one, in person or over Zoom, about how your week runs. Then you get a bound report on what to fix first, what it's worth in your own numbers, and what AI can and can't do for you. Some people call it an AI audit.
 
 $500, the same for any size. Questions first? [Let's get coffee or lunch](https://autoants.com/?interest=Coffee%20or%20lunch#contact).
 
