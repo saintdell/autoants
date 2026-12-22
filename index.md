@@ -65,7 +65,7 @@ For owner-run companies of every kind. [See everything in the assessment](https:
 
 ## After the report, if you want help
 
-Whatever your report turns up, you can have it set up for you. It could be:
+autoants also offers implementation services. Whatever your report turns up, I can set it up for you. It could be:
 
 - ### Missed calls
   An [AI receptionist](https://autoants.com/ai-receptionist-new-orleans/) answers when nobody picks up, then texts you.
