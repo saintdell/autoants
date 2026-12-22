@@ -86,26 +86,6 @@ PAGES = {
             ("How much does it cost?", 'The AI Opportunity Assessment is $500, the same for any size. If you want help after the report, you get that price in writing before anything starts. <a href="/prices/">See prices</a>.'),
         ],
     },
-    "ai-consultant-houston": {
-        "title": "AI Consultant for Small Businesses in Houston, TX · autoants",
-        "desc": "AI consulting for small businesses in Houston, over Zoom. It starts with a 1-on-1 interview about how your week runs, then a written report. $500.",
-        "service": "AI consulting for small businesses", "price": "500", "place": "Houston, Texas",
-        "area": [("City", "Houston, Texas"), ("City", "Katy, Texas"), ("City", "Sugar Land, Texas"), ("City", "Pearland, Texas"), ("City", "The Woodlands, Texas")],
-        "eyebrow": "AI consultant · Houston, by Zoom",
-        "h1": "AI consultant for small businesses in Houston",
-        "note": '<a href="/?interest=Zoom%20call#contact">let&rsquo;s talk over Zoom</a>',
-        "lede": "I&rsquo;m Lane Davis II, the founder of autoants. I&rsquo;m on the AI tools every day, looking for edges a Houston business can use. I&rsquo;ll show you where you can modernize to generate more business.",
-        "body": """
-    <h2>How it works from Houston</h2>
-    <p>I&rsquo;m based in New Orleans, so we meet over Zoom. You can share your screen and show me the software you use, the way you&rsquo;d show a new hire. It works the same in Katy, Sugar Land, Pearland and The Woodlands.</p>
-""" + RUN,
-        "faq": [
-            ("Do you have an office in Houston?", "No. I&rsquo;m in New Orleans. The interview and the walkthrough are both over Zoom, and you get the PDF and a bound copy."),
-            ("Why hire someone in New Orleans?", "You may want someone local, and that&rsquo;s fair. With me, you know the price before we start and you deal with me directly. The report is yours, so you can hand it to anyone in Houston to do the work."),
-            ("Can you set things up from New Orleans?", "Most of what I set up is software, so yes. If something in your report needs a person on site, the report will say so."),
-            ("How much does it cost?", 'The AI Opportunity Assessment is $500, the same for any size. If you want help after the report, you get that price in writing before anything starts. <a href="/prices/">See prices</a>.'),
-        ],
-    },
     "ai-consultant-metairie": {
         "title": "AI Consultant in Metairie, Kenner and Jefferson Parish · autoants",
         "desc": "AI consulting for small businesses in Metairie, Kenner, Gretna and the rest of Jefferson Parish. It starts with a 1-on-1 interview and a written report, $500.",
@@ -228,6 +208,107 @@ PAGES = {
         ],
     },
 }
+
+
+CENSUS = "https://data.census.gov/table/CBP2023.CB2300CBP"
+
+# One page per big market Lane serves over Zoom. Each has its own Census counts (County Business Patterns 2023,
+# places of business with 20 to 249 people) and its own interview questions.
+ZOOM = {
+    "new-york": {
+        "city": "New York", "state": "New York", "towns": ["Brooklyn", "Queens", "Newark", "Jersey City"],
+        "clock": "You&rsquo;re an hour ahead of me, so a morning call works well.",
+        "count": "The Census counted 673 plumbing, heating and air companies in the New York area with 20 to 249 people, plus 524 electrical and 478 cleaning companies that size. That&rsquo;s the most of any big area I looked at.",
+        "ask": [("When a building changes its schedule, who has to hear about it, and how do they find out?", "If the answer is a chain of texts, AI can read the change once and draft the note to everyone it touches."), ("How long does it take to price a new job, and who does it?", "AI can pull your past jobs like it and start the first draft, so you&rsquo;re correcting a price instead of starting from zero."), ("What does your office type twice every week?", "Typing the same thing into two programs is often the simplest thing to hand off.")],
+    },
+    "los-angeles": {
+        "city": "Los Angeles", "state": "California", "towns": ["Long Beach", "Anaheim", "Glendale", "Pasadena"],
+        "clock": "I&rsquo;m two hours ahead of you, so I can meet before your crews head out.",
+        "count": "In the Los Angeles area, electrical contractors edge out everyone else: 305 of them have 20 to 249 people. Plumbing, heating and air has 300, and landscaping has 265, by the Census count.",
+        "ask": [("How do you decide which crew goes where each morning?", "In that traffic, the order of stops matters. AI can suggest a route, and your dispatcher still makes the call."), ("Who turns the notes from a job walk into a quote?", "You can talk through the job on your phone while you walk it. AI turns that into a draft you fix and send."), ("What happens to a quote when the customer goes quiet?", "AI can keep the list and write the check-in. You approve it before it goes.")],
+    },
+    "chicago": {
+        "city": "Chicago", "state": "Illinois", "towns": ["Naperville", "Elgin", "Aurora", "Joliet"],
+        "clock": "We&rsquo;re on the same clock.",
+        "count": "The Census counted 3,042 plumbing, heating and air companies in the Chicago area. Only 299 of them have 20 to 249 people. Another 230 electrical and 225 cleaning companies are that size.",
+        "ask": [("What changes in your office the first cold week of the year?", "If everyone calls at once, AI can help sort no-heat calls from the ones that can wait until Thursday."), ("Which customers had work done last year and haven&rsquo;t heard from you since?", "The list is usually sitting in your software already. AI can pull it and draft the reminder."), ("Who reads your suppliers&rsquo; price changes, and when?", "AI can compare each bill with the last one and point out what went up.")],
+    },
+    "dallas": {
+        "city": "Dallas", "state": "Texas", "towns": ["Fort Worth", "Arlington", "Plano", "Frisco"],
+        "clock": "We&rsquo;re on the same clock.",
+        "count": "Dallas and Fort Worth have 315 plumbing, heating and air companies with 20 to 249 people. Of the big areas I looked at, only New York has more. There are also 251 landscaping and 242 electrical companies that size, by the Census count.",
+        "ask": [("If you added two trucks tomorrow, what would break first?", "That answer tells me where to look first. It&rsquo;s often scheduling, billing or whoever answers for both."), ("Where does the paperwork sit between the truck and the invoice?", "AI can read the job notes and photos, then draft the invoice for your office to check."), ("What do only you know how to do?", "If it lives in your head, we can record you explaining it, and AI can turn it into steps your team can follow.")],
+    },
+    "houston": {
+        "city": "Houston", "state": "Texas", "towns": ["Katy", "Sugar Land", "Pearland", "The Woodlands"],
+        "clock": "We&rsquo;re on the same clock.",
+        "count": "The Census counted 229 plumbing, heating and air companies in the Houston area with 20 to 249 people. Electrical is close behind with 214, and landscaping has 183.",
+        "ask": [("What does your office do when the whole city needs you on the same day?", "After a hard freeze or a flood, AI can take down who called, where they are and how bad it is, so your team starts with a list."), ("How does a job get from the field to an invoice, and who touches it?", "We count the hand-offs. Each one is a place where AI might carry the information instead of a person."), ("Which software do you pay for and barely use?", "Sometimes the fix is turning on what you already own, and the report will say so.")],
+    },
+    "atlanta": {
+        "city": "Atlanta", "state": "Georgia", "towns": ["Marietta", "Roswell", "Alpharetta", "Decatur"],
+        "clock": "You&rsquo;re an hour ahead of me, so a morning call works well.",
+        "count": "In the Atlanta area, plumbing, heating and air and electrical are nearly tied. The Census counted 192 and 191 companies with 20 to 249 people. Landscaping has 156 that size.",
+        "ask": [("How do you find jobs to bid on, and who reads the plans?", "AI can watch the public bid sites and pull the pages that matter to your trade. Your estimator still decides."), ("What do your estimators look up over and over?", "Put those answers in one place, and AI can find them when someone asks in plain English."), ("How do you know whether last month&rsquo;s jobs made money?", "If you find out at tax time, AI can help line up hours, materials and invoices sooner.")],
+    },
+    "miami": {
+        "city": "Miami", "state": "Florida", "towns": ["Fort Lauderdale", "West Palm Beach", "Hialeah", "Hollywood"],
+        "clock": "You&rsquo;re an hour ahead of me, so a morning call works well.",
+        "count": "South Florida is roofing country. The Census counted 82 roofing companies with 20 to 249 people, more than any other big area I looked at, New York included. Plumbing, heating and air has 235 that size, and electrical has 205.",
+        "ask": [("How do you keep track of which jobs are waiting on a permit or an inspection?", "AI can keep that list current and draft the update to the homeowner, so nobody has to call and ask."), ("After a big storm, how does your office decide who to call first?", "AI can sort the requests by what people describe, like an open roof or a slow leak. Your team works from the top."), ("Where do the job photos end up?", "If they&rsquo;re stuck on five phones, AI can file them by address and help you use the good ones.")],
+    },
+    "phoenix": {
+        "city": "Phoenix", "state": "Arizona", "towns": ["Mesa", "Chandler", "Scottsdale", "Tempe"],
+        "clock": "I&rsquo;m an hour ahead of you in winter and two hours ahead in summer, so I can meet before your first job.",
+        "count": "The Census counted 1,737 plumbing, heating and air companies in the Phoenix area, and 218 of them have 20 to 249 people. There are 186 electrical and 174 landscaping companies that size.",
+        "ask": [("What does your office look like in the hottest week of the summer?", "When every call is an emergency, AI can note who has no cooling at all and who has a unit that&rsquo;s only struggling."), ("How do you fill the calendar in the slow months?", "Your past customers are the first place to look. AI can draft the tune-up reminder, and you approve it."), ("How does a new hire learn the way you do things?", "Record your best tech explaining a job, and AI can turn it into a checklist for the next person.")],
+    },
+    "washington-dc": {
+        "city": "Washington, DC", "state": "", "towns": ["Arlington", "Alexandria", "Bethesda", "Silver Spring"],
+        "clock": "You&rsquo;re an hour ahead of me, so a morning call works well.",
+        "count": "Around Washington, cleaning companies lead. The Census counted 261 with 20 to 249 people, just ahead of plumbing, heating and air with 255 and landscaping with 250.",
+        "ask": [("How much of your work comes from bids, and who finds them?", "There&rsquo;s a lot of public work around Washington. AI can check the postings daily and send you only the ones that fit."), ("When a client complains, how does it get to the right crew?", "AI can read the email, match it to the building and draft both the reply and the note to the crew."), ("Which report does someone build by hand every month?", "If it comes from the same three places every time, AI can probably draft it for someone to check.")],
+    },
+}
+
+
+def zoom_page(z):
+    city, towns = z["city"], z["towns"]
+    full = city + (", " + z["state"] if z["state"] else "")
+    near = ", ".join(towns)
+    return {
+        "title": f"AI Consultant for {city} Small Businesses, by Zoom · autoants",
+        "desc": f"AI consulting for small businesses in {city}, over Zoom. It starts with a 1-on-1 interview about how your week runs, then a written report. $500.",
+        "service": "AI consulting for small businesses", "price": "500", "place": full,
+        "area": [("City", full)] + [("City", x) for x in towns],
+        "eyebrow": f"AI consultant · {city}, by Zoom",
+        "h1": f"AI consultant for small businesses in {city}",
+        "note": '<a href="/?interest=Zoom%20call#contact">let&rsquo;s talk over Zoom</a>',
+        "lede": f"I&rsquo;m Lane Davis II, the founder of autoants. I&rsquo;m on the AI tools every day, looking for edges a {city} business can use. I&rsquo;ll show you where you can modernize to generate more business.",
+        "body": f"""
+    <h2>How we&rsquo;d meet</h2>
+    <p>I&rsquo;m based in New Orleans, so we meet over Zoom, whether you&rsquo;re in {city}, {near} or somewhere nearby. {z["clock"]} Share your screen and show me the software you use, the way you&rsquo;d show a new hire.</p>
+
+    <h2>Three things I&rsquo;d ask you</h2>
+    <ul>
+{chr(10).join(f"      <li><b>{q}</b> {a}</li>" for q, a in z["ask"])}
+    </ul>
+
+    <h2>What you get for $500</h2>
+    <p>The AI Opportunity Assessment: a 1-on-1 interview, about 45 minutes, then a bound report on where AI belongs in your business and what to do first. <a href="/assessment/">See everything in it</a>.</p>
+    <p>Whatever the report turns up, I can set it up for you: missed calls, <a href="/seo-new-orleans/">SEO</a>, paperwork or something else. The $500 counts toward it if you go ahead within 30 days of our walkthrough. <a href="/prices/">See prices</a>.</p>
+
+    <h2>Companies your size</h2>
+    <p>{z["count"]} At that size there&rsquo;s an office to run, and one owner can&rsquo;t see everything. Smaller is fine too.</p>
+    <p class="small">Counts are places of business, from the U.S. Census Bureau&rsquo;s <a href="{CENSUS}">County Business Patterns, 2023</a>, for the whole metro area.</p>
+""",
+        "faq": [
+            ("Why hire someone in New Orleans?", f"You may want someone local, and that&rsquo;s fair. With me, you know the price before we start and you deal with me directly. The report is yours, so you can hand it to anyone in {city} to do the work."),
+        ],
+    }
+
+
+PAGES.update({f"ai-consultant-{slug}": zoom_page(z) for slug, z in ZOOM.items()})
 
 
 def text(s):

@@ -1,4 +1,4 @@
-> Plain-text version of https://autoants.com/ai-consultant-houston/ (AI Consultant for Small Businesses in Houston, TX · autoants), made from that page. If the two ever differ, the page is right.
+> Plain-text version of https://autoants.com/ai-consultant-houston/ (AI Consultant for Houston Small Businesses, by Zoom · autoants), made from that page. If the two ever differ, the page is right.
 
 AI consultant · Houston, by Zoom
 
@@ -8,41 +8,33 @@ I'm Lane Davis II, the founder of autoants. I'm on the AI tools every day, looki
 
 Questions first? Call [(504) 499-1194](tel:+15044991194), or [let's talk over Zoom](https://autoants.com/?interest=Zoom%20call#contact).
 
-## How it works from Houston
+## How we'd meet
 
-I'm based in New Orleans, so we meet over Zoom. You can share your screen and show me the software you use, the way you'd show a new hire. It works the same in Katy, Sugar Land, Pearland and The Woodlands.
+I'm based in New Orleans, so we meet over Zoom, whether you're in Houston, Katy, Sugar Land, Pearland, The Woodlands or somewhere nearby. We're on the same clock. Share your screen and show me the software you use, the way you'd show a new hire.
 
-## The AI Opportunity Assessment
+## Three things I'd ask you
 
-It's consulting, for one flat price: **$500**. You tell me how your business works. I tell you where AI belongs in it.
+- **What does your office do when the whole city needs you on the same day?** After a hard freeze or a flood, AI can take down who called, where they are and how bad it is, so your team starts with a list.
+- **How does a job get from the field to an invoice, and who touches it?** We count the hand-offs. Each one is a place where AI might carry the information instead of a person.
+- **Which software do you pay for and barely use?** Sometimes the fix is turning on what you already own, and the report will say so.
 
-- **We talk.** A 1-on-1 interview, usually about 45 minutes. You walk me through your week.
-- **I write your report.** Where AI belongs, where it doesn't, what to do first, and what it's worth in your own numbers.
-- **We go over it together.** You keep the bound copy and the PDF.
+## What you get for $500
 
-[See everything in the assessment](https://autoants.com/assessment/).
+The AI Opportunity Assessment: a 1-on-1 interview, about 45 minutes, then a bound report on where AI belongs in your business and what to do first. [See everything in it](https://autoants.com/assessment/).
 
-## After the report
+Whatever the report turns up, I can set it up for you: missed calls, [SEO](https://autoants.com/seo-new-orleans/), paperwork or something else. The $500 counts toward it if you go ahead within 30 days of our walkthrough. [See prices](https://autoants.com/prices/).
 
-Whatever the report turns up, I can set it up for you. It could be answering missed calls, [SEO](https://autoants.com/seo-new-orleans/) or cutting paperwork. Then I run it every month and plan what's next. If you go ahead within 30 days of our walkthrough, the $500 counts toward it. Or stop there. The report is yours to keep. [See prices](https://autoants.com/prices/).
+## Companies your size
+
+The Census counted 229 plumbing, heating and air companies in the Houston area with 20 to 249 people. Electrical is close behind with 214, and landscaping has 183. At that size there's an office to run, and one owner can't see everything. Smaller is fine too.
+
+Counts are places of business, from the U.S. Census Bureau's [County Business Patterns, 2023](https://data.census.gov/table/CBP2023.CB2300CBP), for the whole metro area.
 
 ## Questions owners ask
-
-**Do you have an office in Houston?**
-
-No. I'm in New Orleans. The interview and the walkthrough are both over Zoom, and you get the PDF and a bound copy.
 
 **Why hire someone in New Orleans?**
 
 You may want someone local, and that's fair. With me, you know the price before we start and you deal with me directly. The report is yours, so you can hand it to anyone in Houston to do the work.
-
-**Can you set things up from New Orleans?**
-
-Most of what I set up is software, so yes. If something in your report needs a person on site, the report will say so.
-
-**How much does it cost?**
-
-The AI Opportunity Assessment is $500, the same for any size. If you want help after the report, you get that price in writing before anything starts. [See prices](https://autoants.com/prices/).
 
 Lane Davis II Founder of autoants and [AI consultant in New Orleans](https://autoants.com/ai-consultant-new-orleans/)
 

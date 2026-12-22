@@ -73,6 +73,22 @@ TWINS = [
      ("AI consultant in Lafayette", "AI consulting, starting with the AI Opportunity Assessment, for Lafayette, Broussard, Youngsville, Carencro and Scott")),
     ("ai-consultant-houston/index.html", "ai-consultant-houston/index.md", "main", set(), set(),
      ("AI consultant for Houston", "AI consulting over Zoom, starting with the AI Opportunity Assessment, for Houston-area businesses")),
+    ("ai-consultant-new-york/index.html", "ai-consultant-new-york/index.md", "main", set(), set(),
+     ("AI consultant for New York", "AI consulting over Zoom, starting with the AI Opportunity Assessment, for New York-area businesses")),
+    ("ai-consultant-los-angeles/index.html", "ai-consultant-los-angeles/index.md", "main", set(), set(),
+     ("AI consultant for Los Angeles", "AI consulting over Zoom, starting with the AI Opportunity Assessment, for Los Angeles-area businesses")),
+    ("ai-consultant-chicago/index.html", "ai-consultant-chicago/index.md", "main", set(), set(),
+     ("AI consultant for Chicago", "AI consulting over Zoom, starting with the AI Opportunity Assessment, for Chicago-area businesses")),
+    ("ai-consultant-dallas/index.html", "ai-consultant-dallas/index.md", "main", set(), set(),
+     ("AI consultant for Dallas", "AI consulting over Zoom, starting with the AI Opportunity Assessment, for Dallas-area businesses")),
+    ("ai-consultant-atlanta/index.html", "ai-consultant-atlanta/index.md", "main", set(), set(),
+     ("AI consultant for Atlanta", "AI consulting over Zoom, starting with the AI Opportunity Assessment, for Atlanta-area businesses")),
+    ("ai-consultant-miami/index.html", "ai-consultant-miami/index.md", "main", set(), set(),
+     ("AI consultant for Miami", "AI consulting over Zoom, starting with the AI Opportunity Assessment, for Miami-area businesses")),
+    ("ai-consultant-phoenix/index.html", "ai-consultant-phoenix/index.md", "main", set(), set(),
+     ("AI consultant for Phoenix", "AI consulting over Zoom, starting with the AI Opportunity Assessment, for Phoenix-area businesses")),
+    ("ai-consultant-washington-dc/index.html", "ai-consultant-washington-dc/index.md", "main", set(), set(),
+     ("AI consultant for Washington, DC", "AI consulting over Zoom, starting with the AI Opportunity Assessment, for Washington, DC-area businesses")),
     ("ai-receptionist-new-orleans/index.html", "ai-receptionist-new-orleans/index.md", "main", set(), set(),
      ("AI receptionist in New Orleans", "what the AI Front Desk does when nobody picks up, what it won't do, and what it costs")),
     ("seo-new-orleans/index.html", "seo-new-orleans/index.md", "main", set(), set(),
@@ -706,7 +722,7 @@ NEW = set()
 
 OUR_PRICES = {"llms.txt", "facts/index.md", "book/index.md", "prices/index.md", "services.md", "ai/index.md", "assessment/index.md",
               "plan-reading/index.md", "larger-companies/index.md", "ai-consultant-new-orleans/index.md",
-              "ai-consultant-metairie/index.md", "ai-consultant-baton-rouge/index.md", "ai-consultant-northshore/index.md", "ai-consultant-lafayette/index.md", "ai-consultant-houston/index.md", "ai-receptionist-new-orleans/index.md", "seo-new-orleans/index.md", "buyers/index.md", "who-we-help.md", "index.md"}
+              "ai-consultant-metairie/index.md", "ai-consultant-baton-rouge/index.md", "ai-consultant-northshore/index.md", "ai-consultant-lafayette/index.md", "ai-consultant-houston/index.md", "ai-consultant-new-york/index.md", "ai-consultant-los-angeles/index.md", "ai-consultant-chicago/index.md", "ai-consultant-dallas/index.md", "ai-consultant-atlanta/index.md", "ai-consultant-miami/index.md", "ai-consultant-phoenix/index.md", "ai-consultant-washington-dc/index.md", "ai-receptionist-new-orleans/index.md", "seo-new-orleans/index.md", "buyers/index.md", "who-we-help.md", "index.md"}
 
 
 def target_exists(url):
