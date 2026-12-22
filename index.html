@@ -325,10 +325,10 @@
   :root{--forest:#ebe8e2;--paper:rgba(255,255,255,.05);--ink:#f3f1ec;--muted:rgba(235,232,226,.74);--rule:rgba(235,232,226,.16)}
   body{background:#0b1712;color:#ebe8e2}
   .sec,.sec.stone,.sec.dark{background:#0b1712}
-  #who{background:radial-gradient(62% 45% at 85% 50%,rgba(18,96,58,0.32),transparent 70%),#0b1712}
+  #assessment{background:radial-gradient(62% 45% at 85% 50%,rgba(18,96,58,0.36),transparent 70%),#0b1712}
+  #who{background:radial-gradient(62% 45% at 12% 50%,rgba(18,96,58,0.3),transparent 70%),#0b1712}
+  #problems{background:radial-gradient(62% 45% at 85% 50%,rgba(18,96,58,0.3),transparent 70%),#0b1712}
   #services{background:radial-gradient(62% 45% at 12% 50%,rgba(18,96,58,0.3),transparent 70%),#0b1712}
-  #how{background:radial-gradient(62% 45% at 85% 50%,rgba(18,96,58,0.34),transparent 70%),#0b1712}
-  #pricing{background:radial-gradient(62% 45% at 12% 50%,rgba(18,96,58,0.3),transparent 70%),#0b1712}
   #contact{background:radial-gradient(70% 45% at 72% 50%,rgba(18,96,58,0.4),transparent 70%),#0b1712}
   footer{background:#0b1712;border-top:1px solid rgba(235,232,226,.12)}
   .navbar.solid,html.nojs .navbar{background:rgba(8,18,13,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
@@ -341,20 +341,20 @@
   .cform{border:1px solid rgba(235,232,226,.14);background:rgba(255,255,255,.05)}
   .cform input,.cform select,.cform textarea{background:rgba(255,255,255,.07);color:#f3f1ec;border-color:rgba(235,232,226,.2)}
   .cform select option{color:#0b1712}
-  #pricing .terms{margin-top:36px}
-  #pricing .offers{margin-top:56px}
+  #assessment .terms{margin-top:40px}
+  #services .offers{margin-top:40px}
 </style>
 </head>
 <body>
-<a class="skip" href="#who">Skip to the details</a>
+<a class="skip" href="#assessment">Skip to the details</a>
 
 <header class="navbar" id="nav">
   <div class="nav-in">
     <a class="logo" href="./" aria-label="autoants home"><img class="lk" src="brand/2026/autoants-lockup-reverse.svg" alt="" width="300" height="70"><img class="wm" src="brand/2026/autoants-logo-reverse.svg" alt="" width="154" height="24"></a>
-    <nav class="links" aria-label="Main"><a href="about-lane/">About Lane</a><a href="#services">Services</a><a href="prices/">Pricing</a><a href="faq/">FAQ</a></nav>
+    <nav class="links" aria-label="Main"><a href="#assessment">The Assessment</a><a href="about-lane/">About Lane</a><a href="#services">Services</a><a href="prices/">Pricing</a><a href="faq/">FAQ</a></nav>
     <a class="navphone" href="tel:+15044991194">(504) 499-1194</a>
     <a class="navcta" href="#terms">Book the assessment <span aria-hidden="true">&rarr;</span></a>
-    <details class="mmenu"><summary>Menu</summary><div class="mpanel"><a href="about-lane/">About Lane</a><a href="#services">Services</a><a href="prices/">Pricing</a><a href="faq/">FAQ</a><a href="#terms">Book the assessment</a><a href="#contact" data-interest="Coffee or lunch">Get in touch</a><a href="tel:+15044991194">Call (504) 499-1194</a></div></details>
+    <details class="mmenu"><summary>Menu</summary><div class="mpanel"><a href="#assessment">The Assessment</a><a href="about-lane/">About Lane</a><a href="#services">Services</a><a href="prices/">Pricing</a><a href="faq/">FAQ</a><a href="#terms">Book the assessment</a><a href="#contact" data-interest="Coffee or lunch">Get in touch</a><a href="tel:+15044991194">Call (504) 499-1194</a></div></details>
   </div>
 </header>
 
@@ -402,8 +402,33 @@
 
 
 
+
+
+
+
+<section class="sec" id="assessment" aria-labelledby="assess-h"><div class="wrap">
+  <div class="sec-head"><span class="label">Step 1 · Where every client starts</span><span class="pg">AI Opportunity Assessment</span></div>
+  <h2 class="h" id="assess-h">One interview. A bound report on where AI belongs in your business.</h2>
+  <p class="intro">You walk me through how the business runs. I check how you look to customers, then write up what to fix first and what each fix is worth in your own numbers.</p>
+  <ol class="areas">
+    <li><span class="n">01</span><h3>A one-on-one interview</h3><p>In person or over Zoom: how calls come in, how jobs get booked and paid, and where your own hours go.</p></li>
+    <li><span class="n">02</span><h3>Our own checks first</h3><p>I contact your business the way a customer would and ask AI assistants who to call in your area. Every result is dated.</p></li>
+    <li><span class="n">03</span><h3>A plan in your numbers</h3><p>What to fix first, what each fix is worth in hours and dollars, and where AI isn't the answer.</p></li>
+    <li><span class="n">04</span><h3>A bound copy and a walkthrough</h3><p>A printed report, a PDF, a 30-minute call to walk through it, and a 90-day re-check.</p></li>
+  </ol>
+  <p class="note"><a class="tlink" href="assessment/">Everything in the report</a></p>
+  <div class="terms" id="terms">
+    <div class="price">Flat price<small>Based on your size · in writing</small></div>
+    <div>
+      <p>The price depends on the size of your business. Tell me how many people you have and how many locations, and I'll give you one flat price in writing before anything starts. It's credited toward setup if you go ahead within 60 days, and if your numbers say a build isn't worth it, the report says so.</p>
+      <div class="ctas"><a class="btn forest" href="#contact" data-interest="AI Opportunity Assessment">Get my flat price</a></div>
+    </div>
+    <p class="thorough"><b>The report is only as thorough as what you share.</b> I can only deliver an assessment when there's enough information to assess. The more you share about your numbers, your software, and how work moves through your office, the more thorough the report. The free first talk is where we check there's enough to go on.</p>
+  </div>
+</div></section>
+
 <section class="sec" id="who" aria-labelledby="who-h"><div class="wrap">
-  <div class="sec-head"><span class="label">01 · Who I am</span><span class="pg">Founder, autoants</span></div>
+  <div class="sec-head"><span class="label">Who I am</span><span class="pg">Founder, autoants</span></div>
   <h2 class="h" id="who-h">You know your business. I know today's AI tools.</h2>
   <div class="about">
     <figure><img src="assets/lane-davis.jpg" alt="Lane Davis II, founder of autoants" width="800" height="1000" loading="lazy" decoding="async"><figcaption><b>Lane Davis II</b> · Founder, autoants · New Orleans</figcaption></figure>
@@ -417,41 +442,23 @@
   </div>
 </div></section>
 
-<section class="sec" id="services" aria-labelledby="what-h"><div class="wrap">
-  <div class="sec-head"><span class="label">02 · What I do</span><span class="pg">Four problems</span></div>
-  <h2 class="h" id="what-h">Four problems I help owners with.</h2>
-  <p class="intro">Most owners I meet have at least one. The assessment shows which, in your own numbers.</p>
+<section class="sec" id="problems" aria-labelledby="what-h"><div class="wrap">
+  <div class="sec-head"><span class="label">What the assessment looks for</span><span class="pg">Four problems</span></div>
+  <h2 class="h" id="what-h">Four problems I look for first.</h2>
+  <p class="intro">Most owner-run companies have at least one. The report shows which, and what fixing it is worth.</p>
   <ol class="areas">
     <li><span class="n">01</span><h3>Calls missed or handled badly</h3><p>Calls ring out after hours, and the ones that get answered skip steps. An AI front desk picks up, and every call can be checked against your script.</p></li>
     <li><span class="n">02</span><h3>The know-how is in your head</h3><p>New hires ask the same questions for a month. Your way of doing things, written down once and easy to search.</p></li>
     <li><span class="n">03</span><h3>Paperwork done at night</h3><p>Job notes, invoices and follow-ups after the workday ends. AI drafts them during the day, and you approve.</p></li>
     <li><span class="n">04</span><h3>Not knowing what a job really costs</h3><p>Supplier prices creep up and quotes don't move with them. Your price list checked against what you're actually paying.</p></li>
   </ol>
-  <p class="note">I also get you found on Google and in AI answers like ChatGPT. <a class="tlink" href="assessment/">What the assessment covers</a></p>
+  <p class="note">It also checks how you show up on Google and in AI answers like ChatGPT.</p>
 </div></section>
 
-<section class="sec" id="how" aria-labelledby="how-h"><div class="wrap">
-  <div class="sec-head"><span class="label">03 · How it works</span><span class="pg">Three steps</span></div>
-  <h2 class="h" id="how-h">I find where AI fits, set it up, then keep it running.</h2>
-  <ol class="three">
-    <li class="t1"><span class="num" aria-hidden="true">1</span><h3>AI Opportunity Assessment</h3><div class="t-end"><p>I interview you, then write up where AI belongs in your work.</p><a href="assessment/">See what's in the report</a></div></li>
-    <li class="t2"><span class="num" aria-hidden="true">2</span><h3>Implementation</h3><div class="t-end"><p>I set it up with you. Nothing goes live until you say yes.</p><a href="setup/">See how setup works</a></div></li>
-    <li class="t3"><span class="num" aria-hidden="true">3</span><h3>Ongoing Strategy</h3><div class="t-end"><p>I run it each month and plan what AI should do next.</p><a href="prices/">See monthly prices</a></div></li>
-  </ol>
-  <p class="note">You can stop after the report; it's yours to keep. Setup and monthly work each get a flat price, in writing, before anything starts.</p>
-</div></section>
-
-<section class="sec" id="pricing" aria-labelledby="pricing-h"><div class="wrap">
-  <div class="sec-head"><span class="label">04 · Pricing</span><span class="pg">Flat prices, in writing</span></div>
-  <h2 class="h" id="pricing-h">One flat price for each step.</h2>
-  <div class="terms" id="terms">
-    <div class="price">Flat price<small>Based on your size · in writing</small></div>
-    <div>
-      <p>The price depends on the size of your business. Tell me how many people you have and how many locations, and I'll give you one flat price in writing before anything starts. It's credited toward setup if you go ahead within 60 days, and if your numbers say a build isn't worth it, the report says so.</p>
-      <div class="ctas"><a class="btn forest" href="#contact" data-interest="AI Opportunity Assessment">Get my flat price</a></div>
-    </div>
-    <p class="thorough"><b>The report is only as thorough as what you share.</b> I can only deliver an assessment when there's enough information to assess. The more you share about your numbers, your software, and how work moves through your office, the more thorough the report. The free first talk is where we check there's enough to go on.</p>
-  </div>
+<section class="sec" id="services" aria-labelledby="after-h"><div class="wrap">
+  <div class="sec-head"><span class="label">Steps 2 and 3 · After the report</span><span class="pg">Flat prices, in writing</span></div>
+  <h2 class="h" id="after-h">If you want help, I set it up and keep it running.</h2>
+  <p class="intro"><b>Implementation:</b> I set it up with you, and nothing goes live until you say yes. <b>Ongoing Strategy:</b> I run it each month and plan what AI should do next. The report is yours to keep either way.</p>
   <div class="offers">
     <div class="offer"><span class="n">01</span><div><h3>Get Found: Google and AI search</h3><p>Your Google profile, website and listings kept right, so you show up in Google and in answers from ChatGPT, Claude, Gemini and Grok.</p></div>
       <p class="cost"><b>$750</b>a month alone · $500 setup</p></div>
@@ -468,7 +475,7 @@
 </div></section>
 
 <section class="sec dark" id="contact" aria-labelledby="contact-h"><div class="wrap">
-  <div class="sec-head"><span class="label">05 · Get started</span><span class="pg">(504) 499-1194</span></div>
+  <div class="sec-head"><span class="label">Get started</span><span class="pg">(504) 499-1194</span></div>
   <div class="contact">
     <div>
       <h2 class="h" id="contact-h">Let's get coffee or lunch.</h2>
