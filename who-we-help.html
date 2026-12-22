@@ -102,7 +102,7 @@
   .price b{color:var(--ink)}
   footer{padding:28px 0 48px;color:var(--faint);font-size:15px}
   .printonly{display:none}
-  @media (max-width:520px){nav a.ghost{display:none}nav a.btn{padding:8px 9px;font-size:14px;white-space:nowrap}nav a img{height:20px!important}nav{gap:8px!important}}
+  @media (max-width:520px){nav a.ghost{display:none}nav a.ghost.keep{display:inline-flex}nav a.btn{padding:8px 9px;font-size:14px;white-space:nowrap}nav a img{height:20px!important}nav{gap:8px!important}}
   @media (max-width:720px){.sector{grid-template-columns:1fr;gap:10px}.sector .art{justify-content:flex-start}.sector .art svg{width:84px}.two{grid-template-columns:1fr}}
   @media print{
     :root{--bg:#fff;--surface:#f6f4ef;--ink:#0f2a1d;--muted:#3d4a42;--faint:#66736c;--mint:#0f5132;--mint-ink:#fff;--line:#d6d1c6}
@@ -137,9 +137,9 @@
   <nav>
     <a href="index.html"><img src="brand/2026/autoants-logo-reverse.svg" alt="autoants home" style="height:28px;width:auto;display:block"></a>
     <div class="sp"></div>
-    <a class="ghost" href="index.html">Home</a>
-    <a class="ghost" href="services.html">Services</a>
-    <a class="btn" href="index.html?interest=Coffee%20or%20lunch#contact">Let&rsquo;s get coffee or lunch</a>
+    <a class="ghost keep" href="assessment/">The Assessment</a>
+    <a class="ghost keep" href="prices/">Prices</a>
+    <a class="ghost" href="about-lane/">About Lane</a>
   </nav>
   <header>
     <img class="printonly" src="brand/2026/autoants-logo-reverse.svg" alt="autoants" style="height:34px;width:auto;margin-bottom:14px">
@@ -192,7 +192,7 @@
         <li>You're busy doing the work and miss calls or follow-ups.</li>
         <li>You want more customers without more hours.</li>
         <li>You're in New Orleans or the parishes around it.</li>
-        <li>You run a larger or multi-location company and want AI working inside the systems you already have. <a href="larger-companies/">Larger companies</a>.</li></ul></div>
+        <li>You run a larger or multi-location company and want AI working inside the systems you already have.</li></ul></div>
       <div class="fit-card"><h3>Not a fit yet</h3><ul>
         <li>Medical and dental offices that need patient texts or reminders. That waits until the right health-privacy agreements are in place.</li>
         <li>Anyone who wants guaranteed rankings or a promised number of calls. I count results; I don't promise them.</li>
@@ -201,19 +201,15 @@
     </div>
   </section>
   <section>
-    <div class="assess-note"><b>Not sure what you need?</b> Start with <a href="assessment/">the AI Opportunity Assessment</a>
-      ($500: a one-on-one interview, in person or over Zoom, and a bound, printed report on what to automate first, and what each fix is worth. Questions first? <a href="index.html?interest=Coffee%20or%20lunch#contact">Get in touch</a>. After that, for a company under 20 people, Get Found, Social Media and AI Back Office start at $750 a month each, and AI Front Desk at $500. You get the exact price in writing after the assessment. With 20 people or more, <a href="index.html?interest=A%20quote#contact">request a quote</a>. <a href="prices/" style="color:var(--mint);font-weight:600">See prices</a>.</div>
-  </section>
-  <section>
     <h2>How it works</h2>
     <ol class="steps three">
       <li><b>Reach out</b><span>Fill out the form, or call or text.</span></li>
       <li><b>Talk it through</b><span>Near your business, or 15 minutes by phone. You get a plain first read, and I&rsquo;ll tell you plainly whether the AI Opportunity Assessment is worth it for your business.</span></li>
       <li><b>Start with the assessment</b><span>The AI Opportunity Assessment finds what&rsquo;s worth fixing. Then I handle it for you every month.</span></li>
     </ol>
-    <a class="cta noprint" href="index.html?interest=Coffee%20or%20lunch#contact" style="display:inline-block;margin-top:24px">Let&rsquo;s get coffee or lunch →</a>
+    <a class="cta noprint" href="index.html?interest=AI%20Opportunity%20Assessment#contact" style="display:inline-block;margin-top:24px">Book the assessment</a>
   </section>
-  <footer>autoants · AI consulting &amp; implementation · New Orleans · <a href="tel:+15044991194" style="color:inherit">(504) 499-1194</a> · <a href="mailto:hello@autoants.com" style="color:inherit">hello@autoants.com</a>.<br>Straight answers: <a href="prices/" style="color:inherit">Prices</a> · <a href="never/" style="color:inherit">What it never does</a> · <a href="setup/" style="color:inherit">Setup week</a> · <a href="works-with/" style="color:inherit">What it connects to</a> · <a href="rules/" style="color:inherit">Texts and calls</a> · <a href="your-data/" style="color:inherit">Your data</a> · <a href="plain-terms/" style="color:inherit">Terms</a> · <a href="about-lane/" style="color:inherit">About Lane</a> · <a href="follow/" style="color:inherit">Follow us</a></footer>
+  <footer>autoants · AI consulting &amp; implementation · New Orleans · <a href="tel:+15044991194" style="color:inherit">(504) 499-1194</a> · <a href="mailto:hello@autoants.com" style="color:inherit">hello@autoants.com</a>.<br><a style="color:inherit" href="faq/">Questions</a> · <a style="color:inherit" href="plain-terms/">Terms</a> · <a style="color:inherit" href="privacy.html">Privacy</a> · <a style="color:inherit" href="pages/">All pages</a></footer>
 </div>
 <script src="assets/newsletter-signup.js" defer></script>
 </body>

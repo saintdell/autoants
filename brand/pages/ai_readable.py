@@ -393,20 +393,14 @@ def set_alternate(rel_html, rel_md):
 SITE_NAV = """<div class="sn"><div class="sn-in">
   <nav aria-label="Main">
     <a class="logo" href="/"><img class="wm" src="/brand/2026/autoants-logo.svg" alt="autoants home" width="193" height="30"></a>
-    <div class="links"><a href="/about-lane/">About Lane</a><a href="/#services">Services</a><a href="/prices/">Pricing</a><a href="/faq/">FAQ</a></div>
+    <div class="links"><a href="/assessment/">The Assessment</a><a href="/prices/">Prices</a><a href="/about-lane/">About Lane</a></div>
     <a class="navphone" href="tel:+15044991194">(504) 499-1194</a>
-    <details class="mmenu"><summary>Menu</summary><div class="mpanel"><a href="/about-lane/">About Lane</a><a href="/#services">Services</a><a href="/prices/">Pricing</a><a href="/faq/">FAQ</a><a href="/#contact" data-interest="Coffee or lunch">Get in touch</a></div></details>
+    <details class="mmenu"><summary>Menu</summary><div class="mpanel"><a href="/assessment/">The Assessment</a><a href="/prices/">Prices</a><a href="/about-lane/">About Lane</a><a href="/?interest=AI%20Opportunity%20Assessment#contact">Book the assessment</a></div></details>
   </nav>
 </div></div>"""
 
 SITE_FOOT = """<footer class="sf"><div class="sf-in">
-  <div class="cols">
-    <div><img src="/brand/2026/autoants-logo-reverse.svg" alt="autoants" width="154" height="24" style="height:24px;width:auto;display:block;margin-bottom:14px"><p>autoants · AI consulting &amp; implementation · New Orleans.</p></div>
-    <div><h4>Work with me</h4><a href="/services.html">Services</a><a href="/prices/">Prices</a><a href="/assessment/">AI Opportunity Assessment</a><a href="/who-we-help.html">Who I help</a><a href="/larger-companies/">Larger companies</a><a href="/buyers/">Business buyers</a><a href="/refer/">Refer a business</a></div>
-    <div><h4>Straight answers</h4><a href="/how-it-works/">How it works</a><a href="/faq/">Questions</a><a href="/never/">What it never does</a><a href="/your-data/">Your data</a><a href="/works-with/">What it connects to</a><a href="/plain-terms/">Terms</a></div>
-    <div><h4>Built here</h4><a href="/ai-index/">AI Recommendation Index</a><a href="/nola/">New Orleans guides</a><a href="/hvac/">For HVAC companies</a><a href="/plumbing/">For plumbers</a><a href="/roofing/">For roofers</a><a href="/electrical/">For electricians</a></div>
-  </div>
-  <div class="base"><span>Call <a href="tel:+15044991194">(504) 499-1194</a> · <a href="mailto:hello@autoants.com">hello@autoants.com</a></span><span><a href="/about-lane/">About Lane</a> · <a href="/privacy.html">Privacy</a> · <a href="/facts/">Facts</a> · <a href="/follow/">Follow</a> · <a href="https://www.instagram.com/autoants/" rel="me noopener" target="_blank">Instagram</a></span></div>
+  <div class="base"><span>autoants · AI consulting &amp; implementation · New Orleans<br><a href="tel:+15044991194">(504) 499-1194</a> · <a href="mailto:hello@autoants.com">hello@autoants.com</a></span><span><a href="/faq/">Questions</a> · <a href="/plain-terms/">Terms</a> · <a href="/privacy.html">Privacy</a> · <a href="/pages/">All pages</a></span></div>
 </div></footer>"""
 
 
@@ -440,21 +434,6 @@ def page_shell(path, title, desc, body, current=None, schema=None, beacon=False)
   <main id="main">
 {body}
   </main>
-  <nav class="more" aria-label="Straight answers">
-    <p class="small">More straight answers</p>
-    <ul>
-      <li><a href="/prices/">Prices</a></li>
-      <li><a href="/never/">What it never does</a></li>
-      <li><a href="/tested/">How we test it</a></li>
-      <li><a href="/setup/">Setup week</a></li>
-      <li><a href="/works-with/">What it connects to</a></li>
-      <li><a href="/rules/">Texts and calls</a></li>
-      <li><a href="/your-data/">Your data</a></li>
-      <li><a href="/plain-terms/">Terms</a></li>
-      <li><a href="/about-lane/">About Lane</a></li>
-      <li><a href="/facts/"{' aria-current="page"' if current == "facts" else ''}>Facts</a></li>
-    </ul>
-  </nav>
 </div>{v}
 {SITE_FOOT}
 </body>
@@ -696,7 +675,7 @@ def build_llms():
 
 def build_sitemap(s):
     today = datetime.date.today().isoformat()
-    for path, pri in (("facts/", "0.6"), ("book/", "0.7"), ("larger-companies/", "0.7"), ("plan-reading/", "0.6")):
+    for path, pri in (("facts/", "0.6"), ("pages/", "0.4"), ("book/", "0.7"), ("larger-companies/", "0.7"), ("plan-reading/", "0.6")):
         loc = f"<loc>{BASE}{path}</loc>"
         if loc not in s:
             s = s.replace("</urlset>", f"  <url>{loc}<lastmod>{today}</lastmod><priority>{pri}</priority></url>\n</urlset>")

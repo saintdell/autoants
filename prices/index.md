@@ -10,7 +10,7 @@ Step 1: Find it
 
 $500 once, for any size
 
-I interview you and write a report on what to fix first and what it costs. It counts toward your first month or your build if you go ahead within 30 days of your walkthrough. If nothing is worth doing, the report says so. [See all ten steps](https://autoants.com/assessment/#steps).
+I interview you and write a report on what to fix first and what it costs. It counts toward your first month or your build if you go ahead within 30 days of your walkthrough. If nothing is worth doing, the report says so.
 
 Step 2: Hand it to me (companies under 20 people)
 
@@ -29,15 +29,15 @@ These are starting prices, and they just add up. After the assessment you get on
 
 ## 20 people or more, or a general contractor
 
-Request a quote
+One monthly price, in writing
 
-For larger companies, I run all four, advise you all year, and take charge of AI for the whole company. The assessment is $500 at any size. General contractors are quoted by how many jobs they have running. Either way, you get one monthly price in writing after the assessment. [What an AI officer does](https://autoants.com/fractional-ai-officer/).
+For larger companies, I run all four and take charge of AI for the whole company. General contractors are quoted by how many jobs they have running. You get one monthly price in writing after the assessment, which is still $500. [Request a quote](https://autoants.com/?interest=A%20quote#contact).
 
 ## Custom builds
 
 A build price, in writing
 
-If you need something built just for you, I'll quote the build before I start: half to start and half when it goes live, plus a monthly fee to run it. Some I've built: a list of homes near an HVAC company's last job with no AC permit in 10 years, the next day's route for every truck, and a check for extra work a contractor did and never billed. A large custom website counts as a custom build.
+If you need something built just for you, I'll quote the build before I start: half to start and half when it goes live, plus a monthly fee to run it. A large custom website counts as a custom build.
 
 ## What you can count on
 
@@ -49,21 +49,9 @@ If you need something built just for you, I'll quote the build before I start: h
 - Phone, text and AI tool bills are in your name. You see each cost before we turn it on.
 - I don't promise results. If your numbers can't carry about three times the monthly price, I'll tell you not to buy it.
 
-## Questions about price
-
-**Do I need to buy new software?**
-
-Usually not. We work with what you already use, like Jobber, Housecall Pro or ServiceTitan.
-
-**Which one would you start with?**
-
-The one costing you the most. That's what the assessment is for.
-
 **We're a law firm or a medical office. Is it different?**
 
 You start the same way. For law firms, everything runs in the firm's own accounts and we keep no copy of client information. autoants provides consulting and technology, not legal services. For medical and dental offices, we work on the business side only and touch no patient information.
-
-You'd see the price in writing before anything is charged. [The terms, in plain words](https://autoants.com/plain-terms/).
 
 ---
 

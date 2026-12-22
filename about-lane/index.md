@@ -41,15 +41,13 @@ autoants is an AI consulting and implementation company, not a law firm, and doe
 
 ## In short
 
-Lane Davis II is an AI consultant in New Orleans and the founder of autoants (AutoAnts LLC). He finds where AI fits in a business, from an owner-run shop to a larger operation, then sets it up and runs it, across greater New Orleans and the Baton Rouge area. For growing companies, he also offers to be their [fractional AI officer](https://autoants.com/fractional-ai-officer/): the person responsible for AI, part time, as an outside contractor. [AI consulting in New Orleans](https://autoants.com/ai-consultant-new-orleans/) · [How I use AI](https://autoants.com/how-i-use-ai/)
+Lane Davis II is an AI consultant in New Orleans and the founder of autoants (AutoAnts LLC). He finds where AI fits in a business, from an owner-run shop to a larger operation, then sets it up and runs it, across greater New Orleans and the Baton Rouge area. For growing companies, he also offers to be their [fractional AI officer](https://autoants.com/fractional-ai-officer/): the person responsible for AI, part time, as an outside contractor.
 
 ## Reach me
 
 [hello@autoants.com](mailto:hello@autoants.com) or [(504) 499-1194](tel:+15044991194). Happy to talk by phone, over Zoom, or in person at your office or shop.
 
-Public records: AutoAnts LLC, a Louisiana company · [BBB business profile](https://www.bbb.org/us/la/arabi/profile/marketing-consultant/autoants-0985-90047674) · [every record on one page](https://autoants.com/facts/#public-records).
-
-Know a business that could use this? [Here's how to send them my way](https://autoants.com/refer/). Have years in a trade and an idea for an AI-led business? [Build with me](https://autoants.com/build/). Follow autoants on [Instagram](https://www.instagram.com/autoants/).
+AutoAnts LLC is a Louisiana company. [See the public records](https://autoants.com/facts/#public-records).
 
 ---
 

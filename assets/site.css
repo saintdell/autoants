@@ -174,3 +174,4 @@ main.about.bio > *{grid-column:auto}
 @media (min-width:640px){.lf .creds{grid-template-columns:1fr 1fr;gap:32px}}
 @media (max-width:899px){.lf .bio-side .portrait{margin:16px 0 14px}.lf .bio-side .photo{width:min(100%,240px);height:auto}}
 #steps{scroll-margin-top:110px}
+.sf .base:first-child{margin-top:0;padding-top:0;border-top:0;line-height:1.9}

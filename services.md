@@ -14,8 +14,6 @@ I interview you and write a report on what to fix first and what it costs. It co
 
 $500 once
 
-[See the assessment](https://autoants.com/assessment/)
-
 ## Step 2: Hand it to me
 
 These prices are for companies under 20 people. The assessment picks which one comes first: the one costing you the most.
@@ -84,19 +82,13 @@ Start with one. Add another when you're ready.
 
 Standard services are just monthly. If you need something built just for you, I'll quote the build before I start. You get the exact price in writing after the assessment, and the first month is due the day work starts. Three months, then month to month. Every month you get one page of numbers and a 30-minute call.
 
-[See prices](https://autoants.com/prices/)
-
 ### 20 people or more?
 
-I run all four and I'm in charge of AI for the whole company. You get one monthly price in writing after the assessment, and anything built just for you is quoted before I start. General contractors are quoted by how many jobs they have running. Routes and schedules (Operations Math) and large custom builds get their own flat price first. [What an AI officer does](https://autoants.com/fractional-ai-officer/)
+I run all four and I'm in charge of AI for the whole company. You get one monthly price in writing after the assessment, and anything built just for you is quoted before I start. General contractors are quoted by how many jobs they have running. Routes and schedules (Operations Math) and large custom builds get their own flat price first.
 
-[Request a quote](https://autoants.com/index.html?interest=A%20quote#contact)
+## Start with the assessment.
 
-## Questions first?
-
-Fifteen minutes on the phone or in person, before you pay anything. I'll tell you plainly whether the AI Opportunity Assessment is worth it for your business.
-
-[Get in touch](https://autoants.com/index.html?interest=Coffee%20or%20lunch#contact)
+[Book the assessment](https://autoants.com/index.html?interest=AI%20Opportunity%20Assessment#contact)
 
 ---
 

@@ -146,7 +146,7 @@ Probably. Here's the honest version.
 - You're busy doing the work and miss calls or follow-ups.
 - You want more customers without more hours.
 - You're in New Orleans or the parishes around it.
-- You run a larger or multi-location company and want AI working inside the systems you already have. [Larger companies](https://autoants.com/larger-companies/).
+- You run a larger or multi-location company and want AI working inside the systems you already have.
 
 ### Not a fit yet
 
@@ -154,8 +154,6 @@ Probably. Here's the honest version.
 - Anyone who wants guaranteed rankings or a promised number of calls. I count results; I don't promise them.
 - Anyone who wants strangers cold-called or cold-texted.
 - IT support: networks, laptops, a help desk. That's different work.
-
-**Not sure what you need?** Start with [the AI Opportunity Assessment](https://autoants.com/assessment/) ($500: a one-on-one interview, in person or over Zoom, and a bound, printed report on what to automate first, and what each fix is worth. Questions first? [Get in touch](https://autoants.com/index.html?interest=Coffee%20or%20lunch#contact). After that, for a company under 20 people, Get Found, Social Media and AI Back Office start at $750 a month each, and AI Front Desk at $500. You get the exact price in writing after the assessment. With 20 people or more, [request a quote](https://autoants.com/index.html?interest=A%20quote#contact). [See prices](https://autoants.com/prices/).
 
 ## How it works
 

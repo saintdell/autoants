@@ -6,7 +6,7 @@ Skip to the details
 
 **Menu**
 
-The Assessment [About Lane](https://autoants.com/about-lane/) Services [Pricing](https://autoants.com/prices/) [FAQ](https://autoants.com/faq/) Book the assessment Get in touch [Call (504) 499-1194](tel:+15044991194)
+[The Assessment](https://autoants.com/assessment/) [Prices](https://autoants.com/prices/) [About Lane](https://autoants.com/about-lane/) Book the assessment [Call (504) 499-1194](tel:+15044991194)
 
 AI Consultant · New Orleans
 
@@ -36,13 +36,9 @@ Who I am Founder, autoants
 
 Lane Davis II · Founder
 
-For a growing company, I can also be your [fractional AI officer](https://autoants.com/fractional-ai-officer/): the person responsible for AI, part time.
-
 - Taking my first clients now
 - Based in New Orleans
 - Flat prices, in writing before any work starts
-
-[More about Lane](https://autoants.com/about-lane/)
 
 Where every client starts AI Opportunity Assessment
 
@@ -50,23 +46,17 @@ Where every client starts AI Opportunity Assessment
 
 You walk me through how the business runs. I check how you look to customers, then write up what to fix first and what each fix is worth in your own numbers.
 
-1. Steps 1–4
+1. Steps 1–3
    ### Before we meet
-   A free first talk if you want one. You book, fill out a short form, and I check how your business looks to a customer.
-2. Steps 5–7
+   A free first talk if you want one. Then you book and fill out a short form.
+2. Steps 4–6
    ### The assessment
    A one-on-one interview, in person or over Zoom. I write the report and confirm your numbers with you, then walk you through your bound copy.
-3. Steps 8–10
+3. Steps 7–9
    ### After the report
    If you want help, I set it up and run it every month. Either way, I run the same checks again at 90 days.
 
-[See all ten steps](https://autoants.com/assessment/#steps) · [Everything in the report](https://autoants.com/assessment/)
-
-Flat price Same for any size · in writing
-
-It's one flat price, the same for any size, and it's on the [Prices page](https://autoants.com/prices/). It's credited toward your first month or your build if you go ahead within 30 days of your walkthrough, and if your numbers say a build isn't worth it, the report says so.
-
-**The report is only as thorough as what you share.** I can only deliver an assessment when there's enough information to assess. The more you share about your numbers, your software, and how work moves through your office, the more thorough the report. The free first talk is where we check there's enough to go on.
+[See all nine steps](https://autoants.com/assessment/#steps)
 
 What the assessment looks for Four problems
 
@@ -93,13 +83,13 @@ After the report Monthly prices, in writing
 
 ## If you want help, I set it up and keep it running.
 
-If you want me to handle it, it's one monthly price. That includes me running it and meeting with you every month about what to do next. If you need something new built just for you, I'll quote it before I start. Nothing goes live until you say yes.
+I run it and we meet every month about what to do next. Nothing goes live until you say yes.
 
 01
 
 ### Get Found: Google and AI search
 
-Your Google profile, website and listings kept right: work that helps you show up in Google and in answers from ChatGPT, Claude, Gemini and Grok. If your website needs rebuilding, that's included.
+Show up when people search Google or ask ChatGPT who to call. A website rebuild is included if you need one.
 
 from **$750**a month
 
@@ -107,9 +97,7 @@ from **$750**a month
 
 ### AI Front Desk
 
-Your phone rings first. If nobody picks up, an AI answers, says it's an AI, takes the details and texts them to you to confirm.
-
-Hear the AI Front Desk: [(504) 499-1194](tel:+15044991194)
+Your phone rings first. If nobody picks up, an AI answers, says it's an AI, and texts you the details.
 
 from **$500**a month
 
@@ -117,7 +105,7 @@ from **$500**a month
 
 ### Social Media
 
-Regular posts and short videos made from your own job photos, news and offers. You approve them first.
+Regular posts and short videos made from your own job photos. You approve them first.
 
 from **$750**a month
 
@@ -125,7 +113,7 @@ from **$750**a month
 
 ### AI Back Office
 
-The office work that piles up: supplier bills read and price increases flagged, or your email sorted and replies drafted. Your office approves.
+Supplier bills read and price increases flagged, or your email sorted and replies drafted. Your office approves.
 
 from **$750**a month
 
@@ -133,13 +121,11 @@ from **$750**a month
 
 ### Custom builds
 
-Something new, made just for your company: a tool for quoting, scheduling or reports that nobody sells. If it repeats every week, it can probably be automated, or I'll tell you it shouldn't be.
+A tool made just for your company, like quoting, scheduling or reports.
 
 **Quoted**build price in writing, plus a monthly fee
 
-**Standard services are just monthly.** The first month is due the day work starts. Prices shown are starting prices for companies under 20 people. [All prices](https://autoants.com/prices/)
-
-**20 people or more, or a general contractor?** You get one monthly price in writing after the assessment. [How I work with larger companies](https://autoants.com/larger-companies/) Request a quote
+Starting prices for companies under 20 people. With 20 or more, or if you're a general contractor, you get one monthly price in writing after the assessment. [All prices](https://autoants.com/prices/)
 
 ---
 
