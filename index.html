@@ -57,11 +57,11 @@
   @media (max-width:760px){:root{--g:20px;--nav:60px;--nav-c:60px}}
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-  body{background:var(--paper);color:var(--ink);font:400 18px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+  body{background:var(--stone);color:var(--ink);font:400 18px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
   a{color:inherit}
   img{max-width:100%;height:auto}
   :focus-visible{outline:3px solid var(--forest);outline-offset:3px;border-radius:4px}
-  .dark :focus-visible,.film :focus-visible,.navbar :focus-visible{outline-color:var(--mint)}
+  .dark :focus-visible,.film :focus-visible,.navbar :focus-visible{outline-color:var(--stone)}
   .skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--paper);color:var(--ink);padding:10px 14px;border-radius:8px;font-weight:600}
   .skip:focus{top:12px}
   .wrap{max-width:1312px;margin:0 auto;padding:0 var(--g)}
@@ -97,7 +97,7 @@
   .navbar .links a{text-decoration:none;color:var(--on-dark-2);transition:color .2s var(--ease)}
   .navbar .links a:hover{color:var(--on-dark)}
   .navphone{font:600 15px var(--sans);text-decoration:none;color:var(--on-dark);white-space:nowrap}
-  .navcta{font:600 15px var(--sans);text-decoration:none;color:var(--mint);white-space:nowrap;transition:color .2s var(--ease)}
+  .navcta{font:600 15px var(--sans);text-decoration:none;color:#fff;white-space:nowrap;transition:color .2s var(--ease)}
   .navcta:hover{color:#fff}
   .mmenu{display:none;position:relative;margin-left:auto}
   .mmenu summary{list-style:none;cursor:pointer;border:1px solid rgba(235,232,226,.42);border-radius:10px;padding:9px 14px;font:600 15px var(--sans);color:var(--on-dark)}
@@ -109,7 +109,7 @@
   @media (max-width:760px){.logo .lk{display:none}.logo .wm{display:block;width:132px}}
 
   /* ---------- hero film ---------- */
-  .film.hero{--film-ground:var(--night);--film-fg:var(--on-dark);--film-focus:var(--mint);background:var(--night);color:var(--on-dark);
+  .film.hero{--film-ground:var(--night);--film-fg:var(--on-dark);--film-focus:var(--stone);background:var(--night);color:var(--on-dark);
     --film-scrim:linear-gradient(90deg,rgba(11,23,18,.88) 0,rgba(11,23,18,.78) 32%,rgba(11,23,18,.42) 42%,rgba(11,23,18,0) 58%),linear-gradient(180deg,rgba(11,23,18,.55) 0,rgba(11,23,18,0) 18%)}
   .hero h1{font:500 clamp(30px,2.9vw,46px)/1.1 var(--display);letter-spacing:-.015em;color:#fff;margin:18px 0 22px;text-wrap:balance}
   .hero .sub{font:500 20px/1.45 var(--sans);color:var(--on-dark);margin:0 0 12px;text-wrap:pretty}
@@ -117,7 +117,7 @@
   .hero .label{color:var(--on-dark-2)}
   .hero .ctas{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:34px}
   .hero-copy .tlink{color:var(--on-dark);border-bottom:0;text-decoration:underline 2px var(--on-dark-2);text-underline-offset:6px;font-size:17px}
-  .hero-copy .tlink:hover{text-decoration-color:var(--mint)}
+  .hero-copy .tlink:hover{text-decoration-color:#fff}
   .endcap h2{font:500 clamp(24px,2.2vw,34px)/1.15 var(--display);letter-spacing:-.01em;color:#fff;margin:14px 0 14px;text-wrap:balance}
   .endcap p{font-size:16px;line-height:1.6;color:var(--on-dark-2)}
   .endcap .ctas{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:22px}
@@ -179,13 +179,13 @@
   .sec{padding:120px 0}
   .sec.stone{background:var(--stone)}
   .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;border-bottom:1px solid var(--rule);margin-bottom:40px}
-  .sec-head .label{color:var(--forest);padding-bottom:12px;box-shadow:inset 0 -3px 0 var(--mint)}
+  .sec-head .label{color:var(--forest);padding-bottom:12px;box-shadow:inset 0 -3px 0 var(--forest)}
   .sec-head .pg{font:500 12px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-bottom:12px}
   h2.h{font:500 clamp(30px,3vw,44px)/1.12 var(--display);letter-spacing:-.015em;color:var(--ink);max-width:18em;text-wrap:balance}
   .intro{font-size:19px;color:var(--muted);max-width:38em;margin-top:18px}
   .impl{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;margin-top:36px}
-  .impl li{border-top:1px solid rgba(255,255,255,.22);padding:24px 0 28px}
-  .impl h3{font:600 22px/1.25 var(--sans);letter-spacing:-.015em;color:var(--mint)}
+  .impl li{border-top:1px solid var(--rule);padding:24px 0 28px}
+  .impl h3{font:600 22px/1.25 var(--sans);letter-spacing:-.015em;color:var(--forest)}
   .impl p{font-size:18px;line-height:1.5;margin-top:8px;max-width:34em}
   @media (max-width:760px){.impl{grid-template-columns:1fr}.impl li{padding:20px 0 22px}}
   .note{font-size:16px;color:var(--muted);margin-top:28px;max-width:44em}
@@ -201,19 +201,19 @@
   @media (max-width:1100px){.areas{grid-template-columns:1fr 1fr}.areas li:nth-child(3){padding-left:0;border-left:0}.areas li:nth-child(n+3){border-top:1px solid var(--rule)}}
   @media (max-width:600px){.areas{grid-template-columns:1fr}.areas li,.areas li+li{padding:22px 0 18px;border-left:0}.areas li+li{border-top:1px solid var(--rule)}}
 
-  /* 01 the three steps (Lane approved 2026-12-16): forest, black, mint; one text color per panel (white, mint, black) */
+  /* 01 the three steps: all three forest with white text (Lane, 2026-12-21: fewer colors; replaces forest/black/mint of 2026-12-16) */
   .three{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:48px;border-radius:6px;overflow:hidden}
   .three li{display:flex;flex-direction:column;padding:44px 36px 36px;color:#fff}
-  .three .num{font:600 168px/.76 var(--sans);letter-spacing:-.05em;color:var(--mint)}
+  .three .num{font:600 168px/.76 var(--sans);letter-spacing:-.05em;color:#fff}
   .three h3{font:600 clamp(26px,2.5vw,34px)/1.1 var(--sans);letter-spacing:-.025em;margin-top:44px;min-height:2.2em}
-  .three .t-end{margin-top:22px;padding-top:22px;border-top:2px solid var(--mint)}
+  .three .t-end{margin-top:22px;padding-top:22px;border-top:2px solid rgba(255,255,255,.55)}
   .three p{font-size:20px;line-height:1.45;min-height:2.9em;text-wrap:balance}
   .three a{display:inline-block;margin-top:14px;padding:6px 0;font-weight:600;font-size:16px;text-underline-offset:4px}
-  .three .t1{background:var(--forest)}.three .t2{background:var(--night);color:var(--mint)}.three .t1 .num{color:#fff}.three .t1 .t-end{border-top-color:#fff}.three .t3{background:var(--mint);color:var(--night)}
-  .three .t3 .num{color:var(--night)}.three .t3 .t-end{border-top-color:var(--night)}
-  .three .t1 :focus-visible,.three .t2 :focus-visible{outline-color:var(--mint)}
-  .three .t3 :focus-visible{outline-color:var(--night)}
-  @media (max-width:900px){.three{grid-template-columns:1fr}.three li{padding:30px 24px 22px}.three .num{font-size:96px}.three h3{font-size:27px;margin-top:26px;min-height:0}.three .t-end{margin-top:16px;padding-top:16px}.three p{font-size:18px;min-height:0}}
+  .three li{background:var(--forest)}.three li+li{border-left:1px solid rgba(255,255,255,.18)}
+  
+  .three :focus-visible{outline-color:#fff}
+  
+  @media (max-width:900px){.three{grid-template-columns:1fr}.three li+li{border-left:0;border-top:1px solid rgba(255,255,255,.18)}.three li{padding:30px 24px 22px}.three .num{font-size:96px}.three h3{font-size:27px;margin-top:26px;min-height:0}.three .t-end{margin-top:16px;padding-top:16px}.three p{font-size:18px;min-height:0}}
   .terms{scroll-margin-top:96px;display:grid;grid-template-columns:auto 1fr;gap:12px 48px;align-items:start;margin-top:72px;background:var(--paper);border-top:3px solid var(--forest);border-radius:6px;padding:40px 44px}
   .terms .price{font:500 64px/1 var(--display);color:var(--forest);letter-spacing:-.02em}
   .terms .price small{display:block;font:500 12px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:12px}
@@ -240,7 +240,7 @@
   .pair b{font-weight:600}
   .pair a{white-space:nowrap}
   .extra{font-size:16px;color:var(--muted);padding:24px 0 0;max-width:52em}
-  .keep{margin-top:40px;padding:24px 28px;border-left:3px solid var(--forest);background:var(--stone);font-size:17px;max-width:52em}
+  .keep{margin-top:40px;padding:24px 28px;border-left:3px solid var(--forest);background:transparent;font-size:17px;max-width:52em}
   @media (max-width:900px){.offer{grid-template-columns:40px minmax(0,1fr)}.offer .cost{grid-column:2;text-align:left}.offer ul{columns:1}.pair{flex-direction:column;align-items:flex-start}}
 
   /* 04 about */
@@ -349,7 +349,7 @@
       <h1 id="h1">Let's put AI to work in your business.</h1>
       <p class="sub">I'm Lane Davis II. I find where AI fits, set it up with you, and run it each month. It starts with an interview and a bound report.</p>
       <p class="terms-line">One flat price, based on the size of your business, in writing before anything starts.</p>
-      <div class="ctas"><a class="btn mint" href="#terms">Book the AI Opportunity Assessment</a><a class="tlink" href="#contact" data-interest="Coffee or lunch">Questions first? Let&rsquo;s get coffee or lunch <span aria-hidden="true">&rarr;</span></a></div>
+      <div class="ctas"><a class="btn stone" href="#terms">Book the AI Opportunity Assessment</a><a class="tlink" href="#contact" data-interest="Coffee or lunch">Questions first? Let&rsquo;s get coffee or lunch <span aria-hidden="true">&rarr;</span></a></div>
     </div>
 
     <picture class="hero-open">
@@ -368,7 +368,7 @@
       <p class="label">Sample · made-up business</p>
       <h2>A bound report, written about your business.</h2>
       <p>Four pages from a sample made for a made-up business, details blurred. Yours shows what to fix first and what each fix is worth in your own numbers.</p>
-      <div class="ctas"><a class="btn mint" href="#terms">Book the AI Opportunity Assessment</a><a class="tlink" href="assessment/">See what's in the report</a></div>
+      <div class="ctas"><a class="btn stone" href="#terms">Book the AI Opportunity Assessment</a><a class="tlink" href="assessment/">See what's in the report</a></div>
     </div>
 
     <button class="playbtn" type="button" aria-pressed="false" hidden><svg class="i-play" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg><svg class="i-pause" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5h3v11H3zM8 1.5h3v11H8z" fill="currentColor"/></svg><span>Play the film</span></button>
@@ -408,7 +408,7 @@
   </div>
 </div></section>
 
-<section class="sec dark" id="implementation" aria-labelledby="impl-h"><div class="wrap">
+<section class="sec" id="implementation" aria-labelledby="impl-h"><div class="wrap">
   <div class="sec-head"><span class="label">03 · Step 2, up close</span><span class="pg">Implementation</span></div>
   <h2 class="h" id="impl-h">What happens when I set it up.</h2>
   <ul class="impl">
