@@ -35,7 +35,7 @@ PAGES = {
         "area": [("City", "Baton Rouge"), ("City", "Prairieville"), ("City", "Gonzales"), ("City", "Denham Springs")],
         "eyebrow": "AI consultant · Baton Rouge",
         "h1": "AI consultant for small businesses in Baton Rouge",
-        "lede": "I&rsquo;m Lane Davis II, the founder of autoants. I find where AI fits in your business, set it up with you, and run it each month.",
+        "lede": "I&rsquo;m Lane Davis II, the founder of autoants. I&rsquo;m on the AI tools every day, looking for edges a Baton Rouge business can use. I&rsquo;ll show you where you can modernize to generate more business.",
         "body": """
     <h2>I come to you</h2>
     <p>I&rsquo;m based in New Orleans, and I drive to Baton Rouge, Prairieville, Gonzales and Denham Springs. We can also meet by phone or Zoom. You deal with me directly.</p>
@@ -57,7 +57,7 @@ PAGES = {
         "area": [("AdministrativeArea", "Jefferson Parish, Louisiana"), ("City", "Metairie"), ("City", "Kenner"), ("City", "Harahan"), ("City", "Gretna")],
         "eyebrow": "AI consultant · Jefferson Parish",
         "h1": "AI consultant for small businesses in Metairie and Jefferson Parish",
-        "lede": "I&rsquo;m Lane Davis II, the founder of autoants. I grew up in Metairie. I find where AI fits in your business, set it up with you, and run it each month.",
+        "lede": "I&rsquo;m Lane Davis II, the founder of autoants. I grew up in Metairie. I&rsquo;m on the AI tools every day, looking for edges a Jefferson Parish business can use. I&rsquo;ll show you where you can modernize to generate more business.",
         "body": """
     <h2>Both sides of the river</h2>
     <p><b>East Bank:</b> Metairie, Kenner, Harahan, River Ridge and Jefferson.<br><b>West Bank:</b> Gretna, Harvey, Marrero and Westwego.</p>

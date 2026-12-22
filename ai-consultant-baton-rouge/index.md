@@ -4,7 +4,7 @@ AI consultant · Baton Rouge
 
 # AI consultant for small businesses in Baton Rouge
 
-I'm Lane Davis II, the founder of autoants. I find where AI fits in your business, set it up with you, and run it each month.
+I'm Lane Davis II, the founder of autoants. I'm on the AI tools every day, looking for edges a Baton Rouge business can use. I'll show you where you can modernize to generate more business.
 
 Questions first? Call [(504) 499-1194](tel:+15044991194), or [let's get coffee or lunch](https://autoants.com/?interest=Coffee%20or%20lunch#contact).
 

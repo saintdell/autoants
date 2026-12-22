@@ -288,7 +288,7 @@
   .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,23,18,.9) 0,rgba(11,23,18,.8) 32%,rgba(11,23,18,.35) 44%,rgba(11,23,18,0) 60%)}
   .hero-copy{position:relative;z-index:1;width:min(540px,28.5vw);box-sizing:content-box;padding:calc(var(--nav) + 16px) 0 40px var(--gx,var(--g))}
   .hero h1 .label{display:block;margin-bottom:18px}
-  .hero h1 .ln{display:block}
+  .hero h1 .ln{display:block;text-wrap:balance}
   @media (max-width:640px){#who{padding-top:56px}#who .about{margin-top:22px}}
   /* what I offer: readable in one scroll */
   .start{display:flex;justify-content:space-between;align-items:center;gap:32px;margin-top:32px;padding:26px 30px;border:1px solid var(--rule);border-radius:12px;background:rgba(235,232,226,.05)}
@@ -330,8 +330,10 @@
     .hero .ctas{margin-top:22px;gap:18px}.hero .ctas .btn{min-height:56px;font-size:19px}.hero-copy .tlink{font-size:18px}
     .start .cardbook{display:block;width:calc(100% + 36px);max-width:none;height:auto;aspect-ratio:16/9;object-fit:cover;margin:-16px -18px 8px;border-radius:12px 12px 0 0}
   }
-  @media (max-width:350px){.hero h1 .label{letter-spacing:.04em}.hero h1{font-size:25px}}
-  @media (min-width:901px){.hero h1{font-size:clamp(24px,2.55vw,42px)}}
+  @media (max-width:350px){.hero h1 .label{letter-spacing:.04em}}
+  .hero h1{font-family:var(--sans);font-weight:700;letter-spacing:-.025em;line-height:1.14}
+  @media (max-width:560px){.hero h1{font-size:clamp(24px,7.9vw,38px)}}
+  @media (min-width:901px){.hero h1{font-size:clamp(24px,2.45vw,44px)}}
   @media (orientation:portrait) and (min-width:561px) and (max-width:900px){.hero .book img{top:90px}}
 </style>
 </head>
@@ -360,10 +362,10 @@
     <img src="assets/home/report-desktop.webp" width="1600" height="900" alt="A bound AI Opportunity Assessment report on a dark wooden desk, with a green autoants cover." fetchpriority="high">
   </picture>
   <div class="hero-copy">
-    <h1 id="h1"><span class="label">AI Consultant · New Orleans</span> <span class="ln">You know your business.</span> <span class="ln">I know AI tools.</span> <span class="ln">Let's collaborate.</span></h1>
-    <p class="sub">I'm Lane Davis II. I find where AI fits, set it up with you, and run it each month. It starts with a $500 assessment.</p>
-    <p class="terms-line">Credited toward your first month or your build.</p>
-    <div class="ctas"><a class="btn stone" href="#contact" data-interest="AI Opportunity Assessment">Book the assessment</a><a class="tlink" href="#contact" data-interest="Coffee or lunch">Questions first? Let&rsquo;s get coffee or lunch</a></div>
+    <h1 id="h1"><span class="label">AI Consultant · New Orleans</span> <span class="ln">You know your business.</span> <span class="ln">I know what AI can do for it.</span></h1>
+    <p class="sub">I'm Lane Davis II. I'm on the AI tools every day, looking for edges a New Orleans business can use. I'll show you where you can modernize to generate more business.</p>
+    <p class="terms-line">The $500 counts toward your first month or your build.</p>
+    <div class="ctas"><a class="btn stone" href="#contact" data-interest="AI Opportunity Assessment">Book the $500 assessment</a><a class="tlink" href="#contact" data-interest="Coffee or lunch">Questions first? Let&rsquo;s get coffee or lunch</a></div>
   </div>
 </section>
 
@@ -383,7 +385,7 @@
   <h2 class="h" id="offer-h">What I offer</h2>
   <div class="start" id="assessment">
     <img class="cardbook" src="assets/home/report-card.webp" width="840" height="547" alt="A bound AI Opportunity Assessment report with a green autoants cover" loading="lazy" decoding="async">
-    <div><p class="label">Start here</p><h3>AI Opportunity Assessment</h3><p>An interview, then a bound report on what to fix first and what it&rsquo;s worth. <a class="tlink" href="assessment/">How it works</a></p></div>
+    <div><p class="label">Start here</p><h3>AI Opportunity Assessment</h3><p>A 1-on-1 interview about how your week actually runs, then a bound report on what to fix first and what it&rsquo;s worth. <a class="tlink" href="assessment/">How it works</a></p></div>
     <p class="amt"><b>$500</b> once</p>
   </div>
   <p class="then">Then I can run any of these for you:</p>

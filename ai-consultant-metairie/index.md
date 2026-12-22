@@ -4,7 +4,7 @@ AI consultant · Jefferson Parish
 
 # AI consultant for small businesses in Metairie and Jefferson Parish
 
-I'm Lane Davis II, the founder of autoants. I grew up in Metairie. I find where AI fits in your business, set it up with you, and run it each month.
+I'm Lane Davis II, the founder of autoants. I grew up in Metairie. I'm on the AI tools every day, looking for edges a Jefferson Parish business can use. I'll show you where you can modernize to generate more business.
 
 Questions first? Call [(504) 499-1194](tel:+15044991194), or [let's get coffee or lunch](https://autoants.com/?interest=Coffee%20or%20lunch#contact).
 

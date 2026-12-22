@@ -8,11 +8,11 @@ Skip to the details
 
 [About Lane](https://autoants.com/about-lane/) [AI Opportunity Assessment](https://autoants.com/assessment/) [Prices](https://autoants.com/prices/) [FAQs](https://autoants.com/faq/) Book the assessment [Call (504) 499-1194](tel:+15044991194)
 
-# AI Consultant · New Orleans You know your business. I know AI tools. Let's collaborate.
+# AI Consultant · New Orleans You know your business. I know what AI can do for it.
 
-I'm Lane Davis II. I find where AI fits, set it up with you, and run it each month. It starts with a $500 assessment.
+I'm Lane Davis II. I'm on the AI tools every day, looking for edges a New Orleans business can use. I'll show you where you can modernize to generate more business.
 
-Credited toward your first month or your build.
+The $500 counts toward your first month or your build.
 
 Questions first? Let's get coffee or lunch
 
@@ -30,7 +30,7 @@ Start here
 
 ### AI Opportunity Assessment
 
-An interview, then a bound report on what to fix first and what it's worth. [How it works](https://autoants.com/assessment/)
+A 1-on-1 interview about how your week actually runs, then a bound report on what to fix first and what it's worth. [How it works](https://autoants.com/assessment/)
 
 **$500** once
 
