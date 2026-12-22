@@ -6,7 +6,7 @@ Skip to the details
 
 **Menu**
 
-[The Assessment](https://autoants.com/assessment/) [Prices](https://autoants.com/prices/) [About Lane](https://autoants.com/about-lane/) Book the assessment [Call (504) 499-1194](tel:+15044991194)
+[About Lane](https://autoants.com/about-lane/) [AI Opportunity Assessment](https://autoants.com/assessment/) [Prices](https://autoants.com/prices/) [FAQs](https://autoants.com/faq/) Book the assessment [Call (504) 499-1194](tel:+15044991194)
 
 # AI Consultant · New Orleans Let's put AI to work in your business.
 
@@ -51,22 +51,30 @@ Need something built just for you? I'll quote it in writing. Prices shown are fo
 
 **Lane Davis II**, founder of autoants and [AI consultant in New Orleans](https://autoants.com/ai-consultant-new-orleans/). Taking my first clients now.
 
-## Four problems I look for first.
+## Common problems, and how I fix them
 
-1. 01
-   ### Calls missed or handled badly
-   Calls ring out after hours, and the ones that get answered skip steps. An AI front desk picks up, and every call can be checked against your script.
-2. 02
-   ### The know-how is in your head
-   New hires ask the same questions for a month. Your way of doing things, written down once and easy to search.
-3. 03
-   ### Paperwork done at night
-   Job notes, invoices and follow-ups after the workday ends. AI drafts them during the day, and you approve.
-4. 04
-   ### Not knowing what a job really costs
-   Supplier prices creep up and quotes don't move with them. Your price list checked against what you're actually paying.
+1. ### You miss calls
+   **The fix:** an AI answers when nobody can, takes the details and texts you.
+2. ### It's all in your head
+   **The fix:** we write down how you do things, so your team can look it up.
+3. ### Paperwork at night
+   **The fix:** AI drafts the job notes, invoices and follow-ups. You approve them.
+4. ### You don't know what a job really costs
+   **The fix:** AI checks supplier bills and flags price increases.
 
-The assessment also checks how you show up on Google and in AI answers like ChatGPT.
+## How it works
+
+1. Step 1
+   ### Assessment
+   I interview you, then write a report on what to fix first.
+2. Step 2
+   ### Implementation
+   I set it up with you. Nothing goes live until you say yes.
+3. Step 3
+   ### Ongoing Strategy
+   I run it every month, and we meet about what to do next.
+
+You can stop after step 1. The report is yours to keep. [See every step](https://autoants.com/assessment/#steps)
 
 ---
 

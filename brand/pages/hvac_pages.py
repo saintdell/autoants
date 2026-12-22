@@ -225,8 +225,7 @@ CSS = """
     .answer{font-size:18px}
   }
 nav .ghost{white-space:nowrap}
-@media (max-width:560px){nav a[href$="assessment/"]{display:none}nav img{height:20px!important}nav .ghost{padding-left:6px;padding-right:6px}}
-@media (max-width:350px){nav a[href$="prices/"]{display:none}}
+@media (max-width:560px){nav img{height:20px!important}nav .ghost{padding-left:6px;padding-right:6px}}
 """
 
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'

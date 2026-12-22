@@ -1,0 +1,13 @@
+/* one menu on every page: About Lane, AI Opportunity Assessment, Prices, FAQs (brand/pages/menu.py) */
+.m4{display:flex;gap:26px;margin-left:auto;align-items:center}
+.m4 a{color:#d5dcd6;text-decoration:none;font-weight:600;font-size:17px;white-space:nowrap;padding:10px 0}
+.m4 a:hover,.m4 a[aria-current="page"]{color:#fff}
+nav .mmenu{display:none;position:relative;margin-left:auto}
+nav .mmenu summary{list-style:none;cursor:pointer;border:1px solid rgba(235,232,226,.42);border-radius:10px;padding:9px 14px;font-weight:600;font-size:17px;min-height:44px;box-sizing:border-box;color:#f1efe9}
+nav .mmenu summary::-webkit-details-marker{display:none}
+nav .mpanel{position:absolute;right:0;top:calc(100% + 8px);z-index:60;width:min(18rem,calc(100vw - 2rem));background:#16261e;border:1px solid rgba(235,232,226,.2);border-radius:12px;padding:6px;box-shadow:0 20px 50px rgba(0,0,0,.45)}
+nav .mpanel a{display:block;padding:12px;border-radius:8px;text-decoration:none;font-weight:500;font-size:18px;color:#f1efe9}
+nav .mpanel a:hover{background:rgba(235,232,226,.08)}
+@media (max-width:900px){.m4{display:none}nav .mmenu{display:block}}
+.meta a{overflow-wrap:anywhere}
+
