@@ -23,7 +23,7 @@ Start with one. Add another when you're ready.
 
 These are starting prices, and they just add up. After the assessment you get one exact price in writing. Only three things raise it: more volume, more locations or software to connect, or work where a mistake would cost you real money.
 
-**Standard services are just monthly.** The first month is due the day work starts. It covers connecting your software, testing on your past work, and showing your people how to approve things. Three months, then month to month.
+**Standard services are just monthly.** The first month is due the day work starts. It covers connecting your software, testing on your past work, and showing your people how to approve things.
 
 **Need a new website?** If your site needs rebuilding, that's included in Get Found, and you own it.
 
@@ -37,7 +37,7 @@ For larger companies, I run all four and take charge of AI for the whole company
 
 A build price, in writing
 
-If you need something built just for you, I'll quote the build before I start: half to start and half when it goes live, plus a monthly fee to run it. A large custom website counts as a custom build.
+If you need something built just for you, I'll quote the build before I start: half to start and half when it goes live, plus a monthly fee to run it.
 
 ## What you can count on
 
@@ -47,7 +47,7 @@ If you need something built just for you, I'll quote the build before I start: h
 - Three months, then month to month. Cancel by email.
 - Your price stays the same for 12 months.
 - Phone, text and AI tool bills are in your name. You see each cost before we turn it on.
-- I don't promise results. If your numbers can't carry about three times the monthly price, I'll tell you not to buy it.
+- I don't promise results. If it won't pay for itself about three times over, I'll tell you not to buy it.
 
 **We're a law firm or a medical office. Is it different?**
 

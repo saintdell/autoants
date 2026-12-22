@@ -1,7 +1,5 @@
 > Plain-text version of https://autoants.com/assessment/ (AI Assessment in New Orleans: The AI Opportunity Assessment · autoants), made from that page. If the two ever differ, the page is right.
 
-**Lane Davis II** Founder, autoants [(504) 499-1194](tel:+15044991194) · [Save my contact](https://autoants.com/lane-davis.vcf)
-
 The AI Opportunity Assessment
 
 # Let's figure out where AI belongs in your business.
@@ -12,18 +10,16 @@ $500, the same for any size. Questions first? [Let's get coffee or lunch](https:
 
 ## What you get
 
-- **A one-on-one interview,** usually about 45 minutes. A larger company needs longer, and we agree on that in writing first.
-- **My own checks before we meet.** I contact your business the way a customer would, and ask AI assistants who to call in your area.
 - **A bound report and a PDF:** where calls, jobs and hours slip, what to fix first, and what each fix is worth in your own numbers.
+- **My own checks.** Before we meet, I contact your business the way a customer would, and ask AI assistants who to call in your area.
 - **Quick wins, ready to use,** like your Google profile wording and drafted replies to your reviews, where they apply.
-- **A 30-minute walkthrough,** and the same checks again at 90 days.
 
 ## How it works, in nine steps
 
 1. **A free first talk, if you want one.** Coffee, lunch, or a 15-minute call.
 2. **Book the assessment.** $500, and we set a time.
 3. **A short pre-interview form** with the few numbers worth having handy: roughly how many calls, quotes and jobs in a normal week. The more you share, the more thorough the report.
-4. **The one-on-one interview,** in person or over Zoom, recorded with your OK so nothing gets missed.
+4. **The one-on-one interview,** in person or over Zoom, usually about 45 minutes. I record it only with your OK.
 5. **I prepare your report,** and confirm the numbers with you before anything goes in it.
 6. **A 30-minute walkthrough** of the report. You get your bound copy and the PDF.
 7. **Implementation, if you want it.** You name one person on your team to own it, and nothing goes live until you say yes.

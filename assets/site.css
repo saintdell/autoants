@@ -175,3 +175,8 @@ main.about.bio > *{grid-column:auto}
 @media (max-width:899px){.lf .bio-side .portrait{margin:16px 0 14px}.lf .bio-side .photo{width:min(100%,240px);height:auto}}
 #steps{scroll-margin-top:110px}
 .sf .base:first-child{margin-top:0;padding-top:0;border-top:0;line-height:1.9}
+/* one heading font */
+h1,h2{font-family:"Unbounded",var(--sans);font-weight:500;letter-spacing:-.015em;text-wrap:balance}
+h1,main.about h1{font-size:clamp(28px,3vw,44px);line-height:1.14}
+h2{font-size:clamp(20px,1.7vw,25px);line-height:1.25}
+h1 em,h2 em{font-style:normal}

@@ -1,9 +1,8 @@
 <!doctype html>
-<html lang="en" class="nojs">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script>(function(d){d.className=matchMedia('(prefers-reduced-motion: reduce)').matches?'rm':'js'})(document.documentElement)</script>
 <meta name="description" content="AI consulting for New Orleans businesses in three steps: an AI Opportunity Assessment, Implementation, and Ongoing Strategy. You work directly with Lane Davis II.">
 <meta property="og:title" content="AI Consulting in New Orleans">
 <meta property="og:description" content="AI consulting for New Orleans businesses in three steps: an AI Opportunity Assessment, Implementation, and Ongoing Strategy. You work directly with Lane Davis II.">
@@ -40,12 +39,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600&family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/film/home/desktop/f0001.webp" media="not all and (orientation: portrait) and (max-width: 900px)" fetchpriority="high">
-<link rel="preload" as="image" href="assets/film/home/phone/f0001.webp" media="(orientation: portrait) and (max-width: 900px)" fetchpriority="high">
-<link rel="stylesheet" href="assets/film/film.css">
+<link rel="preload" as="image" href="assets/home/report-desktop.webp" media="not all and (orientation: portrait) and (max-width: 900px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/home/report-phone.webp" media="(orientation: portrait) and (max-width: 900px)" fetchpriority="high">
 <style>
-  /* autoants homepage, "home-film" redesign (branch home-film, 2026-12-06). Brand: tle-main/brand/autoants-2026/RULES.md.
-     Night hero with the scroll film (assets/film/film.js, the film-sites engine, unmodified), light report-style sections below. */
+  /* autoants homepage. */
   :root{
     --night:#0b1712;--forest:#0f5132;--forest-deep:#0b3d26;--mint:#3ddcae;--stone:#ebe8e2;--paper:#fff;
     --ink:#0f2a1d;--muted:#4b5a52;--rule:rgba(15,42,29,.14);
@@ -61,7 +58,6 @@
   a{color:inherit}
   img{max-width:100%;height:auto}
   :focus-visible{outline:3px solid var(--forest);outline-offset:3px;border-radius:4px}
-  .dark :focus-visible,.film :focus-visible,.navbar :focus-visible{outline-color:var(--stone)}
   .skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--paper);color:var(--ink);padding:10px 14px;border-radius:8px;font-weight:600}
   .skip:focus{top:12px}
   .wrap{max-width:1312px;margin:0 auto;padding:0 var(--g)}
@@ -86,7 +82,7 @@
   /* ---------- nav ---------- */
   .navbar{position:fixed;left:0;right:0;top:0;z-index:60;color:var(--on-dark);transition:background-color .25s var(--ease),border-color .25s var(--ease)}
   .navbar .nav-in{display:flex;align-items:center;gap:32px;height:var(--nav);padding:0 var(--g);max-width:1680px;margin:0 auto;transition:height .25s var(--ease)}
-  .navbar.solid,html.nojs .navbar{background:rgba(11,23,18,.96);border-bottom:1px solid var(--rule-dark)}
+  .navbar.solid{background:rgba(11,23,18,.96);border-bottom:1px solid var(--rule-dark)}
   @supports (backdrop-filter:blur(8px)){.navbar.solid{background:rgba(11,23,18,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}}
   .navbar.compact .nav-in{height:var(--nav-c)}
   .logo{display:block;flex:0 0 auto;line-height:0}
@@ -108,9 +104,7 @@
   @media (max-width:1180px){.navbar .links,.navphone,.navcta{display:none}.mmenu{display:block}}
   @media (max-width:760px){.logo .lk{display:none}.logo .wm{display:block;width:132px}}
 
-  /* ---------- hero film ---------- */
-  .film.hero{--film-ground:var(--night);--film-fg:var(--on-dark);--film-focus:var(--stone);background:var(--night);color:var(--on-dark);
-    --film-scrim:linear-gradient(90deg,rgba(11,23,18,.88) 0,rgba(11,23,18,.78) 32%,rgba(11,23,18,.42) 42%,rgba(11,23,18,0) 58%),linear-gradient(180deg,rgba(11,23,18,.55) 0,rgba(11,23,18,0) 18%)}
+  /* ---------- hero ---------- */
   .hero h1{font:500 clamp(30px,2.9vw,46px)/1.1 var(--display);letter-spacing:-.015em;color:#fff;margin:18px 0 22px;text-wrap:balance}
   .hero .sub{font:500 20px/1.45 var(--sans);color:var(--on-dark);margin:0 0 12px;text-wrap:pretty}
   .hero .terms-line{font-size:16px;line-height:1.55;color:var(--on-dark-2);max-width:34em}
@@ -118,50 +112,8 @@
   .hero .ctas{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:34px}
   .hero-copy .tlink{color:var(--on-dark);border-bottom:0;text-decoration:underline 2px var(--on-dark-2);text-underline-offset:6px;font-size:17px}
   .hero-copy .tlink:hover{text-decoration-color:#fff}
-  .endcap h2{font:500 clamp(24px,2.2vw,34px)/1.15 var(--display);letter-spacing:-.01em;color:#fff;margin:14px 0 14px;text-wrap:balance}
-  .endcap p{font-size:16px;line-height:1.6;color:var(--on-dark-2)}
-  .endcap .ctas{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:22px}
-  .endcap .tlink{border-bottom-color:var(--on-dark-2);color:var(--on-dark)}
-  .fpage{margin:0;background:#fff;border-radius:3px;box-shadow:0 1px 0 rgba(0,0,0,.2),0 24px 48px -16px rgba(0,0,0,.6)}
-  .fpage img{display:block;width:100%;height:auto;border-radius:3px}
-  .playbtn{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 18px 0 14px;border-radius:999px;border:1px solid rgba(235,232,226,.42);background:rgba(11,23,18,.55);color:var(--on-dark);font:500 15px var(--sans);cursor:pointer;transition:border-color .2s var(--ease),background-color .2s var(--ease)}
-  .playbtn:hover{border-color:var(--on-dark);background:rgba(11,23,18,.75)}
-  .playbtn svg{width:14px;height:14px;flex:0 0 auto}
-  .playbtn .i-pause{display:none}
-  .playbtn[aria-pressed="true"] .i-play{display:none}.playbtn[aria-pressed="true"] .i-pause{display:block}
 
-  /* static hero (no JS, reduced motion, or the film failed to load): copy, the open report, the four pages, all in flow */
-  html:not(.js) .film__poster,html:not(.js) .film__canvas,html:not(.js) .playbtn{display:none!important}
-  html:not(.js) .film__sticky{display:flex;flex-direction:column;padding:calc(var(--nav) + 24px) var(--g) 72px;max-width:1312px;margin:0 auto;gap:40px}
-  html:not(.js) .hero-copy{max-width:720px}
-  html:not(.js) .hero-open img{display:block;width:100%;border-radius:6px}
-  html:not(.js) .fan{display:grid;grid-template-columns:1fr 1fr;gap:28px;order:4}
-  html:not(.js) .endcap{order:3;max-width:720px}
-  @media (max-width:760px){html:not(.js) .fan{grid-template-columns:1fr}}
-  @media (orientation:portrait) and (max-width:900px){html:not(.js) .hero-open img{aspect-ratio:5/4;object-fit:cover;object-position:50% 84%}}
 
-  /* live hero (JS): the band pins for the length of the film; everything inside is layered */
-  .js .film.hero{height:260vh}
-  .js .film__sticky{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--night)}
-  .js .film__poster,.js .film__poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;aspect-ratio:auto}
-  .js .film__sticky::after{content:"";position:absolute;inset:0;background:var(--film-scrim);pointer-events:none;z-index:1}
-  .js .hero-open{display:none}
-  .js .hero-copy{position:absolute;z-index:3;left:0;top:0;bottom:0;width:min(calc(var(--gx) - var(--g) + 640px),32.5vw);display:flex;flex-direction:column;justify-content:center;padding:var(--nav) 0 40px var(--gx);will-change:transform,opacity}
-  .js .fan{position:absolute;inset:0;z-index:4;pointer-events:none}
-  .js .fpage{position:absolute;left:0;top:0;width:480px;transform-origin:0 0;opacity:0;will-change:transform,opacity}
-  .js .endcap{position:absolute;z-index:5;left:0;top:0;bottom:0;width:calc(var(--gx) - var(--g) + min(430px,34vw));display:flex;flex-direction:column;justify-content:center;padding:var(--nav) 0 40px var(--gx);opacity:0;visibility:hidden}
-  /* the closing card sits over the open report's left page (white): it brings its own night panel */
-  .js .endcap::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:0;right:-48px;background:linear-gradient(90deg,rgba(11,23,18,.96) 0,rgba(11,23,18,.93) calc(100% - 64px),rgba(11,23,18,0) 100%)}
-  .js .endcap{padding-right:24px}
-  .js .playbtn{position:absolute;z-index:6;right:var(--g);bottom:28px}
-  .js .playbtn[hidden]{display:none}
-  @media (orientation:portrait) and (max-width:900px){
-    .film.hero{--film-scrim:linear-gradient(180deg,rgba(11,23,18,.6) 0,rgba(11,23,18,.2) 50%,rgba(11,23,18,0) 62%)}
-    .js .hero-copy{width:auto;right:0;bottom:auto;justify-content:flex-start;padding:calc(var(--nav) + 12px) var(--g) 0}
-    .js .endcap{width:auto;right:0;top:auto;justify-content:flex-end;padding:56px var(--g) calc(84px + env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(11,23,18,0) 0,rgba(11,23,18,.92) 44px,var(--night) 100%)}
-    .js .playbtn{right:auto;left:50%;transform:translateX(-50%);bottom:calc(20px + env(safe-area-inset-bottom))}
-    .js .endcap::before{display:none}
-  }
   @media (max-width:760px){
     .hero h1{font-size:clamp(26px,7.6vw,34px);margin:12px 0 14px}
     .hero .sub{font-size:17px;margin-bottom:8px}
@@ -169,14 +121,12 @@
     .hero .ctas{margin-top:22px;gap:14px}
     .hero-copy .tlink{font-size:15.5px}
     .hero .ctas .btn{width:100%;min-height:48px}
-    .endcap h2{font-size:22px;margin:10px 0}
-    .endcap p{font-size:15px}
   }
   @media (orientation:portrait) and (min-width:761px) and (max-width:900px){.hero h1{font-size:clamp(34px,5.6vw,48px)}.hero .sub{font-size:21px}.hero .terms-line{font-size:17px}}
-    @media (max-width:380px){.hero .sub{font-size:16px}.hero .terms-line{font-size:15px}.hero .ctas .btn{font-size:15px;padding:0 12px}.js .hero-copy .ctas{margin-top:20px}}
+    @media (max-width:380px){.hero .sub{font-size:16px}.hero .terms-line{font-size:15px}.hero .ctas .btn{font-size:15px;padding:0 12px}}
 
   /* ---------- report-style sections ---------- */
-  .sec{padding:120px 0}
+  .sec{padding:84px 0}
   .sec.stone{background:var(--stone)}
   .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;border-bottom:1px solid var(--rule);margin-bottom:40px}
   .sec-head .label{color:var(--forest);padding-bottom:12px;box-shadow:inset 0 -3px 0 var(--forest)}
@@ -311,14 +261,11 @@
   @media (max-width:980px){footer .cols{grid-template-columns:1fr 1fr}}
   @media (max-width:600px){footer .cols{grid-template-columns:1fr}}
 
-  /* phone bar: shows once the film is behind you */
-  .mbar{display:none}
   @media (max-width:760px){
-    .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(11,23,18,.96);border-top:1px solid var(--rule-dark);transition:transform .3s var(--ease)}
-    .mbar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:10px;font:600 15px var(--sans);text-decoration:none}
-    .mbar .b{background:var(--stone);color:var(--night)}
-    .mbar .c{border:1px solid rgba(235,232,226,.42);color:var(--on-dark)}
-    .js body:not(.past-film) .mbar{transform:translateY(110%)}
+
+
+
+
     body{padding-bottom:76px}
   }
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
@@ -333,8 +280,8 @@
   #services{background:radial-gradient(62% 45% at 12% 50%,rgba(18,96,58,0.3),transparent 70%),#0b1712}
   #contact{background:radial-gradient(70% 45% at 72% 50%,rgba(18,96,58,0.4),transparent 70%),#0b1712}
   footer{background:#0b1712;border-top:1px solid rgba(235,232,226,.12)}
-  .navbar.solid,html.nojs .navbar{background:rgba(8,18,13,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
-  .mbar{background:rgba(8,18,13,.8);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+  .navbar.solid{background:rgba(8,18,13,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+
   .three li{background:rgba(255,255,255,.06);border:1px solid rgba(235,232,226,.12)}
   .three li+li{border-left:1px solid rgba(235,232,226,.12)}
   .btn.forest{background:#ebe8e2;color:#0b1712}.btn.forest:hover{background:#fff}
@@ -345,6 +292,18 @@
   .cform select option{color:#0b1712}
   #assessment .terms{margin-top:40px}
   #services .offers{margin-top:40px}
+
+  /* hero: one still photo, words on the dark side of it */
+  .hero{position:relative;background:var(--night);color:var(--on-dark);min-height:min(100vh,860px);min-height:min(100svh,860px);display:flex;align-items:center;overflow:hidden}
+  .hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,23,18,.9) 0,rgba(11,23,18,.8) 32%,rgba(11,23,18,.35) 44%,rgba(11,23,18,0) 60%)}
+  .hero-copy{position:relative;z-index:1;width:min(540px,28.5vw);box-sizing:content-box;padding:calc(var(--nav) + 16px) 0 40px var(--gx,var(--g))}
+  .about .body b{color:var(--ink)}
+  footer{padding:40px 0 48px}
+  footer .base{margin-top:0;padding-top:0;border-top:0;line-height:1.9}
+  .sec h2.h{margin-top:0}
+  @media (max-width:1180px){.hero-copy{width:34vw}.hero picture img{object-position:0 50%}.hero .ctas .btn{padding-left:18px;padding-right:18px}}
+  @media (orientation:portrait) and (max-width:900px),(max-width:700px){.hero{align-items:flex-start;min-height:clamp(720px,100svh,900px)}.hero picture img{object-position:50% 100%}.hero::after{background:linear-gradient(180deg,rgba(11,23,18,.75) 0,rgba(11,23,18,.35) 55%,rgba(11,23,18,0) 68%)}.hero-copy{width:auto;box-sizing:border-box;padding:calc(var(--nav) + 12px) var(--g) 0}}
 </style>
 </head>
 <body>
@@ -361,83 +320,33 @@
 </header>
 
 <main id="main">
-<section class="film hero" id="top" data-film="assets/film/home/manifest.json" data-film-height="420" data-film-anchor-query="(orientation: portrait) and (min-width: 700px) and (max-width: 900px)" data-film-anchor-y="1" aria-labelledby="h1">
-  <div class="film__sticky">
-    <picture class="film__poster">
-      <source media="(orientation: portrait) and (max-width: 900px)" srcset="assets/film/home/phone/f0001.webp" width="720" height="1280">
-      <img src="assets/film/home/desktop/f0001.webp" width="1600" height="900" alt="A closed, bound report on a dark wooden desk. Its green cover has the autoants AI Consulting logo in the center, with AI Opportunity Assessment and Your Company Name below." fetchpriority="high">
-    </picture>
-    <canvas class="film__canvas" role="img" aria-label="A short film: the bound AI Opportunity Assessment report opens on a desk, and pages from a sample report lift out of it."></canvas>
-
-    <div class="hero-copy">
-      <p class="label">AI Consultant · New Orleans</p>
-      <h1 id="h1">Let's put AI to work in your business.</h1>
-      <p class="sub">I'm Lane Davis II. I find where AI fits, set it up with you, and run it each month. It starts with an interview and a bound report.</p>
-      <p class="terms-line">One flat price, the same for any size, credited toward your first month or your build.</p>
-      <div class="ctas"><a class="btn stone" href="#contact" data-interest="AI Opportunity Assessment">Book the assessment</a><a class="tlink" href="#contact" data-interest="Coffee or lunch">Questions first? Let&rsquo;s get coffee or lunch <span aria-hidden="true">&rarr;</span></a></div>
-    </div>
-
-    <picture class="hero-open">
-      <source media="(orientation: portrait) and (max-width: 900px)" srcset="assets/film/home/phone/f0001.webp" width="720" height="1280">
-      <img src="assets/film/home/desktop/f0001.webp" width="1600" height="900" alt="The spiral-bound AI Opportunity Assessment report, closed, on a desk." loading="lazy" decoding="async">
-    </picture>
-
-    <div class="fan" role="group" aria-label="Four pages from a sample report">
-      <figure class="fpage"><img src="assets/film/pages/sample-p35.webp" width="1200" height="927" loading="lazy" decoding="async" alt="Sample report page: Your options, three ways to start, one price each. Option details blurred. Marked SAMPLE."></figure>
-      <figure class="fpage"><img src="assets/film/pages/sample-p07.webp" width="1200" height="927" loading="lazy" decoding="async" alt="Sample report page: we contacted the business 4 ways; 1 answered live, replies took over 14 hours, and 1 got no reply. A bar chart of time to the first reply. Details blurred. Marked SAMPLE."></figure>
-      <figure class="fpage"><img src="assets/film/pages/sample-p10.webp" width="1200" height="927" loading="lazy" decoding="async" alt="Sample report page: where customers and AI assistants look for you, listed on 7 of 12. A grid of listing checks. Details blurred. Marked SAMPLE."></figure>
-      <figure class="fpage"><img src="assets/film/pages/sample-p16.webp" width="1200" height="927" loading="lazy" decoding="async" alt="Sample report page: jobs slip at 5 points between the first call and the review. A flow of the customer's path with the five weak points marked. Details blurred. Marked SAMPLE."></figure>
-    </div>
-
-    <div class="endcap">
-      <p class="label">Sample · made-up business</p>
-      <h2>A bound report, written about your business.</h2>
-      <p>Four pages from a sample made for a made-up business, details blurred. Yours shows what to fix first and what each fix is worth in your own numbers.</p>
-      <p><a class="tlink" href="assessment/">See what&rsquo;s in the report</a></p>
-    </div>
-
-    <button class="playbtn" type="button" aria-pressed="false" hidden><svg class="i-play" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg><svg class="i-pause" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5h3v11H3zM8 1.5h3v11H8z" fill="currentColor"/></svg><span>Play the film</span></button>
+<section class="hero" id="top" aria-labelledby="h1">
+  <picture>
+    <source media="(orientation: portrait) and (max-width: 900px)" srcset="assets/home/report-phone.webp" width="720" height="1280">
+    <img src="assets/home/report-desktop.webp" width="1600" height="900" alt="A bound AI Opportunity Assessment report on a dark wooden desk, with a green autoants cover." fetchpriority="high">
+  </picture>
+  <div class="hero-copy">
+    <p class="label">AI Consultant · New Orleans</p>
+    <h1 id="h1">Let's put AI to work in your business.</h1>
+    <p class="sub">I'm Lane Davis II. I find where AI fits, set it up with you, and run it each month. It starts with an interview and a bound report.</p>
+    <p class="terms-line">$500, credited toward your first month or your build.</p>
+    <div class="ctas"><a class="btn stone" href="#contact" data-interest="AI Opportunity Assessment">Book the assessment</a><a class="tlink" href="#contact" data-interest="Coffee or lunch">Questions first? Let&rsquo;s get coffee or lunch</a></div>
   </div>
 </section>
 
-
-
-
-
-
-
-
-
 <section class="sec" id="who" aria-labelledby="who-h"><div class="wrap">
-  <div class="sec-head"><span class="label">Who I am</span><span class="pg">Founder, autoants</span></div>
   <h2 class="h" id="who-h">You know your business. I know today's AI tools.</h2>
   <div class="about">
-    <figure><img src="assets/lane-davis.jpg" alt="Lane Davis II, founder of autoants" width="800" height="1000" loading="lazy" decoding="async"><figcaption><b>Lane Davis II</b> · Founder, autoants · New Orleans</figcaption></figure>
+    <figure><img src="assets/lane-davis.jpg" alt="Lane Davis II, founder of autoants" width="800" height="1000" loading="lazy" decoding="async"></figure>
     <div>
       <blockquote>I started autoants because I saw a big opportunity. AI capabilities have exploded in recent months, but most owners and their teams haven't had time to figure out what AI can now do for them. Bridging that gap is the work I set out to do.</blockquote>
-      <p class="by">Lane Davis II · Founder</p>
-      <ul class="facts"><li>Taking my first clients now</li><li>Based in New Orleans</li><li>Flat prices, in writing before any work starts</li></ul>
+      <p class="body"><b>Lane Davis II</b>, founder. Based in New Orleans and taking my first clients now.</p>
     </div>
   </div>
 </div></section>
 
-<section class="sec" id="assessment" aria-labelledby="assess-h"><div class="wrap">
-  <div class="sec-head"><span class="label">Where every client starts</span><span class="pg">AI Opportunity Assessment</span></div>
-  <h2 class="h" id="assess-h">One interview. A bound report on where AI belongs in your business.</h2>
-  <p class="intro">You walk me through how the business runs. I check how you look to customers, then write up what to fix first and what each fix is worth in your own numbers.</p>
-  <ol class="areas tensteps">
-    <li><span class="n">Steps 1–3</span><h3>Before we meet</h3><p>A free first talk if you want one. Then you book and fill out a short form.</p></li>
-    <li><span class="n">Steps 4–6</span><h3>The assessment</h3><p>A one-on-one interview, in person or over Zoom. I write the report and confirm your numbers with you, then walk you through your bound copy.</p></li>
-    <li><span class="n">Steps 7–9</span><h3>After the report</h3><p>If you want help, I set it up and run it every month. Either way, I run the same checks again at 90 days.</p></li>
-  </ol>
-  <p class="note"><a class="tlink" href="assessment/#steps">See all nine steps</a></p>
-  </div></section>
-
-
 <section class="sec" id="problems" aria-labelledby="what-h"><div class="wrap">
-  <div class="sec-head"><span class="label">What the assessment looks for</span><span class="pg">Four problems</span></div>
   <h2 class="h" id="what-h">Four problems I look for first.</h2>
-  <p class="intro">The report shows which of these you have, and what fixing each one is worth.</p>
   <ol class="areas">
     <li><span class="n">01</span><h3>Calls missed or handled badly</h3><p>Calls ring out after hours, and the ones that get answered skip steps. An AI front desk picks up, and every call can be checked against your script.</p></li>
     <li><span class="n">02</span><h3>The know-how is in your head</h3><p>New hires ask the same questions for a month. Your way of doing things, written down once and easy to search.</p></li>
@@ -447,27 +356,17 @@
   <p class="note">It also checks how you show up on Google and in AI answers like ChatGPT.</p>
 </div></section>
 
-<section class="sec" id="services" aria-labelledby="after-h"><div class="wrap">
-  <div class="sec-head"><span class="label">After the report</span><span class="pg">Monthly prices, in writing</span></div>
-  <h2 class="h" id="after-h">If you want help, I set it up and keep it running.</h2>
-  <p class="intro">I run it and we meet every month about what to do next. Nothing goes live until you say yes.</p>
-  <div class="offers">
-    <div class="offer"><span class="n">01</span><div><h3>Get Found: Google and AI search</h3><p>Show up when people search Google or ask ChatGPT who to call. A website rebuild is included if you need one.</p></div>
-      <p class="cost">from <b>$750</b>a month</p></div>
-    <div class="offer"><span class="n">02</span><div><h3>AI Front Desk</h3><p>Your phone rings first. If nobody picks up, an AI answers, says it&rsquo;s an AI, and texts you the details.</p></div>
-      <p class="cost">from <b>$500</b>a month</p></div>
-    <div class="offer"><span class="n">03</span><div><h3>Social Media</h3><p>Regular posts and short videos made from your own job photos. You approve them first.</p></div>
-      <p class="cost">from <b>$750</b>a month</p></div>
-    <div class="offer"><span class="n">04</span><div><h3>AI Back Office</h3><p>Supplier bills read and price increases flagged, or your email sorted and replies drafted. Your office approves.</p></div>
-      <p class="cost">from <b>$750</b>a month</p></div>
-    <div class="offer"><span class="n">05</span><div><h3>Custom builds</h3><p>A tool made just for your company, like quoting, scheduling or reports.</p></div>
-      <p class="cost"><b>Quoted</b>build price in writing, plus a monthly fee</p></div>
-    <div class="pair"><span>Starting prices for companies under 20 people. With 20 or more, or if you&rsquo;re a general contractor, you get one monthly price in writing after the assessment.</span><a class="tlink" href="prices/">All prices</a></div>
-  </div>
+<section class="sec" id="assessment" aria-labelledby="assess-h"><div class="wrap">
+  <h2 class="h" id="assess-h">It starts with one interview and a bound report.</h2>
+  <ol class="areas tensteps">
+    <li><h3>We talk</h3><p>A one-on-one interview, in person or over Zoom. You walk me through how the business runs.</p></li>
+    <li><h3>You get the report</h3><p>What to fix first and what each fix is worth in your own numbers. If nothing is worth doing, it says so.</p></li>
+    <li id="services"><h3>I run it, if you want help</h3><p>Get Found, Social Media, AI Front Desk or AI Back Office, from $500 a month, or something built just for you. <a class="tlink" href="prices/">See prices</a></p></li>
+  </ol>
+  <p class="note"><a class="tlink" href="assessment/">How the assessment works</a></p>
 </div></section>
 
 <section class="sec dark" id="contact" aria-labelledby="contact-h"><div class="wrap">
-  <div class="sec-head"><span class="label">Get started</span><span class="pg">(504) 499-1194</span></div>
   <div class="contact">
     <div>
       <h2 class="h" id="contact-h">Let's get coffee or lunch.</h2>
@@ -495,144 +394,10 @@
   <div class="base"><span>autoants · AI consulting &amp; implementation · New Orleans<br><a href="tel:+15044991194">(504) 499-1194</a> · <a href="mailto:hello@autoants.com">hello@autoants.com</a></span><span><a href="faq/">Questions</a> · <a href="plain-terms/">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="pages/">All pages</a></span></div>
 </div></footer>
 
-<div class="mbar"><a class="b" href="#contact" data-interest="AI Opportunity Assessment">Book the assessment</a></div>
-
-<script src="assets/film/film.js" defer></script>
 <script>
-// ---- hero: the report opens, then sample pages fan out of it, all on one scroll track ----
-// The film-sites engine (assets/film/film.js, unmodified) draws the frames. This script only remaps the engine's
-// progress so the clip plays over the first part of the track, then lays the four page images over the canvas.
+// the nav turns solid once you scroll
 (function(){
-  var root = document.documentElement, film = document.querySelector('.film.hero');
-  if (!film || !root.classList.contains('js')) return;
-  var sticky = film.querySelector('.film__sticky'), copy = film.querySelector('.hero-copy'), end = film.querySelector('.endcap'),
-      pages = [].slice.call(film.querySelectorAll('.fpage')), play = film.querySelector('.playbtn'), nav = document.getElementById('nav');
-  // beats, as shares of the track: copy fades, the clip plays, the pages fan out, the closing card shows, then the page scrolls on
-  var COPY = [.03, .13], CLIP = [.05, .42], FAN = [.40, .84], END = [.78, .88], A = 927 / 1200, ROT = [-2.4, -.8, .8, 2.4];
-  var clamp = function(v, a, b){ return v < a ? a : v > b ? b : v; };
-  var seg = function(p, r){ return clamp((p - r[0]) / (r[1] - r[0]), 0, 1); };
-  var ease = function(t){ return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; };
-  var F = null, ready = false, P = 0, Pd = 0, raf = 0, L = null, book = {};
-  var BOOK_DEFAULT = { desktop: { x0: .38, y0: .20, x1: .95, y1: .82 }, phone: { x0: .40, y0: .71, x1: .89, y1: .87 } };
-
-  // if the film can't start (no manifest, an old browser), fall back to the static layout
-  var fail = setTimeout(function(){ if (!ready){ film.setAttribute('data-film-off', ''); root.classList.remove('js'); root.classList.add('static'); } }, 8000);
-
-  function track(){ var r = film.getBoundingClientRect(), len = Math.max(1, film.offsetHeight - sticky.offsetHeight); return { top: r.top + scrollY, len: len, p: clamp(-r.top / len, 0, 1), r: r }; }
-
-  // where the open page sits: find the bright page in the clip's last frame, so a new clip needs no code change
-  function findPage(set){
-    if (book[set]) return;
-    book[set] = BOOK_DEFAULT[set] || BOOK_DEFAULT.desktop;
-    var im = new Image(); im.src = F.url(F.count - 1, set);
-    im.decode().then(function(){
-      var w = 160, h = Math.round(160 * im.naturalHeight / im.naturalWidth), c = document.createElement('canvas'); c.width = w; c.height = h;
-      var x = c.getContext('2d'); x.drawImage(im, 0, 0, w, h);
-      var d = x.getImageData(0, 0, w, h).data, lit = new Uint8Array(w * h), cols = new Array(w).fill(0), rows = new Array(h).fill(0), i, px, py;
-      for (py = 0; py < h; py++) for (px = 0; px < w; px++){ i = (py * w + px) * 4; if (Math.min(d[i], d[i + 1], d[i + 2]) > 185){ lit[py * w + px] = 1; cols[px]++; } }
-      // an open coil-bound report shows two white pages split by the dark coil: take the widest bright run of columns
-      var top = Math.max.apply(null, cols), n = Math.max(3, top * .5), runs = [], a0 = -1;
-      for (px = 0; px <= w; px++){ var on = px < w && cols[px] >= n; if (on && a0 < 0) a0 = px; if (!on && a0 >= 0){ runs.push([a0, px - 1]); a0 = -1; } }
-      runs.sort(function(p, q){ return (q[1] - q[0]) - (p[1] - p[0]); });
-      var cx = runs[0] || null;
-      if (cx) for (py = 0; py < h; py++) for (px = cx[0]; px <= cx[1]; px++) rows[py] += lit[py * w + px];
-      var cut = function(a, m){ var lo = a.findIndex(function(v){ return v >= m; }), hi = a.length - 1 - a.slice().reverse().findIndex(function(v){ return v >= m; }); return lo < 0 ? null : [lo, hi]; };
-      var cy = cx && cut(rows, Math.max(3, (cx[1] - cx[0]) * .5));
-      if (cx && cy && (cx[1] - cx[0]) > w * .15 && (cy[1] - cy[0]) > h * .1) {
-        book[set] = { x0: cx[0] / w, x1: (cx[1] + 1) / w, y0: cy[0] / h, y1: (cy[1] + 1) / h };
-        layout(); draw(true);
-      }
-    }).catch(function(){});
-  }
-
-  function layout(){
-    if (!F) return;
-    var W = sticky.clientWidth, H = sticky.clientHeight, set = F.set || 'desktop', s0 = F.m.sets[set], b = book[set] || BOOK_DEFAULT.desktop;
-    findPage(set);
-    // the frame is cover-fit to the band: map the open page from frame space to the screen
-    var s = Math.max(W / s0.w, H / s0.h), ox = (W - s0.w * s) / 2, oy = (H - s0.h * s) * F.ay();
-    var R = { x: ox + b.x0 * s0.w * s, y: oy + b.y0 * s0.h * s, w: (b.x1 - b.x0) * s0.w * s, h: (b.y1 - b.y0) * s0.h * s };
-    var ws = Math.min(R.w, R.h / A) * .9, sx = R.x + (R.w - ws) / 2, sy = R.y + (R.h - ws * A) / 2;
-    // where the pages land: a cascade, each page's headline band left showing above the next
-    var wide = !matchMedia('(orientation: portrait) and (max-width: 900px)').matches, sr = sticky.getBoundingClientRect(), er = end.getBoundingClientRect();
-    var navH = W <= 760 ? 60 : 64, g = W <= 760 ? 20 : W < 1280 ? 40 : 64, box;
-    if (wide) box = { x0: er.right - sr.left + 40, x1: W - g, y0: navH + 28, y1: H - 88 };
-    else box = { x0: g, x1: W - g, y0: navH + 16, y1: Math.max(navH + 200, er.top - sr.top + 40) };
-    var bw = box.x1 - box.x0, bh = box.y1 - box.y0, DY = .15;
-    var w = Math.min(bh / (A + 3 * DY), wide ? bw / 1.66 : bw / 1.12, 760);
-    var dx = Math.min((bw - w) / 3, .36 * w), dy = DY * w, gw = w + 3 * dx, gh = w * A + 3 * dy;
-    var gx = box.x0 + (bw - gw) / 2, gy = box.y0 + (bh - gh) / 2;
-    L = { w: w, ws: ws, start: { x: sx, y: sy }, end: pages.map(function(_, i){ return { x: gx + i * dx, y: gy + i * dy }; }) };
-    pages.forEach(function(el){ el.style.width = w + 'px'; });
-  }
-
-  function draw(force){
-    var t = track(), p = t.p;
-    Pd = force ? p : Pd + (p - Pd) * .22; if (Math.abs(p - Pd) < .0005) Pd = p;
-    var c = ease(seg(Pd, COPY)), e = ease(seg(Pd, END)), f = seg(Pd, FAN);
-    copy.style.opacity = (1 - c).toFixed(3);
-    copy.style.transform = 'translate3d(0,' + (-28 * c).toFixed(1) + 'px,0)';
-    copy.style.visibility = c > .995 ? 'hidden' : '';
-    end.style.opacity = e.toFixed(3);
-    end.style.transform = 'translate3d(0,' + (16 * (1 - e)).toFixed(1) + 'px,0)';
-    end.style.visibility = e < .005 ? 'hidden' : 'visible';
-    if (L) pages.forEach(function(el, i){
-      var k = ease(clamp((f - i * .16) / .52, 0, 1)), sc = L.ws / L.w + (1 - L.ws / L.w) * k;
-      var x = L.start.x + (L.end[i].x - L.start.x) * k, y = L.start.y + (L.end[i].y - L.start.y) * k;
-      el.style.opacity = k <= 0 ? 0 : Math.min(1, k * 6).toFixed(3);
-      el.style.transform = 'translate3d(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px,0) rotate(' + (ROT[i] * k).toFixed(2) + 'deg) scale(' + sc.toFixed(4) + ')';
-    });
-    chrome(t);
-    if (Pd !== p) req();
-  }
-  function req(){ if (!raf) raf = requestAnimationFrame(function(){ raf = 0; draw(); }); }
-
-  function chrome(t){
-    var r = t.r || film.getBoundingClientRect();
-    nav.classList.toggle('compact', scrollY > 40);
-    nav.classList.toggle('solid', r.bottom < 70);
-    document.body.classList.toggle('past-film', r.bottom < innerHeight * .5);
-  }
-
-  // play: scroll the whole track (copy, clip, pages, closing card) in about 11 seconds, waiting for frames rather than skipping them
-  var playing = false, pr = 0, DUR = 11000;
-  function setPlay(on, label){ playing = on; play.setAttribute('aria-pressed', on ? 'true' : 'false'); play.querySelector('span').textContent = label; }
-  function stop(done){ if (!playing && !done) return; cancelAnimationFrame(pr); ['wheel','touchstart','keydown','pointerdown'].forEach(function(n){ removeEventListener(n, onUser, true); }); setPlay(false, done ? 'Watch again' : 'Play the film'); }
-  function onUser(e){ if (e.target === play || play.contains(e.target)) return; stop(); }
-  function start(){
-    var t = track(), p = t.p >= .995 || t.r.top > 2 ? 0 : t.p, last = performance.now();
-    if (p === 0) scrollTo({ top: t.top, behavior: 'instant' });
-    setPlay(true, 'Pause');
-    ['wheel','touchstart','keydown','pointerdown'].forEach(function(n){ addEventListener(n, onUser, { passive: true, capture: true }); });
-    var step = function(now){
-      if (!playing) return;
-      var dt = Math.min(now - last, 100); last = now;
-      var fp = seg(p, CLIP), need = Math.min(F.count - 1, Math.ceil(fp * (F.count - 1)) + 1);
-      if (!(p > CLIP[0] && p < CLIP[1]) || F.state[need] >= 2) p = Math.min(1, p + dt / DUR);
-      scrollTo({ top: t.top + p * t.len, behavior: 'instant' });
-      if (p >= 1) return stop(true);
-      pr = requestAnimationFrame(step);
-    };
-    pr = requestAnimationFrame(step);
-  }
-
-  film.addEventListener('film:ready', function(ev){
-    if (film.hasAttribute('data-film-off')) return;   // too late: the static layout is showing, keep it
-    ready = true; clearTimeout(fail); F = ev.detail.film;
-    // the engine maps its own progress to frames; give it the clip's share of the track instead of the whole of it
-    var g0 = F.geom;
-    F.geom = function(){ var g = g0.call(this); return { top: g.top, len: g.len, p: seg(g.p, CLIP), y: g.y }; };
-    layout(); draw(true); F.request(true);
-    play.hidden = false; play.addEventListener('click', function(){ playing ? stop() : start(); });
-  });
-  addEventListener('scroll', req, { passive: true });
-  addEventListener('resize', function(){ layout(); draw(true); }, { passive: true });
-  chrome({});
-})();
-// static layout (no JS film): the nav still turns solid once the dark band is behind you
-(function(){
-  var root = document.documentElement; if (root.classList.contains('js')) return;
-  var nav = document.getElementById('nav'), f = function(){ nav.classList.toggle('compact', scrollY > 40); nav.classList.toggle('solid', scrollY > 40); document.body.classList.add('past-film'); };
+    var nav = document.getElementById('nav'), f = function(){ nav.classList.toggle('compact', scrollY > 40); nav.classList.toggle('solid', scrollY > 40); };
   f(); addEventListener('scroll', f, { passive: true });
 })();
 // ---- menu: close after a tap ----
