@@ -4,19 +4,9 @@ Who you'd be working with
 
 # Lane Davis II
 
-Lane Davis II is an AI consultant in New Orleans and the founder of autoants (AutoAnts LLC). He finds where AI fits in a business, from an owner-run shop to a larger operation, then sets it up and runs it, across greater New Orleans and the Baton Rouge area. For growing companies, he also offers to be their [fractional AI officer](https://autoants.com/fractional-ai-officer/): the person responsible for AI, part time, as an outside contractor. [AI consulting in New Orleans](https://autoants.com/ai-consultant-new-orleans/) · [How I use AI](https://autoants.com/how-i-use-ai/)
+AI consultant in New Orleans and the founder of autoants.
 
 Lane Davis II · Founder · New Orleans
-
-- **Education**: Metairie Park Country Day School
-- **Education**: University of Alabama, B.S. in Biology
-- **Education**: Loyola University New Orleans College of Law, J.D.
-- **Licenses**: Attorney at Law, Louisiana
-- **Licenses**: Registered Patent Attorney, U.S. Patent and Trademark Office
-- **Licenses**: Real Estate Salesperson, Louisiana
-- **Licenses**: Notary Public, Louisiana
-
-autoants is an AI consulting and implementation company, not a law firm, and doesn't give legal advice.
 
 Thanks for stopping by.
 
@@ -37,6 +27,21 @@ Talk soon,
 Lane
 
 Lane Davis II · Founder, autoants
+
+- **Education**: Metairie Park Country Day School
+- **Education**: University of Alabama, B.S. in Biology
+- **Education**: Loyola University New Orleans College of Law, J.D.
+
+- **Licenses**: Attorney at Law, Louisiana
+- **Licenses**: Registered Patent Attorney, U.S. Patent and Trademark Office
+- **Licenses**: Real Estate Salesperson, Louisiana
+- **Licenses**: Notary Public, Louisiana
+
+autoants is an AI consulting and implementation company, not a law firm, and doesn't give legal advice.
+
+## In short
+
+Lane Davis II is an AI consultant in New Orleans and the founder of autoants (AutoAnts LLC). He finds where AI fits in a business, from an owner-run shop to a larger operation, then sets it up and runs it, across greater New Orleans and the Baton Rouge area. For growing companies, he also offers to be their [fractional AI officer](https://autoants.com/fractional-ai-officer/): the person responsible for AI, part time, as an outside contractor. [AI consulting in New Orleans](https://autoants.com/ai-consultant-new-orleans/) · [How I use AI](https://autoants.com/how-i-use-ai/)
 
 ## Reach me
 

@@ -164,3 +164,12 @@ main.about.bio > *{grid-column:auto}
 .letter .signoff{margin:28px 0 4px}
 .letter .sig{font:400 italic 44px/1 var(--serif);color:var(--forest);margin:0 0 6px}
 .letter .sigline{font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0}
+
+/* About page, letter first (2026-12-22): name and photo, the letter, then education and licenses */
+.lf .creds{display:grid;gap:20px;margin:0 0 14px}
+.lf .creds .bg{grid-template-columns:1fr;gap:4px;margin:0;align-content:start}
+.lf .creds .bg dt,.lf .creds .bg dd{grid-column:1}
+.lf .creds .bg dd{font-size:15px;line-height:1.45}
+.lf .bio-main h2{margin-top:36px}
+@media (min-width:640px){.lf .creds{grid-template-columns:1fr 1fr;gap:32px}}
+@media (max-width:899px){.lf .bio-side .portrait{margin:16px 0 14px}.lf .bio-side .photo{width:min(100%,240px);height:auto}}
