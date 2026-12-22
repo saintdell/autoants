@@ -44,26 +44,23 @@ For a growing company, I can also be your [fractional AI officer](https://autoan
 
 [More about Lane](https://autoants.com/about-lane/)
 
-Step 1 · Where every client starts AI Opportunity Assessment
+Where every client starts AI Opportunity Assessment
 
 ## One interview. A bound report on where AI belongs in your business.
 
 You walk me through how the business runs. I check how you look to customers, then write up what to fix first and what each fix is worth in your own numbers.
 
-1. 01
-   ### A one-on-one interview
-   In person or over Zoom: how calls come in, how jobs get booked and paid, and where your own hours go.
-2. 02
-   ### Our own checks first
-   I contact your business the way a customer would and ask AI assistants who to call in your area. Every result is dated.
-3. 03
-   ### A plan in your numbers
-   What to fix first, what each fix is worth in hours and dollars, and where AI isn't the answer.
-4. 04
-   ### A bound copy and a walkthrough
-   A printed report, a PDF, a 30-minute call to walk through it, and a 90-day re-check.
+1. Steps 1–4
+   ### Before we meet
+   A free first talk if you want one. You book, fill out a short form, and I check how your business looks to a customer.
+2. Steps 5–7
+   ### The assessment
+   A one-on-one interview, in person or over Zoom. I write the report and confirm your numbers with you, then walk you through your bound copy.
+3. Steps 8–10
+   ### After the report
+   If you want help, I set it up and run it every month. Either way, I run the same checks again at 90 days.
 
-[Everything in the report](https://autoants.com/assessment/)
+[See all ten steps](https://autoants.com/assessment/#steps) · [Everything in the report](https://autoants.com/assessment/)
 
 Flat price Same for any size · in writing
 
@@ -92,7 +89,7 @@ The report shows which of these you have, and what fixing each one is worth.
 
 It also checks how you show up on Google and in AI answers like ChatGPT.
 
-Steps 2 and 3 · After the report Monthly prices, in writing
+After the report Monthly prices, in writing
 
 ## If you want help, I set it up and keep it running.
 

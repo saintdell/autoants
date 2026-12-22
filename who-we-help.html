@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
-  :root{--bg:#0b1712;--surface:rgba(255,255,255,.05);--ink:#f3f1ec;--muted:rgba(235,232,226,.74);--faint:rgba(235,232,226,.62);--mint:#ebe8e2;--mint-ink:#0b1712;--ok:#ebe8e2;
+  :root{--bg:#0b1712;--surface:rgba(255,255,255,.05);--ink:#f3f1ec;--muted:rgba(235,232,226,.88);--faint:rgba(235,232,226,.8);--mint:#ebe8e2;--mint-ink:#0b1712;--ok:#ebe8e2;
         --line:rgba(235,232,226,.14);--disp:"Onest",system-ui,sans-serif;--body:"Onest",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.6;-webkit-font-smoothing:antialiased}
@@ -24,10 +24,10 @@
   .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
   nav{display:flex;align-items:center;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
   nav .sp{margin-left:auto}
-  nav a.ghost{color:var(--muted);text-decoration:none;font-weight:600;font-size:14px}
+  nav a.ghost{color:var(--muted);text-decoration:none;font-weight:600;font-size:15px}
   nav a.btn,.cta{background:var(--mint);color:var(--mint-ink);font-weight:700;padding:10px 16px;border-radius:9px;text-decoration:none;font-family:var(--disp)}
   a:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
-  .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mint)}
+  .eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--mint)}
   header{padding:56px 0 36px;border-bottom:1px solid var(--line)}
   h1{font-family:var(--disp);font-weight:800;font-size:clamp(32px,5vw,52px);line-height:1.05;margin:12px 0 14px;text-wrap:balance;max-width:20ch}
   h1 em{color:var(--mint);font-style:normal}
@@ -38,7 +38,7 @@
   .grps{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
   .grp{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px}
   .grp h3{font-family:var(--disp);font-weight:800;font-size:19px;margin:0 0 4px}
-  .grp p{margin:0 0 12px;color:var(--muted);font-size:14px;line-height:1.45}
+  .grp p{margin:0 0 12px;color:var(--muted);font-size:15px;line-height:1.45}
   .chips{display:flex;flex-wrap:wrap;gap:6px}
   .chips span{font-size:13px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.05)}
   .sells{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
@@ -55,7 +55,7 @@
   .nl-form select:invalid{color:var(--faint)} .nl-form option{color:var(--ink);background:var(--bg)}
   .nl-form input:focus,.nl-form select:focus{outline:2px solid var(--mint);outline-offset:1px;border-color:transparent}
   .nl-form button{border:0;cursor:pointer;font-size:15px}
-  .nl-form .nl-consent{flex-basis:100%;margin:0;font-size:13px;color:var(--faint)}
+  .nl-form .nl-consent{flex-basis:100%;margin:0;font-size:15px;color:var(--faint)}
   .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
   @media (max-width:720px){.nl{grid-template-columns:1fr}}
   .assess-note{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--mint);border-radius:12px;padding:16px 18px;color:var(--muted);max-width:760px}
@@ -63,19 +63,19 @@
   .later-grp{border-style:dashed;background:transparent}
   .later-grp h3::after{content:"coming later";margin-left:10px;font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--faint);vertical-align:3px}
   .later-grp .chips span{background:transparent;color:var(--muted)}
-  .setup .sub{margin:0 0 8px;font-size:13px}
-  .setup ul{margin:0 0 6px;padding-left:18px;font-size:14px;line-height:1.5;color:var(--muted)}
+  .setup .sub{margin:0 0 8px;font-size:15px}
+  .setup ul{margin:0 0 6px;padding-left:18px;font-size:15px;line-height:1.5;color:var(--muted)}
   .setup li{margin:0 0 6px}
   .setup li b{color:var(--ink)}
-  .setup .more{margin:8px 0 0;font-size:13px}
+  .setup .more{margin:8px 0 0;font-size:15px}
   .setup .more a{color:var(--amber);font-weight:600}
-  #bigger .more{margin:0;font-size:14px} #bigger .more a{color:var(--mint);font-weight:600}
+  #bigger .more{margin:0;font-size:15px} #bigger .more a{color:var(--mint);font-weight:600}
   .crews{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
   .crew{display:flex;gap:12px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px}
   .crew .ic{flex:0 0 40px;width:40px;height:40px;border-radius:10px;background:rgba(255,255,255,.05);display:grid;place-items:center}
   .crew .ic svg{width:28px;height:28px}
   .crew b{font-family:var(--disp);font-size:16px}
-  .crew p{margin:2px 0 0;color:var(--muted);font-size:14px;line-height:1.45}
+  .crew p{margin:2px 0 0;color:var(--muted);font-size:15px;line-height:1.45}
   .sector{display:grid;grid-template-columns:150px 1fr;gap:26px;padding:28px 0;border-top:1px solid var(--line)}
   .sector:first-child{border-top:0}
   .sector .art{display:flex;justify-content:center;align-items:flex-start}
@@ -86,7 +86,7 @@
   .jobs li{padding-left:22px;position:relative;color:var(--muted)}
   .jobs li::before{content:"→";position:absolute;left:0;color:var(--mint)}
   .jobs b{color:var(--ink);font-weight:600}
-  .soon{margin:14px 0 0;font-size:14px;color:var(--muted);border-left:3px solid var(--mint);padding-left:12px;max-width:62ch}
+  .soon{margin:14px 0 0;font-size:15px;color:var(--muted);border-left:3px solid var(--mint);padding-left:12px;max-width:62ch}
   .later .moment{color:var(--muted)}
   .two{display:grid;grid-template-columns:1.3fr 1fr;gap:28px}
   ol.steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:14px}
@@ -100,9 +100,9 @@
   .never li{margin:6px 0}
   .price{display:flex;flex-wrap:wrap;gap:10px 28px;color:var(--muted);margin:18px 0 22px}
   .price b{color:var(--ink)}
-  footer{padding:28px 0 48px;color:var(--faint);font-size:14px}
+  footer{padding:28px 0 48px;color:var(--faint);font-size:15px}
   .printonly{display:none}
-  @media (max-width:520px){nav a.ghost{display:none}nav a.btn{padding:8px 12px;font-size:14px;white-space:nowrap}nav a img{height:22px!important}}
+  @media (max-width:520px){nav a.ghost{display:none}nav a.btn{padding:8px 9px;font-size:14px;white-space:nowrap}nav a img{height:20px!important}nav{gap:8px!important}}
   @media (max-width:720px){.sector{grid-template-columns:1fr;gap:10px}.sector .art{justify-content:flex-start}.sector .art svg{width:84px}.two{grid-template-columns:1fr}}
   @media print{
     :root{--bg:#fff;--surface:#f6f4ef;--ink:#0f2a1d;--muted:#3d4a42;--faint:#66736c;--mint:#0f5132;--mint-ink:#fff;--line:#d6d1c6}
@@ -146,7 +146,7 @@
     <div class="eyebrow">Who we help</div>
     <h1>Businesses of <em>every kind and size.</em></h1>
     <p class="sub">autoants is for businesses of every kind and size in greater New Orleans and Baton Rouge: owner-run shops, offices of 5 to 50, multi-location operations, business buyers, and city and parish departments. Trades and home services have a deep set of pages of their own. Here is who we help, and how.</p>
-    <p class="printonly" style="font-size:14px;margin:12px 0 0"><b>Get in touch:</b> autoants.com · hello@autoants.com · (504) 499-1194</p>
+    <p class="printonly" style="font-size:15px;margin:12px 0 0"><b>Get in touch:</b> autoants.com · hello@autoants.com · (504) 499-1194</p>
   </header>
   <section id="usual-setup">
     <h2>The usual setup, by business</h2>

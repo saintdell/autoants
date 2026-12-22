@@ -27,8 +27,8 @@ import os, re, sys
 BG = "#0b1712"
 INK = "#f3f1ec"
 STONE = "#ebe8e2"
-MUTED = "rgba(235,232,226,.74)"
-FAINT = "rgba(235,232,226,.62)"
+MUTED = "rgba(235,232,226,.88)"
+FAINT = "rgba(235,232,226,.8)"
 LINE = "rgba(235,232,226,.14)"
 LINE2 = "rgba(235,232,226,.22)"
 SURF = "rgba(255,255,255,.05)"
@@ -847,7 +847,7 @@ MINT_LITERALS = [(re.compile(r"#3ddcae\b|#3ddc97\b", re.I), STONE), (re.compile(
 
 def convert_html(html, path=""):
     if MARK in html:
-        return html
+        return readable_html(html)
     linked = linked_original_vars(html, path or os.path.join(SITE, "x.html"))
     styles = re.findall(r"<style[^>]*>(.*?)</style>", html, re.S)
     set_usage("".join(styles) + " ".join(re.findall(r'\sstyle="([^"]*)"', html)) + linked.pop("__css__", ""))
@@ -914,7 +914,68 @@ def convert_html(html, path=""):
         html = html.replace("</head>", block + "</head>", 1)
     else:
         html = block + html
-    return html
+    return readable_html(html)
+
+
+# ------------------------------------------------------------------ readable small text (Lane, 2026-12-22)
+# Greys are lighter and nothing is tiny: body text is never under 15px; capital-letter labels, badges and the made-up
+# app screens in the demos are never under 13px. Raising a size to a floor twice changes nothing, so this is safe to rerun.
+
+GREY_UP = [(re.compile(r"rgba\(235,\s*232,\s*226,\s*0?\.7[0-9]?\)"), MUTED), (re.compile(r"rgba\(235,\s*232,\s*226,\s*0?\.6[0-9]?\)"), FAINT)]
+TEXT_DECL = re.compile(r"((?:^|[;{\s])(?:color|--(?:muted|faint|sub|dim|secondary|hero-muted|meta|grey|gray|on-dark-2)[\w-]*)\s*:\s*)([^;}]+)")
+FONT_PX = re.compile(r"((?:^|[;{\s])font(?:-size)?\s*:\s*[^;}(]*?)(?<![\d.])(\d+(?:\.\d+)?)px")
+LABELISH = re.compile(r"text-transform\s*:\s*uppercase|mono|letter-spacing\s*:\s*0?\.(?:0[6-9]|[1-9])")
+DRAWN = re.compile(r"\bsvg\b|\btext\b|tspan|::?(before|after|marker)")
+FORM_LABEL = re.compile(r"(?<![.\w#-])label\b")   # a form's <label> is text to read, not a badge
+COMPACT = re.compile(r"phone|screen|bubble|device|mock|browser|frame|\bnav\b.*btn|\.bl\b|\.top\b.*ghost")   # tight spots: 13px floor
+
+
+def readable_decls(sel, body, floor=15):
+    def grey(m):
+        v = m.group(2)
+        for pat, rep in GREY_UP:
+            v = pat.sub(rep, v)
+        return m.group(1) + v
+    body = TEXT_DECL.sub(grey, body)
+    if DRAWN.search(sel) or re.search(r"(^|[;\s])fill\s*:", body):
+        return body
+    lo = 13 if (LABELISH.search(body) or BADGE.search(FORM_LABEL.sub(" ", sel)) or COMPACT.search(sel)) else floor
+    return FONT_PX.sub(lambda m: m.group(1) + (f"{lo}px" if 0 < float(m.group(2)) < lo else m.group(2) + "px"), body)
+
+
+def readable_css(css, floor=15):
+    """Innermost rules only; @media print and comments stay as they are."""
+    parts = re.split(r"(/\*.*?\*/)", css, flags=re.S)
+    if len(parts) > 1:
+        keep = {}
+        for i in range(1, len(parts), 2):
+            keep[f"\x00{i}\x00"] = parts[i]
+            parts[i] = f"\x00{i}\x00"
+        out = readable_css("".join(parts), floor)
+        for k, v in keep.items():
+            out = out.replace(k, v)
+        return out
+    out, i = [], 0
+    for m in re.finditer(r"@media[^{]*\bprint\b[^{]*\{", css):
+        if m.start() < i:
+            continue
+        d, j = 1, m.end()
+        while j < len(css) and d:
+            d += {"{": 1, "}": -1}.get(css[j], 0)
+            j += 1
+        out += [("css", css[i:m.start()]), ("keep", css[m.start():j])]
+        i = j
+    out.append(("css", css[i:]))
+    rule = re.compile(r"([^{}]*)\{([^{}]*)\}")
+    return "".join(t if k == "keep" else rule.sub(lambda m: m.group(1) + "{" + readable_decls(m.group(1), m.group(2), floor) + "}", t) for k, t in out)
+
+
+def readable_html(html, floor=15):
+    bits = re.split(r"(<svg\b.*?</svg>|<script\b.*?</script>)", html, flags=re.S)
+    for i in range(0, len(bits), 2):
+        b = re.sub(r"(<style[^>]*>)(.*?)(</style>)", lambda m: m.group(1) + readable_css(m.group(2), floor) + m.group(3), bits[i], flags=re.S)
+        bits[i] = re.sub(r'(\sstyle=")([^"]*)"', lambda m: m.group(1) + readable_decls("", m.group(2), floor) + '"', b)
+    return "".join(bits)
 
 
 def is_light(s):

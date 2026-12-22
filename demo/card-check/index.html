@@ -14,13 +14,13 @@
 <style>
 :root{
   --forest:#ebe8e2; --mint:#ebe8e2; --stone:#ebe8e2; --ink:#f3f1ec; --night:#0b1712;
-  --ground:#0b1712; --card:rgba(255,255,255,.05); --line:rgba(235,232,226,.14); --muted:rgba(235,232,226,.74); --soft:rgba(255,255,255,.07); --warn:#bd9a75; --warn-bg:#2e2410;
+  --ground:#0b1712; --card:rgba(255,255,255,.05); --line:rgba(235,232,226,.14); --muted:rgba(235,232,226,.88); --soft:rgba(255,255,255,.07); --warn:#bd9a75; --warn-bg:#2e2410;
   --accent:var(--forest); --on-accent:#0b1712;
 }
 @media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){ --ground:#0b1712; --card:rgba(255,255,255,.05); --ink:#f3f1ec; --line:rgba(235,232,226,.14); --muted:rgba(235,232,226,.74); --soft:rgba(255,255,255,.07); --warn:#f3b56a; --warn-bg:#2a1f12; --accent:#ebe8e2; --on-accent:#0b1712; }
+  :root:not([data-theme="light"]){ --ground:#0b1712; --card:rgba(255,255,255,.05); --ink:#f3f1ec; --line:rgba(235,232,226,.14); --muted:rgba(235,232,226,.88); --soft:rgba(255,255,255,.07); --warn:#f3b56a; --warn-bg:#2a1f12; --accent:#ebe8e2; --on-accent:#0b1712; }
 }
-:root[data-theme="dark"]{ --ground:#0b1712; --card:rgba(255,255,255,.05); --ink:#f3f1ec; --line:rgba(235,232,226,.14); --muted:rgba(235,232,226,.74); --soft:rgba(255,255,255,.07); --warn:#f3b56a; --warn-bg:#2a1f12; --accent:#ebe8e2; --on-accent:#0b1712; }
+:root[data-theme="dark"]{ --ground:#0b1712; --card:rgba(255,255,255,.05); --ink:#f3f1ec; --line:rgba(235,232,226,.14); --muted:rgba(235,232,226,.88); --soft:rgba(255,255,255,.07); --warn:#f3b56a; --warn-bg:#2a1f12; --accent:#ebe8e2; --on-accent:#0b1712; }
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--ground);color:var(--ink);font:500 16px/1.45 Onest,system-ui,-apple-system,sans-serif}
 main{max-width:980px;margin:0 auto;padding:20px 16px 56px;display:flex;flex-direction:column;gap:16px}
@@ -30,7 +30,7 @@ header p{margin:6px 0 0;color:var(--muted);max-width:62ch}
 .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
 @media (max-width:760px){.grid{grid-template-columns:1fr}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:14px}
-.label{font:700 11px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.label{font:700 13px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
 legend{font-size:14px;font-weight:700;color:var(--muted);margin-bottom:6px;padding:0}
 .seg{display:flex;flex-wrap:wrap;gap:6px}

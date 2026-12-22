@@ -15,21 +15,21 @@
 <style>
 :root{
   --night:#0b1712; --forest:#ebe8e2; --mint:#ebe8e2; --stone:#ebe8e2; --deep:rgba(255,255,255,.05);
-  --ground:#0b1712; --card:rgba(255,255,255,.05); --ink:#f3f1ec; --muted:rgba(235,232,226,.74); --line:rgba(235,232,226,.14); --soft:rgba(255,255,255,.07);
+  --ground:#0b1712; --card:rgba(255,255,255,.05); --ink:#f3f1ec; --muted:rgba(235,232,226,.88); --line:rgba(235,232,226,.14); --soft:rgba(255,255,255,.07);
   --accent:#ebe8e2; --on-accent:#0b1712; --hi:#ebe8e2; --hi-soft:rgba(255,255,255,.07); --hi-ink:#ebe8e2;
   --flag-bg:rgba(255,255,255,.07); --flag-ink:#f3f1ec; --phone:#111d18; --bubble-in:#22352b; --bubble-out:#ebe8e2; --bubble-out-ink:#0b1712;
   color-scheme:dark;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --ground:#0b1712; --card:rgba(255,255,255,.05); --ink:#f3f1ec; --muted:rgba(235,232,226,.74); --line:rgba(235,232,226,.14); --soft:rgba(255,255,255,.07);
+    --ground:#0b1712; --card:rgba(255,255,255,.05); --ink:#f3f1ec; --muted:rgba(235,232,226,.88); --line:rgba(235,232,226,.14); --soft:rgba(255,255,255,.07);
     --accent:#ebe8e2; --on-accent:#0b1712; --hi-soft:rgba(255,255,255,.07); --hi-ink:#ebe8e2;
     --flag-bg:rgba(255,255,255,.07); --flag-ink:#f3f1ec; --phone:#111d18; --bubble-in:#22352b; --bubble-out:#ebe8e2; --bubble-out-ink:#0b1712;
     color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
-  --ground:#0b1712; --card:rgba(255,255,255,.05); --ink:#f3f1ec; --muted:rgba(235,232,226,.74); --line:rgba(235,232,226,.14); --soft:rgba(255,255,255,.07);
+  --ground:#0b1712; --card:rgba(255,255,255,.05); --ink:#f3f1ec; --muted:rgba(235,232,226,.88); --line:rgba(235,232,226,.14); --soft:rgba(255,255,255,.07);
   --accent:#ebe8e2; --on-accent:#0b1712; --hi-soft:rgba(255,255,255,.07); --hi-ink:#ebe8e2;
   --flag-bg:rgba(255,255,255,.07); --flag-ink:#f3f1ec; --phone:#111d18; --bubble-in:#22352b; --bubble-out:#ebe8e2; --bubble-out-ink:#0b1712;
   color-scheme:dark;
@@ -44,7 +44,7 @@ a{color:var(--hi-ink)}
 .back{font-size:15px;font-weight:700;text-decoration:none;align-self:flex-start;padding:6px 0}
 .back:hover{text-decoration:underline}
 header{display:flex;flex-direction:column;gap:6px}
-.eyebrow{margin:0;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.eyebrow{margin:0;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 h1{margin:0;font-size:clamp(28px,7vw,40px);font-weight:800;letter-spacing:-.03em;line-height:1.05;text-wrap:balance}
 .lede{margin:0;font-size:18px;color:var(--ink);max-width:56ch;text-wrap:pretty}
 h2{margin:0;font-size:19px;font-weight:800;letter-spacing:-.01em}
@@ -53,7 +53,7 @@ p{margin:0}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
 .muted{color:var(--muted)}
 .small{font-size:14px}
-.tiny{font-size:12.5px}
+.tiny{font-size:13px}
 .num{font-variant-numeric:tabular-nums}
 button{font:inherit;font-weight:700;border-radius:12px;min-height:48px;padding:0 16px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;touch-action:manipulation}
 button.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
@@ -61,10 +61,10 @@ button:disabled{opacity:.45;cursor:not-allowed}
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
 .row{display:flex;gap:10px;flex-wrap:wrap}
 .row>button{flex:1 1 140px}
-.pill{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:700;background:var(--soft);color:var(--ink);white-space:nowrap}
+.pill{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:3px 10px;font-size:13px;font-weight:700;background:var(--soft);color:var(--ink);white-space:nowrap}
 .pill.flag{background:var(--flag-bg);color:var(--flag-ink)}
 .pill.ok{background:var(--hi-soft);color:var(--hi-ink)}
-.sample-tag{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);border:1px dashed var(--line);border-radius:6px;padding:2px 6px;align-self:flex-start}
+.sample-tag{font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);border:1px dashed var(--line);border-radius:6px;padding:2px 6px;align-self:flex-start}
 /* tap-through steps */
 .steps{display:flex;flex-direction:column;gap:12px}
 .dots{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
@@ -78,11 +78,11 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .nav button{flex:1}
 /* phone frame */
 .phone{background:var(--phone);border:1px solid var(--line);border-radius:26px;padding:14px 12px;display:flex;flex-direction:column;gap:8px;box-shadow:0 1px 0 var(--line);min-width:0}
-.phone .top{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);padding:0 4px 4px;border-bottom:1px solid var(--line)}
+.phone .top{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);padding:0 4px 4px;border-bottom:1px solid var(--line)}
 .bubble{max-width:86%;padding:9px 12px;border-radius:16px;font-size:15px;line-height:1.4;white-space:pre-wrap;overflow-wrap:anywhere}
 .bubble.in{background:var(--bubble-in);color:var(--ink);align-self:flex-start;border-bottom-left-radius:5px}
 .bubble.out{background:var(--bubble-out);color:var(--bubble-out-ink);align-self:flex-end;border-bottom-right-radius:5px}
-.sys{align-self:center;font-size:12.5px;color:var(--muted);text-align:center}
+.sys{align-self:center;font-size:13px;color:var(--muted);text-align:center}
 /* facts */
 .facts{display:flex;flex-direction:column;gap:10px}
 .facts p{font-size:15.5px}
@@ -90,7 +90,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .never{border-left:4px solid var(--hi);padding-left:12px}
 table{width:100%;border-collapse:collapse;font-size:14.5px}
 th,td{text-align:left;padding:8px 6px;border-top:1px solid var(--line);vertical-align:top}
-th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:700;border-top:0}
+th{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:700;border-top:0}
 .scroll-x{overflow-x:auto;-webkit-overflow-scrolling:touch}
 footer{font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--line);padding-top:14px}
 

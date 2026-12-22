@@ -3,13 +3,13 @@
    Brand: night #0b1712 with a dark-green glow, stone #ebe8e2 text and buttons. Onest. No cream, no mint, no gold or warm accents. */
 :root{
   --forest:#ebe8e2; --mint:#ebe8e2; --stone:#ebe8e2; --night:#0b1712; --ink-brand:#f3f1ec;
-  --ground:#0b1712; --card:rgba(255,255,255,.05); --ink:#f3f1ec; --muted:rgba(235,232,226,.74); --line:rgba(235,232,226,.14); --soft:rgba(255,255,255,.07);
+  --ground:#0b1712; --card:rgba(255,255,255,.05); --ink:#f3f1ec; --muted:rgba(235,232,226,.88); --line:rgba(235,232,226,.14); --soft:rgba(255,255,255,.07);
   --accent:var(--forest); --on-accent:#0b1712; --accent-ink:var(--forest);
   --draft-bg:rgba(255,255,255,.07); --draft-ink:#f3f1ec; --draft-line:rgba(235,232,226,.22);
 }
 /* 2026-12-22 (Lane: "I don't want cream or mint"): dark everywhere, like the homepage. */
 :root[data-theme="dark"]{
-  --ground:#0b1712; --card:rgba(255,255,255,.05); --ink:#f3f1ec; --muted:rgba(235,232,226,.74); --line:rgba(235,232,226,.14); --soft:rgba(255,255,255,.07);
+  --ground:#0b1712; --card:rgba(255,255,255,.05); --ink:#f3f1ec; --muted:rgba(235,232,226,.88); --line:rgba(235,232,226,.14); --soft:rgba(255,255,255,.07);
   --accent:#ebe8e2; --on-accent:#0b1712; --accent-ink:#ebe8e2;
   --draft-bg:rgba(255,255,255,.07); --draft-ink:#f3f1ec; --draft-line:rgba(235,232,226,.22);
 }
@@ -26,13 +26,13 @@ a{color:var(--accent-ink);text-underline-offset:3px}
 .top .sp{margin-left:auto}
 .top a.ghost{color:var(--muted);text-decoration:none;font-weight:700;font-size:15px;padding:8px 0;white-space:nowrap}
 .top a.ghost[aria-current="page"]{color:var(--ink)}
-@media (max-width:400px){.top{gap:10px}.top a.ghost{font-size:14px}}
+@media (max-width:400px){.top{gap:10px}.top a.ghost{font-size:15px}}
 @media (max-width:360px){.top{flex-wrap:wrap;row-gap:0;padding-bottom:8px}.top .sp{flex-basis:100%;height:0}}
 .logo .on-light{display:none}
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .logo .on-light{display:none} :root:not([data-theme="light"]) .logo .on-dark{display:block} }
 :root[data-theme="dark"] .logo .on-light{display:none} :root[data-theme="dark"] .logo .on-dark{display:block}
 
-.eyebrow{font:700 12px/1.2 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin:32px 0 0}
+.eyebrow{font:700 13px/1.2 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin:32px 0 0}
 h1{font-weight:800;font-size:clamp(30px,8vw,42px);line-height:1.06;letter-spacing:-.03em;margin:8px 0 10px;text-wrap:balance}
 .lede{font-size:19px;color:var(--muted);margin:0 0 8px;max-width:58ch}
 h2{font-weight:800;font-size:22px;letter-spacing:-.02em;line-height:1.2;margin:34px 0 10px;text-wrap:balance}
@@ -42,13 +42,13 @@ p{margin:0 0 12px}
 ul,ol{padding-left:1.2em;margin:0 0 12px}
 li{margin:.35em 0}
 .muted{color:var(--muted)}
-small,.small{font-size:14px;color:var(--muted)}
+small,.small{font-size:15px;color:var(--muted)}
 
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:0 0 12px}
 .card p:last-child,.card ul:last-child{margin-bottom:0}
 
 .draft{background:var(--draft-bg);color:var(--draft-ink);border:1px solid var(--draft-line);border-radius:12px;padding:10px 14px;font-size:15px;font-weight:700;margin:16px 0}
-.tag{display:inline-block;font:700 11px/1.4 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:2px 8px;vertical-align:2px;white-space:nowrap}
+.tag{display:inline-block;font:700 13px/1.4 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:2px 8px;vertical-align:2px;white-space:nowrap}
 .tag.draft-tag{background:var(--draft-bg);color:var(--draft-ink);border:1px solid var(--draft-line)}
 .tag.built{background:var(--soft);color:var(--accent-ink);border:1px solid var(--line)}
 .tag.notyet{background:transparent;color:var(--muted);border:1px dashed var(--muted)}
@@ -82,7 +82,7 @@ small,.small{font-size:14px;color:var(--muted)}
 .more li{margin:0}
 .more a{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:8px 14px;text-decoration:none;font-weight:700;font-size:15px;background:var(--card)}
 .more a[aria-current="page"]{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
-.foot{margin-top:28px;font-size:14px;color:var(--muted)}
+.foot{margin-top:28px;font-size:15px;color:var(--muted)}
 .foot a{color:inherit}
 
 /* About portrait: a centered 4:5 frame. The placeholder div and the real <img class="photo"> share it. */
@@ -115,7 +115,7 @@ details.included[open] > summary::after{content:"\2212"}
 .copy-text{white-space:pre-wrap;overflow-wrap:anywhere;font:500 16px/1.5 Onest,system-ui,sans-serif;background:var(--soft);border-radius:10px;padding:12px 14px;margin:0 0 10px}
 .copy-acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 button.btn{border:0;font:inherit;font-weight:800;cursor:pointer}
-.copied{font-size:14px;color:var(--accent-ink);font-weight:700}
+.copied{font-size:15px;color:var(--accent-ink);font-weight:700}
 .rform{display:grid;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:0 0 12px}
 .rform label{display:block;font-weight:700;font-size:15px}
 .rform label .opt{font-weight:500;color:var(--muted)}

@@ -49,7 +49,7 @@
   :root{
     --night:#0b1712;--forest:#0f5132;--forest-deep:#0b3d26;--mint:#3ddcae;--stone:#ebe8e2;--paper:#fff;
     --ink:#0f2a1d;--muted:#4b5a52;--rule:rgba(15,42,29,.14);
-    --on-dark:#ebe8e2;--on-dark-2:rgba(235,232,226,.72);--rule-dark:rgba(235,232,226,.16);
+    --on-dark:#ebe8e2;--on-dark-2:rgba(235,232,226,.88);--rule-dark:rgba(235,232,226,.16);
     --display:"Unbounded",system-ui,sans-serif;--sans:"Onest",system-ui,-apple-system,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;
     --ease:cubic-bezier(.2,.7,.2,1);--g:64px;--gx:calc(max(0px,(100vw - 1680px) / 2) + var(--g));--nav:96px;--nav-c:64px
   }
@@ -66,7 +66,7 @@
   .skip:focus{top:12px}
   .wrap{max-width:1312px;margin:0 auto;padding:0 var(--g)}
   section{scroll-margin-top:72px}
-  .label{font:500 12px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase}
+  .label{font:500 13px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase}
 
   /* buttons */
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:10px;font:600 16px/1.2 var(--sans);text-decoration:none;text-align:center;border:1px solid transparent;cursor:pointer;transition:background-color .2s var(--ease),border-color .2s var(--ease),color .2s var(--ease)}
@@ -124,7 +124,7 @@
   .endcap .tlink{border-bottom-color:var(--on-dark-2);color:var(--on-dark)}
   .fpage{margin:0;background:#fff;border-radius:3px;box-shadow:0 1px 0 rgba(0,0,0,.2),0 24px 48px -16px rgba(0,0,0,.6)}
   .fpage img{display:block;width:100%;height:auto;border-radius:3px}
-  .playbtn{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 18px 0 14px;border-radius:999px;border:1px solid rgba(235,232,226,.42);background:rgba(11,23,18,.55);color:var(--on-dark);font:500 14px var(--sans);cursor:pointer;transition:border-color .2s var(--ease),background-color .2s var(--ease)}
+  .playbtn{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 18px 0 14px;border-radius:999px;border:1px solid rgba(235,232,226,.42);background:rgba(11,23,18,.55);color:var(--on-dark);font:500 15px var(--sans);cursor:pointer;transition:border-color .2s var(--ease),background-color .2s var(--ease)}
   .playbtn:hover{border-color:var(--on-dark);background:rgba(11,23,18,.75)}
   .playbtn svg{width:14px;height:14px;flex:0 0 auto}
   .playbtn .i-pause{display:none}
@@ -165,7 +165,7 @@
   @media (max-width:760px){
     .hero h1{font-size:clamp(26px,7.6vw,34px);margin:12px 0 14px}
     .hero .sub{font-size:17px;margin-bottom:8px}
-    .hero .terms-line{font-size:14.5px}
+    .hero .terms-line{font-size:15px}
     .hero .ctas{margin-top:22px;gap:14px}
     .hero-copy .tlink{font-size:15.5px}
     .hero .ctas .btn{width:100%;min-height:48px}
@@ -173,14 +173,14 @@
     .endcap p{font-size:15px}
   }
   @media (orientation:portrait) and (min-width:761px) and (max-width:900px){.hero h1{font-size:clamp(34px,5.6vw,48px)}.hero .sub{font-size:21px}.hero .terms-line{font-size:17px}}
-    @media (max-width:380px){.hero .sub{font-size:16px}.hero .terms-line{font-size:13.5px}.hero .ctas .btn{font-size:15px;padding:0 12px}.js .hero-copy .ctas{margin-top:20px}}
+    @media (max-width:380px){.hero .sub{font-size:16px}.hero .terms-line{font-size:15px}.hero .ctas .btn{font-size:15px;padding:0 12px}.js .hero-copy .ctas{margin-top:20px}}
 
   /* ---------- report-style sections ---------- */
   .sec{padding:120px 0}
   .sec.stone{background:var(--stone)}
   .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;border-bottom:1px solid var(--rule);margin-bottom:40px}
   .sec-head .label{color:var(--forest);padding-bottom:12px;box-shadow:inset 0 -3px 0 var(--forest)}
-  .sec-head .pg{font:500 12px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-bottom:12px}
+  .sec-head .pg{font:500 13px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-bottom:12px}
   h2.h{font:500 clamp(30px,3vw,44px)/1.12 var(--display);letter-spacing:-.015em;color:var(--ink);max-width:18em;text-wrap:balance}
   .intro{font-size:19px;color:var(--muted);max-width:38em;margin-top:18px}
   .impl{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;margin-top:36px}
@@ -195,11 +195,13 @@
   .areas{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:48px;border-top:1px solid var(--ink)}
   .areas li{padding:28px 28px 8px 0}
   .areas li+li{padding-left:28px;border-left:1px solid var(--rule)}
-  .areas .n{font:500 12px var(--mono);letter-spacing:.14em;color:var(--forest)}
+  .areas .n{font:500 13px var(--mono);letter-spacing:.14em;color:var(--forest)}
   .areas h3{font:500 19px/1.3 var(--display);letter-spacing:-.005em;margin:14px 0 10px;color:var(--ink)}
   .areas p{font-size:16px;color:var(--muted)}
   @media (max-width:1100px){.areas{grid-template-columns:1fr 1fr}.areas li:nth-child(3){padding-left:0;border-left:0}.areas li:nth-child(n+3){border-top:1px solid var(--rule)}}
   @media (max-width:600px){.areas{grid-template-columns:1fr}.areas li,.areas li+li{padding:22px 0 18px;border-left:0}.areas li+li{border-top:1px solid var(--rule)}}
+  @media (min-width:761px){.areas.tensteps{grid-template-columns:repeat(3,1fr)}.areas.tensteps li:nth-child(3){padding-left:28px;border-left:1px solid var(--rule);border-top:0}}
+  @media (max-width:760px){.areas.tensteps{grid-template-columns:1fr}.areas.tensteps li,.areas.tensteps li+li{padding:22px 0 18px;border-left:0}.areas.tensteps li+li{border-top:1px solid var(--rule)}}
 
   /* 01 the three steps: one color, white text */
   .three{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:48px;border-radius:6px;overflow:hidden}
@@ -216,7 +218,7 @@
   @media (max-width:900px){.three{grid-template-columns:1fr}.three li+li{border-left:0;border-top:1px solid rgba(255,255,255,.18)}.three li{padding:30px 24px 22px}.three .num{font-size:96px}.three h3{font-size:27px;margin-top:26px;min-height:0}.three .t-end{margin-top:16px;padding-top:16px}.three p{font-size:18px;min-height:0}}
   .terms{scroll-margin-top:96px;display:grid;grid-template-columns:auto 1fr;gap:12px 48px;align-items:start;margin-top:72px;background:var(--paper);border-top:3px solid var(--forest);border-radius:6px;padding:40px 44px}
   .terms .price{font:500 64px/1 var(--display);color:var(--forest);letter-spacing:-.02em}
-  .terms .price small{display:block;font:500 12px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:12px}
+  .terms .price small{display:block;font:500 13px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:12px}
   .terms p{font-size:18px;color:var(--ink);max-width:40em}
   .terms .ctas{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:22px}
   .terms .thorough{grid-column:1/-1;border-top:1px solid var(--rule);padding-top:20px;margin-top:12px;font-size:15.5px;color:var(--muted);max-width:none}
@@ -226,7 +228,7 @@
   /* 03 what it may recommend */
   .offers{border-top:1px solid var(--ink);margin-top:48px}
   .offer{display:grid;grid-template-columns:56px minmax(0,1fr) 230px;gap:24px;padding:32px 0;border-bottom:1px solid var(--rule)}
-  .offer .n{font:500 12px/2.2 var(--mono);letter-spacing:.14em;color:var(--forest)}
+  .offer .n{font:500 13px/2.2 var(--mono);letter-spacing:.14em;color:var(--forest)}
   .offer h3{font:500 21px/1.3 var(--display);color:var(--ink);margin-bottom:8px}
   .offer p{font-size:16.5px;color:var(--muted);max-width:40em}
   .offer ul{list-style:none;margin-top:12px;font-size:16px;color:var(--muted);columns:2;column-gap:32px}
@@ -247,10 +249,10 @@
   .about{display:grid;grid-template-columns:380px minmax(0,1fr);gap:72px;align-items:start;margin-top:48px}
   .about figure{margin:0}
   .about img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 18%;border-radius:6px}
-  .about figcaption{margin-top:12px;font-size:14px;color:var(--muted)}
+  .about figcaption{margin-top:12px;font-size:15px;color:var(--muted)}
   .about figcaption b{color:var(--ink)}
   .about blockquote{font:500 clamp(19px,1.6vw,25px)/1.45 var(--display);letter-spacing:-.01em;color:var(--ink);text-wrap:pretty}
-  .about .by{margin-top:16px;font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .about .by{margin-top:16px;font:500 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
   .about p.body{font-size:18px;color:var(--muted);margin-top:28px;max-width:40em}
   .about blockquote.second{font:400 19px/1.6 var(--sans);letter-spacing:0;color:var(--ink);margin-top:28px;padding-left:20px;border-left:3px solid var(--forest);max-width:40em}
   .facts{list-style:none;display:flex;flex-wrap:wrap;gap:10px 32px;margin-top:32px;padding-top:20px;border-top:1px solid var(--rule);font:500 13px/1.5 var(--mono);letter-spacing:.06em;color:var(--forest)}
@@ -281,16 +283,16 @@
   .ready{margin-top:32px;padding-top:24px;border-top:1px solid var(--rule-dark)}
   .ready p{font-size:16px;color:var(--on-dark-2);margin-bottom:14px}
   .cform{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:var(--paper);color:var(--ink);border-radius:10px;padding:32px}
-  .cform label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+  .cform label{display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600}
   .cform input,.cform select,.cform textarea{font:400 16px var(--sans);color:var(--ink);background:#f7f5f0;border:1px solid var(--rule);border-radius:8px;padding:12px 13px;min-width:0}
   .cform input:focus,.cform select:focus,.cform textarea:focus{outline:2px solid var(--forest);outline-offset:0;border-color:transparent}
   .cform .full{grid-column:1/-1}
   .cform .smsbox{flex-direction:row;align-items:center;gap:10px;font-weight:500}
   .cform .smsbox input{width:18px;height:18px;flex:0 0 auto}
-  .cform .consent{font-size:12.5px;color:var(--muted);line-height:1.5}
+  .cform .consent{font-size:15px;color:var(--muted);line-height:1.5}
   .cform .consent a{color:inherit}
   .cform button{grid-column:1/-1;justify-self:start}
-  .cform .more summary{cursor:pointer;font-size:14px;font-weight:600;color:var(--muted)}
+  .cform .more summary{cursor:pointer;font-size:15px;font-weight:600;color:var(--muted)}
   .moregrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
   .moregrid select{width:100%}
   .sent{display:none;grid-column:1/-1;align-items:center;gap:10px;color:var(--forest);font-weight:600}
@@ -298,9 +300,9 @@
   @media (max-width:760px){.cform{grid-template-columns:1fr;padding:22px}.moregrid{grid-template-columns:1fr}}
 
   /* footer (carried over) */
-  footer{background:var(--night);color:var(--on-dark-2);padding:56px 0 64px;font-size:14px}
+  footer{background:var(--night);color:var(--on-dark-2);padding:56px 0 64px;font-size:15px}
   footer .cols{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:32px}
-  footer h4{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#fff;margin-bottom:12px}
+  footer h4{font:500 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#fff;margin-bottom:12px}
   footer a{display:block;text-decoration:none;padding:3px 0}
   footer a:hover{color:#fff}
   footer p a{color:#fff;font-weight:600}
@@ -322,7 +324,7 @@
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
   /* ---------- one background: black, with a soft dark-green glow behind each section ---------- */
-  :root{--forest:#ebe8e2;--paper:rgba(255,255,255,.05);--ink:#f3f1ec;--muted:rgba(235,232,226,.74);--rule:rgba(235,232,226,.16)}
+  :root{--forest:#ebe8e2;--paper:rgba(255,255,255,.05);--ink:#f3f1ec;--muted:rgba(235,232,226,.88);--rule:rgba(235,232,226,.16)}
   body{background:#0b1712;color:#ebe8e2}
   .sec,.sec.stone,.sec.dark{background:#0b1712}
   #assessment{background:radial-gradient(62% 45% at 12% 50%,rgba(18,96,58,0.36),transparent 70%),#0b1712}
@@ -422,16 +424,15 @@
 </div></section>
 
 <section class="sec" id="assessment" aria-labelledby="assess-h"><div class="wrap">
-  <div class="sec-head"><span class="label">Step 1 · Where every client starts</span><span class="pg">AI Opportunity Assessment</span></div>
+  <div class="sec-head"><span class="label">Where every client starts</span><span class="pg">AI Opportunity Assessment</span></div>
   <h2 class="h" id="assess-h">One interview. A bound report on where AI belongs in your business.</h2>
   <p class="intro">You walk me through how the business runs. I check how you look to customers, then write up what to fix first and what each fix is worth in your own numbers.</p>
-  <ol class="areas">
-    <li><span class="n">01</span><h3>A one-on-one interview</h3><p>In person or over Zoom: how calls come in, how jobs get booked and paid, and where your own hours go.</p></li>
-    <li><span class="n">02</span><h3>Our own checks first</h3><p>I contact your business the way a customer would and ask AI assistants who to call in your area. Every result is dated.</p></li>
-    <li><span class="n">03</span><h3>A plan in your numbers</h3><p>What to fix first, what each fix is worth in hours and dollars, and where AI isn't the answer.</p></li>
-    <li><span class="n">04</span><h3>A bound copy and a walkthrough</h3><p>A printed report, a PDF, a 30-minute call to walk through it, and a 90-day re-check.</p></li>
+  <ol class="areas tensteps">
+    <li><span class="n">Steps 1–4</span><h3>Before we meet</h3><p>A free first talk if you want one. You book, fill out a short form, and I check how your business looks to a customer.</p></li>
+    <li><span class="n">Steps 5–7</span><h3>The assessment</h3><p>A one-on-one interview, in person or over Zoom. I write the report and confirm your numbers with you, then walk you through your bound copy.</p></li>
+    <li><span class="n">Steps 8–10</span><h3>After the report</h3><p>If you want help, I set it up and run it every month. Either way, I run the same checks again at 90 days.</p></li>
   </ol>
-  <p class="note"><a class="tlink" href="assessment/">Everything in the report</a></p>
+  <p class="note"><a class="tlink" href="assessment/#steps">See all ten steps</a> &nbsp;·&nbsp; <a class="tlink" href="assessment/">Everything in the report</a></p>
   <div class="terms" id="terms">
     <div class="price">Flat price<small>Same for any size · in writing</small></div>
     <div>
@@ -457,7 +458,7 @@
 </div></section>
 
 <section class="sec" id="services" aria-labelledby="after-h"><div class="wrap">
-  <div class="sec-head"><span class="label">Steps 2 and 3 · After the report</span><span class="pg">Monthly prices, in writing</span></div>
+  <div class="sec-head"><span class="label">After the report</span><span class="pg">Monthly prices, in writing</span></div>
   <h2 class="h" id="after-h">If you want help, I set it up and keep it running.</h2>
   <p class="intro">If you want me to handle it, it&rsquo;s one monthly price. That includes me running it and meeting with you every month about what to do next. If you need something new built just for you, I&rsquo;ll quote it before I start. Nothing goes live until you say yes.</p>
   <div class="offers">

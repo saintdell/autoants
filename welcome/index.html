@@ -19,12 +19,12 @@
 <style>
   /* Only what this page adds to pay.css. */
   .progress{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
-  .progress li{display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;font-size:14px;font-weight:600;background:var(--surface);border:1px solid var(--line);color:var(--muted)}
+  .progress li{display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;font-size:15px;font-weight:600;background:var(--surface);border:1px solid var(--line);color:var(--muted)}
   .progress .ok{color:var(--ink)}
   .progress .ok i{font-style:normal;color:var(--ok);font-weight:800}
   .progress .now{background:var(--amber);border-color:var(--amber);color:var(--amber-ink)}
-  .receipt{margin:14px 0 0;font-size:14px;color:var(--faint)}
-  .plan-chip{display:inline-block;margin:0 0 0 6px;padding:2px 9px;border-radius:999px;border:1px solid var(--line2);font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:none;color:var(--ink)}
+  .receipt{margin:14px 0 0;font-size:15px;color:var(--faint)}
+  .plan-chip{display:inline-block;margin:0 0 0 6px;padding:2px 9px;border-radius:999px;border:1px solid var(--line2);font-family:var(--mono);font-size:13px;letter-spacing:.08em;text-transform:none;color:var(--ink)}
   .plan-chip[hidden]{display:none}
 
   /* setup call */
@@ -42,7 +42,7 @@
   @media (min-width:560px){.wform .pair{grid-template-columns:1fr 1fr}}
   .wform fieldset{border:0;margin:0;padding:0;display:grid;gap:8px}
   .wform legend{font-weight:600;font-size:15px;padding:0;margin:0 0 8px}
-  .wform legend span{display:block;font-weight:500;color:var(--faint);font-size:14px}
+  .wform legend span{display:block;font-weight:500;color:var(--faint);font-size:15px}
   .tick{display:flex;align-items:center;gap:12px;min-height:48px;padding:10px 14px;border:1px solid var(--line2);border-radius:10px;background:var(--bg);cursor:pointer;font-size:15px}
   .tick input{width:22px;height:22px;margin:0;accent-color:var(--amber);flex:0 0 auto}
   .tick:has(input:checked){border-color:var(--amber)}
@@ -66,7 +66,7 @@
   .plain li::before{content:counter(s);position:absolute;left:16px;top:14px;width:26px;height:26px;border-radius:50%;background:var(--surface2);border:1px solid var(--line2);color:var(--amber);font-family:var(--mono);font-size:13px;display:grid;place-content:center}
   .plain.checks li::before{content:"✓";counter-increment:none}
   .plain li b{display:block;color:var(--ink);font-family:var(--disp);font-size:17px;margin-bottom:2px}
-  .for{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;background:var(--surface2);border:1px solid var(--line2);font-family:var(--mono);font-size:11px;font-weight:500;color:var(--faint);vertical-align:2px}
+  .for{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;background:var(--surface2);border:1px solid var(--line2);font-family:var(--mono);font-size:13px;font-weight:500;color:var(--faint);vertical-align:2px}
   body.has-plan .for{display:none}
   .callout.stop{border-left-color:var(--warn);max-width:720px}
   .callout.stop b{color:var(--warn)}

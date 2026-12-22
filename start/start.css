@@ -14,7 +14,7 @@
 .stuck{background:var(--card);border:2px solid var(--accent);border-radius:16px;padding:16px;margin:28px 0 8px}
 .stuck p{margin:0 0 8px}
 .stuck p:last-child{margin:0}
-.src{font-size:13px;color:var(--muted);margin:10px 0 0;overflow-wrap:anywhere}
+.src{font-size:15px;color:var(--muted);margin:10px 0 0;overflow-wrap:anywhere}
 .src a{color:inherit}
 details.carrier{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:0 0 10px}
 details.carrier > summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding:0 16px;font-weight:800;font-size:18px}

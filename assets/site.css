@@ -1,7 +1,7 @@
 /* Shared site chrome (2026-12-02): the homepage's nav, footer and type on every inside page that loads trust.css.
    Loaded after trust.css. 2026-12-22 (Lane: "I don't want cream or mint"): the homepage's near-black ground with a dark-green glow,
    stone text and buttons, Newsreader headings, Onest body. */
-:root{--rule:rgba(235,232,226,.14);--serif:"Newsreader",Georgia,serif;--sans:"Onest",system-ui,-apple-system,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;--ground:#0b1712;--muted:rgba(235,232,226,.74)}
+:root{--rule:rgba(235,232,226,.14);--serif:"Newsreader",Georgia,serif;--sans:"Onest",system-ui,-apple-system,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;--ground:#0b1712;--muted:rgba(235,232,226,.88)}
 body{font-family:var(--sans)}
 
 /* nav */
@@ -24,9 +24,9 @@ body{font-family:var(--sans)}
 @media (min-width:860px){.sn-in,.sf-in{padding:0 32px}.sn .links,.sn .btn.sm{display:flex}.sn .btn.sm{display:inline-flex}.mmenu{display:none}.sn .logo img{height:30px}}
 
 /* footer */
-.sf{border-top:1px solid var(--rule);padding:48px 0 60px;font-size:14px;color:var(--muted);margin-top:56px;background-color:transparent}
+.sf{border-top:1px solid var(--rule);padding:48px 0 60px;font-size:15px;color:var(--muted);margin-top:56px;background-color:transparent}
 .sf .cols{display:grid;grid-template-columns:1fr;gap:28px}
-.sf h4{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin:0 0 12px}
+.sf h4{font:500 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink);margin:0 0 12px}
 .sf p{margin:0;max-width:none}
 .sf a{display:block;text-decoration:none;padding:3px 0;color:inherit}
 .sf a:hover{color:var(--ink)}
@@ -64,7 +64,7 @@ main{padding-top:12px}
 @media (min-width:1000px){main{padding-top:40px}.eyebrow{margin-top:8px}}
 
 /* About Lane (2026-12-02): portrait beside the story on desktop, like a firm's partner page */
-.about .portrait figcaption{margin-top:10px;font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:center}
+.about .portrait figcaption{margin-top:10px;font:500 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:center}
 .about .photo{width:min(260px,70vw);border-radius:4px}
 @media (min-width:1000px){
   main.about{display:grid;grid-template-columns:340px minmax(0,1fr);column-gap:72px;align-items:start}
@@ -89,7 +89,7 @@ main{padding-top:12px}
 }
 
 /* footer: the homepage's, black with a faint rule above it */
-.sf{background-color:transparent;color:rgba(235,232,226,.74);border-top:1px solid rgba(235,232,226,.12)}
+.sf{background-color:transparent;color:rgba(235,232,226,.88);border-top:1px solid rgba(235,232,226,.12)}
 .sf h4{color:#fff}
 .sf a:hover{color:#fff}
 .sf .base{border-top-color:rgba(255,255,255,.15)}
@@ -115,7 +115,7 @@ main{padding-top:12px}
 
 /* About: background facts */
 .bg{display:grid;grid-template-columns:max-content 1fr;gap:6px 28px;margin:6px 0 14px;max-width:62ch}
-.bg dt{grid-column:1;font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--forest);padding-top:5px}
+.bg dt{grid-column:1;font:500 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--forest);padding-top:5px}
 .bg dd{grid-column:2;margin:0;font-size:17px}
 .bg dt:not(:first-child){margin-top:14px}
 .bg dt:not(:first-child)+dd{margin-top:14px}
@@ -163,7 +163,7 @@ main.about.bio > *{grid-column:auto}
 .letter .greet{margin-bottom:1.1em}
 .letter .signoff{margin:28px 0 4px}
 .letter .sig{font:400 italic 44px/1 var(--serif);color:var(--forest);margin:0 0 6px}
-.letter .sigline{font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0}
+.letter .sigline{font:500 13px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0}
 
 /* About page, letter first (2026-12-22): name and photo, the letter, then education and licenses */
 .lf .creds{display:grid;gap:20px;margin:0 0 14px}
@@ -173,3 +173,4 @@ main.about.bio > *{grid-column:auto}
 .lf .bio-main h2{margin-top:36px}
 @media (min-width:640px){.lf .creds{grid-template-columns:1fr 1fr;gap:32px}}
 @media (max-width:899px){.lf .bio-side .portrait{margin:16px 0 14px}.lf .bio-side .photo{width:min(100%,240px);height:auto}}
+#steps{scroll-margin-top:110px}

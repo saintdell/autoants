@@ -23,6 +23,19 @@ Not sure yet? [Take the 2-minute readiness check.](https://autoants.com/readines
 - **A bound, printed copy** with its own report number, a PDF, and a 30-minute call where I walk you through it.
 - **A 90-day re-check:** the same checks again, the same way, and a before-and-after page added to your report. Included in the price.
 
+## How it works, in ten steps
+
+1. **A free first talk, if you want one.** Coffee, lunch, or a 15-minute call.
+2. **Book the assessment.** $500, and we set a time.
+3. **A short pre-interview form** with the few numbers worth having handy: roughly how many calls, quotes and jobs in a normal week.
+4. **My own checks, before we meet:** I contact your business the way a customer would and ask AI assistants who to call in your area.
+5. **The one-on-one interview,** in person or over Zoom, recorded with your OK so nothing gets missed.
+6. **I prepare your report,** and confirm the numbers with you before anything goes in it.
+7. **A 30-minute walkthrough** of the report. You get your bound copy and the PDF.
+8. **Implementation, if you want it.** You name one person on your team to own it, and nothing goes live until you say yes.
+9. **Ongoing Strategy, if you want it.** I run it every month and we meet about what to do next.
+10. **A re-check at 90 days,** included: the same checks again, next to where you started.
+
 ## What every report covers
 
 - **The short answer:** what we found, the one fix to start with, and what it's worth.
@@ -80,19 +93,6 @@ Established local businesses with a phone that rings with jobs and an office tha
 - **The AI Opportunity Assessment**: $500. The interview and the bound report. It counts toward your first month or your build if you go ahead within 30 days of your walkthrough. If nothing is worth doing, the report says so. It covers your interview and up to three of your people at one location. If you need more than that, we agree on it in writing first.
 
 If the report shows less than about three times the monthly fee in time and jobs recovered, I'll say so, and I won't recommend it. [See prices](https://autoants.com/prices/).
-
-## How it works
-
-1. **A free first talk, if you want one.** Coffee, lunch, or a 15-minute call.
-2. **Book the assessment.** $500, and we set a time.
-3. **A short pre-interview form** with the few numbers worth having handy: roughly how many calls, quotes and jobs in a normal week.
-4. **My own checks, before we meet:** I contact your business the way a customer would and ask AI assistants who to call in your area.
-5. **The one-on-one interview,** in person or over Zoom, recorded with your OK so nothing gets missed.
-6. **I prepare your report,** and confirm the numbers with you before anything goes in it.
-7. **A 30-minute walkthrough** of the report. You get your bound copy and the PDF.
-8. **Implementation, if you want it.** You name one person on your team to own it, and nothing goes live until you say yes.
-9. **Ongoing Strategy, if you want it.** I run it every month and we meet about what to do next.
-10. **A 90-day re-check,** included: the same checks again, next to where you started.
 
 ## After the report, I handle it for you
 

@@ -15,15 +15,15 @@
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--night:#0b1712;--forest:#ebe8e2;--mint:#ebe8e2;--stone:#ebe8e2;--ink-brand:#f3f1ec;
-  --bg:#0b1712;--card:rgba(255,255,255,.05);--ink:#f3f1ec;--muted:rgba(235,232,226,.74);--line:rgba(235,232,226,.14);--soft:rgba(255,255,255,.07);
-  --accent:#ebe8e2;--on-accent:#0b1712;--accent-ink:#ebe8e2;--hero:transparent;--hero-ink:#f3f1ec;--hero-muted:rgba(235,232,226,.74);
+  --bg:#0b1712;--card:rgba(255,255,255,.05);--ink:#f3f1ec;--muted:rgba(235,232,226,.88);--line:rgba(235,232,226,.14);--soft:rgba(255,255,255,.07);
+  --accent:#ebe8e2;--on-accent:#0b1712;--accent-ink:#ebe8e2;--hero:transparent;--hero-ink:#f3f1ec;--hero-muted:rgba(235,232,226,.88);
   --field:rgba(255,255,255,.07);--result:rgba(255,255,255,.07)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#0b1712;--card:rgba(255,255,255,.05);--ink:#f3f1ec;--muted:rgba(235,232,226,.74);--line:rgba(235,232,226,.14);--soft:rgba(255,255,255,.07);
-  --accent:#ebe8e2;--on-accent:#0b1712;--accent-ink:#ebe8e2;--hero:transparent;--hero-ink:#f3f1ec;--hero-muted:rgba(235,232,226,.74);
+  --bg:#0b1712;--card:rgba(255,255,255,.05);--ink:#f3f1ec;--muted:rgba(235,232,226,.88);--line:rgba(235,232,226,.14);--soft:rgba(255,255,255,.07);
+  --accent:#ebe8e2;--on-accent:#0b1712;--accent-ink:#ebe8e2;--hero:transparent;--hero-ink:#f3f1ec;--hero-muted:rgba(235,232,226,.88);
   --field:rgba(255,255,255,.07);--result:rgba(255,255,255,.07)}}
-:root[data-theme="dark"]{--bg:#0b1712;--card:rgba(255,255,255,.05);--ink:#f3f1ec;--muted:rgba(235,232,226,.74);--line:rgba(235,232,226,.14);--soft:rgba(255,255,255,.07);
-  --accent:#ebe8e2;--on-accent:#0b1712;--accent-ink:#ebe8e2;--hero:transparent;--hero-ink:#f3f1ec;--hero-muted:rgba(235,232,226,.74);
+:root[data-theme="dark"]{--bg:#0b1712;--card:rgba(255,255,255,.05);--ink:#f3f1ec;--muted:rgba(235,232,226,.88);--line:rgba(235,232,226,.14);--soft:rgba(255,255,255,.07);
+  --accent:#ebe8e2;--on-accent:#0b1712;--accent-ink:#ebe8e2;--hero:transparent;--hero-ink:#f3f1ec;--hero-muted:rgba(235,232,226,.88);
   --field:rgba(255,255,255,.07);--result:rgba(255,255,255,.07)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -33,15 +33,15 @@ a{color:var(--accent-ink)}
 .wrap{max-width:600px;margin:0 auto;padding:0 16px}
 .hero{background:var(--hero);color:var(--hero-ink);padding:20px 0 28px}
 .logo{display:block;height:24px;width:auto}
-.label{font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mint);margin:22px 0 6px}
+.label{font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mint);margin:22px 0 6px}
 h1{font-size:clamp(30px,8.5vw,42px);line-height:1.05;letter-spacing:-.03em;margin:0;font-weight:800;text-wrap:balance}
 .hero p{color:var(--hero-muted);margin:12px 0 0;font-size:15px}
 section{padding:28px 0 4px}
 h2{font-size:24px;line-height:1.15;letter-spacing:-.02em;margin:0 0 10px;font-weight:800;text-wrap:balance}
 .lede{margin:0 0 14px;color:var(--muted)}
 .fact{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--mint);border-radius:12px;padding:12px 14px;margin:0 0 16px}
-.fact b{display:block;font-size:13px;color:var(--muted);font-weight:600;margin-bottom:2px}
-.cap{font-size:14px;color:var(--muted);margin:12px 0 0;text-align:center}
+.fact b{display:block;font-size:15px;color:var(--muted);font-weight:600;margin-bottom:2px}
+.cap{font-size:15px;color:var(--muted);margin:12px 0 0;text-align:center}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 12px}
 .card h3{margin:0 0 6px;font-size:19px;font-weight:800;letter-spacing:-.01em}
 .card p{margin:0 0 8px}
@@ -57,11 +57,11 @@ h2{font-size:24px;line-height:1.15;letter-spacing:-.02em;margin:0 0 10px;font-we
 .out{background:var(--result);border-radius:12px;padding:14px;margin-top:4px}
 .out .big{font-size:28px;font-weight:800;letter-spacing:-.02em;line-height:1.15}
 .out p{margin:4px 0 0;font-size:15px}
-.note{font-size:14px;color:var(--muted);margin:10px 0 0}
+.note{font-size:15px;color:var(--muted);margin:10px 0 0}
 .cta{display:block;text-align:center;background:var(--accent);color:var(--on-accent);font-weight:800;font-size:19px;padding:16px;border-radius:14px;text-decoration:none;margin:4px 0 12px}
 .cta:hover{filter:brightness(1.06)}
 .mail{text-align:center;margin:0}
-footer{margin-top:36px;padding:22px 0 40px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer{margin-top:36px;padding:22px 0 40px;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
 footer p{margin:0 0 8px}
 </style>
 <link rel="stylesheet" href="/for/kit/kit.css">

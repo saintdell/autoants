@@ -1,7 +1,7 @@
 /* Shared styles for /pay/, /pay/thanks.html and /terms/. Tokens match services.html. */
 :root{
-  --bg:#0b1712; --surface:rgba(255,255,255,.05); --surface2:rgba(255,255,255,.07); --ink:#f3f1ec; --muted:rgba(235,232,226,.74);
-  --faint:rgba(235,232,226,.62); --amber:#ebe8e2; --amber-deep:#ffffff; --amber-ink:#0b1712; --ok:#ebe8e2;
+  --bg:#0b1712; --surface:rgba(255,255,255,.05); --surface2:rgba(255,255,255,.07); --ink:#f3f1ec; --muted:rgba(235,232,226,.88);
+  --faint:rgba(235,232,226,.8); --amber:#ebe8e2; --amber-deep:#ffffff; --amber-ink:#0b1712; --ok:#ebe8e2;
   --warn:#f2c14e; --warn-ink:#2a1f02;
   --line:rgba(235,232,226,.14); --line2:rgba(235,232,226,.22);
   --disp:"Archivo",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif;
@@ -21,16 +21,16 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 nav{display:flex;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
 nav .logo img{height:26px;width:auto;display:block}
 nav .sp{margin-left:auto}
-nav a.ghost{color:var(--muted);text-decoration:none;font-weight:600;font-size:14px;padding:6px 2px}
+nav a.ghost{color:var(--muted);text-decoration:none;font-weight:600;font-size:15px;padding:6px 2px}
 nav a.ghost:hover{color:var(--ink)}
 
-.draft{background:#2e2410;color:#a19c90;font-weight:600;font-size:14px;padding:10px 14px;border-radius:10px;margin:14px 0 0}
+.draft{background:#2e2410;color:#a19c90;font-weight:600;font-size:15px;padding:10px 14px;border-radius:10px;margin:14px 0 0}
 .draft b{font-family:var(--disp)}
 .draft[hidden]{display:none}
 
 header.hero{padding:36px 0 26px}
 @media (min-width:640px){header.hero{padding:52px 0 32px}}
-.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);margin:0}
+.eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);margin:0}
 h1{font-family:var(--disp);font-weight:800;font-size:clamp(32px,7vw,50px);line-height:1.06;margin:10px 0 12px;text-wrap:balance;letter-spacing:-.02em}
 h1 em{color:var(--amber);font-style:normal}
 .sub{font-size:18px;color:var(--muted);max-width:60ch;margin:0}
@@ -43,7 +43,7 @@ section{padding:34px 0;border-top:1px solid var(--line)}
 @media (min-width:640px){.paths{grid-template-columns:1fr 1fr;gap:16px}}
 .path{display:block;background:var(--surface);border:1px solid var(--line2);border-radius:14px;padding:18px 18px 16px;text-decoration:none;color:var(--ink)}
 .path:hover{border-color:var(--amber)}
-.path .n{font-family:var(--mono);font-size:12px;color:var(--amber);letter-spacing:.1em}
+.path .n{font-family:var(--mono);font-size:13px;color:var(--amber);letter-spacing:.1em}
 .path .t{display:block;font-family:var(--disp);font-weight:800;font-size:20px;margin:4px 0 4px}
 .path .d{display:block;color:var(--muted);font-size:15px}
 
@@ -81,17 +81,17 @@ section{padding:34px 0;border-top:1px solid var(--line)}
 @media (min-width:1000px){.offers{grid-template-columns:repeat(3,1fr)}}
 .offer{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column}
 .offer.feat{border-color:var(--amber);box-shadow:0 0 0 1px var(--amber) inset}
-.offer .tag{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin:0}
+.offer .tag{font-family:var(--mono);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin:0}
 .offer h3{font-family:var(--disp);font-weight:800;font-size:20px;line-height:1.2;margin:6px 0 4px}
 .offer .price{font-family:var(--disp);font-weight:800;font-size:28px;line-height:1.2;margin:6px 0 2px}
-.offer .price small{font-size:14px;color:var(--muted);font-weight:600}
-.offer .today{font-size:14px;color:var(--ink);background:var(--surface2);border-radius:8px;padding:7px 10px;margin:8px 0 10px}
+.offer .price small{font-size:15px;color:var(--muted);font-weight:600}
+.offer .today{font-size:15px;color:var(--ink);background:var(--surface2);border-radius:8px;padding:7px 10px;margin:8px 0 10px}
 .offer .today b{font-family:var(--disp)}
-.offer .d{color:var(--muted);font-size:14.5px;margin:0 0 10px}
-.offer ul{list-style:none;margin:0 0 14px;padding:0;font-size:14.5px}
+.offer .d{color:var(--muted);font-size:15px;margin:0 0 10px}
+.offer ul{list-style:none;margin:0 0 14px;padding:0;font-size:15px}
 .offer li{padding:4px 0 4px 22px;position:relative}
 .offer li::before{content:"→";position:absolute;left:0;color:var(--amber)}
-.offer .note{font-size:13.5px;color:var(--muted);margin:0 0 14px;padding:9px 11px;border:1px dashed var(--line2);border-radius:9px}
+.offer .note{font-size:15px;color:var(--muted);margin:0 0 14px;padding:9px 11px;border:1px dashed var(--line2);border-radius:9px}
 .offer .note b{color:var(--ink)}
 .pay{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 14px;border-radius:10px;font-family:var(--disp);font-weight:800;font-size:17px;text-decoration:none;text-align:center;background:var(--amber);color:var(--amber-ink);border:2px solid var(--amber)}
 .pay:hover{background:var(--amber-deep);border-color:var(--amber-deep);color:#0b1712}
@@ -99,9 +99,9 @@ section{padding:34px 0;border-top:1px solid var(--line)}
 .pay[aria-disabled="true"]:hover{background:transparent;border-color:var(--muted)}
 .pay{flex-wrap:wrap;column-gap:6px;row-gap:2px}
 .pay .lbl{white-space:nowrap}
-.pay .lock{flex-basis:100%;font-family:var(--mono);font-size:12px;font-weight:500}
+.pay .lock{flex-basis:100%;font-family:var(--mono);font-size:13px;font-weight:500}
 .pay:not([aria-disabled="true"]) .lock{display:none}
-.plan-note{margin:18px 0 0;color:var(--muted);font-size:14px}
+.plan-note{margin:18px 0 0;color:var(--muted);font-size:15px}
 
 /* generic prose (thanks + terms) */
 .prose{max-width:70ch}
@@ -114,7 +114,7 @@ section{padding:34px 0;border-top:1px solid var(--line)}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:10px;background:var(--amber);color:var(--amber-ink);font-family:var(--disp);font-weight:800;font-size:17px;text-decoration:none}
 .btn:hover{background:var(--amber-deep);color:#0b1712}
 
-footer{color:var(--muted);font-size:14px;padding:30px 0 44px;text-align:center;border-top:1px solid var(--line)}
+footer{color:var(--muted);font-size:15px;padding:30px 0 44px;text-align:center;border-top:1px solid var(--line)}
 footer .q{font-family:var(--disp);font-weight:700;font-size:18px;color:var(--ink);margin:0 0 6px}
 footer .q a{color:var(--amber)}
 footer p{margin:4px 0}
