@@ -1,5 +1,5 @@
 {
-  "_readme": "The only place payment links live. Since 2026-12-21 only the AI Opportunity Assessment is paid on the page; monthly plans, setup and websites are invoiced after a written quote. A placeholder starts with REPLACE_. Run python3 pay/check_links.py after any change. Setup steps: tle-main/docs/launch/stripe-setup.md",
+  "_readme": "The only place payment links live. Since 2026-12-21 only the AI Opportunity Assessment is paid on the page; monthly plans and custom builds are invoiced after a written quote. A placeholder starts with REPLACE_. Run python3 pay/check_links.py after any change. Setup steps: tle-main/docs/launch/stripe-setup.md",
   "offers": {
     "assessment": "https://buy.stripe.com/aFa5kD7xa6U80IxaORaIM01"
   },

@@ -6,7 +6,7 @@ Skip to the details
 
 **Menu**
 
-[About Lane](https://autoants.com/about-lane/) Services [Pricing](https://autoants.com/prices/) [FAQ](https://autoants.com/faq/) Book the assessment Get in touch [Call (504) 499-1194](tel:+15044991194)
+The Assessment [About Lane](https://autoants.com/about-lane/) Services [Pricing](https://autoants.com/prices/) [FAQ](https://autoants.com/faq/) Book the assessment Get in touch [Call (504) 499-1194](tel:+15044991194)
 
 AI Consultant · New Orleans
 
@@ -14,7 +14,7 @@ AI Consultant · New Orleans
 
 I'm Lane Davis II. I find where AI fits, set it up with you, and run it each month. It starts with an interview and a bound report.
 
-One flat price, the same for every business.
+One flat price, the same for any size, credited toward your first month or your build.
 
 Questions first? Let's get coffee or lunch
 
@@ -26,127 +26,7 @@ Four pages from a sample made for a made-up business, details blurred. Yours sho
 
 [See what's in the report](https://autoants.com/assessment/)
 
-01 · How we work together Three steps
-
-## I find where AI fits, set it up, then keep it running.
-
-1. ### AI Opportunity Assessment
-   I interview you, then write up where AI belongs in your work.
-   [See what's in the report](https://autoants.com/assessment/)
-2. ### Implementation
-   I set it up with you. You approve it before it goes live.
-   See how setup works
-3. ### Ongoing Strategy
-   I run it each month and plan what AI should do next.
-   [See monthly prices](https://autoants.com/prices/)
-
-You can stop after the report; it's yours to keep. Setup and monthly work each get a flat price, in writing, before anything starts.
-
-02 · Step 1, up close AI Opportunity Assessment
-
-## Four parts of your business, looked at closely.
-
-You walk me through how the business runs. The report's findings cover the same four parts every time, then point to where AI belongs and where it doesn't.
-
-1. 01
-   ### How customers find you
-   Your Google profile, your website, your listings, and what ChatGPT says when someone asks who to call.
-2. 02
-   ### How calls and messages get answered
-   The calls and texts you can't get to, the web-form leads, and how quickly each one hears back.
-3. 03
-   ### How you market
-   How you market the business in public and online, and the two or three places more business could come from.
-4. 04
-   ### How the office runs
-   The software you already pay for, how quoting, scheduling and invoicing run day to day, and where you could cut overhead.
-
-Before we meet, I read what's public about your business; the interview fills in the rest.
-
-Flat price Based on your size · in writing
-
-It's one flat price, the same for every business, and it's on the [Prices page](https://autoants.com/prices/). It's credited toward setup if you go ahead within 60 days, and if your numbers say a build isn't worth it, the report says so.
-
-**The report is only as thorough as what you share.** I can only deliver an assessment when there's enough information to assess. The more you share about your numbers, your software, and how work moves through your office, the more thorough the report. The free first talk is where we check there's enough to go on.
-
-03 · Step 2, up close Implementation
-
-## What happens when I set it up.
-
-- ### Count what happens now.
-  We write down today's numbers first, such as missed calls or quotes nobody followed up on, so you can see what changes.
-- ### Build around the software you already use.
-  I check what your current tools can do before I suggest anything new.
-- ### Test it, then you approve it.
-  You see how it handles real examples from your business before a customer does. Nothing goes live until you say yes.
-- ### Watch it closely at first.
-  I check how it's doing, fix what's off, and then it moves into the monthly work.
-
-04 · What I handle Flat prices, in writing
-
-## Four things I handle for you every month.
-
-The assessment decides what's worth doing for you. The prices are for companies under 20 people. I set them up inside the tools you already use, alongside your IT person, accountant or web developer, and every month you get one page of numbers and a 30-minute call.
-
-01
-
-### Get Found
-
-Work that helps your business show up in Google and in answers from ChatGPT, Claude, Gemini, or Grok.
-
-- Your Google profile and listings kept right
-- A post to it every week
-- 2 new pages on your website each month
-- Checked against what AI answers say about you
-
-from **$750**a month
-
-02
-
-### Social Media
-
-You send job photos and record one 10-minute video a month. I turn them into posts and short videos.
-
-- 3 posts a week
-- 8 short videos a month
-- You approve them first
-
-from **$750**a month
-
-03
-
-### AI Front Desk
-
-Your phone rings first. If nobody picks up, an AI answers, takes the details and texts you. When a quote goes quiet, your customer gets a check-in.
-
-- An AI answers when nobody picks up
-- Missed callers texted back
-- Quotes followed up
-- Appointments lined up for you to confirm
-- Reviews requested
-
-from **$500**a month
-
-04
-
-### AI Back Office
-
-The office work that piles up. Your office approves.
-
-- Supplier bills read and price increases flagged
-- Or your email sorted and replies drafted
-
-from **$750**a month
-
-**Start with one. Add another when you're ready.** These are starting prices. You get the exact price in writing after the assessment. The prices just add up. Setup is one month's price. Three months, then month to month. [See prices](https://autoants.com/prices/)
-
-**20 people or more?** I run all four and I'm in charge of AI for the whole company, for one price to build it and one monthly price to run it, both in writing. Request a quote
-
-Need a new website? Add it to Get Found for $1,500, once: up to 10 pages, and you own it. Most sites only need fixing, and that's already included.
-
-The report is yours to keep. If you want help carrying it out, I quote the implementation at a flat price before any work starts.
-
-05 · About Lane Founder, autoants
+Who I am Founder, autoants
 
 ## You know your business. I know today's AI tools.
 
@@ -156,10 +36,6 @@ The report is yours to keep. If you want help carrying it out, I quote the imple
 
 Lane Davis II · Founder
 
-I'm on the AI tools every day looking for edges a New Orleans business can use. I'll show you where you could modernize to bring in more business and cut costs.
-
-> Think of me as an employee with an eye on the future. How are you staying ahead of the competition in the age of superintelligence? You're busy running your business. You need someone monitoring AI advancements and advising you accordingly.
-
 For a growing company, I can also be your [fractional AI officer](https://autoants.com/fractional-ai-officer/): the person responsible for AI, part time.
 
 - Taking my first clients now
@@ -168,51 +44,105 @@ For a growing company, I can also be your [fractional AI officer](https://autoan
 
 [More about Lane](https://autoants.com/about-lane/)
 
-06 · Questions Straight answers
+Step 1 · Where every client starts AI Opportunity Assessment
 
-## What owners ask first.
+## One interview. A bound report on where AI belongs in your business.
 
-[All the questions](https://autoants.com/faq/)
+You walk me through how the business runs. I check how you look to customers, then write up what to fix first and what each fix is worth in your own numbers.
 
-**Who are you, and where do you work?**
+1. 01
+   ### A one-on-one interview
+   In person or over Zoom: how calls come in, how jobs get booked and paid, and where your own hours go.
+2. 02
+   ### Our own checks first
+   I contact your business the way a customer would and ask AI assistants who to call in your area. Every result is dated.
+3. 03
+   ### A plan in your numbers
+   What to fix first, what each fix is worth in hours and dollars, and where AI isn't the answer.
+4. 04
+   ### A bound copy and a walkthrough
+   A printed report, a PDF, a 30-minute call to walk through it, and a 90-day re-check.
 
-I'm Lane Davis II, the founder of autoants (AutoAnts LLC), an AI consulting company in New Orleans. I find where AI fits in a business, then set it up and run it. It's for businesses of every kind and size. I work in Orleans, Jefferson, St. Bernard, St. Tammany and St. John the Baptist parishes and the Baton Rouge area, at your office or shop, or by phone or Zoom. [AI consultant in New Orleans](https://autoants.com/ai-consultant-new-orleans/)
+[Everything in the report](https://autoants.com/assessment/)
 
-**What happens in the assessment?**
+Flat price Same for any size · in writing
 
-A one-on-one interview, in person or over Zoom, where you walk me through every facet of your business: how it runs day to day, how you market it in public and online, and where you could grow or cut overhead. You get the report as a bound copy and a PDF, a 30-minute walkthrough of it with me, quick wins prepared for you (your Google profile wording, drafted review replies), and a re-check at 90 days.
+It's one flat price, the same for any size, and it's on the [Prices page](https://autoants.com/prices/). It's credited toward your first month or your build if you go ahead within 60 days, and if your numbers say a build isn't worth it, the report says so.
 
-**What if AI isn't worth it for my business?**
+**The report is only as thorough as what you share.** I can only deliver an assessment when there's enough information to assess. The more you share about your numbers, your software, and how work moves through your office, the more thorough the report. The free first talk is where we check there's enough to go on.
 
-If your numbers say a build isn't worth it, the report says so. It also says where AI isn't the answer.
+What the assessment looks for Four problems
 
-**Do I have to buy anything after the report?**
+## Four problems I look for first.
 
-No. The report is yours to keep. If you want help carrying it out, I quote the implementation at a flat price before any work starts. The assessment fee is credited toward setup if you go ahead within 60 days.
+Most owner-run companies have at least one. The report shows which, and what fixing it is worth.
 
-**What does the assessment cost?**
+1. 01
+   ### Calls missed or handled badly
+   Calls ring out after hours, and the ones that get answered skip steps. An AI front desk picks up, and every call can be checked against your script.
+2. 02
+   ### The know-how is in your head
+   New hires ask the same questions for a month. Your way of doing things, written down once and easy to search.
+3. 03
+   ### Paperwork done at night
+   Job notes, invoices and follow-ups after the workday ends. AI drafts them during the day, and you approve.
+4. 04
+   ### Not knowing what a job really costs
+   Supplier prices creep up and quotes don't move with them. Your price list checked against what you're actually paying.
 
-It's one flat price, the same for every business. It's on the Prices page, and it's credited toward setup if you go ahead within 60 days. [How I work with larger companies](https://autoants.com/larger-companies/)
+It also checks how you show up on Google and in AI answers like ChatGPT.
 
-**Does the AI Front Desk answer my phone?**
+Steps 2 and 3 · After the report Monthly prices, in writing
 
-Yes, when nobody picks up. Your phone rings first. If nobody answers, an AI does. It says it's an AI in its first sentence, takes the details and texts you. It can ask for an appointment where your calendar allows, and you confirm it. You choose whether it covers every missed call or only after hours.
+## If you want help, I set it up and keep it running.
 
-**What if it gets something wrong?**
+**Implementation:** I set it up with you, and nothing goes live until you say yes. **Ongoing Strategy:** I run it each month and plan what AI should do next. The report is yours to keep either way.
 
-Nothing gets confirmed to your customer without your OK. The first weeks run supervised. When it gets something wrong, I fix its instructions and tell you what changed.
+01
 
-**Do I keep my phone number?**
+### Get Found: Google and AI search
 
-Yes. Your number stays the same.
+Your Google profile, website and listings kept right, so you show up in Google and in answers from ChatGPT, Claude, Gemini and Grok. If your website needs rebuilding, that's included.
 
-**What does it cost?**
+from **$750**a month
 
-It starts with the assessment. After that, for a company under 20 people, Get Found, Social Media and AI Back Office start at $750 a month each, and AI Front Desk at $500. You get the exact price in writing after the assessment. If you pick more than one, the prices add up. Setup is one month's price of whatever you pick. With 20 people or more, or if you run jobs as a general contractor, ask for a quote: one price to build it and one monthly price to run it, both in writing. Three months, then month to month, cancel by email. [See prices](https://autoants.com/prices/).
+02
 
-**What do you need from me?**
+### AI Front Desk
 
-Your Google Business Profile, about 20 minutes on the phone, and a few photos of real jobs if you have them. I build the rest.
+Your phone rings first. If nobody picks up, an AI answers, says it's an AI, takes the details and texts them to you to confirm.
+
+Hear the AI Front Desk: [(504) 499-1194](tel:+15044991194)
+
+from **$500**a month
+
+03
+
+### Social Media
+
+Regular posts and short videos made from your own job photos, news and offers. You approve them first.
+
+from **$750**a month
+
+04
+
+### AI Back Office
+
+The office work that piles up: supplier bills read and price increases flagged, or your email sorted and replies drafted. Your office approves.
+
+from **$750**a month
+
+05
+
+### Custom builds
+
+Something new, made just for your company: a tool for quoting, scheduling or reports that nobody sells. If it repeats every week, it can probably be automated, or I'll tell you it shouldn't be.
+
+**Quoted**build price in writing, plus a monthly fee
+
+**Standard services are just monthly.** The first month is due the day work starts. If you need something built just for you, I'll quote the build before I start: half to start, half when it goes live. The monthly prices are starting prices for companies under 20 people, they add up, and you get the exact price in writing after the assessment. Three months, then month to month. [See prices](https://autoants.com/prices/)
+
+**20 people or more, or a general contractor?** You get one monthly price in writing after the assessment. [How I work with larger companies](https://autoants.com/larger-companies/) Request a quote
 
 ---
 

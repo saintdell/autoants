@@ -8,9 +8,9 @@ Step 1: Find it
 
 ## AI Opportunity Assessment
 
-$500 once
+$500 once, for any size
 
-I interview you and write a report on what to fix first and what it costs. It comes off your setup if you go ahead within 60 days. If nothing is worth doing, the report says so.
+I interview you and write a report on what to fix first and what it costs. It counts toward your first month or your build if you go ahead within 60 days. If nothing is worth doing, the report says so.
 
 Step 2: Hand it to me (companies under 20 people)
 
@@ -23,21 +23,21 @@ Start with one. Add another when you're ready.
 
 These are starting prices, and they just add up. After the assessment you get one exact price in writing. Only three things raise it: more volume, more locations or software to connect, or work where a mistake would cost you real money.
 
-Setup is one month's price. It covers connecting your software, testing on your past work, and showing your people how to approve things.
+**Standard services are just monthly.** The first month is due the day work starts. It covers connecting your software, testing on your past work, and showing your people how to approve things. Three months, then month to month.
 
-**Need a new website?** Add it to Get Found for $1,500, once. It takes the place of Get Found's setup, it's up to 10 pages, and you own it. Most sites only need fixing, and that's already included.
+**Need a new website?** If your site needs rebuilding, that's included in Get Found, and you own it.
 
 ## 20 people or more, or a general contractor
 
 Request a quote
 
-For larger companies, I run all four, advise you all year, and take charge of AI for the whole company. The assessment is $500 at any size. General contractors are quoted by how many jobs they have running. Either way, you get one price to build it and one monthly price to run it, both in writing. [What an AI officer does](https://autoants.com/fractional-ai-officer/).
+For larger companies, I run all four, advise you all year, and take charge of AI for the whole company. The assessment is $500 at any size. General contractors are quoted by how many jobs they have running. Either way, you get one monthly price in writing after the assessment. [What an AI officer does](https://autoants.com/fractional-ai-officer/).
 
 ## Custom builds
 
-Quoted separately
+A build price, in writing
 
-Need something that isn't common office work? If I don't already have a tool for it, I can build one. Some I've built: a list of homes near an HVAC company's last job with no AC permit in 10 years, the next day's route for every truck, and a check for extra work a contractor did and never billed. You see the price before I start.
+If you need something built just for you, I'll quote the build before I start: half to start and half when it goes live, plus a monthly fee to run it. Some I've built: a list of homes near an HVAC company's last job with no AC permit in 10 years, the next day's route for every truck, and a check for extra work a contractor did and never billed. A large custom website counts as a custom build.
 
 ## What you can count on
 
@@ -45,7 +45,7 @@ Need something that isn't common office work? If I don't already have a tool for
 - When something breaks or changes, I fix it.
 - You own your accounts, pages and customer list.
 - Three months, then month to month. Cancel by email.
-- Your price stays the same for 12 months. Under 20 people, pay for a year up front and setup is free.
+- Your price stays the same for 12 months.
 - Phone, text and AI tool bills are in your name. You see each cost before we turn it on.
 - I don't promise results. If your numbers can't carry about three times the monthly price, I'll tell you not to buy it.
 

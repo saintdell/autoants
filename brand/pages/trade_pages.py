@@ -211,7 +211,7 @@ def faq(t):
     return [
         ("How do we start?",
          f"With the AI Opportunity Assessment: {ASSESS}, about how your {t['shop']} runs and where it could grow. "
-         f"It's {P_ASSESS}, credited toward setup if you go ahead within 60 days. Questions first? Start with a free "
+         f"It's {P_ASSESS}, credited toward your first month or your build if you go ahead within 60 days. Questions first? Start with a free "
          "first talk, near you or by phone, and we'll tell you plainly whether the assessment is worth it for you."),
         ("Does the AI Front Desk answer my phone?",
          hp.FRONT_DESK + " It never quotes a price, promises an arrival time or tells a caller what's wrong. "
@@ -223,7 +223,7 @@ def faq(t):
          "included, and we show you the same numbers every month after."),
         ("What does it cost, and for how long?",
          f"{hp.P_COST} {hp.P_BIG} It's three months, then month to month, and you cancel by email. Your price stays the "
-         "same for 12 months, and under 20 people, setup is free if you pay for a year up front. You own your accounts, pages and "
+         "same for 12 months. If you need something built just for you, I'll quote the build before I start. You own your accounts, pages and "
          "customer list."),
     ]
 

@@ -77,7 +77,7 @@ Established local businesses with a phone that rings with jobs and an office tha
 
 ## What it costs
 
-- **The AI Opportunity Assessment**: $500. The interview and the bound report. It comes off your setup if you go ahead within 60 days. If nothing is worth doing, the report says so. It covers your interview and up to three of your people at one location. If you need more than that, we agree on it in writing first.
+- **The AI Opportunity Assessment**: $500. The interview and the bound report. It counts toward your first month or your build if you go ahead within 60 days. If nothing is worth doing, the report says so. It covers your interview and up to three of your people at one location. If you need more than that, we agree on it in writing first.
 
 If the report shows less than about three times the monthly fee in time and jobs recovered, I'll say so, and I won't recommend it. [See prices](https://autoants.com/prices/).
 
@@ -98,7 +98,7 @@ The report is yours to keep, and you can stop there. If you want it done, I run 
 - **AI Front Desk:** your phone rings first. If nobody picks up, an AI answers, says it's an AI, takes the details and texts you. It also texts back missed callers, checks in on quiet quotes, sends reminders and asks for reviews.
 - **AI Back Office:** one of supplier bills, email sorting, certificates, permits, or bids and plans.
 
-For companies under 20 people, AI Front Desk starts at $500 a month and the other three at $750 each. You get the exact price in writing with the report. Setup is one month's price of whatever you pick, and your $500 comes off it if you go ahead within 60 days. Nothing starts without your OK. [See prices](https://autoants.com/prices/).
+For companies under 20 people, AI Front Desk starts at $500 a month and the other three at $750 each. You get the exact price in writing with the report. It's just monthly: the first month is due the day work starts, and your $500 counts toward it if you go ahead within 60 days. If you need something built just for you, I'll quote the build before I start. Nothing starts without your OK. [See prices](https://autoants.com/prices/).
 
 ## Straight answers
 

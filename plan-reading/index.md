@@ -26,7 +26,7 @@ We check one room against your own takeoff before you rely on the rest. If the n
 
 From $750 a month, up to four sets a month
 
-For companies under 20 people. Setup is one month's price. Three months, then month to month. You get the exact price in writing first. It's a choice in the AI Back Office, one of the [four things I handle](https://autoants.com/services.html). [See prices](https://autoants.com/prices/).
+For companies under 20 people. It's just monthly: the first month is due the day work starts. Three months, then month to month. You get the exact price in writing first. It's a choice in the AI Back Office, one of the [four things I handle](https://autoants.com/services.html). [See prices](https://autoants.com/prices/).
 
 ## Questions
 

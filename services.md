@@ -10,7 +10,7 @@ It starts with an assessment. Then I handle these for you, starting with one: ge
 
 The AI Opportunity Assessment
 
-I interview you and write a report on what to fix first and what it costs. It comes off your setup if you go ahead within 60 days. If nothing is worth doing, the report says so.
+I interview you and write a report on what to fix first and what it costs. It counts toward your first month or your build if you go ahead within 60 days. If nothing is worth doing, the report says so.
 
 $500 once
 
@@ -32,7 +32,7 @@ Show up when people search, and when they ask an AI who to call.
 - Review replies drafted
 - A monthly check of what AI answers say about you
 
-**Need a new website?** Add it here for $1,500, once: up to 10 pages, and you own it. Most sites only need fixing, and that's already included.
+**Need a new website?** If your site needs rebuilding, that's included, and you own it.
 
 from $750 a month
 
@@ -82,13 +82,13 @@ from $750 a month
 
 Start with one. Add another when you're ready.
 
-You get the exact price in writing after the assessment. Setup is one month's price. Three months, then month to month. Every month you get one page of numbers and a 30-minute call.
+Standard services are just monthly. If you need something built just for you, I'll quote the build before I start. You get the exact price in writing after the assessment, and the first month is due the day work starts. Three months, then month to month. Every month you get one page of numbers and a 30-minute call.
 
 [See prices](https://autoants.com/prices/)
 
 ### 20 people or more?
 
-I run all four and I'm in charge of AI for the whole company. You get one price to build it and one monthly price to run it, both in writing. General contractors are quoted by how many jobs they have running. Routes and schedules (Operations Math) and large custom builds get their own flat price first. [What an AI officer does](https://autoants.com/fractional-ai-officer/)
+I run all four and I'm in charge of AI for the whole company. You get one monthly price in writing after the assessment, and anything built just for you is quoted before I start. General contractors are quoted by how many jobs they have running. Routes and schedules (Operations Math) and large custom builds get their own flat price first. [What an AI officer does](https://autoants.com/fractional-ai-officer/)
 
 [Request a quote](https://autoants.com/index.html?interest=A%20quote#contact)
 

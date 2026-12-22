@@ -22,7 +22,7 @@ You get a dated report with each upside sized as an estimate, its arithmetic sho
 
 ## 2. The 100-day plan, after you close
 
-I run it on tools I built and use: Get Found (Google profile, location pages, reviews, AI answers), the AI Front Desk (an AI answers when nobody picks up, quotes followed up, appointments lined up to confirm; call [(504) 499-1194](tel:+15044991194) to hear ours), maintenance plans, a price review, and one dashboard showing calls, bookings and revenue before and after. Three months, then month to month. For a company under 20 people, the prices are [on the prices page](https://autoants.com/prices/). For 20 people or more, you get one price to build it and one monthly price to run it, both in writing.
+I run it on tools I built and use: Get Found (Google profile, location pages, reviews, AI answers), the AI Front Desk (an AI answers when nobody picks up, quotes followed up, appointments lined up to confirm; call [(504) 499-1194](tel:+15044991194) to hear ours), maintenance plans, a price review, and one dashboard showing calls, bookings and revenue before and after. Three months, then month to month. For a company under 20 people, the prices are [on the prices page](https://autoants.com/prices/). For 20 people or more, you get one monthly price in writing after the assessment, and anything built just for the company is quoted before I start.
 
 ## How I work
 
