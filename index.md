@@ -18,6 +18,33 @@ $500, credited toward your first month or your build.
 
 Questions first? Let's get coffee or lunch
 
+## What I offer
+
+Start here
+
+### AI Opportunity Assessment
+
+An interview, then a bound report on what to fix first and what it's worth. [How it works](https://autoants.com/assessment/)
+
+**$500** once
+
+Then I can run any of these for you:
+
+- ### Get Found
+  from **$750** a month
+  Be easier to find on Google and ChatGPT.
+- ### AI Front Desk
+  from **$500** a month
+  An AI answers when nobody picks up.
+- ### Social Media
+  from **$750** a month
+  Posts and videos from your job photos.
+- ### AI Back Office
+  from **$750** a month
+  Supplier bills checked, or email sorted.
+
+Need something built just for you? I'll quote it in writing. Prices shown are for companies under 20 people. [All prices](https://autoants.com/prices/)
+
 ## You know your business. I know today's AI tools.
 
 > I started autoants because I saw a big opportunity. AI capabilities have exploded in recent months, but most owners and their teams haven't had time to figure out what AI can now do for them. Bridging that gap is the work I set out to do.
@@ -39,18 +66,7 @@ Questions first? Let's get coffee or lunch
    ### Not knowing what a job really costs
    Supplier prices creep up and quotes don't move with them. Your price list checked against what you're actually paying.
 
-It also checks how you show up on Google and in AI answers like ChatGPT.
-
-## It starts with one interview and a bound report.
-
-1. ### We talk
-   A one-on-one interview, in person or over Zoom. You walk me through how the business runs.
-2. ### You get the report
-   What to fix first and what each fix is worth in your own numbers. If nothing is worth doing, it says so.
-3. ### I run it, if you want help
-   Get Found, Social Media, AI Front Desk or AI Back Office, from $500 a month, or something built just for you. [See prices](https://autoants.com/prices/)
-
-[How the assessment works](https://autoants.com/assessment/)
+The assessment also checks how you show up on Google and in AI answers like ChatGPT.
 
 ---
 

@@ -298,6 +298,22 @@
   .hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
   .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,23,18,.9) 0,rgba(11,23,18,.8) 32%,rgba(11,23,18,.35) 44%,rgba(11,23,18,0) 60%)}
   .hero-copy{position:relative;z-index:1;width:min(540px,28.5vw);box-sizing:content-box;padding:calc(var(--nav) + 16px) 0 40px var(--gx,var(--g))}
+  /* what I offer: readable in one scroll */
+  .start{display:flex;justify-content:space-between;align-items:center;gap:32px;margin-top:32px;padding:26px 30px;border:1px solid var(--rule);border-radius:12px;background:rgba(235,232,226,.05)}
+  .start h3{font:500 clamp(20px,1.7vw,26px)/1.25 var(--display);margin:8px 0 8px}
+  .start p{font-size:17px;line-height:1.55;max-width:44em}
+  .amt{font-size:16px;color:var(--muted);white-space:nowrap}.amt b{font:500 22px var(--display);color:var(--ink)}
+  .start .amt b{font-size:30px}
+  .then{margin-top:30px;font-size:18px;font-weight:500}
+  .start .tlink{white-space:nowrap}
+  .menu4{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:16px}
+  .menu4 li{padding:24px;border:1px solid var(--rule);border-radius:12px}
+  .menu4 h3{font:500 19px/1.25 var(--display);margin-bottom:8px}
+  .menu4 li p:last-child{margin-top:12px;font-size:16px;line-height:1.5;color:var(--muted)}
+  @media (max-width:1100px){.menu4{grid-template-columns:1fr 1fr}}
+  @media (max-width:640px){#services{padding-top:64px}#services h2.h{margin-bottom:0}.start{padding:16px 18px;gap:8px;margin-top:18px;flex-direction:column;align-items:flex-start}.start .label{display:none}.start h3{margin:0 0 6px;font-size:18px}.start p{font-size:15px}.start .amt b{font-size:22px}.then{margin-top:18px;font-size:16px}
+    .menu4{grid-template-columns:1fr;gap:0;margin-top:8px}.menu4 li{display:grid;grid-template-columns:1fr auto;align-items:baseline;column-gap:12px;padding:15px 0;border:0;border-top:1px solid var(--rule);border-radius:0}
+    .menu4 h3{font-size:17px;margin:0}.menu4 .amt{font-size:14px}.menu4 .amt b{font-size:17px}.menu4 li p:last-child{grid-column:1/-1;margin-top:5px;font-size:15px}}
   .about .body b{color:var(--ink)}
   footer{padding:40px 0 48px}
   footer .base{margin-top:0;padding-top:0;border-top:0;line-height:1.9}
@@ -334,6 +350,22 @@
   </div>
 </section>
 
+<section class="sec" id="services" aria-labelledby="offer-h"><div class="wrap">
+  <h2 class="h" id="offer-h">What I offer</h2>
+  <div class="start" id="assessment">
+    <div><p class="label">Start here</p><h3>AI Opportunity Assessment</h3><p>An interview, then a bound report on what to fix first and what it&rsquo;s worth. <a class="tlink" href="assessment/">How it works</a></p></div>
+    <p class="amt"><b>$500</b> once</p>
+  </div>
+  <p class="then">Then I can run any of these for you:</p>
+  <ul class="menu4">
+    <li><h3>Get Found</h3><p class="amt">from <b>$750</b> a month</p><p>Be easier to find on Google and ChatGPT.</p></li>
+    <li><h3>AI Front Desk</h3><p class="amt">from <b>$500</b> a month</p><p>An AI answers when nobody picks up.</p></li>
+    <li><h3>Social Media</h3><p class="amt">from <b>$750</b> a month</p><p>Posts and videos from your job photos.</p></li>
+    <li><h3>AI Back Office</h3><p class="amt">from <b>$750</b> a month</p><p>Supplier bills checked, or email sorted.</p></li>
+  </ul>
+  <p class="note">Need something built just for you? I&rsquo;ll quote it in writing. Prices shown are for companies under 20 people. <a class="tlink" href="prices/">All prices</a></p>
+</div></section>
+
 <section class="sec" id="who" aria-labelledby="who-h"><div class="wrap">
   <h2 class="h" id="who-h">You know your business. I know today's AI tools.</h2>
   <div class="about">
@@ -353,17 +385,7 @@
     <li><span class="n">03</span><h3>Paperwork done at night</h3><p>Job notes, invoices and follow-ups after the workday ends. AI drafts them during the day, and you approve.</p></li>
     <li><span class="n">04</span><h3>Not knowing what a job really costs</h3><p>Supplier prices creep up and quotes don't move with them. Your price list checked against what you're actually paying.</p></li>
   </ol>
-  <p class="note">It also checks how you show up on Google and in AI answers like ChatGPT.</p>
-</div></section>
-
-<section class="sec" id="assessment" aria-labelledby="assess-h"><div class="wrap">
-  <h2 class="h" id="assess-h">It starts with one interview and a bound report.</h2>
-  <ol class="areas tensteps">
-    <li><h3>We talk</h3><p>A one-on-one interview, in person or over Zoom. You walk me through how the business runs.</p></li>
-    <li><h3>You get the report</h3><p>What to fix first and what each fix is worth in your own numbers. If nothing is worth doing, it says so.</p></li>
-    <li id="services"><h3>I run it, if you want help</h3><p>Get Found, Social Media, AI Front Desk or AI Back Office, from $500 a month, or something built just for you. <a class="tlink" href="prices/">See prices</a></p></li>
-  </ol>
-  <p class="note"><a class="tlink" href="assessment/">How the assessment works</a></p>
+  <p class="note">The assessment also checks how you show up on Google and in AI answers like ChatGPT.</p>
 </div></section>
 
 <section class="sec dark" id="contact" aria-labelledby="contact-h"><div class="wrap">
