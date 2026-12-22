@@ -8,13 +8,21 @@ Skip to the details
 
 [About Lane](https://autoants.com/about-lane/) [AI Opportunity Assessment](https://autoants.com/assessment/) [Prices](https://autoants.com/prices/) [FAQs](https://autoants.com/faq/) Book the assessment [Call (504) 499-1194](tel:+15044991194)
 
-# AI Consultant · New Orleans Let's put AI to work in your business.
+# AI Consultant · New Orleans You know your business. I know AI tools. Let's collaborate.
 
 I'm Lane Davis II. I find where AI fits, set it up with you, and run it each month. It starts with a $500 assessment.
 
 Credited toward your first month or your build.
 
 Questions first? Let's get coffee or lunch
+
+## Why I started autoants
+
+> I grew up in Metairie. At night I'd scroll through my phone to see what people were creating with AI, and I started putting real money into learning it myself.
+
+AI can do far more than it could even a few months ago, but most owners haven't had time to figure out what it can do for them. Bridging that gap is the work I set out to do.
+
+**Lane Davis II**, founder and [AI consultant in New Orleans](https://autoants.com/ai-consultant-new-orleans/). Taking my first clients now. [Read my full story](https://autoants.com/about-lane/)
 
 ## What I offer
 
@@ -48,12 +56,6 @@ I help owner-run companies: [HVAC](https://autoants.com/hvac/), [plumbing](https
 I run all four and take charge of AI for the whole company, for one monthly price in writing. [For larger companies](https://autoants.com/larger-companies/)
 
 Prices shown are for companies under 20 people. Need something built just for you? I'll quote it in writing. [All prices](https://autoants.com/prices/)
-
-## You know your business. I know today's AI tools.
-
-> I started autoants because I saw a big opportunity. AI capabilities have exploded in recent months, but most owners and their teams haven't had time to figure out what AI can now do for them. Bridging that gap is the work I set out to do.
-
-**Lane Davis II**, founder of autoants and [AI consultant in New Orleans](https://autoants.com/ai-consultant-new-orleans/). Taking my first clients now.
 
 ## Common problems, and how I fix them
 
