@@ -28,7 +28,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600&family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/home/report-desktop.webp" media="not all and (orientation: portrait) and (max-width: 900px)" fetchpriority="high">
-<link rel="preload" as="image" href="assets/home/report-phone.webp" media="(orientation: portrait) and (max-width: 900px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/home/lane-phone.webp" media="(max-width: 560px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/home/report-phone.webp" media="(min-width: 561px) and (max-width: 900px) and (orientation: portrait)" fetchpriority="high">
 <style>
   /* autoants homepage. */
   :root{
@@ -313,6 +314,22 @@
   .navbar .links a{white-space:nowrap}
   @media (min-width:1181px) and (max-width:1420px){.navcta{display:none}.navbar .links{gap:26px}}
   .start.big{margin-top:28px}
+  /* phones open on Lane; the report photo moves to the assessment box */
+  .hero .me,.start .cardbook{display:none}
+  @media (max-width:560px){
+    .hero{display:block;min-height:0;background:var(--night)}
+    .hero::after,.hero .book,.hero .terms-line,#who .about figure{display:none}
+    .hero .me{display:block;position:relative;inset:auto;height:min(96vw,410px);overflow:hidden}
+    .hero .me img{position:static;display:block;width:100%;height:auto;object-fit:fill;margin-top:-7vw}
+    .hero .me::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,23,18,.5) 0,rgba(11,23,18,0) 26%,rgba(11,23,18,0) 60%,#0b1712 98%)}
+    .hero-copy{padding:0 var(--g) 28px;margin-top:-30px}
+    .hero h1{font-size:clamp(28px,8.4vw,36px);margin:0 0 14px}.hero h1 .label{margin-bottom:12px}
+    .hero .sub{font-size:19px;margin:0}
+    .hero .ctas{margin-top:22px;gap:18px}.hero .ctas .btn{min-height:56px;font-size:19px}.hero-copy .tlink{font-size:18px}
+    .start .cardbook{display:block;width:calc(100% + 36px);max-width:none;height:auto;aspect-ratio:16/9;object-fit:cover;margin:-16px -18px 8px;border-radius:12px 12px 0 0}
+  }
+  @media (max-width:350px){.hero h1 .label{letter-spacing:.04em}}
+  @media (orientation:portrait) and (min-width:561px) and (max-width:900px){.hero .book img{top:90px}}
 </style>
 </head>
 <body>
@@ -330,14 +347,19 @@
 
 <main id="main">
 <section class="hero" id="top" aria-labelledby="h1">
-  <picture>
+  <picture class="me">
+    <source media="(min-width: 561px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+    <img src="assets/home/lane-phone.webp" width="800" height="1150" alt="Lane Davis II, founder of autoants" fetchpriority="high">
+  </picture>
+  <picture class="book">
+    <source media="(max-width: 560px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
     <source media="(orientation: portrait) and (max-width: 900px)" srcset="assets/home/report-phone.webp" width="720" height="1280">
     <img src="assets/home/report-desktop.webp" width="1600" height="900" alt="A bound AI Opportunity Assessment report on a dark wooden desk, with a green autoants cover." fetchpriority="high">
   </picture>
   <div class="hero-copy">
     <h1 id="h1"><span class="label">AI Consultant · New Orleans</span> Let's put AI to work in your business.</h1>
-    <p class="sub">I'm Lane Davis II. I find where AI fits, set it up with you, and run it each month. It starts with an interview and a bound report.</p>
-    <p class="terms-line">$500, credited toward your first month or your build.</p>
+    <p class="sub">I'm Lane Davis II. I find where AI fits, set it up with you, and run it each month. It starts with a $500 assessment.</p>
+    <p class="terms-line">Credited toward your first month or your build.</p>
     <div class="ctas"><a class="btn stone" href="#contact" data-interest="AI Opportunity Assessment">Book the assessment</a><a class="tlink" href="#contact" data-interest="Coffee or lunch">Questions first? Let&rsquo;s get coffee or lunch</a></div>
   </div>
 </section>
@@ -345,6 +367,7 @@
 <section class="sec" id="services" aria-labelledby="offer-h"><div class="wrap">
   <h2 class="h" id="offer-h">What I offer</h2>
   <div class="start" id="assessment">
+    <img class="cardbook" src="assets/home/report-card.webp" width="840" height="547" alt="A bound AI Opportunity Assessment report with a green autoants cover" loading="lazy" decoding="async">
     <div><p class="label">Start here</p><h3>AI Opportunity Assessment</h3><p>An interview, then a bound report on what to fix first and what it&rsquo;s worth. <a class="tlink" href="assessment/">How it works</a></p></div>
     <p class="amt"><b>$500</b> once</p>
   </div>

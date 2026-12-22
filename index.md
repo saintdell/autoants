@@ -10,9 +10,9 @@ Skip to the details
 
 # AI Consultant · New Orleans Let's put AI to work in your business.
 
-I'm Lane Davis II. I find where AI fits, set it up with you, and run it each month. It starts with an interview and a bound report.
+I'm Lane Davis II. I find where AI fits, set it up with you, and run it each month. It starts with a $500 assessment.
 
-$500, credited toward your first month or your build.
+Credited toward your first month or your build.
 
 Questions first? Let's get coffee or lunch
 
