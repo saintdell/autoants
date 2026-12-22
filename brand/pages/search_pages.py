@@ -213,7 +213,8 @@ PAGES = {
 CENSUS = "https://data.census.gov/table/CBP2023.CB2300CBP"
 
 # One page per big market Lane serves over Zoom. Each has its own Census counts (County Business Patterns 2023,
-# places of business with 20 to 249 people) and its own interview questions.
+# places of business with 20 to 249 people) and its own interview questions. Set "listed": True to let search engines
+# list a city, then add it to sitemap.xml, llms_sections.md and TWINS in ai_readable.py.
 ZOOM = {
     "new-york": {
         "city": "New York", "state": "New York", "towns": ["Brooklyn", "Queens", "Newark", "Jersey City"],
@@ -279,7 +280,7 @@ def zoom_page(z):
     return {
         "title": f"AI Consultant for {city} Small Businesses, by Zoom · autoants",
         "desc": f"AI consulting for small businesses in {city}, over Zoom. It starts with a 1-on-1 interview about how your week runs, then a written report. $500.",
-        "service": "AI consulting for small businesses", "price": "500", "place": full,
+        "service": "AI consulting for small businesses", "price": "500", "place": full, "listed": z.get("listed", False),
         "area": [("City", full)] + [("City", x) for x in towns],
         "eyebrow": f"AI consultant · {city}, by Zoom",
         "h1": f"AI consultant for small businesses in {city}",
@@ -323,6 +324,9 @@ def build(slug, d, src):
     for attr, val in (('name="description"', d["desc"]), ('property="og:title"', d["title"]), ('property="og:description"', d["desc"])):
         head = re.sub(rf'(<meta {attr} content=")[^"]*', lambda m: m[1] + esc(val), head)
     head = head.replace("ai-consultant-new-orleans/", f"{slug}/")
+    if not d.get("listed", True):  # reachable by link, kept out of search
+        head = re.sub(r'\n<link rel="alternate" type="text/markdown"[^>]*>', "", head)
+        head = head.replace("</title>", '</title>\n<meta name="robots" content="noindex, follow">', 1)
     old = re.search(r'<script type="application/ld\+json">(.*?)</script>', src, re.S)[1]
     biz = json.loads(old)["@graph"][0]
     graph = [biz,
