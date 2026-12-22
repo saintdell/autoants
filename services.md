@@ -30,6 +30,8 @@ These prices are for companies under 20 people. The assessment picks which one c
 - Review replies drafted
 - A monthly check of what AI answers say about you
 
+**What I need from you:** access to your Google profile, real job photos, and answers only you know.
+
 **Need a new website?** If your site needs rebuilding, that's included, and you own it.
 
 from $750 a month
@@ -62,6 +64,8 @@ For the calls and quotes you can't get to.
 - Reviews requested
 
 Your phone rings first. If nobody picks up, an AI answers. It says it's an AI, takes the details and texts you. You choose whether it covers every missed call or only after hours.
+
+**What I need from you:** how you want calls handled, help from whoever runs your phone account, and your OK on the wording.
 
 from $500 a month
 

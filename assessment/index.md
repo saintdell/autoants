@@ -16,7 +16,9 @@ $500, the same for any size. Questions first? [Let's get coffee or lunch](https:
 
 ## Who I work best with
 
-Open-minded, optimistic owners who are committed to improving their business. You're willing to try new ways to run it and advertise it, and you'll take an active part in the interview, the report and the work that follows. You don't have to be outgoing, and you don't need to know anything about AI.
+Open-minded, curious, and optimistic owners who are committed to improving their business. I need you to work with me to advance your business. We are teammates whose sole goal is to generate more business for your company.
+
+That means trying new ways to run it and advertise it, and taking an active part in the interview, the report, and the work that follows. You don't have to be outgoing, and you don't need to know anything about AI.
 
 ## What the interview covers
 
@@ -41,7 +43,7 @@ You can skip any question. Rough numbers are fine. I never need passwords, accou
 4. **The one-on-one interview,** in person or over Zoom, at least 45 minutes. It can run a couple of hours if you have a lot to share. I record it only with your OK.
 5. **I prepare your report,** and confirm the numbers with you before anything goes in it.
 6. **A 30-minute walkthrough** of the report. You get your bound copy and the PDF.
-7. **Implementation, if you want it.** You name one person on your team to own it, and nothing goes live until you say yes.
+7. **Implementation, if you want it.** You name one person on your team to own it, and nothing goes live until you say yes. It takes your input too: account access, real job photos and quick answers. I ask for a few things at a time.
 8. **Ongoing Strategy, if you want it.** I run it every month and we meet about what to do next.
 9. **A re-check at 90 days,** included: the same checks again, next to where you started.
 
