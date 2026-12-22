@@ -10,7 +10,7 @@ Skip to the details
 
 # AI Consultant · New Orleans You know your business. I know today's AI tools.
 
-With Lane Davis II, you get someone who's on the AI tools every day, looking for edges your business can use. You find out where you can modernize to generate more business.
+I'm Lane Davis II. I'm on the AI tools every day, looking for edges a New Orleans business can use. I'll show you where you can modernize to generate more business.
 
 You get an AI Opportunity Assessment: a 1-on-1 interview about how your week actually runs, then a report you keep.
 
