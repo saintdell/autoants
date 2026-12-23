@@ -24,7 +24,7 @@ I'm Lane Davis II, and I run autoants, an AI consulting company in New Orleans. 
 
 You get an [AI Opportunity Assessment](https://autoants.com/assessment/): a 1-on-1 interview that covers everything, from marketing, sales and phone calls to operations, billing, hiring and software. Then you get a bound report and PDF. The report shows where AI belongs in your business, where it doesn't, what to do first, and what it's worth in your own numbers.
 
-autoants also offers implementation services. That could mean [search engine optimization (SEO)](https://autoants.com/seo-new-orleans/) to help customers find you on Google and in AI answers, an [AI receptionist](https://autoants.com/ai-receptionist-new-orleans/) for the calls you miss, social media help, AI agents for back office paperwork, or custom software built around how your business runs. Nothing goes live until you say yes. I run it for you every month, with ongoing strategy.
+autoants also offers implementation services. That could mean following up on quotes, a company playbook your people can search, AI agents for back office paperwork, [SEO](https://autoants.com/seo-new-orleans/), social media help, or custom software. If you need [your phone answered](https://autoants.com/ai-receptionist-new-orleans/), I can set that up too. Nothing goes live until you say yes. I run it for you every month, with ongoing strategy.
 
 What you pay for the assessment counts toward that work if you go ahead within 30 days of your walkthrough.
 

@@ -14,7 +14,7 @@ Full pages: [HVAC](https://autoants.com/hvac/) · [Plumbing](https://autoants.co
 
 ### Home services
 
-Missed calls answered, quote requests booked, every customer asked for a review.
+Quotes followed up, appointments lined up, every customer asked for a review.
 
 Tree service, HVAC, Roofing, Plumbing, Electrical, Landscaping & lawn care, Pressure washing, Pest control, Pool service, House cleaning, Garage doors, Handyman, Movers
 

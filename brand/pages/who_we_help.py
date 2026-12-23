@@ -65,7 +65,7 @@ DENTAL = ("clipboard", "Dental &amp; medical offices", "Coming later, built HIPA
 
 
 GROUPS = [
-    ("Home services", "Missed calls texted back, quote requests booked, every customer asked for a review.",
+    ("Home services", "Quotes followed up, appointments lined up, every customer asked for a review.",
      ["Tree service", "HVAC", "Roofing", "Plumbing", "Electrical", "Landscaping &amp; lawn care", "Pressure washing",
       "Pest control", "Pool service", "House cleaning", "Garage doors", "Handyman", "Movers"], False),
     ("Auto", "Calls answered while the techs are under a car, drop-offs booked, service-due reminders for customers who opted in.",

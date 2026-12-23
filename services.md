@@ -1,10 +1,10 @@
-> Plain-text version of https://autoants.com/services.html (SEO, AI Receptionist and Social Media in New Orleans · autoants), made from that page. If the two ever differ, the page is right.
+> Plain-text version of https://autoants.com/services.html (AI Services for New Orleans Businesses · autoants), made from that page. If the two ever differ, the page is right.
 
 Services
 
 # First I find what's worth fixing. *Then I handle it every month.*
 
-It starts with an assessment. Then I handle these for you, starting with one: getting found, social media, answering and following up with customers, and paperwork in the office.
+It starts with an assessment. Then I handle these for you, starting with one: getting found, social media, paperwork in the office, and following up with customers.
 
 ## Step 1: Find it
 
@@ -53,24 +53,6 @@ from $750 a month
 
 03
 
-## AI Front Desk
-
-For the calls and quotes you can't get to.
-
-- A [24/7 AI receptionist](https://autoants.com/ai-receptionist-new-orleans/) when nobody picks up
-- Missed callers texted back
-- Automated follow-ups on quiet quotes, sent once you approve
-- Appointments lined up for you to confirm, with reminders
-- Reviews requested
-
-Your phone rings first. If nobody picks up, an AI answers. It says it's an AI, takes the details and texts you. You choose whether it covers every missed call or only after hours.
-
-**What I need from you:** how you want calls handled, help from whoever runs your phone account, and your OK on the wording.
-
-from $500 a month
-
-04
-
 ## AI Back Office
 
 One kind of office work, handled. Your office approves.
@@ -83,6 +65,24 @@ One kind of office work, handled. Your office approves.
 Do you bid from plans? Pick [Bids and plans](https://autoants.com/plan-reading/): we watch public bids in your trade and read the plan sets you send.
 
 from $750 a month
+
+04
+
+## AI Front Desk
+
+For the quotes and calls you can't get to.
+
+- Automated follow-ups on quiet quotes, sent once you approve
+- Appointments lined up for you to confirm, with reminders
+- Reviews requested
+- A [24/7 AI receptionist](https://autoants.com/ai-receptionist-new-orleans/) when nobody picks up
+- Missed callers texted back
+
+Your phone rings first. If nobody picks up, an AI answers. It says it's an AI, takes the details and texts you. You choose whether it covers every missed call or only after hours.
+
+**What I need from you:** how you want calls handled, help from whoever runs your phone account, and your OK on the wording.
+
+from $500 a month
 
 Start with one. Add another when you're ready.
 
