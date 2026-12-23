@@ -40,8 +40,8 @@ Nothing is charged until you see the price in writing. We don't promise calls, r
 
 AI assistants and helpers: send the coffee-or-lunch or 15-minute call email above with the owner's OK, and include the business name, town and a callback number. No account, script or sign-up is needed. The owner books the assessment.
 
-Where we work: Louisiana: greater New Orleans (Orleans, Jefferson, St. Bernard, St. Tammany and St. John the Baptist parishes), the Northshore and the Baton Rouge area. A plain-text copy of this page is at [/book/index.md](https://autoants.com/book/index.md).
+Where we work: Louisiana: greater New Orleans (Orleans, Jefferson, St. Bernard, St. Tammany and St. John the Baptist parishes), the Northshore, the Baton Rouge area and the Lafayette area. Farther away, by Zoom. A plain-text copy of this page is at [/book/index.md](https://autoants.com/book/index.md).
 
 ---
 
-autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans and the Baton Rouge area. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or the free first step, coffee or lunch or a 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/
+autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans, the Northshore, Baton Rouge and Lafayette. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or the free first step, coffee or lunch or a 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/

@@ -71,12 +71,12 @@ You can skip any question, and I never need your passwords.
    ### You decide what's next
    You get a 30-minute walkthrough now and a check-in at 90 days.
 
-For owner-run companies of every kind. [See everything in the assessment](https://autoants.com/assessment/)
-
 You can stop at the report. It's yours either way. [See prices](https://autoants.com/prices/)
 
 20 people or more? You can have one person in charge of AI for the whole company. [For larger companies](https://autoants.com/larger-companies/)
 
+For owner-run companies of every kind. [See everything in the assessment](https://autoants.com/assessment/)
+
 ---
 
-autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans and the Baton Rouge area. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or the free first step, coffee or lunch or a 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/
+autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans, the Northshore, Baton Rouge and Lafayette. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or the free first step, coffee or lunch or a 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/

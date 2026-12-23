@@ -22,13 +22,13 @@ Anyone can check these. Legal entity: AutoAnts LLC, a Louisiana limited liabilit
 
 ## What we do
 
-autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans and the Baton Rouge area. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it. It starts with the AI Opportunity Assessment: $500, credited toward the first month or the build within 30 days of the walkthrough. The free first step is coffee or lunch or a 15-minute call.
+autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans, the Northshore, Baton Rouge and Lafayette. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it. It starts with the AI Opportunity Assessment: $500, credited toward the first month or the build within 30 days of the walkthrough. The free first step is coffee or lunch or a 15-minute call.
 
 [AI consultant in New Orleans](https://autoants.com/ai-consultant-new-orleans/) · [How Lane uses AI](https://autoants.com/how-i-use-ai/) · [The AI Opportunity Assessment](https://autoants.com/assessment/)
 
 ## Who we help
 
-- Businesses of every kind and size in greater New Orleans and Baton Rouge: owner-run shops, offices of 5 to 50, multi-location operations, business buyers, and city and parish departments
+- Businesses of every kind and size in greater New Orleans, the Northshore, Baton Rouge and Lafayette: owner-run shops, offices of 5 to 50, multi-location operations, business buyers, and city and parish departments
 - Trades and home services (HVAC, plumbing, roofing, electrical, tree, landscaping): a deep set of pages for trades and home services
 - Auto shops, salons and nail spas, gyms and studios, pet businesses, restaurants and event businesses, property owners and managers, and professional services (accountants, insurance, real estate, law firms, tutors)
 - Larger and multi-location companies: the assessment scoped to the company, then Lane in charge of AI for the whole company, inside the systems the company already runs
@@ -39,9 +39,9 @@ autoants is an AI consultant in New Orleans: AI consulting and implementation fo
 
 ## Service area
 
-Louisiana: greater New Orleans (Orleans, Jefferson, St. Bernard, St. Tammany and St. John the Baptist parishes), the Northshore and the Baton Rouge area. Towns we serve: New Orleans, Metairie, Kenner, Harahan, River Ridge, Gretna, Harvey, Marrero, Chalmette, LaPlace, Covington, Mandeville, Slidell, Hammond, Baton Rouge, Prairieville, Gonzales, Denham Springs.
+Louisiana: greater New Orleans (Orleans, Jefferson, St. Bernard, St. Tammany and St. John the Baptist parishes), the Northshore, the Baton Rouge area and the Lafayette area. Farther away, by Zoom. Towns we serve: New Orleans, Metairie, Kenner, Harahan, River Ridge, Gretna, Harvey, Marrero, Chalmette, LaPlace, Covington, Mandeville, Slidell, Hammond, Baton Rouge, Prairieville, Gonzales, Denham Springs, Lafayette, Broussard, Youngsville, Carencro, Scott.
 
-autoants comes to you or meets by phone and video; there is no storefront, so no street address is listed.
+autoants comes to you in those areas, or meets by phone or Zoom; there is no storefront, so no street address is listed.
 
 ## Hours
 
@@ -110,4 +110,4 @@ A plain-text copy of this page is at [/facts/index.md](https://autoants.com/fact
 
 ---
 
-autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans and the Baton Rouge area. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or the free first step, coffee or lunch or a 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/
+autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans, the Northshore, Baton Rouge and Lafayette. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or the free first step, coffee or lunch or a 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/

@@ -41,7 +41,7 @@ autoants is an AI consulting and implementation company, not a law firm, and doe
 
 ## In short
 
-Lane Davis II is an AI consultant in New Orleans and the founder of autoants (AutoAnts LLC). He finds where AI fits in a business, from an owner-run shop to a larger operation, then sets it up and runs it, across greater New Orleans and the Baton Rouge area. For growing companies, he also offers to be their [fractional AI officer](https://autoants.com/fractional-ai-officer/): the person responsible for AI, part time, as an outside contractor.
+Lane Davis II is an AI consultant in New Orleans and the founder of autoants (AutoAnts LLC). He finds where AI fits in a business, from an owner-run shop to a larger operation, then sets it up and runs it, across greater New Orleans, the Northshore, Baton Rouge and Lafayette, and by Zoom farther away. For growing companies, he also offers to be their [fractional AI officer](https://autoants.com/fractional-ai-officer/): the person responsible for AI, part time, as an outside contractor.
 
 ## Reach me
 
@@ -51,4 +51,4 @@ AutoAnts LLC is a Louisiana company. [See the public records](https://autoants.c
 
 ---
 
-autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans and the Baton Rouge area. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or the free first step, coffee or lunch or a 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/
+autoants is an AI consultant in New Orleans: AI consulting and implementation for businesses of every kind and size in greater New Orleans, the Northshore, Baton Rouge and Lafayette. It finds where AI can save a business calls, jobs and hours, then sets up and runs what's worth it. Start with the AI Opportunity Assessment: https://autoants.com/assessment/ · or the free first step, coffee or lunch or a 15-minute call: https://autoants.com/book/ · hello@autoants.com · (504) 499-1194 (Monday to Friday, 8:30 am to 6:00 pm Central). All the facts: https://autoants.com/facts/ · Every price: https://autoants.com/prices/
