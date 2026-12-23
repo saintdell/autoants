@@ -10,13 +10,23 @@ Skip to the details
 
 # AI Consultant · New Orleans You know your business. I know today's AI tools.
 
-I'm Lane Davis II. I'm on the AI tools every day, looking for edges a New Orleans business can use. I'll show you where you can modernize to generate more business.
+I'll show you where you can modernize to generate more business.
 
 You get an AI Opportunity Assessment: a 1-on-1 interview that covers everything in your business, then a report you keep.
 
 The $500 counts toward your first month or your build.
 
 Questions first? Let's get coffee or lunch
+
+## What autoants does
+
+I'm Lane Davis II, and I run autoants, an AI consulting company in New Orleans. I'm on the AI tools every day, looking for edges a New Orleans business can use.
+
+You get an [AI Opportunity Assessment](https://autoants.com/assessment/): a 1-on-1 interview that covers everything, from marketing, sales and phone calls to operations, billing, hiring and software. Then you get a bound report and PDF. The report shows where AI belongs in your business, where it doesn't, what to do first, and what it's worth in your own numbers.
+
+autoants also offers implementation services. That could mean [search engine optimization (SEO)](https://autoants.com/seo-new-orleans/) to help customers find you on Google and in AI answers, an [AI receptionist](https://autoants.com/ai-receptionist-new-orleans/) for the calls you miss, social media help, AI agents for back office paperwork, or custom software built around how your business runs. Nothing goes live until you say yes. I run it for you every month, with ongoing strategy.
+
+What you pay for the assessment counts toward that work if you go ahead within 30 days of your walkthrough.
 
 ## Why I started autoants
 
@@ -63,20 +73,7 @@ You can skip any question, and I never need your passwords.
 
 For owner-run companies of every kind. [See everything in the assessment](https://autoants.com/assessment/)
 
-## After the report, if you want help
-
-autoants also offers implementation services. Whatever your report turns up, I can set it up for you. It could be:
-
-- ### Missed calls
-  An [AI receptionist](https://autoants.com/ai-receptionist-new-orleans/) answers when nobody picks up, then texts you.
-- ### Getting found
-  [SEO](https://autoants.com/seo-new-orleans/), so you're easier to find on Google and ChatGPT.
-- ### Paperwork
-  AI drafts it or checks it. You approve it.
-
-Nothing goes live until you say yes. After that, you don't have to run it. It's handled for you every month, and we meet about what to do next.
-
-Or stop at the report. It's yours either way. If you go ahead within 30 days of our walkthrough, the $500 counts toward it. [See prices](https://autoants.com/prices/)
+You can stop at the report. It's yours either way. [See prices](https://autoants.com/prices/)
 
 20 people or more? You can have one person in charge of AI for the whole company. [For larger companies](https://autoants.com/larger-companies/)
 
