@@ -8,6 +8,8 @@ I interview you one-on-one, in person or over Zoom, about how your week runs. Th
 
 $500, the same for any size. Questions first? [Let's get coffee or lunch](https://autoants.com/?interest=Coffee%20or%20lunch#contact).
 
+Not sure you're ready? Take the [free 12-question AI readiness check](https://autoants.com/readiness/). You'll see your score right away, and there's nothing to sign up for.
+
 ## What you get
 
 - **A bound report and a PDF:** where calls, jobs and hours slip, what to fix first, and what each fix is worth in your own numbers.
