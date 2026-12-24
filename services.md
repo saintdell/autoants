@@ -25,10 +25,11 @@ These prices are for companies under 20 people. The assessment picks which one c
 [Search engine optimization (SEO)](https://autoants.com/seo-new-orleans/): show up when people search, and when they ask an AI who to call.
 
 - Your Google profile and listings kept right
-- A post to it every week
 - 2 new pages on your website each month
-- Review replies drafted
-- A monthly check of what AI answers say about you
+- A simple way to ask every customer for a review
+- Steady work to get you named on the local lists and sites AI reads
+- A monthly map of where you show up, and what AI answers say about you
+- Weekly posts and drafted review replies
 
 **What I need from you:** access to your Google profile, real job photos, and answers only you know.
 

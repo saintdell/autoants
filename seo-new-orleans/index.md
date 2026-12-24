@@ -17,10 +17,11 @@ It starts with the [AI Opportunity Assessment](https://autoants.com/assessment/)
 ## What you get every month
 
 - **Your Google Business Profile kept right:** hours, services, photos and your other listings.
-- **A post on it every week.**
 - **Two new pages on your website,** like a page for a town you serve or a question customers ask.
-- **Replies to your reviews,** written for you to approve.
-- **A check of what AI says about you,** so you can see who ChatGPT and others name.
+- **A simple way to ask every customer for a review,** with replies written for you to approve.
+- **Work to get you named** on the local lists and sites AI reads.
+- **A map of where you show up,** and a check of who ChatGPT and others name.
+- **A weekly post** on your Google profile.
 
 ## What I won't promise
 

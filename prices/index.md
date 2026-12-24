@@ -14,7 +14,7 @@ I interview you and write a report on what to fix first and what it costs. It co
 
 Step 2: Hand it to me (companies under 20 people)
 
-- **Get Found**: From $750 a month. [Search engine optimization (SEO)](https://autoants.com/seo-new-orleans/). I keep your Google profile and listings right, post to it every week, and add 2 pages to your website each month.
+- **Get Found**: From $750 a month. [Search engine optimization (SEO)](https://autoants.com/seo-new-orleans/). I keep your Google profile and listings right, add 2 pages to your website each month, make it easy to ask every customer for a review, and work to get you named on the local lists and sites AI reads.
 - **Social Media**: From $750 a month. You send job photos and record one 10-minute video a month. I turn them into 3 posts a week and 8 short videos. You approve them first.
 - **AI Front Desk**: From $500 a month. A [24/7 AI receptionist](https://autoants.com/ai-receptionist-new-orleans/) and automated follow-ups. Your phone rings first. If nobody picks up, the AI answers, takes the details and texts you. When a quote goes quiet, a check-in is written for you to approve.
 - **AI Back Office**: From $750 a month. Supplier bills get read and price increases flagged. Or your email gets sorted and replies drafted. Or, if you bid on work, I find the bids and read the plans.

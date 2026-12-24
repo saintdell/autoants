@@ -220,10 +220,11 @@ PAGES = {
     <h2>What you get every month</h2>
     <ul>
       <li><b>Your Google Business Profile kept right:</b> hours, services, photos and your other listings.</li>
-      <li><b>A post on it every week.</b></li>
       <li><b>Two new pages on your website,</b> like a page for a town you serve or a question customers ask.</li>
-      <li><b>Replies to your reviews,</b> written for you to approve.</li>
-      <li><b>A check of what AI says about you,</b> so you can see who ChatGPT and others name.</li>
+      <li><b>A simple way to ask every customer for a review,</b> with replies written for you to approve.</li>
+      <li><b>Work to get you named</b> on the local lists and sites AI reads.</li>
+      <li><b>A map of where you show up,</b> and a check of who ChatGPT and others name.</li>
+      <li><b>A weekly post</b> on your Google profile.</li>
     </ul>
 
     <h2>What I won&rsquo;t promise</h2>

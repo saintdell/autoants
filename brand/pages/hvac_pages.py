@@ -112,7 +112,7 @@ def price_table():
     return table(["What", "Price"], [
         [f"<b>The AI Opportunity Assessment</b>: {ASSESS}. It's credited toward your first month or your build if you go ahead within 30 days of your walkthrough",
          "$500 once"],
-        ["<b>Get Found</b>: your Google profile and listings kept right, a post every week and 2 new pages a month",
+        ["<b>Get Found</b>: your Google profile and listings kept right, 2 new pages a month, a simple way to ask for reviews, and work to get you named where AI looks",
          "From $750 a month"],
         ["<b>Social Media</b>: 3 posts a week and 8 short videos from your job photos and one 10-minute video a month",
          "From $750 a month"],

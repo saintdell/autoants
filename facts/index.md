@@ -62,7 +62,7 @@ Free first step: coffee or lunch near the business (or over Zoom), or a 15-minut
 
 Then we handle these every month, starting with one. The prices are for companies under 20 people:
 
-- **Get Found, from $750 a month:** The Google profile and listings kept right, a post to it every week, 2 new pages on the website each month, review replies drafted, and a monthly check of what AI answers say about the business.
+- **Get Found, from $750 a month:** The Google profile and listings kept right, 2 new pages on the website each month, a simple way to ask every customer for a review, and steady work to get the business named on the local lists and sites AI reads. Each month the owner sees a map of where the business shows up and what AI answers say about it. Weekly posts and drafted review replies are included.
 - **Social Media, from $750 a month:** The owner sends job photos and records one 10-minute video a month. They become 3 posts a week and 8 short videos. The owner approves them first.
 - **AI Front Desk, from $500 a month:** The phone rings first. If nobody picks up, an AI answers, says it's an AI, takes the details and texts the owner. Missed callers get a text back, quiet quotes get a check-in, reminders go out, and reviews are requested.
 - **AI Back Office, from $750 a month:** One of these: supplier bills read and price increases flagged, email sorted and replies drafted, insurance certificates tracked, permits watched, or Bids and plans for contractors who bid: public bids in their trade watched, and up to four plan sets a month read. They set the price. The office approves.
