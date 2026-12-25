@@ -16,21 +16,27 @@ We can meet at your office or shop, or over coffee nearby. You deal with me dire
 
 ## The AI Opportunity Assessment
 
-It's consulting, for one flat price: **$500**. You tell me how your business works. I tell you where AI belongs in it.
+It's consulting, for one flat price: **$500**. I interview you 1-on-1. Then I write a report on where AI belongs in your business, where it doesn't, and what to do first. The report is yours to keep. If you go ahead within 30 days of our walkthrough, the $500 counts toward the work. [See everything in the assessment](https://autoants.com/assessment/) and [the prices](https://autoants.com/prices/).
 
-- **We talk.** A 1-on-1 interview, at least 45 minutes. You walk me through your week.
-- **I write your report.** Where AI belongs, where it doesn't, what to do first, and what it's worth in your own numbers.
-- **We go over it together.** You keep the bound copy and the PDF.
+## When a customer speaks Spanish
 
-[See everything in the assessment](https://autoants.com/assessment/).
+About 57,700 people in Jefferson Parish speak Spanish at home. About 29,600 of them say they speak English less than very well ([Census survey, 2020 to 2024](https://censusreporter.org/data/table/?table=C16001&geo_ids=05000US22051)).
 
-## After the report
+In the interview, I'll ask what happens at your company when one of them calls or writes. AI can help your office understand the message and draft an answer. Anything that matters, like a price or a contract, still needs a person who speaks Spanish.
 
-Whatever the report turns up, I can set it up for you. It could be answering missed calls, [SEO](https://autoants.com/seo-new-orleans/) or cutting paperwork. Then I run it every month and plan what's next. If you go ahead within 30 days of our walkthrough, the $500 counts toward it. Or stop there. The report is yours to keep. [See prices](https://autoants.com/prices/).
+## Who AI names in Metairie
 
-## Before we meet, I do some homework
+Before we meet, I check what AI says when someone in your area asks who to call. In December I asked one AI assistant about five kinds of companies in Metairie: three questions each, three times over.
 
-One thing I check is what AI says when someone in your area asks who to call. I tried it for air conditioning companies in Kenner. I asked 8 questions, three times each. It named 27 companies, and only 5 came up in half the answers or more. [See how I test it](https://autoants.com/hvac/show-up-in-ai-answers/).
+| Asked about | Times asked | Companies named (about) | Named in half or more |
+|---|---|---|---|
+| Air conditioning | 9 | 17 | 5 |
+| Plumbing | 9 | 14 | 6 |
+| Electrical | 9 | 18 | 5 |
+| Remodeling | 9 | 16 | 4 |
+| Property management | 9 | 20 | 4 |
+
+That's one assistant on one day, not a ranking. [See how I test it](https://autoants.com/hvac/show-up-in-ai-answers/).
 
 ## Contractors: parish work
 

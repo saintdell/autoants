@@ -50,6 +50,20 @@
   .faq summary{cursor:pointer;font-weight:800;min-height:44px;display:flex;align-items:center}
   .faq details p{margin:4px 0 12px}
   .sign{margin-top:24px;font-weight:700}
+  table.stack{width:100%;max-width:780px;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;margin:12px 0}
+  .stack th,.stack td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  .stack tr:last-child td{border-bottom:0}
+  .stack th{font-size:15px;color:var(--muted);font-weight:700}
+  .stack td.num{font-variant-numeric:tabular-nums}
+  @media(max-width:560px){
+    .stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+    .stack,.stack tbody,.stack tr,.stack td{display:block;width:100%}
+    .stack tr{border-bottom:1px solid var(--line);padding:6px 0}
+    .stack tr:last-child{border-bottom:0}
+    .stack td{border:0;padding:4px 14px}
+    .stack td:first-child{font-weight:700}
+    .stack td:not(:first-child)::before{content:attr(data-label) ": ";color:var(--muted)}
+  }
 </style>
 <style id="night">:root{color-scheme:dark}html{background:#0b1712}body{background-image:radial-gradient(75% 560px at 88% 0,rgba(18,96,58,.32),transparent 70%);background-repeat:no-repeat}:where(main > section:nth-of-type(odd),body > section:nth-of-type(odd)){background-image:radial-gradient(62% 45% at 12% 50%,rgba(18,96,58,.3),transparent 70%)}:where(main > section:nth-of-type(even),body > section:nth-of-type(even)){background-image:radial-gradient(62% 45% at 85% 50%,rgba(18,96,58,.3),transparent 70%)}select option{color:#0b1712;background:#ebe8e2}::selection{background:rgba(235,232,226,.85);color:#0b1712}@media print{:root{color-scheme:light}html,body{background:#fff!important;color:#111!important}body{background-image:none!important}body *{color:#111!important;background:transparent!important;border-color:#bbb!important;box-shadow:none!important;text-shadow:none!important}img[src*="-reverse.svg"]{filter:invert(1)}}</style>
 </head>
@@ -75,19 +89,16 @@
     <p>We can meet at your office or shop, or over coffee nearby. You deal with me directly.</p>
 
     <h2>The AI Opportunity Assessment</h2>
-    <p>It&rsquo;s consulting, for one flat price: <b>$500</b>. You tell me how your business works. I tell you where AI belongs in it.</p>
-    <ul>
-      <li><b>We talk.</b> A 1-on-1 interview, at least 45 minutes. You walk me through your week.</li>
-      <li><b>I write your report.</b> Where AI belongs, where it doesn&rsquo;t, what to do first, and what it&rsquo;s worth in your own numbers.</li>
-      <li><b>We go over it together.</b> You keep the bound copy and the PDF.</li>
-    </ul>
-    <p><a href="/assessment/">See everything in the assessment</a>.</p>
+    <p>It&rsquo;s consulting, for one flat price: <b>$500</b>. I interview you 1-on-1. Then I write a report on where AI belongs in your business, where it doesn&rsquo;t, and what to do first. The report is yours to keep. If you go ahead within 30 days of our walkthrough, the $500 counts toward the work. <a href="/assessment/">See everything in the assessment</a> and <a href="/prices/">the prices</a>.</p>
 
-    <h2>After the report</h2>
-    <p>Whatever the report turns up, I can set it up for you. It could be answering missed calls, <a href="/seo-new-orleans/">SEO</a> or cutting paperwork. Then I run it every month and plan what&rsquo;s next. If you go ahead within 30 days of our walkthrough, the $500 counts toward it. Or stop there. The report is yours to keep. <a href="/prices/">See prices</a>.</p>
+    <h2>When a customer speaks Spanish</h2>
+    <p>About 57,700 people in Jefferson Parish speak Spanish at home. About 29,600 of them say they speak English less than very well (<a href="https://censusreporter.org/data/table/?table=C16001&amp;geo_ids=05000US22051">Census survey, 2020 to 2024</a>).</p>
+    <p>In the interview, I&rsquo;ll ask what happens at your company when one of them calls or writes. AI can help your office understand the message and draft an answer. Anything that matters, like a price or a contract, still needs a person who speaks Spanish.</p>
 
-    <h2>Before we meet, I do some homework</h2>
-    <p>One thing I check is what AI says when someone in your area asks who to call. I tried it for air conditioning companies in Kenner. I asked 8 questions, three times each. It named 27 companies, and only 5 came up in half the answers or more. <a href="/hvac/show-up-in-ai-answers/">See how I test it</a>.</p>
+    <h2>Who AI names in Metairie</h2>
+    <p>Before we meet, I check what AI says when someone in your area asks who to call. In December I asked one AI assistant about five kinds of companies in Metairie: three questions each, three times over.</p>
+    <table class="stack"><thead><tr><th>Asked about</th><th>Times asked</th><th>Companies named (about)</th><th>Named in half or more</th></tr></thead><tbody><tr><td data-label="Asked about">Air conditioning</td><td class="num" data-label="Times asked">9</td><td class="num" data-label="Companies named (about)">17</td><td class="num" data-label="Named in half or more">5</td></tr><tr><td data-label="Asked about">Plumbing</td><td class="num" data-label="Times asked">9</td><td class="num" data-label="Companies named (about)">14</td><td class="num" data-label="Named in half or more">6</td></tr><tr><td data-label="Asked about">Electrical</td><td class="num" data-label="Times asked">9</td><td class="num" data-label="Companies named (about)">18</td><td class="num" data-label="Named in half or more">5</td></tr><tr><td data-label="Asked about">Remodeling</td><td class="num" data-label="Times asked">9</td><td class="num" data-label="Companies named (about)">16</td><td class="num" data-label="Named in half or more">4</td></tr><tr><td data-label="Asked about">Property management</td><td class="num" data-label="Times asked">9</td><td class="num" data-label="Companies named (about)">20</td><td class="num" data-label="Named in half or more">4</td></tr></tbody></table>
+    <p>That&rsquo;s one assistant on one day, not a ranking. <a href="/hvac/show-up-in-ai-answers/">See how I test it</a>.</p>
 
     <h2>Contractors: parish work</h2>
     <p>My free list of public bids covers Jefferson Parish. <a href="/bids/">See the list</a>.</p>

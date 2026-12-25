@@ -12,23 +12,23 @@ Questions first? Call [(504) 499-1194](tel:+15044991194), or [let's get coffee o
 
 I'm based in New Orleans, and I cross the lake to meet at your office or shop in Mandeville, Covington, Slidell or anywhere in St. Tammany. We can also meet by phone or Zoom. You deal with me directly.
 
+## A 14-page list, every week
+
+St. Tammany Parish [posts a PDF of the permits it issued](https://www.stpgov.org/departments/permits_and_inspections/index.php) each week. The one for December 7 to 13, 2026 runs 14 pages. It lists 83 permits, including 28 for roofs and 14 for new houses.
+
+If three of those matter to your company, somebody has to read all 14 pages to find them. AI can do the reading and hand your office a short list to check. Most companies have paperwork like that somewhere. In the interview, I ask you to show me yours.
+
 ## The AI Opportunity Assessment
 
-It's consulting, for one flat price: **$500**. You tell me how your business works. I tell you where AI belongs in it.
+It's consulting, for one flat price: **$500**. I interview you 1-on-1. Then I write a report on where AI belongs in your business, where it doesn't, and what to do first. The report is yours to keep. If you go ahead within 30 days of our walkthrough, the $500 counts toward the work. [See everything in the assessment](https://autoants.com/assessment/) and [the prices](https://autoants.com/prices/).
 
-- **We talk.** A 1-on-1 interview, at least 45 minutes. You walk me through your week.
-- **I write your report.** Where AI belongs, where it doesn't, what to do first, and what it's worth in your own numbers.
-- **We go over it together.** You keep the bound copy and the PDF.
+## Which Covington?
 
-[See everything in the assessment](https://autoants.com/assessment/).
+In December I asked one AI assistant for plumbers in Covington, six times, without naming the state. Five times it started with Covington, Kentucky. When I wrote "Covington, Louisiana," it got the right town all three times. An app that knows where you are may do better. Still, if you work in Covington, your website and listings should say Louisiana in plain words.
 
-## After the report
+The names move around too. In October I asked 8 questions about air conditioning companies in Slidell, three times each. It named 33 companies. In November I asked the same questions. It named 42, and fewer than half of the October names came back.
 
-Whatever the report turns up, I can set it up for you. It could be answering missed calls, [SEO](https://autoants.com/seo-new-orleans/) or cutting paperwork. Then I run it every month and plan what's next. If you go ahead within 30 days of our walkthrough, the $500 counts toward it. Or stop there. The report is yours to keep. [See prices](https://autoants.com/prices/).
-
-## Before we meet, I do some homework
-
-One thing I check is what AI says when someone in your area asks who to call. I tried it for air conditioning companies in Slidell. I asked 8 questions, three times each. It named 33 companies, and only 4 came up in half the answers or more. [See how I test it](https://autoants.com/hvac/show-up-in-ai-answers/).
+Before we meet, I check what AI says about companies like yours, more than once. [See how I test it](https://autoants.com/hvac/show-up-in-ai-answers/).
 
 ## Questions owners ask
 
@@ -39,10 +39,6 @@ All of St. Tammany Parish, including Mandeville, Covington and Slidell.
 **Do you have an office on the Northshore?**
 
 No. I'm based in New Orleans and I come to you, or we meet by phone or Zoom.
-
-**How much does it cost?**
-
-The AI Opportunity Assessment is $500, the same for any size. If you want help after the report, you get that price in writing before anything starts. [See prices](https://autoants.com/prices/).
 
 Lane Davis II Founder of autoants and [AI consultant in New Orleans](https://autoants.com/ai-consultant-new-orleans/)
 
